@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100401": {
         "Pre": {
-            "Name": "중력 압박",
+            "Name": "Gravity Suppression",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 웰트 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가한다",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Welt's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100402": {
         "Pre": {
-            "Name": "허공 단열",
+            "Name": "Edge of the Void",
             "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "바운스",
-            "Desc": "지정된 단일 적에게 웰트 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 주고, 추가로 피해를 2회 가한다. 피해를 가할 때마다 임의의 단일 적에게 웰트 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 준다. 공격이 명중하면 @<b>#2[p]</b>#의 <u>기본 확률</u>로 피격된 적의 속도를 <b>#3[p]</b> 감소시킨다. 지속 시간: <b>#4[f]</b>턴",
+            "Type": "Skill",
+            "Tag": "Bounce",
+            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Welt's ATK to a single enemy and further deals DMG 2 extra times, with each time dealing Imaginary DMG equal to @<b>#1[p]</b># of Welt's ATK to a random enemy. On hit, there is a @<b>#2[p]</b># <u>base chance</u> to reduce the enemy's SPD by <b>#3[p]</b> for <b>#4[f]</b> turn(s).",
             "Params": [
                 [
                     0.36,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "100403": {
         "Pre": {
-            "Name": "유사 블랙홀",
+            "Name": "Synthetic Black Hole",
             "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "범위 공격",
-            "Desc": "모든 적에게 웰트 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 주고 <b>#3[p]</b>의 <u>기본 확률</u>로 피격된 적을 속박 상태에 빠트린다. 지속 시간: 1턴.<br>속박 상태에서 적의 <u>행동 게이지가 @<b>#2[p]</b># 감소</u>하고, 속도가 <b>#4[p]</b> 감소한다<br><br>@<b>행동 게이지 감소</b>#<br>목표의 다음 행동 전 대기 간격을 연장한다",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Welt's ATK to all enemies, with a <b>#3[p]</b> <u>base chance</u> for enemies hit by this ability to be Imprisoned for 1 turn.<br>Imprisoned enemies have their <u>actions delayed</u> by @<b>#2[p]</b># and SPD reduced by <b>#4[p]</b>.<br><br>@<b>Action delayed</b>#<br>Increases the target's waiting interval before the next action.",
             "Params": [
                 [
                     0.9,
@@ -259,7 +259,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -271,11 +270,11 @@ var _avatarskill_ = {
     },
     "100404": {
         "Pre": {
-            "Name": "시공 왜곡",
+            "Name": "Time Distortion",
             "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "강화",
-            "Desc": "감속 상태의 적을 공격 시 추가로 웰트 공격력 @<b>#1[p]</b>#만큼의 허수 속성 <u>추가 피해</u>를 1회 준다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "When hitting an enemy that is already Slowed, Welt deals <u>Additional</u> Imaginary DMG equal to @<b>#1[p]</b># of his ATK to the enemy.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     0.3
@@ -335,11 +334,11 @@ var _avatarskill_ = {
     },
     "100406": {
         "Pre": {
-            "Name": "공격",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -356,11 +355,11 @@ var _avatarskill_ = {
     },
     "100407": {
         "Pre": {
-            "Name": "범위 제한",
+            "Name": "Gravitational Imprisonment",
             "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "방해",
-            "Desc": "비술 사용 후 <b>#4[f]</b>초 동안 지속되는 특수 영역을 하나 만든다. 특수 영역 안에 있는 적은 이동 속도가 <b>#5[p]</b> 감소한다. 특수 영역 안에 있는 적은 전투 진입 후 <b>#1[p]</b>의 <u>기본 확률</u>로 속박 상태에 빠진다. 지속 시간: 1턴.<br>속박 상태의 적은 <u>행동 게이지가 <b>#2[p]</b> 감소</u>하고, 속도가 <b>#3[p]</b> 감소한다. 아군이 만든 영역 효과는 최대 1개만 존재할 수 있다<br><br>@<b>행동 게이지 감소</b>#<br>목표의 다음 행동 전 대기 간격을 연장한다",
+            "Type": "Technique",
+            "Tag": "Impair",
+            "Desc": "After using Welt's Technique, create a special dimension that lasts for <b>#4[f]</b> second(s). Enemies in this special dimension have their Movement SPD reduced by <b>#5[p]</b>. After entering battle with enemies in the special dimension, there is a <b>#1[p]</b> <u>base chance</u> to Imprison the enemies for 1 turn.<br>Imprisoned enemies have their <u>actions delayed</u> by <b>#2[p]</b> and SPD reduced by <b>#3[p]</b>. Only 1 dimension created by allies can exist at the same time.<br><br>@<b>Action delayed</b>#<br>Increases the target's waiting interval before the next action.",
             "Params": [
                 [
                     1.0,
@@ -392,18 +391,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "징벌",
-                "Desc": "필살기 발동 시 <b><color style='color:#f29e38'>100.0%</color></b>의 기본 확률로 적이 받는 피해가 <b><color style='color:#f29e38'>12.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
+                "Name": "Retribution",
+                "Desc": "When using Ultimate, there is a <b><color style='color:#f29e38'>100.0%</color></b> base chance to increase the DMG received by the targets by <b><color style='color:#f29e38'>12.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
                 "Icon": "SkillIcon_1004_SkillTree1"
             },
             "Tree2": {
-                "Name": "심판",
-                "Desc": "필살기 발동 시 추가로 에너지를 <b><color style='color:#f29e38'>10.0</color></b>pt 회복한다",
+                "Name": "Judgment",
+                "Desc": "Using Ultimate additionally regenerates <b><color style='color:#f29e38'>10.0</color></b> Energy.",
                 "Icon": "SkillIcon_1004_SkillTree2"
             },
             "Tree3": {
-                "Name": "판결",
-                "Desc": "약점이 격파된 적에게 가하는 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
+                "Name": "Punishment",
+                "Desc": "Deals <b><color style='color:#f29e38'>20.0%</color></b> more DMG to enemies inflicted with Weakness Break.",
                 "Icon": "SkillIcon_1004_SkillTree3"
             }
         }
@@ -414,48 +413,48 @@ var _avatarrank_ = {
     "100401": {
         "Pre": {
             "Rank": 1,
-            "Name": "명성의 계승",
-            "Desc": "필살기 발동 후 웰트는 강화를 획득하며 다음 <b><color style='color:#f29e38'>2.0</color></b>번의 일반 공격 혹은 전투 스킬 발동 시 적 목표에게 1회 추가 피해를 준다. 추가 피해는 일반 공격 피해 배율의 <b><color style='color:#f29e38'>50.0%</color></b>, 전투 스킬 발동 시의 추가 피해는 전투 스킬 피해 배율의 <b><color style='color:#f29e38'>80.0%</color></b>를 준다",
+            "Name": "Legacy of Honor",
+            "Desc": "After Welt uses his Ultimate, his abilities are enhanced. The next <b><color style='color:#f29e38'>2.0</color></b> time(s) he uses his Basic ATK or Skill, deals Additional DMG to the target equal to <b><color style='color:#f29e38'>50.0%</color></b> of his Basic ATK's DMG multiplier or <b><color style='color:#f29e38'>80.0%</color></b> of his Skill's DMG multiplier respectively.",
             "Icon": "SkillIcon_1004_Rank1"
         }
     },
     "100402": {
         "Pre": {
             "Rank": 2,
-            "Name": "별의 응집",
-            "Desc": "특성 발동 시 웰트가 에너지를 <b><color style='color:#f29e38'>3.0</color></b>pt 회복한다",
+            "Name": "Conflux of Stars",
+            "Desc": "When his Talent is triggered, Welt regenerates <b><color style='color:#f29e38'>3.0</color></b> Energy.",
             "Icon": "SkillIcon_1004_Rank2"
         }
     },
     "100403": {
         "Pre": {
             "Rank": 3,
-            "Name": "평화의 기도",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
+            "Name": "Prayer of Peace",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1004_BP"
         }
     },
     "100404": {
         "Pre": {
             "Rank": 4,
-            "Name": "정의의 이름으로",
-            "Desc": "전투 스킬 발동 시 피격된 적의 속도가 감소하는 기본 확률이 <b><color style='color:#f29e38'>35.0%</color></b> 증가한다",
+            "Name": "Appellation of Justice",
+            "Desc": "Base chance for Skill to inflict SPD Reduction increases by <b><color style='color:#f29e38'>35.0%</color></b>.",
             "Icon": "SkillIcon_1004_Rank4"
         }
     },
     "100405": {
         "Pre": {
             "Rank": 5,
-            "Name": "선의 힘",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
+            "Name": "Power of Kindness",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1004_Ultra"
         }
     },
     "100406": {
         "Pre": {
             "Rank": 6,
-            "Name": "찬란한 미래",
-            "Desc": "전투 스킬 발동 시 임의의 단일 적에게 추가로 1회 피해를 가한다",
+            "Name": "Prospect of Glory",
+            "Desc": "When using Skill, deals DMG for 1 extra time to a random enemy.",
             "Icon": "SkillIcon_1004_Rank6"
         }
     }

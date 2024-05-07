@@ -110,6 +110,162 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002011.png",
         "IsIllusion": 1
     },
+    "100201502": {
+        "_id": 100201502,
+        "Key": "Monster_W1_CocoliaP1_00_Weapon01_Config_RL",
+        "Name": "冰锋",
+        "Desc": "守护者创造的巨大冰矛，能释放出席卷全场的刺骨霜风。",
+        "Stats": {
+            "HP": 3.3,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201501,
+            100201502
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002011.png",
+        "Figure": "monsterfigure/Monster_1002011.png"
+    },
+    "100201503": {
+        "_id": 100201503,
+        "Key": "Monster_W1_CocoliaP1_00_Weapon01_Config_RL",
+        "Name": "冰锋",
+        "Desc": "守护者创造的巨大冰矛，能释放出席卷全场的刺骨霜风。",
+        "Stats": {
+            "HP": 3.3,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201501,
+            100201502
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002011.png",
+        "Figure": "monsterfigure/Monster_1002011.png"
+    },
+    "100201504": {
+        "_id": 100201504,
+        "Key": "Monster_W1_CocoliaP1_00_Weapon01_Config_RL",
+        "Name": "冰锋",
+        "Desc": "守护者创造的巨大冰矛，能释放出席卷全场的刺骨霜风。",
+        "Stats": {
+            "HP": 3.3,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201501,
+            100201502
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002011.png",
+        "Figure": "monsterfigure/Monster_1002011.png"
+    },
+    "100201505": {
+        "_id": 100201505,
+        "Key": "Monster_W1_CocoliaP1_00_Weapon01_Config_RL",
+        "Name": "冰锋",
+        "Desc": "守护者创造的巨大冰矛，能释放出席卷全场的刺骨霜风。",
+        "Stats": {
+            "HP": 3.3,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201501,
+            100201502
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002011.png",
+        "Figure": "monsterfigure/Monster_1002011.png"
+    },
     "100201601": {
         "_id": 100201601,
         "Key": "Monster_W1_CocoliaP1_00_Weapon02_Config_RL",
@@ -146,6 +302,162 @@ var _monster_2 = {
         "Icon": "mostericon/Monster_1002011.png",
         "Figure": "monsterfigure/Monster_1002012.png",
         "IsIllusion": 1
+    },
+    "100201602": {
+        "_id": 100201602,
+        "Key": "Monster_W1_CocoliaP1_00_Weapon02_Config_RL",
+        "Name": "冰锋",
+        "Desc": "守护者创造的巨大冰矛，能释放出席卷全场的刺骨霜风。",
+        "Stats": {
+            "HP": 3.3,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201601,
+            100201602
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002011.png",
+        "Figure": "monsterfigure/Monster_1002012.png"
+    },
+    "100201603": {
+        "_id": 100201603,
+        "Key": "Monster_W1_CocoliaP1_00_Weapon02_Config_RL",
+        "Name": "冰锋",
+        "Desc": "守护者创造的巨大冰矛，能释放出席卷全场的刺骨霜风。",
+        "Stats": {
+            "HP": 3.3,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201601,
+            100201602
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002011.png",
+        "Figure": "monsterfigure/Monster_1002012.png"
+    },
+    "100201604": {
+        "_id": 100201604,
+        "Key": "Monster_W1_CocoliaP1_00_Weapon02_Config_RL",
+        "Name": "冰锋",
+        "Desc": "守护者创造的巨大冰矛，能释放出席卷全场的刺骨霜风。",
+        "Stats": {
+            "HP": 3.3,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201601,
+            100201602
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002011.png",
+        "Figure": "monsterfigure/Monster_1002012.png"
+    },
+    "100201605": {
+        "_id": 100201605,
+        "Key": "Monster_W1_CocoliaP1_00_Weapon02_Config_RL",
+        "Name": "冰锋",
+        "Desc": "守护者创造的巨大冰矛，能释放出席卷全场的刺骨霜风。",
+        "Stats": {
+            "HP": 3.3,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201601,
+            100201602
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002011.png",
+        "Figure": "monsterfigure/Monster_1002012.png"
     },
     "100201702": {
         "_id": 100201702,
@@ -185,6 +497,154 @@ var _monster_2 = {
         "Csxylic": "SCNonCategorized/1002017",
         "IsIllusion": 1
     },
+    "100201703": {
+        "_id": 100201703,
+        "Key": "Monster_W1_CocoliaP2_04_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 3.75,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201701,
+            100201702
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png",
+        "Csxylic": "SCNonCategorized/1002017"
+    },
+    "100201704": {
+        "_id": 100201704,
+        "Key": "Monster_W1_CocoliaP2_04_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 3.75,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201701,
+            100201702
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png",
+        "Csxylic": "SCNonCategorized/1002017"
+    },
+    "100201705": {
+        "_id": 100201705,
+        "Key": "Monster_W1_CocoliaP2_04_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 3.75,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201701,
+            100201702
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png",
+        "Csxylic": "SCNonCategorized/1002017"
+    },
+    "100201706": {
+        "_id": 100201706,
+        "Key": "Monster_W1_CocoliaP2_04_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 3.75,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201701,
+            100201702
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png",
+        "Csxylic": "SCNonCategorized/1002017"
+    },
     "100201802": {
         "_id": 100201802,
         "Key": "Monster_W1_CocoliaP2_05_Config",
@@ -222,6 +682,154 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002014.png",
         "Csxylic": "SCNonCategorized/1002018",
         "IsIllusion": 1
+    },
+    "100201803": {
+        "_id": 100201803,
+        "Key": "Monster_W1_CocoliaP2_05_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 3.75,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201801,
+            100201802
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png",
+        "Csxylic": "SCNonCategorized/1002018"
+    },
+    "100201804": {
+        "_id": 100201804,
+        "Key": "Monster_W1_CocoliaP2_05_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 3.75,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201801,
+            100201802
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png",
+        "Csxylic": "SCNonCategorized/1002018"
+    },
+    "100201805": {
+        "_id": 100201805,
+        "Key": "Monster_W1_CocoliaP2_05_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 3.75,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201801,
+            100201802
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png",
+        "Csxylic": "SCNonCategorized/1002018"
+    },
+    "100201806": {
+        "_id": 100201806,
+        "Key": "Monster_W1_CocoliaP2_05_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 3.75,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201801,
+            100201802
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png",
+        "Csxylic": "SCNonCategorized/1002018"
     },
     "100202001": {
         "_id": 100202001,
@@ -1584,6 +2192,45 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1002030"
     },
+    "100203018": {
+        "_id": 100203018,
+        "Key": "Monster_W1_Soldier04_00_Config",
+        "Name": "银鬃炮手",
+        "Desc": "银鬃铁卫中的炮手，使用便携的手炮进行战斗。<br> 在战斗中，银鬃炮手会和其它目标发动猛烈的连携攻击。",
+        "Stats": {
+            "HP": 2.1,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100203001,
+            100203002,
+            100203003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1002030.png",
+        "Figure": "monsterfigure/Monster_1002030.png",
+        "Status": [
+            210020301,
+            210020302
+        ],
+        "Csxylic": "SCJarilo-VI/1002030"
+    },
     "100203019": {
         "_id": 100203019,
         "Key": "Monster_W1_Soldier04_00_Config",
@@ -1643,6 +2290,45 @@ var _monster_2 = {
             "Elec": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100203001,
+            100203002,
+            100203003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1002030.png",
+        "Figure": "monsterfigure/Monster_1002030.png",
+        "Status": [
+            210020301,
+            210020302
+        ],
+        "Csxylic": "SCJarilo-VI/1002030"
+    },
+    "100203021": {
+        "_id": 100203021,
+        "Key": "Monster_W1_Soldier04_00_Config",
+        "Name": "银鬃炮手",
+        "Desc": "银鬃铁卫中的炮手，使用便携的手炮进行战斗。<br> 在战斗中，银鬃炮手会和其它目标发动猛烈的连携攻击。",
+        "Stats": {
+            "HP": 2.1,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Elec"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
         },
         "StatusRESBase": 0.1,
         "Skills": [
@@ -2536,6 +3222,42 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
+    "100204026": {
+        "_id": 100204026,
+        "Key": "Monster_W1_Soldier01_00_Config",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
+        "Stats": {
+            "HP": 1.3,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 83.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Fire",
+            "Imaginary",
+            "Phys"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100204001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1001010.png",
+        "Figure": "monsterfigure/Monster_1002040.png",
+        "Status": [
+            210010101
+        ],
+        "Csxylic": "SCJarilo-VI/1002040"
+    },
     "100204027": {
         "_id": 100204027,
         "Key": "Monster_W1_Soldier01_00_Config",
@@ -3369,6 +4091,42 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
+    "100205022": {
+        "_id": 100205022,
+        "Key": "Monster_W1_Soldier02_00_Config",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
+        "Stats": {
+            "HP": 1.1,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100205001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1001020.png",
+        "Figure": "monsterfigure/Monster_1002050.png",
+        "Status": [
+            30020005
+        ],
+        "Csxylic": "SCJarilo-VI/1002050"
+    },
     "100205023": {
         "_id": 100205023,
         "Key": "Monster_W1_Soldier02_00_Config",
@@ -3440,6 +4198,550 @@ var _monster_2 = {
             30020005
         ],
         "Csxylic": "SCJarilo-VI/1002050"
+    },
+    "100206001": {
+        "_id": 100206001,
+        "Key": "Monster_W1_CocoliaP2_04_IF_01_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Fire"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png"
+    },
+    "100206002": {
+        "_id": 100206002,
+        "Key": "Monster_W1_CocoliaP2_04_IF_01_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Fire"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png"
+    },
+    "100206003": {
+        "_id": 100206003,
+        "Key": "Monster_W1_CocoliaP2_04_IF_01_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Fire"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png"
+    },
+    "100206004": {
+        "_id": 100206004,
+        "Key": "Monster_W1_CocoliaP2_04_IF_01_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Fire"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png"
+    },
+    "100206101": {
+        "_id": 100206101,
+        "Key": "Monster_W1_CocoliaP2_04_IF_02_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206101
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png"
+    },
+    "100206102": {
+        "_id": 100206102,
+        "Key": "Monster_W1_CocoliaP2_04_IF_02_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206101
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png"
+    },
+    "100206103": {
+        "_id": 100206103,
+        "Key": "Monster_W1_CocoliaP2_04_IF_02_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206101
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png"
+    },
+    "100206104": {
+        "_id": 100206104,
+        "Key": "Monster_W1_CocoliaP2_04_IF_02_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206101
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png"
+    },
+    "100206201": {
+        "_id": 100206201,
+        "Key": "Monster_W1_CocoliaP2_05_IF_01_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Wind"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206201
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png"
+    },
+    "100206202": {
+        "_id": 100206202,
+        "Key": "Monster_W1_CocoliaP2_05_IF_01_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Wind"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206201
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png"
+    },
+    "100206203": {
+        "_id": 100206203,
+        "Key": "Monster_W1_CocoliaP2_05_IF_01_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Wind"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206201
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png"
+    },
+    "100206204": {
+        "_id": 100206204,
+        "Key": "Monster_W1_CocoliaP2_05_IF_01_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Wind"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206201
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png"
+    },
+    "100206301": {
+        "_id": 100206301,
+        "Key": "Monster_W1_CocoliaP2_05_IF_02_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206301
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png"
+    },
+    "100206302": {
+        "_id": 100206302,
+        "Key": "Monster_W1_CocoliaP2_05_IF_02_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206301
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png"
+    },
+    "100206303": {
+        "_id": 100206303,
+        "Key": "Monster_W1_CocoliaP2_05_IF_02_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206301
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png"
+    },
+    "100206304": {
+        "_id": 100206304,
+        "Key": "Monster_W1_CocoliaP2_05_IF_02_Config",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206301
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png"
     },
     "100301001": {
         "_id": 100301001,
@@ -4426,6 +5728,45 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
+    "100301025": {
+        "_id": 100301025,
+        "Key": "Monster_W1_Soldier03_00_Config",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
+        "Stats": {
+            "HP": 5.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 8.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            100301001,
+            100301002,
+            100301003,
+            100301004
+        ],
+        "Rank": "Elite",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1003010.png",
+        "Figure": "monsterfigure/Monster_1003010.png",
+        "Status": [
+            210030102
+        ],
+        "Csxylic": "SCJarilo-VI/1003010"
+    },
     "100301101": {
         "_id": 100301101,
         "Key": "Monster_W1_Soldier03_00_Config_A",
@@ -4669,7 +6010,7 @@ var _monster_2 = {
         "Name": "可可利亚",
         "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>可可利亚秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
         "Stats": {
-            "HP": 17.0,
+            "HP": 20.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
@@ -4808,6 +6149,202 @@ var _monster_2 = {
             210040114
         ],
         "Csxylic": "SCJarilo-VI/1004010"
+    },
+    "100401008": {
+        "_id": 100401008,
+        "Key": "Monster_W1_CocoliaP1_00_Config",
+        "Name": "可可利亚",
+        "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>可可利亚秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
+        "Stats": {
+            "HP": 22.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 12.0
+        },
+        "StatsExtra": {
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.4,
+            "Ice": 0.6,
+            "Wind": 0.4,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.5,
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100401001,
+            100401002,
+            100401003,
+            100401004,
+            100401005,
+            100401006
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1004010.png",
+        "Figure": "monsterfigure/Monster_1004010.png",
+        "Status": [
+            30020012,
+            210040114
+        ],
+        "Csxylic": "SCJarilo-VI/1004010"
+    },
+    "100401402": {
+        "_id": 100401402,
+        "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
+        "Name": "无望冽风的幻灭者",
+        "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>无望冽风的幻灭者秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
+        "Stats": {
+            "HP": 65.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "Stance": -2.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            100401401,
+            100401402,
+            100401403,
+            100401404,
+            100401405,
+            100401406,
+            100401407,
+            100401409,
+            100401410,
+            100401411,
+            100401412,
+            100401413,
+            100401414
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1004010.png",
+        "Figure": "monsterfigure/Monster_1004010.png"
+    },
+    "100401403": {
+        "_id": 100401403,
+        "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
+        "Name": "无望冽风的幻灭者",
+        "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>无望冽风的幻灭者秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
+        "Stats": {
+            "HP": 65.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            100401401,
+            100401402,
+            100401403,
+            100401404,
+            100401405,
+            100401406,
+            100401407,
+            100401409,
+            100401410,
+            100401411,
+            100401412,
+            100401413,
+            100401414
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1004010.png",
+        "Figure": "monsterfigure/Monster_1004010.png"
+    },
+    "100401404": {
+        "_id": 100401404,
+        "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
+        "Name": "无望冽风的幻灭者",
+        "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>无望冽风的幻灭者秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
+        "Stats": {
+            "HP": 65.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            100401401,
+            100401402,
+            100401403,
+            100401404,
+            100401405,
+            100401406,
+            100401407,
+            100401409,
+            100401410,
+            100401411,
+            100401412,
+            100401413,
+            100401414
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1004010.png",
+        "Figure": "monsterfigure/Monster_1004010.png"
     },
     "100402001": {
         "_id": 100402001,
@@ -4963,7 +6500,7 @@ var _monster_2 = {
         "Name": "杰帕德",
         "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会指挥麾下士兵集中攻击，并且能为士兵提供免疫一次攻击的屏障。",
         "Stats": {
-            "HP": 27.5,
+            "HP": 32.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
@@ -5054,7 +6591,7 @@ var _monster_2 = {
         "Name": "杰帕德",
         "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会指挥麾下士兵集中攻击，并且能为士兵提供免疫一次攻击的屏障。",
         "Stats": {
-            "HP": 17.0,
+            "HP": 20.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
@@ -5151,7 +6688,7 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "SPD": 120.0,
-            "Stance": 40.0
+            "Stance": 14.0
         },
         "Weak": [
             "Phys",
@@ -5199,7 +6736,7 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "SPD": 120.0,
-            "Stance": 40.0
+            "Stance": 14.0
         },
         "Weak": [
             "Phys",
@@ -5294,7 +6831,7 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "SPD": 96.0,
-            "Stance": 20.0
+            "Stance": 10.0
         },
         "Weak": [
             "Phys",
@@ -5338,6 +6875,168 @@ var _monster_2 = {
             210040224
         ],
         "IsComplete": 1
+    },
+    "100402601": {
+        "_id": 100402601,
+        "Key": "Monster_W1_Gepard_00_IF_04_Config",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会为士兵提供抵挡攻击伤害的护盾。",
+        "Stats": {
+            "HP": 30.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 125.0,
+            "Stance": 20.0
+        },
+        "StatsExtra": {
+            "Stance": -10.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "Skills": [
+            100402601,
+            100402602,
+            100402603,
+            100402608,
+            100402607
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1003020.png",
+        "Figure": "monsterfigure/Monster_1004020.png"
+    },
+    "100402602": {
+        "_id": 100402602,
+        "Key": "Monster_W1_Gepard_00_IF_04_Config",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会为士兵提供抵挡攻击伤害的护盾。",
+        "Stats": {
+            "HP": 30.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 125.0,
+            "Stance": 20.0
+        },
+        "StatsExtra": {
+            "Stance": -6.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "Skills": [
+            100402601,
+            100402602,
+            100402603,
+            100402608,
+            100402607
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1003020.png",
+        "Figure": "monsterfigure/Monster_1004020.png"
+    },
+    "100402603": {
+        "_id": 100402603,
+        "Key": "Monster_W1_Gepard_00_IF_04_Config",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会为士兵提供抵挡攻击伤害的护盾。",
+        "Stats": {
+            "HP": 30.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 125.0,
+            "Stance": 20.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "Skills": [
+            100402601,
+            100402602,
+            100402603,
+            100402608,
+            100402607
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1003020.png",
+        "Figure": "monsterfigure/Monster_1004020.png"
+    },
+    "100402604": {
+        "_id": 100402604,
+        "Key": "Monster_W1_Gepard_00_IF_04_Config",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会为士兵提供抵挡攻击伤害的护盾。",
+        "Stats": {
+            "HP": 30.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 125.0,
+            "Stance": 20.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "Skills": [
+            100402601,
+            100402602,
+            100402603,
+            100402608,
+            100402607
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1003020.png",
+        "Figure": "monsterfigure/Monster_1004020.png"
     },
     "100402701": {
         "_id": 100402701,
@@ -5570,7 +7269,7 @@ var _monster_2 = {
         "Name": "布洛妮娅",
         "Desc": "贝洛伯格守护者的继任者，银鬃铁卫的统帅。<br>布洛妮娅会使用多种战术攻击敌人，并大幅提升友军的作战能力。",
         "Stats": {
-            "HP": 17.0,
+            "HP": 20.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
@@ -5629,6 +7328,45 @@ var _monster_2 = {
             "Elec": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "CTRL": 0.5
+        },
+        "Skills": [
+            100403001,
+            100403002,
+            100403003,
+            100403004
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1004030.png",
+        "Figure": "monsterfigure/Monster_1004030.png",
+        "Csxylic": "SCJarilo-VI/1004030"
+    },
+    "100403006": {
+        "_id": 100403006,
+        "Key": "Monster_W1_Bronya_00_Config",
+        "Name": "布洛妮娅",
+        "Desc": "贝洛伯格守护者的继任者，银鬃铁卫的统帅。<br>布洛妮娅会使用多种战术攻击敌人，并大幅提升友军的作战能力。",
+        "Stats": {
+            "HP": 12.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 7.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
         },
         "StatusRESBase": 0.2,
         "DebuffRES": {
@@ -5726,6 +7464,162 @@ var _monster_2 = {
         "Icon": "mostericon/Monster_1004030.png",
         "Figure": "monsterfigure/Monster_1004030.png",
         "IsComplete": 1
+    },
+    "100501402": {
+        "_id": 100501402,
+        "Key": "Monster_W1_CocoliaP2_00_IF_02_Config",
+        "Name": "无望冽风的幻灭者 · 虚妄之母",
+        "Desc": "受「星核」漫溢的裂界能量同化之后，大守护者幻化为操控虚数能量的歌者，亦是祂所承诺的「新世界」的代言人。",
+        "Stats": {
+            "HP": 65.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 125.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "Stance": -2.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            100501402,
+            100501403,
+            100501405,
+            100501407,
+            100501408,
+            100501409,
+            100501411,
+            100501401,
+            100501404,
+            100501406,
+            100501410,
+            100501413,
+            100501414,
+            100501415,
+            100501416,
+            100501417
+        ],
+        "Rank": "BigBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1005010.png",
+        "Figure": "monsterfigure/Monster_1005010.png"
+    },
+    "100501403": {
+        "_id": 100501403,
+        "Key": "Monster_W1_CocoliaP2_00_IF_02_Config",
+        "Name": "无望冽风的幻灭者 · 虚妄之母",
+        "Desc": "受「星核」漫溢的裂界能量同化之后，大守护者幻化为操控虚数能量的歌者，亦是祂所承诺的「新世界」的代言人。",
+        "Stats": {
+            "HP": 65.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 125.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            100501402,
+            100501403,
+            100501405,
+            100501407,
+            100501408,
+            100501409,
+            100501411,
+            100501401,
+            100501404,
+            100501406,
+            100501410,
+            100501413,
+            100501414,
+            100501415,
+            100501416,
+            100501417
+        ],
+        "Rank": "BigBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1005010.png",
+        "Figure": "monsterfigure/Monster_1005010.png"
+    },
+    "100501404": {
+        "_id": 100501404,
+        "Key": "Monster_W1_CocoliaP2_00_IF_02_Config",
+        "Name": "无望冽风的幻灭者 · 虚妄之母",
+        "Desc": "受「星核」漫溢的裂界能量同化之后，大守护者幻化为操控虚数能量的歌者，亦是祂所承诺的「新世界」的代言人。",
+        "Stats": {
+            "HP": 65.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 125.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            100501402,
+            100501403,
+            100501405,
+            100501407,
+            100501408,
+            100501409,
+            100501411,
+            100501401,
+            100501404,
+            100501406,
+            100501410,
+            100501413,
+            100501414,
+            100501415,
+            100501416,
+            100501417
+        ],
+        "Rank": "BigBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1005010.png",
+        "Figure": "monsterfigure/Monster_1005010.png"
     },
     "101201001": {
         "_id": 101201001,
@@ -9660,6 +11554,46 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
+    "101302030": {
+        "_id": 101302030,
+        "Key": "Monster_W1_Mecha04_00_Config",
+        "Name": "自动机兵 · 齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
+        "Stats": {
+            "HP": 10.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            101302001,
+            101302002,
+            101302003,
+            101302004
+        ],
+        "Rank": "Elite",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1013020.png",
+        "Figure": "monsterfigure/Monster_1013020.png",
+        "Status": [
+            210130201,
+            210130202
+        ],
+        "Csxylic": "SCJarilo-VI/1013020"
+    },
     "101401001": {
         "_id": 101401001,
         "Key": "Monster_W1_Svarog_00_Config",
@@ -10285,63 +12219,6 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
-    "101401201": {
-        "_id": 101401201,
-        "Key": "Monster_W1_Svarog_00_Config_RL",
-        "Name": "史瓦罗（完整）",
-        "Desc": "代码受到影响后的完整投影。参照本体为旧世界的古老遗物，地髓开拓团的时代遗留下的自动控制单元。与大部分无智、只接受指令的机器不同，史瓦罗具有复杂的思考能力。<br>在战斗中，史瓦罗（完整）能召唤各种类型的机械并操控机械臂抓取和控制敌人，对目标进行沉重的打击。",
-        "Stats": {
-            "HP": 7.5,
-            "ATK": 18.0,
-            "DEF": 1.0,
-            "SPD": 144.0,
-            "Stance": 12.0
-        },
-        "Weak": [
-            "Fire",
-            "Elec",
-            "Ice"
-        ],
-        "RESBase": {
-            "Phys": 0.2,
-            "Wind": 0.2,
-            "Quantum": 0.2,
-            "Imaginary": 0.2
-        },
-        "StatusRESBase": 0.3,
-        "DebuffRES": {
-            "Frozen": 0.75,
-            "Confine": 0.75,
-            "Entangle": 0.75
-        },
-        "HPCount": 3,
-        "Skills": [
-            101401201,
-            101401202,
-            101401204,
-            101401207,
-            101401212,
-            101401213,
-            101401214,
-            101401203,
-            101401205,
-            101401206,
-            101401208,
-            101401209,
-            101401210,
-            101401211
-        ],
-        "Rank": "LittleBoss",
-        "Camp": 0,
-        "Icon": "mostericon/Monster_1004020.png",
-        "Figure": "monsterfigure/Monster_1014010.png",
-        "Status": [
-            30010006,
-            210040113,
-            210120411
-        ],
-        "IsComplete": 1
-    },
     "101401301": {
         "_id": 101401301,
         "Key": "Monster_W1_Svarog_00_Config_Fever",
@@ -10355,7 +12232,7 @@ var _monster_2 = {
             "Stance": 12.0
         },
         "StatsExtra": {
-            "SPD": 76.0,
+            "SPD": 216.0,
             "Stance": 38.0
         },
         "Weak": [
@@ -10410,7 +12287,7 @@ var _monster_2 = {
             "Stance": 12.0
         },
         "StatsExtra": {
-            "SPD": 76.0,
+            "SPD": 216.0,
             "Stance": 38.0
         },
         "Weak": [
@@ -13084,6 +14961,54 @@ var _monster_2 = {
         ],
         "Csxylic": "SCFragmentumMonsters/1023020"
     },
+    "102302007": {
+        "_id": 102302007,
+        "Key": "Monster_W1_Mecha03_01_Config",
+        "Name": "深寒徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>深寒徘徊者会吸引永冬灾影，同时能降低我方的速度与冰属性抗性。",
+        "Stats": {
+            "HP": 12.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Phys",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Ice": 0.4,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            102302001,
+            102302005,
+            102302006,
+            102302007,
+            102302009,
+            102302008,
+            102302010
+        ],
+        "Rank": "Elite",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_1023020.png",
+        "Figure": "monsterfigure/Monster_1023020.png",
+        "Status": [
+            210230202,
+            210230203,
+            210230207,
+            210230208
+        ],
+        "Csxylic": "SCFragmentumMonsters/1023020"
+    },
     "102302101": {
         "_id": 102302101,
         "Key": "Monster_W1_Mecha03_01_Config_A",
@@ -13792,6 +15717,43 @@ var _monster_2 = {
     },
     "200203004": {
         "_id": 200203004,
+        "Key": "Monster_W2_Valkyrie01_00_Config",
+        "Name": "幽府武弁",
+        "Desc": "追随十王司判官执行任务的武卫。<br>面戴象征冥世来使的黑白绘面，手持铡刀，其攻击一如十王司的使命沉重而不可违逆。",
+        "Stats": {
+            "HP": 1.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            200203001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2002030.png",
+        "Figure": "monsterfigure/Monster_2002030.png",
+        "Status": [
+            220020301,
+            220020302
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2002030"
+    },
+    "200203005": {
+        "_id": 200203005,
         "Key": "Monster_W2_Valkyrie01_00_Config",
         "Name": "幽府武弁",
         "Desc": "追随十王司判官执行任务的武卫。<br>面戴象征冥世来使的黑白绘面，手持铡刀，其攻击一如十王司的使命沉重而不可违逆。",
@@ -14607,57 +16569,6 @@ var _monster_2 = {
             "DEF": 1.0,
             "SPD": 144.0,
             "Stance": 12.0
-        },
-        "Weak": [
-            "Elec",
-            "Wind",
-            "Imaginary"
-        ],
-        "RESBase": {
-            "Phys": 0.2,
-            "Fire": 0.2,
-            "Ice": 0.4,
-            "Quantum": 0.2
-        },
-        "StatusRESBase": 0.3,
-        "DebuffRES": {
-            "Frozen": 0.75,
-            "Confine": 0.75,
-            "Entangle": 0.75
-        },
-        "HPCount": 3,
-        "Skills": [
-            200402201,
-            200402202,
-            200402203,
-            200402204,
-            200402205,
-            200402206,
-            200402207,
-            200402208,
-            200402209
-        ],
-        "Rank": "LittleBoss",
-        "Camp": 0,
-        "Icon": "mostericon/Monster_2004020.png",
-        "Figure": "monsterfigure/Monster_2004020.png",
-        "IsComplete": 1
-    },
-    "200402202": {
-        "_id": 200402202,
-        "Key": "Monster_W2_Yanqing_00_Config_RL",
-        "Name": "云骑骁卫 · 彦卿（完整）",
-        "Desc": "代码受到影响后的完整投影。参照本体为将军景元的侍卫，不过总角之年的御剑天才。",
-        "Stats": {
-            "HP": 25.0,
-            "ATK": 18.0,
-            "DEF": 1.0,
-            "SPD": 144.0,
-            "Stance": 12.0
-        },
-        "StatsExtra": {
-            "SPD": 96.0,
-            "Stance": 38.0
         },
         "Weak": [
             "Elec",
@@ -15842,6 +17753,47 @@ var _monster_2 = {
             "Ice": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            201302001,
+            201302002,
+            201302003,
+            201302004,
+            201302005,
+            201302006
+        ],
+        "Rank": "Elite",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2013020.png",
+        "Figure": "monsterfigure/Monster_2013020.png",
+        "Status": [
+            220020301,
+            220020302
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2013020"
+    },
+    "201302008": {
+        "_id": 201302008,
+        "Key": "Monster_W2_Valkyrie02_00_Config",
+        "Name": "金人勾魂使",
+        "Desc": "刻录着《十王武经》，听命于十王司的执法金人。<br>血肉易受五阴之苦所执，唯有金铁不动其心，奉行十王敕令不渝。<br>这些金人执法者以力降伏脱离生命秩序的邪物，将之带入幽府，接受判罚，其权限有时甚于判官。",
+        "Stats": {
+            "HP": 12.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2
         },
         "StatusRESBase": 0.2,
         "Skills": [
@@ -17265,6 +19217,39 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_2022060.png",
         "Csxylic": "SCTheXianzhouLuofu/2022060"
     },
+    "202206007": {
+        "_id": 202206007,
+        "Key": "Monster_W2_Abomi03_00_Config",
+        "Name": "「药王秘传」器元士",
+        "Desc": "潜伏于罗浮仙舟中的秘密传承「药王秘传」的成员。<br>借器修道，与之连同一体。他们渴求复兴古老的丰饶之秘，令仙舟人跨入下一阶段的进化。",
+        "Stats": {
+            "HP": 2.2,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 83.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            202206001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2022060.png",
+        "Figure": "monsterfigure/Monster_2022060.png",
+        "Csxylic": "SCTheXianzhouLuofu/2022060"
+    },
     "202206008": {
         "_id": 202206008,
         "Key": "Monster_W2_Abomi03_00_Config",
@@ -17367,6 +19352,114 @@ var _monster_2 = {
         ],
         "Csxylic": "SCNonCategorized/2022070"
     },
+    "202207002": {
+        "_id": 202207002,
+        "Key": "Monster_W2_Xuanlu_01_Config",
+        "Name": "肃风之杪",
+        "Desc": "随玄鹿足迹而生的建木枝梢。",
+        "Stats": {
+            "HP": 1.6,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Ice",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "Skills": [
+            202207001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2022070.png",
+        "Figure": "monsterfigure/Monster_2022070.png",
+        "Status": [
+            30020029
+        ],
+        "Csxylic": "SCNonCategorized/2022070"
+    },
+    "202207003": {
+        "_id": 202207003,
+        "Key": "Monster_W2_Xuanlu_01_Config",
+        "Name": "肃风之杪",
+        "Desc": "随玄鹿足迹而生的建木枝梢。",
+        "Stats": {
+            "HP": 0.75,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Ice",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "Skills": [
+            202207001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2022070.png",
+        "Figure": "monsterfigure/Monster_2022070.png",
+        "Status": [
+            30020029
+        ],
+        "Csxylic": "SCNonCategorized/2022070"
+    },
+    "202207004": {
+        "_id": 202207004,
+        "Key": "Monster_W2_Xuanlu_01_Config",
+        "Name": "肃风之杪",
+        "Desc": "随玄鹿足迹而生的建木枝梢。",
+        "Stats": {
+            "HP": 3.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Ice",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "Skills": [
+            202207001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2022070.png",
+        "Figure": "monsterfigure/Monster_2022070.png",
+        "Status": [
+            30020029
+        ],
+        "Csxylic": "SCNonCategorized/2022070"
+    },
     "202207101": {
         "_id": 202207101,
         "Key": "Monster_W2_Xuanlu_01_Config_RL",
@@ -17443,6 +19536,84 @@ var _monster_2 = {
         ],
         "Csxylic": "SCNonCategorized/2022080"
     },
+    "202208002": {
+        "_id": 202208002,
+        "Key": "Monster_W2_Xuanlu_02_Config",
+        "Name": "缃叶之杪",
+        "Desc": "随玄鹿足迹而生的建木枝梢。",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Fire",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "Skills": [
+            202208001,
+            202208002,
+            202208003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2022080.png",
+        "Figure": "monsterfigure/Monster_2022080.png",
+        "Status": [
+            220220801,
+            220220802
+        ],
+        "Csxylic": "SCNonCategorized/2022080"
+    },
+    "202208003": {
+        "_id": 202208003,
+        "Key": "Monster_W2_Xuanlu_02_Config",
+        "Name": "缃叶之杪",
+        "Desc": "随玄鹿足迹而生的建木枝梢。",
+        "Stats": {
+            "HP": 1.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Fire",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "Skills": [
+            202208001,
+            202208002,
+            202208003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2022080.png",
+        "Figure": "monsterfigure/Monster_2022080.png",
+        "Status": [
+            220220801,
+            220220802
+        ],
+        "Csxylic": "SCNonCategorized/2022080"
+    },
     "202208101": {
         "_id": 202208101,
         "Key": "Monster_W2_Xuanlu_02_Config_RL",
@@ -17485,6 +19656,39 @@ var _monster_2 = {
             220220802
         ],
         "IsIllusion": 1
+    },
+    "202209002": {
+        "_id": 202209002,
+        "Key": "Monster_W2_Xuanlu_03_Config",
+        "Name": "繁花之杪",
+        "Desc": "随玄鹿足迹而生的建木枝梢。",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "Skills": [
+            202209001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2022090.png",
+        "Figure": "monsterfigure/Monster_2022090.png",
+        "Csxylic": "SCNonCategorized/2022090"
     },
     "202209101": {
         "_id": 202209101,
@@ -17691,6 +19895,44 @@ var _monster_2 = {
             "Fire": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            202211001,
+            202211002,
+            202211003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2022110.png",
+        "Figure": "monsterfigure/Monster_2022110.png",
+        "Status": [
+            220221101
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2022110"
+    },
+    "202211005": {
+        "_id": 202211005,
+        "Key": "Monster_W2_Valkyrie01_01_Config",
+        "Name": "魔阴武弁",
+        "Desc": "堕入魔阴身的十王司武卫。<br>只要还是血肉凡胎，仙舟人终不能斩断宿命。",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Ice",
+            "Elec",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Wind": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.1,
@@ -18610,6 +20852,53 @@ var _monster_2 = {
         ],
         "Csxylic": "SCTheXianzhouLuofu/2023020"
     },
+    "202302009": {
+        "_id": 202302009,
+        "Key": "Monster_W2_Beast02_00_Config",
+        "Name": "丰饶灵兽 · 长右",
+        "Desc": "高如山岩的苍猿，破坏力惊人。<br>在「建木」上一次伫立时，仙舟人曾以奇术繁育众多异兽珍禽。长右即为伴随军阵行进的战兽之一。",
+        "Stats": {
+            "HP": 12.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 12.0
+        },
+        "StatsExtra": {
+            "SPD": -44.0,
+            "Stance": -3.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            202302001,
+            202302003,
+            202302004,
+            202302002,
+            202302005,
+            202302006
+        ],
+        "Rank": "Elite",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2023020.png",
+        "Figure": "monsterfigure/Monster_2023020.png",
+        "Status": [
+            220230201,
+            220230204,
+            220230205
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2023020"
+    },
     "202303001": {
         "_id": 202303001,
         "Key": "Monster_XP_Elite02_02_Config",
@@ -19081,6 +21370,51 @@ var _monster_2 = {
         ],
         "Csxylic": "SCTheXianzhouLuofu/2023030"
     },
+    "202303012": {
+        "_id": 202303012,
+        "Key": "Monster_XP_Elite02_02_Config",
+        "Name": "承露天人",
+        "Desc": "「药王秘传」信徒渴求的形态，摆脱人性重负，以仙道重塑的真体。<br>太古时代，求道者们自建木中参悟玄旨，自诩「仙人」。他们自在无拘，将血肉众生如泥塑形。在无数次变化间，他们忘却了自己的本来面目。",
+        "Stats": {
+            "HP": 11.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 14.0
+        },
+        "StatsExtra": {
+            "Stance": -2.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Elec"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Wind": 0.4,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            202303001,
+            202303002,
+            202303003,
+            202303004,
+            202303005
+        ],
+        "Rank": "Elite",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2023030.png",
+        "Figure": "monsterfigure/Monster_2023030.png",
+        "Status": [
+            30020003,
+            30020030,
+            280030603
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2023030"
+    },
     "202401001": {
         "_id": 202401001,
         "Key": "Monster_W2_Xuanlu_00_Config",
@@ -19139,6 +21473,56 @@ var _monster_2 = {
         "Stats": {
             "HP": 11.0,
             "ATK": 14.99994,
+            "DEF": 1.0,
+            "SPD": 115.0,
+            "Stance": 14.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.4,
+            "Wind": 0.4,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "Frozen": 0.5,
+            "Confine": 0.5
+        },
+        "HPCount": 2,
+        "Skills": [
+            202401001,
+            202401002,
+            202401003,
+            202401004,
+            202401005,
+            202401006,
+            202401007,
+            202401008,
+            202401009
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2024010.png",
+        "Figure": "monsterfigure/Monster_2024010.png",
+        "Status": [
+            220221001,
+            220240101
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2024010"
+    },
+    "202401004": {
+        "_id": 202401004,
+        "Key": "Monster_W2_Xuanlu_00_Config",
+        "Name": "丰饶玄鹿",
+        "Desc": "由「建木」化生，拱卫其根系的灵瑞之兽，履迹所之，和泽滋生，枝杪郁敷。<br>自毁于太古时代的战争后，「建木」终于在星核的修补下再度生长。彼时仙人们所造的珍禽奇兽纷至沓来，宛如旧梦重临。",
+        "Stats": {
+            "HP": 11.0,
+            "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 115.0,
             "Stance": 14.0
@@ -19302,8 +21686,8 @@ var _monster_2 = {
             "Stance": 14.0
         },
         "StatsExtra": {
-            "SPD": 96.0,
-            "Stance": 36.0
+            "SPD": 256.0,
+            "Stance": 22.0
         },
         "Weak": [
             "Fire",
@@ -19371,6 +21755,50 @@ var _monster_2 = {
             "Elec": 0.4,
             "Wind": 0.4,
             "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "Frozen": 0.5,
+            "Confine": 0.5
+        },
+        "Skills": [
+            202401401,
+            202401402,
+            202401403,
+            202401404,
+            202401405,
+            202401406,
+            202401407,
+            202401408,
+            202401409
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2024010.png",
+        "Figure": "monsterfigure/Monster_2024010.png"
+    },
+    "202401402": {
+        "_id": 202401402,
+        "Key": "Monster_W2_Xuanlu_00_Config_Pingshu",
+        "Name": "丰饶玄鹿",
+        "Desc": "由「建木」化生，拱卫其根系的灵瑞之兽，履迹所之，和泽滋生，枝杪郁敷。<br>自毁于太古时代的战争后，「建木」终于在星核的修补下再度生长。彼时仙人们所造的珍禽奇兽纷至沓来，宛如旧梦重临。",
+        "Stats": {
+            "HP": 11.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 115.0,
+            "Stance": 14.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.4,
+            "Wind": 0.4,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.3,
@@ -19651,7 +22079,7 @@ var _monster_2 = {
             "Stance": 0.0
         },
         "StatsExtra": {
-            "SPD": 200.0
+            "SPD": 260.0
         },
         "Weak": [],
         "RESBase": {},
@@ -20167,6 +22595,138 @@ var _monster_2 = {
         ],
         "Csxylic": "SCDreamjoltTroupe/3002010"
     },
+    "300201006": {
+        "_id": 300201006,
+        "Key": "Monster_W3_TV_00_Config",
+        "Name": "三进制同化单元",
+        "Desc": "践踏数学法则的超算机群，通过动摇数字世界存在的根本，占领了无数强大的王国。在演算中被具象为电视的形态，即使是未经训练的机修工，也能在短时间内掌握战争兵器的操作流程。",
+        "Stats": {
+            "HP": 100.0,
+            "ATK": 5.9999400000000005,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 47.0
+        },
+        "Weak": [
+            "Ice",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "Skills": [
+            300201001,
+            300201002,
+            300201003,
+            300201004
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002010.png",
+        "Figure": "monsterfigure/Monster_3002010.png",
+        "Status": [
+            230020101,
+            230020102
+        ],
+        "Csxylic": "SCDreamjoltTroupe/3002010"
+    },
+    "300201007": {
+        "_id": 300201007,
+        "Key": "Monster_W3_TV_00_Config",
+        "Name": "三进制同化单元",
+        "Desc": "践踏数学法则的超算机群，通过动摇数字世界存在的根本，占领了无数强大的王国。在演算中被具象为电视的形态，即使是未经训练的机修工，也能在短时间内掌握战争兵器的操作流程。",
+        "Stats": {
+            "HP": 100.0,
+            "ATK": 5.9999400000000005,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 47.0
+        },
+        "Weak": [
+            "Ice",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "Skills": [
+            300201001,
+            300201002,
+            300201003,
+            300201004
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002010.png",
+        "Figure": "monsterfigure/Monster_3002010.png",
+        "Status": [
+            230020101,
+            230020102
+        ],
+        "Csxylic": "SCDreamjoltTroupe/3002010"
+    },
+    "300201008": {
+        "_id": 300201008,
+        "Key": "Monster_W3_TV_00_Config",
+        "Name": "惊梦剧团的圆幕先生",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是电视节目中的娱乐演员，失控后仍在演绎自己多变的身份，为观众带来惊喜或是惊吓。",
+        "Stats": {
+            "HP": 2.75,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Ice",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300201001,
+            300201002,
+            300201003,
+            300201004
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002010.png",
+        "Figure": "monsterfigure/Monster_3002010.png",
+        "Status": [
+            230020101,
+            230020102
+        ],
+        "Csxylic": "SCDreamjoltTroupe/3002010"
+    },
     "300203001": {
         "_id": 300203001,
         "Key": "Monster_W2_Beast01_03_Config",
@@ -20398,6 +22958,82 @@ var _monster_2 = {
         ],
         "Csxylic": "SCDreamjoltTroupe/3002030"
     },
+    "300203007": {
+        "_id": 300203007,
+        "Key": "Monster_W2_Beast01_03_Config",
+        "Name": "惊梦剧团的气泡锂犬",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是「苏乐达」汽水的派送员，失控后仍在挥洒甜蜜，让所有人都来品尝美味的饮品。",
+        "Stats": {
+            "HP": 6.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300203001,
+            300203002,
+            300203003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002030.png",
+        "Figure": "monsterfigure/Monster_3002030.png",
+        "Status": [
+            230020301
+        ],
+        "Csxylic": "SCDreamjoltTroupe/3002030"
+    },
+    "300203008": {
+        "_id": 300203008,
+        "Key": "Monster_W2_Beast01_03_Config",
+        "Name": "惊梦剧团的气泡锂犬",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是「苏乐达」汽水的派送员，失控后仍在挥洒甜蜜，让所有人都来品尝美味的饮品。",
+        "Stats": {
+            "HP": 1.75,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300203001,
+            300203002,
+            300203003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002030.png",
+        "Figure": "monsterfigure/Monster_3002030.png",
+        "Status": [
+            230020301
+        ],
+        "Csxylic": "SCDreamjoltTroupe/3002030"
+    },
     "300203009": {
         "_id": 300203009,
         "Key": "Monster_W2_Beast01_03_Config",
@@ -20506,6 +23142,41 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_3002040.png",
         "Csxylic": "SCDreamjoltTroupe/3002040"
     },
+    "300204003": {
+        "_id": 300204003,
+        "Key": "Monster_W3_Clock_00_Config",
+        "Name": "惊梦剧团的发条暴徒",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是「白日梦」酒店的服务生，失控后仍在履行报时的职责，用最直接的方式将睡梦惊醒。",
+        "Stats": {
+            "HP": 1.75,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 80.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300204001,
+            300204002,
+            300204003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002040.png",
+        "Figure": "monsterfigure/Monster_3002040.png",
+        "Csxylic": "SCDreamjoltTroupe/3002040"
+    },
     "300205002": {
         "_id": 300205002,
         "Key": "Monster_W3_Junk_00_Config",
@@ -20520,6 +23191,61 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "Stance": -9.0
+        },
+        "Weak": [],
+        "RESBase": {},
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300205001,
+            300205002,
+            300205003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 7,
+        "Icon": "mostericon/Monster_3002050.png",
+        "Figure": "monsterfigure/Monster_3002050.png",
+        "Csxylic": "SCCosmos/3002050"
+    },
+    "300205003": {
+        "_id": 300205003,
+        "Key": "Monster_W3_Junk_00_Config",
+        "Name": "王下一桶",
+        "Desc": "于虚构中诞生的古怪之物，它的故事记录于无名的史书：孤高悍勇的一桶承载着垃圾之王的使命，寻觅强而有力的战士，扫除危害世间的废料。",
+        "Stats": {
+            "HP": 4.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 12.0
+        },
+        "StatsExtra": {
+            "Stance": -9.0
+        },
+        "Weak": [],
+        "RESBase": {},
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300205001,
+            300205002,
+            300205003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 7,
+        "Icon": "mostericon/Monster_3002050.png",
+        "Figure": "monsterfigure/Monster_3002050.png",
+        "Csxylic": "SCCosmos/3002050"
+    },
+    "300205004": {
+        "_id": 300205004,
+        "Key": "Monster_W3_Junk_00_Config",
+        "Name": "首席评委",
+        "Desc": "冉比希厨王争霸的首届冠军，傲然于世的厨艺一度令全宇宙的垃圾桶闻风丧胆。曾有六百六十六名同行，在品尝了他的垃圾作品后失去自信，一蹶不振。为避免这样的惨剧再度发生，无名的厨王从此卸下围裙，离开厨艺的战场，以传道授业为己任。",
+        "Stats": {
+            "HP": 50.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 12.0
         },
         "Weak": [],
         "RESBase": {},
@@ -20868,6 +23594,42 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_3003020.png",
         "Csxylic": "SCDreamjoltTroupe/3003020"
     },
+    "300302004": {
+        "_id": 300302004,
+        "Key": "Monster_W2_Beast02_01_Config",
+        "Name": "惊梦剧团的甜猿泰山",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是「苏乐达」汽水的运输工，失控后仍在分享背负的美味，向路过的宾客抛掷它的礼物。",
+        "Stats": {
+            "HP": 18.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Wind",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            300302001,
+            300302002,
+            300302003,
+            300302004
+        ],
+        "Rank": "Elite",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3003020.png",
+        "Figure": "monsterfigure/Monster_3003020.png",
+        "Csxylic": "SCDreamjoltTroupe/3003020"
+    },
     "300303001": {
         "_id": 300303001,
         "Key": "Monster_W3_Figure_02_Config",
@@ -21023,6 +23785,44 @@ var _monster_2 = {
         "Icon": "mostericon/Monster_3003050.png",
         "Figure": "monsterfigure/Monster_3003050.png"
     },
+    "300305002": {
+        "_id": 300305002,
+        "Key": "Monster_W3_Figure_01_Config",
+        "Name": "「醉于盛会的此刻」",
+        "Desc": "美梦剧团中取悦宾客的酒侍。本应于「谐乐大典」之中献杯，如今却被「秩序」所缚，上演着关于「当下」的剧目。此刻是彻夜的欢宴，喜乐的渴望在杯中荡漾，以佳酿进献设宴的主人。",
+        "Stats": {
+            "HP": 12.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            300305001,
+            300305002,
+            300305004,
+            300305005,
+            300305003,
+            300305006,
+            300305007
+        ],
+        "Rank": "Elite",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3003050.png",
+        "Figure": "monsterfigure/Monster_3003050.png"
+    },
     "300305101": {
         "_id": 300305101,
         "Key": "Monster_W3_Figure_01_Config",
@@ -21160,6 +23960,43 @@ var _monster_2 = {
         ],
         "Csxylic": "SCMemoryZoneMeme/3012020"
     },
+    "301202002": {
+        "_id": 301202002,
+        "Key": "Monster_W3_Clock_01_Config",
+        "Name": "忆域迷因「我心支离破碎」",
+        "Desc": "蕴含特定认知的实体，由忆域中的潜意识碎片堆积而成。<br>坚不可摧的障壁包裹起生命，阻拦异己。但在那坚硬的躯壳下，却是脆弱不堪的无名地带。",
+        "Stats": {
+            "HP": 3.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            301202001,
+            301202002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 11,
+        "Icon": "mostericon/Monster_3012020.png",
+        "Figure": "monsterfigure/Monster_3012020.png",
+        "Status": [
+            230120201
+        ],
+        "Csxylic": "SCMemoryZoneMeme/3012020"
+    },
     "301301001": {
         "_id": 301301001,
         "Key": "Monster_W3_Dinosaur_01_Config",
@@ -21173,7 +24010,47 @@ var _monster_2 = {
             "Stance": 12.0
         },
         "StatsExtra": {
-            "Stance": -7.0
+            "Stance": -6.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            301301001,
+            301301002,
+            301301003,
+            301301004,
+            301301005
+        ],
+        "Rank": "Elite",
+        "Camp": 11,
+        "Icon": "mostericon/Monster_3013010.png",
+        "Figure": "monsterfigure/Monster_3013010.png",
+        "Status": [
+            230130101
+        ],
+        "Csxylic": "SCMemoryZoneMeme/3013010"
+    },
+    "301301002": {
+        "_id": 301301002,
+        "Key": "Monster_W3_Dinosaur_01_Config",
+        "Name": "忆域迷因「狂怒褪去之壳」",
+        "Desc": "蕴含特定认知的实体，由忆域中的潜意识碎片堆积而成。<br>哀苦的回忆如炽焰灼心，当苦难褪去，怨恨化作的生命便会于灰烬中诞生，积聚无穷的盛怒。",
+        "Stats": {
+            "HP": 5.0,
+            "ATK": 9.0,
+            "DEF": 1.0,
+            "SPD": 110.0,
+            "Stance": 12.0
         },
         "Weak": [
             "Elec",
@@ -21365,15 +24242,11 @@ var _monster_2 = {
         "Name": "忆域迷因「何物朝向死亡」",
         "Desc": "蕴含特定认知的实体，由忆域中的潜意识碎片堆积而成。<br>神秘危险的忆域迷因，被视作梦中不应存在的「死亡」。它的邪影游荡于十二时分，所及之处必有不测之祸，以利刃散布噩耗，以死荫笼罩美梦。",
         "Stats": {
-            "HP": 30.0,
+            "HP": 22.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 144.0,
             "Stance": 24.0
-        },
-        "StatsExtra": {
-            "SPD": 216.0,
-            "Stance": 50.0
         },
         "Weak": [
             "Fire",
@@ -21427,6 +24300,9 @@ var _monster_2 = {
             "SPD": 144.0,
             "Stance": 24.0
         },
+        "StatsExtra": {
+            "Stance": 2.0
+        },
         "Weak": [
             "Fire",
             "Wind",
@@ -21435,6 +24311,58 @@ var _monster_2 = {
         "RESBase": {
             "Phys": 0.2,
             "Ice": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "Frozen": 0.5,
+            "Entangle": 0.5
+        },
+        "HPCount": 2,
+        "Skills": [
+            301402001,
+            301402002,
+            301402003,
+            301402004,
+            301402005,
+            301402006,
+            301402007,
+            301402009,
+            301402008
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 11,
+        "Icon": "mostericon/Monster_3014020.png",
+        "Figure": "monsterfigure/Monster_3014020.png",
+        "Status": [
+            230140201,
+            230140202,
+            230140204,
+            230140207
+        ],
+        "Csxylic": "SCMemoryZoneMeme/3014020"
+    },
+    "301402006": {
+        "_id": 301402006,
+        "Key": "Monster_W3_Death_00_Config",
+        "Name": "忆域迷因「何物朝向死亡」",
+        "Desc": "蕴含特定认知的实体，由忆域中的潜意识碎片堆积而成。<br>神秘危险的忆域迷因，被视作梦中不应存在的「死亡」。它的邪影游荡于十二时分，所及之处必有不测之祸，以利刃散布噩耗，以死荫笼罩美梦。",
+        "Stats": {
+            "HP": 22.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 24.0
+        },
+        "Weak": [
+            "Ice",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
             "Elec": 0.2,
             "Quantum": 0.2
         },
@@ -21554,6 +24482,46 @@ var _monster_2 = {
         ],
         "Csxylic": "SCNonCategorized/3021020"
     },
+    "302102002": {
+        "_id": 302102002,
+        "Key": "Monster_W2_ArgentiTotem_01_Config",
+        "Name": "「授勋」",
+        "Desc": "「授勋」的雕塑：传言曾有一朵被女神亲吻过的玫瑰，它的美永不凋零。",
+        "Stats": {
+            "HP": 2.75,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "Skills": [
+            302102001,
+            302102002
+        ],
+        "Rank": "Minion",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3021020.png",
+        "Figure": "monsterfigure/Monster_3021020.png",
+        "Status": [
+            230240102
+        ],
+        "Csxylic": "SCNonCategorized/3021020"
+    },
     "302103001": {
         "_id": 302103001,
         "Key": "Monster_W2_ArgentiTotem_00_Config",
@@ -21588,6 +24556,40 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_3021030.png",
         "Csxylic": "SCNonCategorized/3021030"
     },
+    "302103002": {
+        "_id": 302103002,
+        "Key": "Monster_W2_ArgentiTotem_00_Config",
+        "Name": "「枪尖」",
+        "Desc": "「枪」的雕塑；萦绕着纯美灵魂，枪与盾相依，枪是击破黯淡的勇气。",
+        "Stats": {
+            "HP": 1.6,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "Skills": [
+            302103001,
+            302103002
+        ],
+        "Rank": "Minion",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3021030.png",
+        "Figure": "monsterfigure/Monster_3021030.png",
+        "Csxylic": "SCNonCategorized/3021030"
+    },
     "302104001": {
         "_id": 302104001,
         "Key": "Monster_W2_ArgentiTotem_02_Config",
@@ -21606,6 +24608,46 @@ var _monster_2 = {
         ],
         "RESBase": {
             "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "Skills": [
+            302104001,
+            302104002
+        ],
+        "Rank": "Minion",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3021040.png",
+        "Figure": "monsterfigure/Monster_3021040.png",
+        "Status": [
+            220230203
+        ],
+        "Csxylic": "SCNonCategorized/3021040"
+    },
+    "302104002": {
+        "_id": 302104002,
+        "Key": "Monster_W2_ArgentiTotem_02_Config",
+        "Name": "「盾」",
+        "Desc": "「盾」的雕塑；萦绕着纯美灵魂，枪与盾相依，盾是捍卫生灵的决心。",
+        "Stats": {
+            "HP": 1.9,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
             "Ice": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2,
@@ -21805,6 +24847,103 @@ var _monster_2 = {
         ],
         "Csxylic": "SCCosmos/3024010"
     },
+    "302401005": {
+        "_id": 302401005,
+        "Key": "Monster_W2_Argenti_00_Config",
+        "Name": "银枝",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
+        "Stats": {
+            "HP": 20.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 16.0
+        },
+        "StatsExtra": {
+            "SPD": -44.0,
+            "Stance": -4.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.5
+        },
+        "HPCount": 2,
+        "Skills": [
+            302401001,
+            302401002,
+            302401003,
+            302401004,
+            302401005,
+            302401007
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 7,
+        "Icon": "mostericon/Monster_3024010.png",
+        "Figure": "monsterfigure/Monster_3024010.png",
+        "Status": [
+            230240101
+        ],
+        "Csxylic": "SCCosmos/3024010"
+    },
+    "302401006": {
+        "_id": 302401006,
+        "Key": "Monster_W2_Argenti_00_Config",
+        "Name": "银枝",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
+        "Stats": {
+            "HP": 15.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 16.0
+        },
+        "StatsExtra": {
+            "SPD": -24.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.5
+        },
+        "HPCount": 2,
+        "Skills": [
+            302401001,
+            302401002,
+            302401003,
+            302401004,
+            302401005,
+            302401007
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 7,
+        "Icon": "mostericon/Monster_3024010.png",
+        "Figure": "monsterfigure/Monster_3024010.png",
+        "Status": [
+            230240101
+        ],
+        "Csxylic": "SCCosmos/3024010"
+    },
     "302401007": {
         "_id": 302401007,
         "Key": "Monster_W2_Argenti_00_Config",
@@ -21916,8 +25055,8 @@ var _monster_2 = {
             "Stance": 16.0
         },
         "StatsExtra": {
-            "SPD": 156.0,
-            "Stance": 34.0
+            "SPD": 256.0,
+            "Stance": 14.0
         },
         "Weak": [
             "Phys",
@@ -22036,13 +25175,299 @@ var _monster_2 = {
         "Icon": "mostericon/Monster_3024010.png",
         "Figure": "monsterfigure/Monster_3024010.png"
     },
+    "302401203": {
+        "_id": 302401203,
+        "Key": "Monster_W2_Argenti_00_Config_Pingshu",
+        "Name": "银枝",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
+        "Stats": {
+            "HP": 35.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 16.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.5
+        },
+        "Skills": [
+            302401201,
+            302401202,
+            302401203,
+            302401204,
+            302401205,
+            302401207
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3024010.png",
+        "Figure": "monsterfigure/Monster_3024010.png"
+    },
+    "302401301": {
+        "_id": 302401301,
+        "Key": "Monster_W2_Argenti_00_Config_IF",
+        "Name": "芒寒色正的银骑士",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
+        "Stats": {
+            "HP": 62.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 105.0,
+            "Stance": 28.0
+        },
+        "StatsExtra": {
+            "Stance": -8.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            302401301,
+            302401302,
+            302401305,
+            302401311,
+            302401312,
+            302401313,
+            302401314,
+            302401315,
+            302401316,
+            302401317,
+            302401319,
+            302401303,
+            302401304,
+            302401306,
+            302401307,
+            302401308,
+            302401310,
+            302401318,
+            302401320,
+            302401321,
+            302401322,
+            302401323,
+            302401324,
+            302401325,
+            302401326
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3024010.png",
+        "Figure": "monsterfigure/Monster_3024010.png"
+    },
+    "302401302": {
+        "_id": 302401302,
+        "Key": "Monster_W2_Argenti_00_Config_IF",
+        "Name": "芒寒色正的银骑士",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
+        "Stats": {
+            "HP": 62.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 105.0,
+            "Stance": 28.0
+        },
+        "StatsExtra": {
+            "Stance": -4.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            302401301,
+            302401302,
+            302401305,
+            302401311,
+            302401312,
+            302401313,
+            302401314,
+            302401315,
+            302401316,
+            302401317,
+            302401319,
+            302401303,
+            302401304,
+            302401306,
+            302401307,
+            302401308,
+            302401310,
+            302401318,
+            302401320,
+            302401321,
+            302401322,
+            302401323,
+            302401324,
+            302401325,
+            302401326
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3024010.png",
+        "Figure": "monsterfigure/Monster_3024010.png"
+    },
+    "302401303": {
+        "_id": 302401303,
+        "Key": "Monster_W2_Argenti_00_Config_IF",
+        "Name": "芒寒色正的银骑士",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
+        "Stats": {
+            "HP": 62.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 105.0,
+            "Stance": 28.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            302401301,
+            302401302,
+            302401305,
+            302401311,
+            302401312,
+            302401313,
+            302401314,
+            302401315,
+            302401316,
+            302401317,
+            302401319,
+            302401303,
+            302401304,
+            302401306,
+            302401307,
+            302401308,
+            302401310,
+            302401318,
+            302401320,
+            302401321,
+            302401322,
+            302401323,
+            302401324,
+            302401325,
+            302401326
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3024010.png",
+        "Figure": "monsterfigure/Monster_3024010.png"
+    },
+    "302401304": {
+        "_id": 302401304,
+        "Key": "Monster_W2_Argenti_00_Config_IF",
+        "Name": "芒寒色正的银骑士",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
+        "Stats": {
+            "HP": 62.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 105.0,
+            "Stance": 28.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            302401301,
+            302401302,
+            302401305,
+            302401311,
+            302401312,
+            302401313,
+            302401314,
+            302401315,
+            302401316,
+            302401317,
+            302401319,
+            302401303,
+            302401304,
+            302401306,
+            302401307,
+            302401308,
+            302401310,
+            302401318,
+            302401320,
+            302401321,
+            302401322,
+            302401323,
+            302401324,
+            302401325,
+            302401326
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3024010.png",
+        "Figure": "monsterfigure/Monster_3024010.png"
+    },
     "302402001": {
         "_id": 302402001,
         "Key": "Monster_W3_Sam_00_Config",
         "Name": "「星核猎手」萨姆",
         "Desc": "「星核猎手」的一员，身着沉重装甲的神秘战士。他的铁甲能够释放炽焰，点燃战场，发动烈火般的攻势。",
         "Stats": {
-            "HP": 18.0,
+            "HP": 22.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
@@ -22106,6 +25531,57 @@ var _monster_2 = {
             "Fire": 0.2,
             "Ice": 0.2,
             "Wind": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.5
+        },
+        "Skills": [
+            302402001,
+            302402002,
+            302402003,
+            302402004,
+            302402005,
+            302402006,
+            302402007
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 5,
+        "Icon": "mostericon/Monster_3024020.png",
+        "Figure": "monsterfigure/Monster_3024020.png",
+        "Status": [
+            230240201,
+            230240202,
+            230240203,
+            230240204
+        ],
+        "Csxylic": "SCStellaronHunters/3024020"
+    },
+    "302402003": {
+        "_id": 302402003,
+        "Key": "Monster_W3_Sam_00_Config",
+        "Name": "「星核猎手」萨姆",
+        "Desc": "「星核猎手」的一员，身着沉重装甲的神秘战士。他的铁甲能够释放炽焰，点燃战场，发动烈火般的攻势。",
+        "Stats": {
+            "HP": 50.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 20.0
+        },
+        "StatsExtra": {
+            "Stance": -6.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum",
+            "Phys"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
         },
         "StatusRESBase": 0.3,
         "DebuffRES": {
@@ -22225,6 +25701,58 @@ var _monster_2 = {
         "Camp": 0,
         "Icon": "mostericon/Monster_3024020.png",
         "Figure": "monsterfigure/Monster_3024020.png"
+    },
+    "302501001": {
+        "_id": 302501001,
+        "Key": "Monster_W3_Sunday_00_Config",
+        "Name": "「哲学的胎儿」星期日",
+        "Desc": "以「齐响诗班」为基质，「秩序」与「同谐」的力量交织形成卵壳，新生的神安眠于其中。形而上的胎儿喃喃着童年的旧梦，命途于长夜胎动，徒劳抗拒显著的黎明。",
+        "Stats": {
+            "HP": 60.0,
+            "ATK": 19.565279999999998,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 6.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 3,
+        "Skills": [
+            302501001,
+            302501002,
+            302501003,
+            302501004,
+            302501005,
+            302501006,
+            302501008,
+            302501009,
+            302501011,
+            302501012,
+            302501013,
+            302501014,
+            302501007,
+            302501010
+        ],
+        "Rank": "BigBoss",
+        "Camp": 7,
+        "Icon": "mostericon/Monster_3025010.png",
+        "Figure": "monsterfigure/Monster_3025011.png",
+        "Status": [
+            230250105
+        ]
     },
     "800101001": {
         "_id": 800101001,
@@ -23474,6 +27002,42 @@ var _monster_2 = {
             "Ice": 0.4,
             "Elec": 0.2,
             "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            800102001
+        ],
+        "Rank": "Minion",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_9001030.png",
+        "Figure": "monsterfigure/Monster_8001020.png",
+        "Csxylic": "SCFragmentumMonsters/8001020"
+    },
+    "800102017": {
+        "_id": 800102017,
+        "Key": "Monster_XP_Minion01_01_Config",
+        "Name": "霜晶造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如带来低温，冻结周遭环境的鸟类生命。",
+        "Stats": {
+            "HP": 0.6,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 83.0,
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind",
+            "Phys"
+        ],
+        "RESBase": {
+            "Ice": 0.4,
+            "Elec": 0.2,
+            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.0,
@@ -27198,6 +30762,40 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8002050.png",
         "Csxylic": "SCCosmos/8002050"
     },
+    "800206101": {
+        "_id": 800206101,
+        "Key": "Monster_XP_Minion04_02_Config",
+        "Name": "毁灭扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
+        "Stats": {
+            "HP": 3.6,
+            "ATK": 18.0,
+            "DEF": 1.5,
+            "SPD": 83.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "SPD": -14.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {},
+        "StatusRESBase": 0.0,
+        "Skills": [
+            800206101,
+            800206102,
+            800206103,
+            800206104
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_8002050.png",
+        "Figure": "monsterfigure/Monster_8002050.png"
+    },
     "800208101": {
         "_id": 800208101,
         "Key": "Monster_XP_Minion04_04_Config",
@@ -27963,6 +31561,51 @@ var _monster_2 = {
             280030101
         ],
         "Csxylic": "SCFragmentumMonsters/8003010"
+    },
+    "800301101": {
+        "_id": 800301101,
+        "Key": "Monster_XP_Elite01_01_Config_A",
+        "Name": "外宇宙之冰（错误）",
+        "Desc": "代码受到影响后的错误投影。参照本体为不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上倒映着幽深黯淡的星空。<br>战斗中，外宇宙之冰能轻易将敌人冻结凝固并使其行动推迟。",
+        "Stats": {
+            "HP": 15.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 12.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.4,
+            "Elec": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            800301101,
+            800301102,
+            800301103,
+            800301106,
+            800301104,
+            800301105
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_8003010.png",
+        "Figure": "monsterfigure/Monster_8003010.png",
+        "Status": [
+            30020012,
+            280030101
+        ],
+        "IsBug": 1
     },
     "800302001": {
         "_id": 800302001,
@@ -28817,6 +32460,94 @@ var _monster_2 = {
             280030203
         ],
         "Csxylic": "SCFragmentumMonsters/8003020"
+    },
+    "800302021": {
+        "_id": 800302021,
+        "Key": "Monster_XP_Elite01_00_Config",
+        "Name": "外宇宙之炎",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎能轻易将敌人焚作灰烬。",
+        "Stats": {
+            "HP": 5.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Fire": 0.4,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Burn": 1.0
+        },
+        "Skills": [
+            800302001,
+            800302002,
+            800302003,
+            800302004
+        ],
+        "Rank": "Elite",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_8003020.png",
+        "Figure": "monsterfigure/Monster_8003020.png",
+        "Status": [
+            280030202,
+            280030203
+        ],
+        "Csxylic": "SCFragmentumMonsters/8003020"
+    },
+    "800302101": {
+        "_id": 800302101,
+        "Key": "Monster_XP_Elite01_00_Config_A",
+        "Name": "外宇宙之炎（错误）",
+        "Desc": "代码受到影响后的错误投影。参照本体为不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎（错误）能轻易将敌人焚作灰烬。",
+        "Stats": {
+            "HP": 16.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 12.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Fire": 0.4,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Burn": 1.0
+        },
+        "Skills": [
+            800302101,
+            800302102,
+            800302103,
+            800302104,
+            800302105,
+            800302106
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_8003020.png",
+        "Figure": "monsterfigure/Monster_8003020.png",
+        "Status": [
+            280030202,
+            280030203
+        ],
+        "IsBug": 1
     },
     "800303001": {
         "_id": 800303001,
@@ -29701,6 +33432,52 @@ var _monster_2 = {
         ],
         "IsBug": 1
     },
+    "800303102": {
+        "_id": 800303102,
+        "Key": "Monster_XP_Elite02_00_Config",
+        "Name": "守护者之影（错误）",
+        "Desc": "代码受到影响后的错误投影。参照本体为由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。这股力量四处徘徊，漫无目的，直到感受到其主的意志才会听令行事。",
+        "Stats": {
+            "HP": 13.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 12.0
+        },
+        "Weak": [
+            "Phys",
+            "Wind",
+            "Ice"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            800303101,
+            800303102,
+            800303103,
+            800303104,
+            800303105,
+            800303106,
+            800303107,
+            800303108
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_8003030.png",
+        "Figure": "monsterfigure/Monster_8003030.png",
+        "Status": [
+            30020004,
+            280030301,
+            280030302,
+            280030303
+        ],
+        "IsBug": 1
+    },
     "800304001": {
         "_id": 800304001,
         "Key": "Monster_XP_Elite02_01_Config",
@@ -30228,6 +34005,49 @@ var _monster_2 = {
             "Wind": 0.2,
             "Quantum": 0.2,
             "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            800304002,
+            800304003,
+            800304004,
+            800304005,
+            800304006,
+            800304001,
+            800304007
+        ],
+        "Rank": "Elite",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_8003040.png",
+        "Figure": "monsterfigure/Monster_8003040.png",
+        "Status": [
+            30020013,
+            280030405
+        ],
+        "Csxylic": "SCFragmentumMonsters/8003040"
+    },
+    "800304013": {
+        "_id": 800304013,
+        "Key": "Monster_XP_Elite02_01_Config",
+        "Name": "蚕食者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。然而驱动它的这股欲望早已扭曲，模糊不清。",
+        "Stats": {
+            "HP": 10.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 172.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
         },
         "StatusRESBase": 0.2,
         "Skills": [
@@ -30819,6 +34639,49 @@ var _monster_2 = {
             "Wind": 0.4,
             "Quantum": 0.2,
             "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            800305001,
+            800305002,
+            800305003,
+            800305004,
+            800305005,
+            800305006
+        ],
+        "Rank": "Elite",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_8003050.png",
+        "Figure": "monsterfigure/Monster_8003050.png",
+        "Status": [
+            30020003,
+            280130201,
+            280130202
+        ],
+        "Csxylic": "SCFragmentumMonsters/8003050"
+    },
+    "800305016": {
+        "_id": 800305016,
+        "Key": "Monster_AML_Elite01_01_Config",
+        "Name": "兴风者",
+        "Desc": "在裂界延展中遭遇侵蚀的怪物，在力量的本源发生畸变后拥有了更为灵活的战斗方式。<br>兴风者会利用风的力量协助自己战斗，借助风向射出更为迅猛的箭矢。",
+        "Stats": {
+            "HP": 11.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.4,
+            "Quantum": 0.2
         },
         "StatusRESBase": 0.2,
         "Skills": [
@@ -34511,6 +38374,50 @@ var _monster_2 = {
             "SPD": 100.0,
             "Stance": 10.0
         },
+        "StatsExtra": {
+            "Stance": 8.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Wind"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
+        ],
+        "Rank": "Elite",
+        "Camp": 6,
+        "Icon": "mostericon/Monster_8013010.png",
+        "Figure": "monsterfigure/Monster_8013010.png",
+        "Status": [
+            30020027,
+            280130101
+        ],
+        "Csxylic": "SCAntimatterRegion/8013010"
+    },
+    "801301023": {
+        "_id": 801301023,
+        "Key": "Monster_AML_Elite01_00_Config",
+        "Name": "虚卒 · 践踏者",
+        "Desc": "「反物质军团」利用「战争熔炉」将战士与古兽的残片融合重铸后的产物。<br> 虽数量相对稀少，但兼具战士的智能与古兽的力量与机动性，其嘶鸣能够将大量虚卒召唤而来。",
+        "Stats": {
+            "HP": 18.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
         "Weak": [
             "Phys",
             "Wind",
@@ -34736,6 +38643,55 @@ var _monster_2 = {
             "Elec": 0.2,
             "Wind": 0.2,
             "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "HPCount": 2,
+        "Skills": [
+            802401101,
+            802401102,
+            802401103,
+            802401104,
+            802401105,
+            802401106,
+            802401109,
+            802401107,
+            802401108,
+            802401110,
+            802401111
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 8,
+        "Icon": "mostericon/Monster_8024010.png",
+        "Figure": "monsterfigure/Monster_8024010.png",
+        "Status": [
+            280240101,
+            280240102,
+            280240103
+        ],
+        "Csxylic": "SCTheSwarm/8024011"
+    },
+    "802401102": {
+        "_id": 802401102,
+        "Key": "Monster_SW_Boss_00_Normal_Config",
+        "Name": "虫群 · 真蛰虫",
+        "Desc": "成熟体的真蛰虫；博识学会的杜卢伊爵士遨游星海，曾写下三十卷《诸界异虫札记》。书中详实记载了迄今为止被确认的十几种蠹虫种类，以及星系间数之不尽的亚种。",
+        "Stats": {
+            "HP": 18.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 16.0
+        },
+        "Weak": [
+            "Ice",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
         },
         "StatusRESBase": 0.3,
         "HPCount": 2,
@@ -35042,6 +38998,44 @@ var _monster_2 = {
         ],
         "Csxylic": "SCInterastralPeaceCorporation/8032010"
     },
+    "803201007": {
+        "_id": 803201007,
+        "Key": "Monster_W1_Soldier02_01_Config",
+        "Name": "基层员工 · 外勤",
+        "Desc": "「星际和平公司」的基层员工，主要负责处理上不得台面的「业务疏漏」。工资不高，只能在公司旗下的企业舰上合租房间。",
+        "Stats": {
+            "HP": 1.6,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 118.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            803201001,
+            803201002,
+            803201003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 9,
+        "Icon": "mostericon/Monster_8032010.png",
+        "Figure": "monsterfigure/Monster_8032010.png",
+        "Status": [
+            280330101
+        ],
+        "Csxylic": "SCInterastralPeaceCorporation/8032010"
+    },
     "803202001": {
         "_id": 803202001,
         "Key": "Monster_W1_Soldier01_04_Config",
@@ -35256,6 +39250,47 @@ var _monster_2 = {
         "RESBase": {
             "Fire": 0.2,
             "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            803202001,
+            803202002,
+            803202003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 9,
+        "Icon": "mostericon/Monster_8032020.png",
+        "Figure": "monsterfigure/Monster_8032020.png",
+        "Status": [
+            280330101
+        ],
+        "Csxylic": "SCInterastralPeaceCorporation/8032020"
+    },
+    "803202007": {
+        "_id": 803202007,
+        "Key": "Monster_W1_Soldier01_04_Config",
+        "Name": "基层员工 · 安保",
+        "Desc": "「星际和平公司」的基层员工，主要负责维持公司管辖地区的治安秩序。工资不高，只能在公司旗下的企业舰上合租房间。",
+        "Stats": {
+            "HP": 2.2,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
             "Quantum": 0.2,
             "Imaginary": 0.2
         },
@@ -35495,6 +39530,51 @@ var _monster_2 = {
         ],
         "Csxylic": "SCInterastralPeaceCorporation/8033010"
     },
+    "803301006": {
+        "_id": 803301006,
+        "Key": "Monster_W1_Mecha03_02_Config",
+        "Name": "资深员工 · 组长",
+        "Desc": "「星际和平公司」的资深员工，级别至少是项目组的小组长。驾驶的机甲属于公有资产，一旦损坏需要自费赔偿。工资尚可，足够在公司旗下的企业舰上租下一室一厅的单间。",
+        "Stats": {
+            "HP": 16.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 12.0
+        },
+        "StatsExtra": {
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            803301001,
+            803301002,
+            803301003,
+            803301004,
+            803301005,
+            803301006,
+            803301007
+        ],
+        "Rank": "Elite",
+        "Camp": 9,
+        "Icon": "mostericon/Monster_8033010.png",
+        "Figure": "monsterfigure/Monster_8033010.png",
+        "Status": [
+            280330101
+        ],
+        "Csxylic": "SCInterastralPeaceCorporation/8033010"
+    },
     "803301101": {
         "_id": 803301101,
         "Key": "Monster_W1_Mecha03_02_Config_RLElite",
@@ -35602,7 +39682,6 @@ var _monster_2 = {
             "Elec"
         ],
         "RESBase": {
-            "Fire": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2,
             "Imaginary": 0.4
@@ -35643,7 +39722,7 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "SPD": 120.0,
-            "Stance": 35.0
+            "Stance": 21.0
         },
         "Weak": [
             "Phys",
@@ -35651,7 +39730,6 @@ var _monster_2 = {
             "Elec"
         ],
         "RESBase": {
-            "Fire": 0.2,
             "Ice": 0.2,
             "Quantum": 0.2,
             "Imaginary": 0.4
@@ -35700,7 +39778,6 @@ var _monster_2 = {
             "Elec"
         ],
         "RESBase": {
-            "Fire": 0.2,
             "Ice": 0.2,
             "Quantum": 0.2,
             "Imaginary": 0.4

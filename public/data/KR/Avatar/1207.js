@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120701": {
         "Pre": {
-            "Name": "떠도는 화살",
+            "Name": "Arrowslinger",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 어공 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가한다",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals @<b>#1[p]</b># of Yukong's ATK as Imaginary DMG to a target enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120702": {
         "Pre": {
-            "Name": "천궁에 울리는 활",
+            "Name": "Emboldening Salvo",
             "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "서포트",
-            "Desc": "[활시위 호령] <b>#1[f]</b>스택을 획득한다. (최대 2스택 보유) 어공이 [활시위 호령] 효과를 보유할 경우 모든 아군의 공격력이 @<b>#2[p]</b># 증가한다. 아군의 턴이 종료될 때마다 어공의 [활시위 호령] 효과가 1스택 감소한다.<br>어공이 전투 스킬을 발동해 [활시위 호령]을 획득한 턴은 [활시위 호령]이 감소하지 않는다",
+            "Type": "Skill",
+            "Tag": "Support",
+            "Desc": "Obtains <b>#1[f]</b> stack(s) of \"Roaring Bowstrings\" (to a maximum of 2 stacks). When \"Roaring Bowstrings\" is active, the ATK of all allies increases by @<b>#2[p]</b>#, and every time an ally's turn (including Yukong's) ends, Yukong loses 1 stack of \"Roaring Bowstrings.\"<br>When it's the turn where Yukong gains \"Roaring Bowstrings\" by using Skill, \"Roaring Bowstrings\" will not be removed.",
             "Params": [
                 [
                     2.0,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "120703": {
         "Pre": {
-            "Name": "창공 꿰뚫기",
+            "Name": "Diving Kestrel",
             "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "단일 공격",
-            "Desc": "필살기 발동 시, 어공이 [활시위 호령]을 보유 중이면 추가로 모든 아군의 치명타 확률이 @<b>#2[p]</b>#, 치명타 피해가 @<b>#3[p]</b># 증가한다. 동시에 지정된 단일 적에게 어공 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 가한다",
+            "Type": "Ultimate",
+            "Tag": "Single Target",
+            "Desc": "If \"Roaring Bowstrings\" is active on Yukong when her Ultimate is used, additionally increases all allies' CRIT Rate by @<b>#2[p]</b># and CRIT DMG by @<b>#3[p]</b>#. At the same time, deals Imaginary DMG equal to @<b>#1[p]</b># of Yukong's ATK to a single enemy.",
             "Params": [
                 [
                     2.28,
@@ -214,7 +214,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 130.0,
             "AttackType": "Ultra",
             "Stance": [
                 3.0,
@@ -226,11 +225,11 @@ var _avatarskill_ = {
     },
     "120704": {
         "Pre": {
-            "Name": "7겹 관통화살",
+            "Name": "Seven Layers, One Arrow",
             "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "강화",
-            "Desc": "일반 공격 발동이 어공 공격력 @<b>#1[p]</b>#만큼의 허수 속성 피해를 추가로 가한다. 이번 공격의 강인성 감소 피해가 <b>#2[p]</b> 증가한다. 해당 효과는 <b>#3[f]</b>턴 후 다시 발동할 수 있다",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "Basic ATK additionally deals Imaginary DMG equal to @<b>#1[p]</b># of Yukong's ATK, and increases the Toughness Reduction of this attack by <b>#2[p]</b>. This effect can be triggered again after <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     0.4,
@@ -320,11 +319,11 @@ var _avatarskill_ = {
     },
     "120706": {
         "Pre": {
-            "Name": "공격",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -341,11 +340,11 @@ var _avatarskill_ = {
     },
     "120707": {
         "Pre": {
-            "Name": "바람을 가르는 연",
+            "Name": "Windchaser",
             "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "강화",
-            "Desc": "비술 사용 후 <b>#1[f]</b>초 동안 질주 상태에 진입한다. 질주 상태에선 자신의 이동 속도가 <b>#2[p]</b> 증가하며, 선공을 가해 적과의 전투 진입 시 어공은 [활시위 호령]을 <b>#3[f]</b>스택 획득한다",
+            "Type": "Technique",
+            "Tag": "Enhance",
+            "Desc": "After using her Technique, Yukong enters Sprint mode for <b>#1[f]</b> seconds. In Sprint mode, her Movement SPD increases by <b>#2[p]</b>, and Yukong gains <b>#3[f]</b> stack(s) of \"Roaring Bowstrings\" when she enters battle by attacking enemies.",
             "Params": [
                 [
                     20.0,
@@ -375,18 +374,18 @@ var _avatarskilltree_ = {
                 "AttackAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "양보",
-                "Desc": "어공에게 디버프 효과가 가해질 경우 디버프 효과에 1회 저항할 수 있다. 해당 효과는 <b><color style='color:#f29e38'>2.0</color></b>턴 후 다시 발동할 수 있다",
+                "Name": "Archerion",
+                "Desc": "Yukong can resist 1 debuff application for 1 time. This effect can be triggered again after <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
                 "Icon": "SkillIcon_1207_SkillTree1"
             },
             "Tree2": {
-                "Name": "전승의 활",
-                "Desc": "어공이 필드에 있으면 모든 아군이 가하는 허수 속성 피해가 <b><color style='color:#f29e38'>12.0%</color></b> 증가한다",
+                "Name": "Bowmaster",
+                "Desc": "When Yukong is on the field, Imaginary DMG dealt by all allies increases by <b><color style='color:#f29e38'>12.0%</color></b>.",
                 "Icon": "SkillIcon_1207_SkillTree2"
             },
             "Tree3": {
-                "Name": "기개",
-                "Desc": "[활시위 호령] 효과 보유 시 아군이 행동할 때마다 어공은 추가로 에너지를 <b><color style='color:#f29e38'>2.0</color></b>pt 회복한다",
+                "Name": "Majestas",
+                "Desc": "When \"Roaring Bowstrings\" is active, Yukong regenerates <b><color style='color:#f29e38'>2.0</color></b> additional Energy every time an ally takes action.",
                 "Icon": "SkillIcon_1207_SkillTree3"
             }
         }
@@ -397,48 +396,48 @@ var _avatarrank_ = {
     "120701": {
         "Pre": {
             "Rank": 1,
-            "Name": "침과대단(枕戈待旦)의 각오",
-            "Desc": "전투 진입 시 모든 아군의 속도가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
+            "Name": "Aerial Marshal",
+            "Desc": "At the start of battle, increases the SPD of all allies by <b><color style='color:#f29e38'>10.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
             "Icon": "SkillIcon_1207_Rank1"
         }
     },
     "120702": {
         "Pre": {
             "Rank": 2,
-            "Name": "창공을 휘모는 질주",
-            "Desc": "임의의 단일 아군의 현재 에너지가 에너지 최대치일 시 어공은 추가로 에너지를 <b><color style='color:#f29e38'>5.0</color></b>pt 회복한다. 해당 효과는 단일 아군마다 1회만 발동되며, 어공이 필살기를 발동한 후 해당 효과의 발동 횟수는 초기화된다",
+            "Name": "Skyward Command",
+            "Desc": "When any ally's current energy is equal to its energy limit, Yukong regenerates an additional <b><color style='color:#f29e38'>5.0</color></b> energy. This effect can only be triggered once for each ally. The trigger count is reset after Yukong uses her Ultimate.",
             "Icon": "SkillIcon_1207_Rank2"
         }
     },
     "120703": {
         "Pre": {
             "Rank": 3,
-            "Name": "맹렬한 집중 사격",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
+            "Name": "Torrential Fusillade",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1207_BP"
         }
     },
     "120704": {
         "Pre": {
             "Rank": 4,
-            "Name": "효시의 울림",
-            "Desc": "[활시위 호령] 효과 보유 시 어공이 가하는 피해가 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다",
+            "Name": "Zephyrean Echoes",
+            "Desc": "When \"Roaring Bowstrings\" is active, Yukong deals <b><color style='color:#f29e38'>30.0%</color></b> more DMG to enemies.",
             "Icon": "SkillIcon_1207_Rank4"
         }
     },
     "120705": {
         "Pre": {
             "Rank": 5,
-            "Name": "관록의 명사수",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
+            "Name": "August Deadshot",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1207_Ultra"
         }
     },
     "120706": {
         "Pre": {
             "Rank": 6,
-            "Name": "뇌성벽력의 활시위",
-            "Desc": "어공이 필살기를 발동할 경우 먼저 즉시 [활시위 호령] <b><color style='color:#f29e38'>1.0</color></b>스택을 획득한다",
+            "Name": "Bowstring Thunderclap",
+            "Desc": "When Yukong uses her Ultimate, she immediately gains <b><color style='color:#f29e38'>1.0</color></b> stack(s) of \"Roaring Bowstrings.\"",
             "Icon": "SkillIcon_1207_Rank6"
         }
     }

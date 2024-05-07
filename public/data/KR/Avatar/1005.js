@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100501": {
         "Pre": {
-            "Name": "소란스러운 밤",
+            "Name": "Midnight Tumult",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 카프카 공격력의 @<b>#1[p]</b>#만큼 번개 속성 피해를 가한다",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Kafka's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100502": {
         "Pre": {
-            "Name": "달빛의 어루만짐",
+            "Name": "Caressing Moonlight",
             "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "확산",
-            "Desc": "지정된 단일 적에게 카프카 공격력의 @<b>#1[p]</b>#만큼 번개 속성 피해를 가하고, 인접한 목표에게 카프카 공격력의 @<b>#3[p]</b>#만큼 번개 속성 피해를 가한다.<br>지정된 단일 적이 지속 피해 상태인 경우, 현재 해당 적이 받는 모든 지속 피해는 즉시 기존 피해 @<b>#2[p]</b>#만큼의 피해를 생성한다",
+            "Type": "Skill",
+            "Tag": "Blast",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Kafka's ATK to a target enemy and Lightning DMG equal to @<b>#3[p]</b># of Kafka's ATK to enemies adjacent to it.<br>If the target enemy is currently receiving DoT, all DoTs currently placed on that enemy immediately produce DMG equal to @<b>#2[p]</b># of their original DMG.",
             "Params": [
                 [
                     0.8,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "100503": {
         "Pre": {
-            "Name": "비극 끝의 떨리는 소리",
+            "Name": "Twilight Trill",
             "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "범위 공격",
-            "Desc": "모든 적에게 카프카 공격력의 @<b>#1[p]</b>#만큼 번개 속성 피해를 가하고, 피격된 적을 <b>#2[p]</b>의 <u>기본 확률</u>로 감전 상태에 빠트리며, 현재 받는 감전 상태는 즉시 기존 피해 @<b>#5[p]</b>#만큼의 피해를 생성한다. 감전 상태 지속 시간: <b>#3[f]</b>턴<br>감전 상태인 적은 턴이 시작될 때마다 카프카 공격력의 @<b>#4[p]</b>#만큼 번개 속성 지속 피해를 받는다",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Kafka's ATK to all enemies, with a <b>#2[p]</b> <u>base chance</u> for enemies hit to become Shocked and immediately take DMG from their current Shock state, equal to @<b>#5[p]</b># of its original DMG. Shock lasts for <b>#3[f]</b> turn(s).<br>While Shocked, enemies receive Lightning DoT equal to @<b>#4[p]</b># of Kafka's ATK at the beginning of each turn.",
             "Params": [
                 [
                     0.48,
@@ -259,7 +259,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -271,11 +270,11 @@ var _avatarskill_ = {
     },
     "100504": {
         "Pre": {
-            "Name": "상냥함이 곧 잔혹함",
+            "Name": "Gentle but Cruel",
             "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "단일 공격",
-            "Desc": "카프카의 동료가 적에게 일반 공격을 발동하면 카프카는 즉시 <u>추가 공격</u>을 발동하고 해당 목표에게 카프카 공격력의 @<b>#1[p]</b>#만큼 번개 속성 피해를 주며, <b>#2[p]</b>의 <u>기본 확률</u>로 피격된 적을 필살기와 동일한 감전 상태에 빠트린다. 감전 상태 지속 시간: <b>#3[f]</b>턴. 해당 효과는 턴마다 1회만 발동한다<br><br>@<b>추가 공격</b>#<br>조건을 만족하면 자동으로 발동되는 효과. 목표에게 추가로 공격을 1회 발동한다",
+            "Type": "Talent",
+            "Tag": "Single Target",
+            "Desc": "After an ally of Kafka's uses Basic ATK on an enemy target, Kafka immediately launches 1 <u>follow-up attack</u> and deals Lightning DMG equal to @<b>#1[p]</b># of her ATK to that target, with a <b>#2[p]</b> <u>base chance</u> to inflict Shock equivalent to that applied by her Ultimate to the attacked enemy target, lasting for <b>#3[f]</b> turns. This effect can only be triggered 1 time per turn.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
             "Params": [
                 [
                     0.42,
@@ -365,11 +364,11 @@ var _avatarskill_ = {
     },
     "100506": {
         "Pre": {
-            "Name": "공격",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -386,11 +385,11 @@ var _avatarskill_ = {
     },
     "100507": {
         "Pre": {
-            "Name": "자비와 무관한 용서",
+            "Name": "Mercy Is Not Forgiveness",
             "MaxLevel": 1,
-            "Type": "비술",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "일정 범위 내 모든 적을 바로 공격하며, 전투 진입 후 모든 적에게 카프카 공격력의 <b>#3[p]</b>만큼 번개 속성 피해를 가하고, <b>#1[p]</b>의 <u>기본 확률</u>로 각 단일 적을 필살기와 동일한 감전 상태에 빠트린다. 지속 시간: <b>#2[f]</b>턴",
+            "Desc": "Immediately attacks all enemies within a set range. After entering battle, deals Lightning DMG equal to <b>#3[p]</b> of Kafka's ATK to all enemies, with a <b>#1[p]</b> <u>base chance</u> to inflict Shock equivalent to that applied by her Ultimate on every enemy target for <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     1.0,
@@ -420,18 +419,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "고통",
-                "Desc": "필살기 발동 시 적은 「현재 받는 감전 상태가 즉시 피해를 생성」에서 「현재 받는 모든 지속 피해류 디버프 상태가 즉시 피해를 생성」으로 변경된다",
+                "Name": "Torture",
+                "Desc": "When the Ultimate is used, enemy targets will now receive DMG immediately from all currently applied DoT sources instead of just receiving DMG immediately from the currently applied Shock state.",
                 "Icon": "SkillIcon_1005_SkillTree1"
             },
             "Tree2": {
-                "Name": "약탈",
-                "Desc": "감전 상태인 적이 처치될 시 카프카는 추가로 에너지를 <b><color style='color:#f29e38'>5.0</color></b>pt 회복한다",
+                "Name": "Plunder",
+                "Desc": "If an enemy is defeated while Shocked, Kafka additionally regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy.",
                 "Icon": "SkillIcon_1005_SkillTree2"
             },
             "Tree3": {
-                "Name": "가시",
-                "Desc": "필살기, 비술, 특성으로 발동한 추가 공격이 적을 감전 상태에 빠트릴 기본 확률이 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다",
+                "Name": "Thorns",
+                "Desc": "The base chance for target enemies to get Shocked by the Ultimate, the Technique, or the Talent-triggered follow-up attack increases by <b><color style='color:#f29e38'>30.0%</color></b>.",
                 "Icon": "SkillIcon_1005_SkillTree3"
             }
         }
@@ -442,48 +441,48 @@ var _avatarrank_ = {
     "100501": {
         "Pre": {
             "Rank": 1,
-            "Name": "다카포",
-            "Desc": "특성으로 추가 공격을 발동하면 <b><color style='color:#f29e38'>100.0%</color></b>의 기본 확률로 적이 받는 지속 피해가 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
+            "Name": "Da Capo",
+            "Desc": "When the Talent triggers a follow-up attack, there is a <b><color style='color:#f29e38'>100.0%</color></b> base chance to increase the DoT received by the target by <b><color style='color:#f29e38'>30.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
             "Icon": "SkillIcon_1005_Rank1"
         }
     },
     "100502": {
         "Pre": {
             "Rank": 2,
-            "Name": "포르티시시모",
-            "Desc": "카프카가 필드에 있으면 모든 아군이 가하는 지속 피해가 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다",
+            "Name": "Fortississimo",
+            "Desc": "While Kafka is on the field, DoT dealt by all allies increases by <b><color style='color:#f29e38'>25.0%</color></b>.",
             "Icon": "SkillIcon_1005_Rank2"
         }
     },
     "100503": {
         "Pre": {
             "Rank": 3,
-            "Name": "카프리치오",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
+            "Name": "Capriccio",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1005_BP"
         }
     },
     "100504": {
         "Pre": {
             "Rank": 4,
-            "Name": "레치타티보",
-            "Desc": "적이 카프카가 부여한 감전 상태로 인해 피해를 받으면 카프카는 에너지 <b><color style='color:#f29e38'>2.0</color></b>pt를 추가로 회복한다",
+            "Name": "Recitativo",
+            "Desc": "When an enemy target takes DMG from the Shock status inflicted by Kafka, Kafka additionally regenerates <b><color style='color:#f29e38'>2.0</color></b> Energy.",
             "Icon": "SkillIcon_1005_Rank4"
         }
     },
     "100505": {
         "Pre": {
             "Rank": 5,
-            "Name": "돌로로소",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
+            "Name": "Doloroso",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1005_Ultra"
         }
     },
     "100506": {
         "Pre": {
             "Rank": 6,
-            "Name": "레지에로",
-            "Desc": "필살기, 비술, 특성으로 발동한 추가 공격은 적이 받는 감전 상태의 피해 배율을 <b><color style='color:#f29e38'>156.0%</color></b> 증가시키고, 감전 상태 지속 시간이 <b><color style='color:#f29e38'>1.0</color></b>턴 연장된다",
+            "Name": "Leggiero",
+            "Desc": "The Shock inflicted on the enemy target by the Ultimate, the Technique, or the Talent-triggered follow-up attack has a DMG multiplier increase of <b><color style='color:#f29e38'>156.0%</color></b> and lasts <b><color style='color:#f29e38'>1.0</color></b> turn(s) longer.",
             "Icon": "SkillIcon_1005_Rank6"
         }
     }

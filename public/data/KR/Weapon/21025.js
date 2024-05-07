@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "21025": "손에 든 종이 연의 두 날개가 부러져 마치 가장 소중한 사람의 추락처럼 떨어진다.<br>그녀는 불길에 무릎을 꿇고 앉아 슬픔으로 가득 차 있다.<br><br><i>「당신에게만 구원받을 수 있다면, 그럼 우리의 희생은…」</i><br><br>포화가 하늘을 붉게 물들였고, 창공은 여전히 웅장했다.<br>그녀는 고개를 들어 하늘을 올려다보며 분노로 가득 찼다"
+    "21025": "The wings of the paper kite in her hands were broken, brutally reminding her of her beloved's tragic passing.<br>She kneeled next to the fire of war, eyes full of sorrow.<br><br><i>\"If you are the only one left to do this, then our sacrifice would...\"</i><br><br>Gunfire raged on, painting the sky red without dampening its majesty.<br>She looked up at the sky, eyes full of fury."
 }
 
 var _weaponskill_ = {
     "21025": {
         "Live": {
-            "Name": "옛날 연",
+            "Name": "Kites From the Past",
             "Desc": [
-                "장착한 캐릭터가 전투 스킬 발동 후 다음에 행동하는 다른 아군이 가하는 피해가  <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color>  증가한다. 지속 시간: <b>1.0</b>턴"
+                "When the wearer uses their Skill, the next ally taking action (except the wearer) deals <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color>  increased DMG for <b>1.0</b> turn(s)."
             ]
         }
     }

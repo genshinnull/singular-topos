@@ -110,6 +110,162 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002011.png",
         "IsIllusion": 1
     },
+    "100201502": {
+        "_id": 100201502,
+        "Key": "Monster_W1_CocoliaP1_00_Weapon01_Config_RL",
+        "Name": "Ice Edge",
+        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the field.",
+        "Stats": {
+            "HP": 3.3,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201501,
+            100201502
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002011.png",
+        "Figure": "monsterfigure/Monster_1002011.png"
+    },
+    "100201503": {
+        "_id": 100201503,
+        "Key": "Monster_W1_CocoliaP1_00_Weapon01_Config_RL",
+        "Name": "Ice Edge",
+        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the field.",
+        "Stats": {
+            "HP": 3.3,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201501,
+            100201502
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002011.png",
+        "Figure": "monsterfigure/Monster_1002011.png"
+    },
+    "100201504": {
+        "_id": 100201504,
+        "Key": "Monster_W1_CocoliaP1_00_Weapon01_Config_RL",
+        "Name": "Ice Edge",
+        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the field.",
+        "Stats": {
+            "HP": 3.3,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201501,
+            100201502
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002011.png",
+        "Figure": "monsterfigure/Monster_1002011.png"
+    },
+    "100201505": {
+        "_id": 100201505,
+        "Key": "Monster_W1_CocoliaP1_00_Weapon01_Config_RL",
+        "Name": "Ice Edge",
+        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the field.",
+        "Stats": {
+            "HP": 3.3,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201501,
+            100201502
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002011.png",
+        "Figure": "monsterfigure/Monster_1002011.png"
+    },
     "100201601": {
         "_id": 100201601,
         "Key": "Monster_W1_CocoliaP1_00_Weapon02_Config_RL",
@@ -146,6 +302,162 @@ var _monster_2 = {
         "Icon": "mostericon/Monster_1002011.png",
         "Figure": "monsterfigure/Monster_1002012.png",
         "IsIllusion": 1
+    },
+    "100201602": {
+        "_id": 100201602,
+        "Key": "Monster_W1_CocoliaP1_00_Weapon02_Config_RL",
+        "Name": "Ice Edge",
+        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the field.",
+        "Stats": {
+            "HP": 3.3,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201601,
+            100201602
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002011.png",
+        "Figure": "monsterfigure/Monster_1002012.png"
+    },
+    "100201603": {
+        "_id": 100201603,
+        "Key": "Monster_W1_CocoliaP1_00_Weapon02_Config_RL",
+        "Name": "Ice Edge",
+        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the field.",
+        "Stats": {
+            "HP": 3.3,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201601,
+            100201602
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002011.png",
+        "Figure": "monsterfigure/Monster_1002012.png"
+    },
+    "100201604": {
+        "_id": 100201604,
+        "Key": "Monster_W1_CocoliaP1_00_Weapon02_Config_RL",
+        "Name": "Ice Edge",
+        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the field.",
+        "Stats": {
+            "HP": 3.3,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201601,
+            100201602
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002011.png",
+        "Figure": "monsterfigure/Monster_1002012.png"
+    },
+    "100201605": {
+        "_id": 100201605,
+        "Key": "Monster_W1_CocoliaP1_00_Weapon02_Config_RL",
+        "Name": "Ice Edge",
+        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the field.",
+        "Stats": {
+            "HP": 3.3,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201601,
+            100201602
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002011.png",
+        "Figure": "monsterfigure/Monster_1002012.png"
     },
     "100201702": {
         "_id": 100201702,
@@ -185,6 +497,154 @@ var _monster_2 = {
         "Csxylic": "SCNonCategorized/1002017",
         "IsIllusion": 1
     },
+    "100201703": {
+        "_id": 100201703,
+        "Key": "Monster_W1_CocoliaP2_04_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 3.75,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201701,
+            100201702
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png",
+        "Csxylic": "SCNonCategorized/1002017"
+    },
+    "100201704": {
+        "_id": 100201704,
+        "Key": "Monster_W1_CocoliaP2_04_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 3.75,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201701,
+            100201702
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png",
+        "Csxylic": "SCNonCategorized/1002017"
+    },
+    "100201705": {
+        "_id": 100201705,
+        "Key": "Monster_W1_CocoliaP2_04_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 3.75,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201701,
+            100201702
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png",
+        "Csxylic": "SCNonCategorized/1002017"
+    },
+    "100201706": {
+        "_id": 100201706,
+        "Key": "Monster_W1_CocoliaP2_04_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 3.75,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201701,
+            100201702
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png",
+        "Csxylic": "SCNonCategorized/1002017"
+    },
     "100201802": {
         "_id": 100201802,
         "Key": "Monster_W1_CocoliaP2_05_Config",
@@ -222,6 +682,154 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1002014.png",
         "Csxylic": "SCNonCategorized/1002018",
         "IsIllusion": 1
+    },
+    "100201803": {
+        "_id": 100201803,
+        "Key": "Monster_W1_CocoliaP2_05_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 3.75,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201801,
+            100201802
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png",
+        "Csxylic": "SCNonCategorized/1002018"
+    },
+    "100201804": {
+        "_id": 100201804,
+        "Key": "Monster_W1_CocoliaP2_05_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 3.75,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201801,
+            100201802
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png",
+        "Csxylic": "SCNonCategorized/1002018"
+    },
+    "100201805": {
+        "_id": 100201805,
+        "Key": "Monster_W1_CocoliaP2_05_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 3.75,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201801,
+            100201802
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png",
+        "Csxylic": "SCNonCategorized/1002018"
+    },
+    "100201806": {
+        "_id": 100201806,
+        "Key": "Monster_W1_CocoliaP2_05_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 3.75,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201801,
+            100201802
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png",
+        "Csxylic": "SCNonCategorized/1002018"
     },
     "100202001": {
         "_id": 100202001,
@@ -1584,6 +2192,45 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1002030"
     },
+    "100203018": {
+        "_id": 100203018,
+        "Key": "Monster_W1_Soldier04_00_Config",
+        "Name": "Silvermane Cannoneer",
+        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies.",
+        "Stats": {
+            "HP": 2.1,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100203001,
+            100203002,
+            100203003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1002030.png",
+        "Figure": "monsterfigure/Monster_1002030.png",
+        "Status": [
+            210020301,
+            210020302
+        ],
+        "Csxylic": "SCJarilo-VI/1002030"
+    },
     "100203019": {
         "_id": 100203019,
         "Key": "Monster_W1_Soldier04_00_Config",
@@ -1643,6 +2290,45 @@ var _monster_2 = {
             "Elec": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100203001,
+            100203002,
+            100203003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1002030.png",
+        "Figure": "monsterfigure/Monster_1002030.png",
+        "Status": [
+            210020301,
+            210020302
+        ],
+        "Csxylic": "SCJarilo-VI/1002030"
+    },
+    "100203021": {
+        "_id": 100203021,
+        "Key": "Monster_W1_Soldier04_00_Config",
+        "Name": "Silvermane Cannoneer",
+        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies.",
+        "Stats": {
+            "HP": 2.1,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Elec"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
         },
         "StatusRESBase": 0.1,
         "Skills": [
@@ -2536,6 +3222,42 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1002040"
     },
+    "100204026": {
+        "_id": 100204026,
+        "Key": "Monster_W1_Soldier01_00_Config",
+        "Name": "Silvermane Soldier",
+        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Stats": {
+            "HP": 1.3,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 83.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Fire",
+            "Imaginary",
+            "Phys"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100204001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1001010.png",
+        "Figure": "monsterfigure/Monster_1002040.png",
+        "Status": [
+            210010101
+        ],
+        "Csxylic": "SCJarilo-VI/1002040"
+    },
     "100204027": {
         "_id": 100204027,
         "Key": "Monster_W1_Soldier01_00_Config",
@@ -3369,6 +4091,42 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1002050"
     },
+    "100205022": {
+        "_id": 100205022,
+        "Key": "Monster_W1_Soldier02_00_Config",
+        "Name": "Silvermane Gunner",
+        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Stats": {
+            "HP": 1.1,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            100205001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1001020.png",
+        "Figure": "monsterfigure/Monster_1002050.png",
+        "Status": [
+            30020005
+        ],
+        "Csxylic": "SCJarilo-VI/1002050"
+    },
     "100205023": {
         "_id": 100205023,
         "Key": "Monster_W1_Soldier02_00_Config",
@@ -3440,6 +4198,550 @@ var _monster_2 = {
             30020005
         ],
         "Csxylic": "SCJarilo-VI/1002050"
+    },
+    "100206001": {
+        "_id": 100206001,
+        "Key": "Monster_W1_CocoliaP2_04_IF_01_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Fire"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png"
+    },
+    "100206002": {
+        "_id": 100206002,
+        "Key": "Monster_W1_CocoliaP2_04_IF_01_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Fire"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png"
+    },
+    "100206003": {
+        "_id": 100206003,
+        "Key": "Monster_W1_CocoliaP2_04_IF_01_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Fire"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png"
+    },
+    "100206004": {
+        "_id": 100206004,
+        "Key": "Monster_W1_CocoliaP2_04_IF_01_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Fire"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png"
+    },
+    "100206101": {
+        "_id": 100206101,
+        "Key": "Monster_W1_CocoliaP2_04_IF_02_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206101
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png"
+    },
+    "100206102": {
+        "_id": 100206102,
+        "Key": "Monster_W1_CocoliaP2_04_IF_02_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206101
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png"
+    },
+    "100206103": {
+        "_id": 100206103,
+        "Key": "Monster_W1_CocoliaP2_04_IF_02_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206101
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png"
+    },
+    "100206104": {
+        "_id": 100206104,
+        "Key": "Monster_W1_CocoliaP2_04_IF_02_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206101
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002013.png"
+    },
+    "100206201": {
+        "_id": 100206201,
+        "Key": "Monster_W1_CocoliaP2_05_IF_01_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Wind"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206201
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png"
+    },
+    "100206202": {
+        "_id": 100206202,
+        "Key": "Monster_W1_CocoliaP2_05_IF_01_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Wind"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206201
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png"
+    },
+    "100206203": {
+        "_id": 100206203,
+        "Key": "Monster_W1_CocoliaP2_05_IF_01_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Wind"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206201
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png"
+    },
+    "100206204": {
+        "_id": 100206204,
+        "Key": "Monster_W1_CocoliaP2_05_IF_01_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Wind"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206201
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png"
+    },
+    "100206301": {
+        "_id": 100206301,
+        "Key": "Monster_W1_CocoliaP2_05_IF_02_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206301
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png"
+    },
+    "100206302": {
+        "_id": 100206302,
+        "Key": "Monster_W1_CocoliaP2_05_IF_02_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206301
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png"
+    },
+    "100206303": {
+        "_id": 100206303,
+        "Key": "Monster_W1_CocoliaP2_05_IF_02_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206301
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png"
+    },
+    "100206304": {
+        "_id": 100206304,
+        "Key": "Monster_W1_CocoliaP2_05_IF_02_Config",
+        "Name": "Lance of the Eternal Freeze",
+        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 11.25,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 4.0
+        },
+        "Weak": [
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100206301
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002017.png",
+        "Figure": "monsterfigure/Monster_1002014.png"
     },
     "100301001": {
         "_id": 100301001,
@@ -4426,6 +5728,45 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1003010"
     },
+    "100301025": {
+        "_id": 100301025,
+        "Key": "Monster_W1_Soldier03_00_Config",
+        "Name": "Silvermane Lieutenant",
+        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Stats": {
+            "HP": 5.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 8.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            100301001,
+            100301002,
+            100301003,
+            100301004
+        ],
+        "Rank": "Elite",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1003010.png",
+        "Figure": "monsterfigure/Monster_1003010.png",
+        "Status": [
+            210030102
+        ],
+        "Csxylic": "SCJarilo-VI/1003010"
+    },
     "100301101": {
         "_id": 100301101,
         "Key": "Monster_W1_Soldier03_00_Config_A",
@@ -4669,7 +6010,7 @@ var _monster_2 = {
         "Name": "Cocolia",
         "Desc": "The Guardian of Belobog, and the indisputable ruler of the Towering Citadel, Belobog.<br>Cocolia possesses the divine authority passed down through the generations of Guardians, giving her command over ice and snow to freeze her enemies in battle.",
         "Stats": {
-            "HP": 17.0,
+            "HP": 20.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
@@ -4808,6 +6149,202 @@ var _monster_2 = {
             210040114
         ],
         "Csxylic": "SCJarilo-VI/1004010"
+    },
+    "100401008": {
+        "_id": 100401008,
+        "Key": "Monster_W1_CocoliaP1_00_Config",
+        "Name": "Cocolia",
+        "Desc": "The Guardian of Belobog, and the indisputable ruler of the Towering Citadel, Belobog.<br>Cocolia possesses the divine authority passed down through the generations of Guardians, giving her command over ice and snow to freeze her enemies in battle.",
+        "Stats": {
+            "HP": 22.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 12.0
+        },
+        "StatsExtra": {
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.4,
+            "Ice": 0.6,
+            "Wind": 0.4,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.5,
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100401001,
+            100401002,
+            100401003,
+            100401004,
+            100401005,
+            100401006
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1004010.png",
+        "Figure": "monsterfigure/Monster_1004010.png",
+        "Status": [
+            30020012,
+            210040114
+        ],
+        "Csxylic": "SCJarilo-VI/1004010"
+    },
+    "100401402": {
+        "_id": 100401402,
+        "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
+        "Name": "Annihilator of Desolation Mistral",
+        "Desc": "The Guardian of Belobog, and the indisputable ruler of the Towering Citadel, Belobog.<br>The Annihilator of Desolation Mistral possesses the divine authority passed down through the generations of Guardians, giving her command over ice and snow to freeze her enemies in battle.",
+        "Stats": {
+            "HP": 65.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "Stance": -2.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            100401401,
+            100401402,
+            100401403,
+            100401404,
+            100401405,
+            100401406,
+            100401407,
+            100401409,
+            100401410,
+            100401411,
+            100401412,
+            100401413,
+            100401414
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1004010.png",
+        "Figure": "monsterfigure/Monster_1004010.png"
+    },
+    "100401403": {
+        "_id": 100401403,
+        "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
+        "Name": "Annihilator of Desolation Mistral",
+        "Desc": "The Guardian of Belobog, and the indisputable ruler of the Towering Citadel, Belobog.<br>The Annihilator of Desolation Mistral possesses the divine authority passed down through the generations of Guardians, giving her command over ice and snow to freeze her enemies in battle.",
+        "Stats": {
+            "HP": 65.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            100401401,
+            100401402,
+            100401403,
+            100401404,
+            100401405,
+            100401406,
+            100401407,
+            100401409,
+            100401410,
+            100401411,
+            100401412,
+            100401413,
+            100401414
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1004010.png",
+        "Figure": "monsterfigure/Monster_1004010.png"
+    },
+    "100401404": {
+        "_id": 100401404,
+        "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
+        "Name": "Annihilator of Desolation Mistral",
+        "Desc": "The Guardian of Belobog, and the indisputable ruler of the Towering Citadel, Belobog.<br>The Annihilator of Desolation Mistral possesses the divine authority passed down through the generations of Guardians, giving her command over ice and snow to freeze her enemies in battle.",
+        "Stats": {
+            "HP": 65.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            100401401,
+            100401402,
+            100401403,
+            100401404,
+            100401405,
+            100401406,
+            100401407,
+            100401409,
+            100401410,
+            100401411,
+            100401412,
+            100401413,
+            100401414
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1004010.png",
+        "Figure": "monsterfigure/Monster_1004010.png"
     },
     "100402001": {
         "_id": 100402001,
@@ -4963,7 +6500,7 @@ var _monster_2 = {
         "Name": "Gepard",
         "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
         "Stats": {
-            "HP": 27.5,
+            "HP": 32.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
@@ -5054,7 +6591,7 @@ var _monster_2 = {
         "Name": "Gepard",
         "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
         "Stats": {
-            "HP": 17.0,
+            "HP": 20.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
@@ -5151,7 +6688,7 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "SPD": 120.0,
-            "Stance": 40.0
+            "Stance": 14.0
         },
         "Weak": [
             "Phys",
@@ -5199,7 +6736,7 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "SPD": 120.0,
-            "Stance": 40.0
+            "Stance": 14.0
         },
         "Weak": [
             "Phys",
@@ -5284,7 +6821,7 @@ var _monster_2 = {
         "_id": 100402201,
         "Key": "Monster_W1_Gepard_00_Config_RL",
         "Name": "Gepard (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is the leader of the Silvermane Guards.<br>Gepard (Complete) can command his soldiers to focus their attacks and offer soldiers a shield to block attacks.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is the leader of the Silvermane Guards.<br>Gepard (Complete) can command his soldiers to focus their attacks and offer soldiers a shield to block attacks.",
         "Stats": {
             "HP": 20.0,
             "ATK": 18.0,
@@ -5294,7 +6831,7 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "SPD": 96.0,
-            "Stance": 20.0
+            "Stance": 10.0
         },
         "Weak": [
             "Phys",
@@ -5338,6 +6875,168 @@ var _monster_2 = {
             210040224
         ],
         "IsComplete": 1
+    },
+    "100402601": {
+        "_id": 100402601,
+        "Key": "Monster_W1_Gepard_00_IF_04_Config",
+        "Name": "Gepard",
+        "Desc": "Captain of the Silvermane Guards.<br>Gepard will provide soldiers with a shield that can block DMG taken.",
+        "Stats": {
+            "HP": 30.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 125.0,
+            "Stance": 20.0
+        },
+        "StatsExtra": {
+            "Stance": -10.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "Skills": [
+            100402601,
+            100402602,
+            100402603,
+            100402608,
+            100402607
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1003020.png",
+        "Figure": "monsterfigure/Monster_1004020.png"
+    },
+    "100402602": {
+        "_id": 100402602,
+        "Key": "Monster_W1_Gepard_00_IF_04_Config",
+        "Name": "Gepard",
+        "Desc": "Captain of the Silvermane Guards.<br>Gepard will provide soldiers with a shield that can block DMG taken.",
+        "Stats": {
+            "HP": 30.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 125.0,
+            "Stance": 20.0
+        },
+        "StatsExtra": {
+            "Stance": -6.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "Skills": [
+            100402601,
+            100402602,
+            100402603,
+            100402608,
+            100402607
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1003020.png",
+        "Figure": "monsterfigure/Monster_1004020.png"
+    },
+    "100402603": {
+        "_id": 100402603,
+        "Key": "Monster_W1_Gepard_00_IF_04_Config",
+        "Name": "Gepard",
+        "Desc": "Captain of the Silvermane Guards.<br>Gepard will provide soldiers with a shield that can block DMG taken.",
+        "Stats": {
+            "HP": 30.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 125.0,
+            "Stance": 20.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "Skills": [
+            100402601,
+            100402602,
+            100402603,
+            100402608,
+            100402607
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1003020.png",
+        "Figure": "monsterfigure/Monster_1004020.png"
+    },
+    "100402604": {
+        "_id": 100402604,
+        "Key": "Monster_W1_Gepard_00_IF_04_Config",
+        "Name": "Gepard",
+        "Desc": "Captain of the Silvermane Guards.<br>Gepard will provide soldiers with a shield that can block DMG taken.",
+        "Stats": {
+            "HP": 30.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 125.0,
+            "Stance": 20.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "Skills": [
+            100402601,
+            100402602,
+            100402603,
+            100402608,
+            100402607
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1003020.png",
+        "Figure": "monsterfigure/Monster_1004020.png"
     },
     "100402701": {
         "_id": 100402701,
@@ -5570,7 +7269,7 @@ var _monster_2 = {
         "Name": "Bronya",
         "Desc": "Successor to Belobog's Guardian, and commander of the Silvermane Guards.<br>Bronya can use various tactics to attack her enemies, and greatly enhance the battle prowess of all allies.",
         "Stats": {
-            "HP": 17.0,
+            "HP": 20.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
@@ -5629,6 +7328,45 @@ var _monster_2 = {
             "Elec": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "CTRL": 0.5
+        },
+        "Skills": [
+            100403001,
+            100403002,
+            100403003,
+            100403004
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1004030.png",
+        "Figure": "monsterfigure/Monster_1004030.png",
+        "Csxylic": "SCJarilo-VI/1004030"
+    },
+    "100403006": {
+        "_id": 100403006,
+        "Key": "Monster_W1_Bronya_00_Config",
+        "Name": "Bronya",
+        "Desc": "Successor to Belobog's Guardian, and commander of the Silvermane Guards.<br>Bronya can use various tactics to attack her enemies, and greatly enhance the battle prowess of all allies.",
+        "Stats": {
+            "HP": 12.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 7.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
         },
         "StatusRESBase": 0.2,
         "DebuffRES": {
@@ -5726,6 +7464,162 @@ var _monster_2 = {
         "Icon": "mostericon/Monster_1004030.png",
         "Figure": "monsterfigure/Monster_1004030.png",
         "IsComplete": 1
+    },
+    "100501402": {
+        "_id": 100501402,
+        "Key": "Monster_W1_CocoliaP2_00_IF_02_Config",
+        "Name": "Annihilator of Desolation Mistral: Mother of Deception",
+        "Desc": "After being assimilated by the overflowing Fragmentum energy of the Stellaron, the Supreme Guardian transforms into a chantress able to control Imaginary Energy and the mouthpiece of the Stellaron's promised \"new world.\"",
+        "Stats": {
+            "HP": 65.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 125.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "Stance": -2.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            100501402,
+            100501403,
+            100501405,
+            100501407,
+            100501408,
+            100501409,
+            100501411,
+            100501401,
+            100501404,
+            100501406,
+            100501410,
+            100501413,
+            100501414,
+            100501415,
+            100501416,
+            100501417
+        ],
+        "Rank": "BigBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1005010.png",
+        "Figure": "monsterfigure/Monster_1005010.png"
+    },
+    "100501403": {
+        "_id": 100501403,
+        "Key": "Monster_W1_CocoliaP2_00_IF_02_Config",
+        "Name": "Annihilator of Desolation Mistral: Mother of Deception",
+        "Desc": "After being assimilated by the overflowing Fragmentum energy of the Stellaron, the Supreme Guardian transforms into a chantress able to control Imaginary Energy and the mouthpiece of the Stellaron's promised \"new world.\"",
+        "Stats": {
+            "HP": 65.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 125.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            100501402,
+            100501403,
+            100501405,
+            100501407,
+            100501408,
+            100501409,
+            100501411,
+            100501401,
+            100501404,
+            100501406,
+            100501410,
+            100501413,
+            100501414,
+            100501415,
+            100501416,
+            100501417
+        ],
+        "Rank": "BigBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1005010.png",
+        "Figure": "monsterfigure/Monster_1005010.png"
+    },
+    "100501404": {
+        "_id": 100501404,
+        "Key": "Monster_W1_CocoliaP2_00_IF_02_Config",
+        "Name": "Annihilator of Desolation Mistral: Mother of Deception",
+        "Desc": "After being assimilated by the overflowing Fragmentum energy of the Stellaron, the Supreme Guardian transforms into a chantress able to control Imaginary Energy and the mouthpiece of the Stellaron's promised \"new world.\"",
+        "Stats": {
+            "HP": 65.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 125.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            100501402,
+            100501403,
+            100501405,
+            100501407,
+            100501408,
+            100501409,
+            100501411,
+            100501401,
+            100501404,
+            100501406,
+            100501410,
+            100501413,
+            100501414,
+            100501415,
+            100501416,
+            100501417
+        ],
+        "Rank": "BigBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1005010.png",
+        "Figure": "monsterfigure/Monster_1005010.png"
     },
     "101201001": {
         "_id": 101201001,
@@ -9660,11 +11554,51 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1013020"
     },
+    "101302030": {
+        "_id": 101302030,
+        "Key": "Monster_W1_Mecha04_00_Config",
+        "Name": "Automaton Direwolf",
+        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Stats": {
+            "HP": 10.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            101302001,
+            101302002,
+            101302003,
+            101302004
+        ],
+        "Rank": "Elite",
+        "Camp": 1,
+        "Icon": "mostericon/Monster_1013020.png",
+        "Figure": "monsterfigure/Monster_1013020.png",
+        "Status": [
+            210130201,
+            210130202
+        ],
+        "Csxylic": "SCJarilo-VI/1013020"
+    },
     "101401001": {
         "_id": 101401001,
         "Key": "Monster_W1_Svarog_00_Config",
         "Name": "Svarog",
-        "Desc": "This ancient relic from the Old World was an automated control unit left behind during the times of the Geomarrow Development Group. Unlike other mindless machines that could only receive instructions, Svarog is capable of complex thoughts.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
         "Stats": {
             "HP": 16.0,
             "ATK": 19.99998,
@@ -9715,7 +11649,7 @@ var _monster_2 = {
         "_id": 101401002,
         "Key": "Monster_W1_Svarog_00_Config",
         "Name": "Svarog",
-        "Desc": "This ancient relic from the Old World was an automated control unit left behind during the times of the Geomarrow Development Group. Unlike other mindless machines that could only receive instructions, Svarog is capable of complex thoughts.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
         "Stats": {
             "HP": 87.5,
             "ATK": 18.0,
@@ -9769,7 +11703,7 @@ var _monster_2 = {
         "_id": 101401003,
         "Key": "Monster_W1_Svarog_00_Config",
         "Name": "Svarog",
-        "Desc": "This ancient relic from the Old World was an automated control unit left behind during the times of the Geomarrow Development Group. Unlike other mindless machines that could only receive instructions, Svarog is capable of complex thoughts.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
         "Stats": {
             "HP": 16.0,
             "ATK": 18.0,
@@ -9820,7 +11754,7 @@ var _monster_2 = {
         "_id": 101401004,
         "Key": "Monster_W1_Svarog_00_Config",
         "Name": "Svarog",
-        "Desc": "This ancient relic from the Old World was an automated control unit left behind during the times of the Geomarrow Development Group. Unlike other mindless machines that could only receive instructions, Svarog is capable of complex thoughts.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
         "Stats": {
             "HP": 16.0,
             "ATK": 19.99998,
@@ -9871,7 +11805,7 @@ var _monster_2 = {
         "_id": 101401005,
         "Key": "Monster_W1_Svarog_00_Config",
         "Name": "Svarog",
-        "Desc": "This ancient relic from the Old World was an automated control unit left behind during the times of the Geomarrow Development Group. Unlike other mindless machines that could only receive instructions, Svarog is capable of complex thoughts.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
         "Stats": {
             "HP": 62.5,
             "ATK": 25.71426,
@@ -9979,7 +11913,7 @@ var _monster_2 = {
         "_id": 101401007,
         "Key": "Monster_W1_Svarog_00_Config",
         "Name": "Svarog",
-        "Desc": "This ancient relic from the Old World was an automated control unit left behind during the times of the Geomarrow Development Group. Unlike other mindless machines that could only receive instructions, Svarog is capable of complex thoughts.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
         "Stats": {
             "HP": 12.0,
             "ATK": 12.00006,
@@ -10030,7 +11964,7 @@ var _monster_2 = {
         "_id": 101401008,
         "Key": "Monster_W1_Svarog_00_Config",
         "Name": "Svarog",
-        "Desc": "This ancient relic from the Old World was an automated control unit left behind during the times of the Geomarrow Development Group. Unlike other mindless machines that could only receive instructions, Svarog is capable of complex thoughts.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
         "Stats": {
             "HP": 27.5,
             "ATK": 18.0,
@@ -10081,7 +12015,7 @@ var _monster_2 = {
         "_id": 101401009,
         "Key": "Monster_W1_Svarog_00_Config",
         "Name": "Svarog",
-        "Desc": "This ancient relic from the Old World was an automated control unit left behind during the times of the Geomarrow Development Group. Unlike other mindless machines that could only receive instructions, Svarog is capable of complex thoughts.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
         "Stats": {
             "HP": 23.0,
             "ATK": 18.0,
@@ -10132,7 +12066,7 @@ var _monster_2 = {
         "_id": 101401010,
         "Key": "Monster_W1_Svarog_00_Config",
         "Name": "Svarog",
-        "Desc": "This ancient relic from the Old World was an automated control unit left behind during the times of the Geomarrow Development Group. Unlike other mindless machines that could only receive instructions, Svarog is capable of complex thoughts.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
         "Stats": {
             "HP": 80.0,
             "ATK": 18.0,
@@ -10187,7 +12121,7 @@ var _monster_2 = {
         "_id": 101401011,
         "Key": "Monster_W1_Svarog_00_Config",
         "Name": "Svarog",
-        "Desc": "This ancient relic from the Old World was an automated control unit left behind during the times of the Geomarrow Development Group. Unlike other mindless machines that could only receive instructions, Svarog is capable of complex thoughts.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
         "Stats": {
             "HP": 17.0,
             "ATK": 18.0,
@@ -10238,7 +12172,7 @@ var _monster_2 = {
         "_id": 101401012,
         "Key": "Monster_W1_Svarog_00_Config",
         "Name": "Svarog",
-        "Desc": "This ancient relic from the Old World was an automated control unit left behind during the times of the Geomarrow Development Group. Unlike other mindless machines that could only receive instructions, Svarog is capable of complex thoughts.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
         "Stats": {
             "HP": 26.0,
             "ATK": 18.0,
@@ -10285,68 +12219,11 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1014010"
     },
-    "101401201": {
-        "_id": 101401201,
-        "Key": "Monster_W1_Svarog_00_Config_RL",
-        "Name": "Svarog (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is an ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog (Complete) can summon various machines as well as a robot arm unit to grab and control enemies while unleashing devastating strikes.",
-        "Stats": {
-            "HP": 7.5,
-            "ATK": 18.0,
-            "DEF": 1.0,
-            "SPD": 144.0,
-            "Stance": 12.0
-        },
-        "Weak": [
-            "Fire",
-            "Elec",
-            "Ice"
-        ],
-        "RESBase": {
-            "Phys": 0.2,
-            "Wind": 0.2,
-            "Quantum": 0.2,
-            "Imaginary": 0.2
-        },
-        "StatusRESBase": 0.3,
-        "DebuffRES": {
-            "Frozen": 0.75,
-            "Confine": 0.75,
-            "Entangle": 0.75
-        },
-        "HPCount": 3,
-        "Skills": [
-            101401201,
-            101401202,
-            101401204,
-            101401207,
-            101401212,
-            101401213,
-            101401214,
-            101401203,
-            101401205,
-            101401206,
-            101401208,
-            101401209,
-            101401210,
-            101401211
-        ],
-        "Rank": "LittleBoss",
-        "Camp": 0,
-        "Icon": "mostericon/Monster_1004020.png",
-        "Figure": "monsterfigure/Monster_1014010.png",
-        "Status": [
-            30010006,
-            210040113,
-            210120411
-        ],
-        "IsComplete": 1
-    },
     "101401301": {
         "_id": 101401301,
         "Key": "Monster_W1_Svarog_00_Config_Fever",
         "Name": "Svarog",
-        "Desc": "This ancient relic from the Old World was an automated control unit left behind during the times of the Geomarrow Development Group. Unlike other mindless machines that could only receive instructions, Svarog is capable of complex thoughts.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
         "Stats": {
             "HP": 25.0,
             "ATK": 18.0,
@@ -10355,7 +12232,7 @@ var _monster_2 = {
             "Stance": 12.0
         },
         "StatsExtra": {
-            "SPD": 76.0,
+            "SPD": 216.0,
             "Stance": 38.0
         },
         "Weak": [
@@ -10401,7 +12278,7 @@ var _monster_2 = {
         "_id": 101401302,
         "Key": "Monster_W1_Svarog_00_Config_Fever",
         "Name": "Svarog",
-        "Desc": "This ancient relic from the Old World was an automated control unit left behind during the times of the Geomarrow Development Group. Unlike other mindless machines that could only receive instructions, Svarog is capable of complex thoughts.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,
@@ -10410,7 +12287,7 @@ var _monster_2 = {
             "Stance": 12.0
         },
         "StatsExtra": {
-            "SPD": 76.0,
+            "SPD": 216.0,
             "Stance": 38.0
         },
         "Weak": [
@@ -13084,6 +14961,54 @@ var _monster_2 = {
         ],
         "Csxylic": "SCFragmentumMonsters/1023020"
     },
+    "102302007": {
+        "_id": 102302007,
+        "Key": "Monster_W1_Mecha03_01_Config",
+        "Name": "Frigid Prowler",
+        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Frigid Prowlers will attract Everwinter Shadewalkers and reduce its enemy's SPD and Ice RES.",
+        "Stats": {
+            "HP": 12.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Phys",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Ice": 0.4,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            102302001,
+            102302005,
+            102302006,
+            102302007,
+            102302009,
+            102302008,
+            102302010
+        ],
+        "Rank": "Elite",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_1023020.png",
+        "Figure": "monsterfigure/Monster_1023020.png",
+        "Status": [
+            210230202,
+            210230203,
+            210230207,
+            210230208
+        ],
+        "Csxylic": "SCFragmentumMonsters/1023020"
+    },
     "102302101": {
         "_id": 102302101,
         "Key": "Monster_W1_Mecha03_01_Config_A",
@@ -13792,6 +15717,43 @@ var _monster_2 = {
     },
     "200203004": {
         "_id": 200203004,
+        "Key": "Monster_W2_Valkyrie01_00_Config",
+        "Name": "Wraith Warden",
+        "Desc": "A somber warrior that accompanies the Judges of the Ten-Lords Commission to execute missions.<br>Adorned with the black and white mask that symbolizes the netherworld envoy, they wield a guillotine blade, their strikes echoing the weighty and unyielding duty of the Ten-Lords Commission.",
+        "Stats": {
+            "HP": 1.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            200203001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2002030.png",
+        "Figure": "monsterfigure/Monster_2002030.png",
+        "Status": [
+            220020301,
+            220020302
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2002030"
+    },
+    "200203005": {
+        "_id": 200203005,
         "Key": "Monster_W2_Valkyrie01_00_Config",
         "Name": "Wraith Warden",
         "Desc": "A somber warrior that accompanies the Judges of the Ten-Lords Commission to execute missions.<br>Adorned with the black and white mask that symbolizes the netherworld envoy, they wield a guillotine blade, their strikes echoing the weighty and unyielding duty of the Ten-Lords Commission.",
@@ -14600,64 +16562,13 @@ var _monster_2 = {
         "_id": 200402201,
         "Key": "Monster_W2_Yanqing_00_Config_RL",
         "Name": "Cloud Knight Lieutenant: Yanqing (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is General Jing Yuan's retainer, a gifted swordsman who hasn't even come of age.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is General Jing Yuan's retainer, a gifted swordsman who hasn't even come of age.",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 144.0,
             "Stance": 12.0
-        },
-        "Weak": [
-            "Elec",
-            "Wind",
-            "Imaginary"
-        ],
-        "RESBase": {
-            "Phys": 0.2,
-            "Fire": 0.2,
-            "Ice": 0.4,
-            "Quantum": 0.2
-        },
-        "StatusRESBase": 0.3,
-        "DebuffRES": {
-            "Frozen": 0.75,
-            "Confine": 0.75,
-            "Entangle": 0.75
-        },
-        "HPCount": 3,
-        "Skills": [
-            200402201,
-            200402202,
-            200402203,
-            200402204,
-            200402205,
-            200402206,
-            200402207,
-            200402208,
-            200402209
-        ],
-        "Rank": "LittleBoss",
-        "Camp": 0,
-        "Icon": "mostericon/Monster_2004020.png",
-        "Figure": "monsterfigure/Monster_2004020.png",
-        "IsComplete": 1
-    },
-    "200402202": {
-        "_id": 200402202,
-        "Key": "Monster_W2_Yanqing_00_Config_RL",
-        "Name": "Cloud Knight Lieutenant: Yanqing (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is General Jing Yuan's retainer, a gifted swordsman who hasn't even come of age.",
-        "Stats": {
-            "HP": 25.0,
-            "ATK": 18.0,
-            "DEF": 1.0,
-            "SPD": 144.0,
-            "Stance": 12.0
-        },
-        "StatsExtra": {
-            "SPD": 96.0,
-            "Stance": 38.0
         },
         "Weak": [
             "Elec",
@@ -15842,6 +17753,47 @@ var _monster_2 = {
             "Ice": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            201302001,
+            201302002,
+            201302003,
+            201302004,
+            201302005,
+            201302006
+        ],
+        "Rank": "Elite",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2013020.png",
+        "Figure": "monsterfigure/Monster_2013020.png",
+        "Status": [
+            220020301,
+            220020302
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2013020"
+    },
+    "201302008": {
+        "_id": 201302008,
+        "Key": "Monster_W2_Valkyrie02_00_Config",
+        "Name": "Aurumaton Spectral Envoy",
+        "Desc": "A law-enforcing aurumaton engraved with the Ten-Lords Martial Scriptures and taking orders from the Ten-Lords Commission.<br>Living beings are susceptible to the corporeal and mental existence of the self, but gold and metal will never be swayed and will unwaveringly follow the Ten-Lords' edicts.<br>These aurumaton law enforcers use their strength to subdue evils that have strayed from the natural order of life, and bring them to the Netherworld to meet their sentence. Its authority is sometimes even greater than that of a judge.",
+        "Stats": {
+            "HP": 12.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2
         },
         "StatusRESBase": 0.2,
         "Skills": [
@@ -17265,6 +19217,39 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_2022060.png",
         "Csxylic": "SCTheXianzhouLuofu/2022060"
     },
+    "202206007": {
+        "_id": 202206007,
+        "Key": "Monster_W2_Abomi03_00_Config",
+        "Name": "Disciples of Sanctus Medicus: Ballistarius",
+        "Desc": "A member of the Disciples of Sanctus Medicus, the secret organization that had lain hidden in the Xianzhou Luofu.<br>They pursue cultivation using tools and merge with them. They long to revive the lost secrets of Abundance, hoping to spur Xianzhou natives toward their next stage of evolution.",
+        "Stats": {
+            "HP": 2.2,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 83.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            202206001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2022060.png",
+        "Figure": "monsterfigure/Monster_2022060.png",
+        "Csxylic": "SCTheXianzhouLuofu/2022060"
+    },
     "202206008": {
         "_id": 202206008,
         "Key": "Monster_W2_Abomi03_00_Config",
@@ -17367,6 +19352,114 @@ var _monster_2 = {
         ],
         "Csxylic": "SCNonCategorized/2022070"
     },
+    "202207002": {
+        "_id": 202207002,
+        "Key": "Monster_W2_Xuanlu_01_Config",
+        "Name": "Twig of Wintry Wind",
+        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint",
+        "Stats": {
+            "HP": 1.6,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Ice",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "Skills": [
+            202207001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2022070.png",
+        "Figure": "monsterfigure/Monster_2022070.png",
+        "Status": [
+            30020029
+        ],
+        "Csxylic": "SCNonCategorized/2022070"
+    },
+    "202207003": {
+        "_id": 202207003,
+        "Key": "Monster_W2_Xuanlu_01_Config",
+        "Name": "Twig of Wintry Wind",
+        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint",
+        "Stats": {
+            "HP": 0.75,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Ice",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "Skills": [
+            202207001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2022070.png",
+        "Figure": "monsterfigure/Monster_2022070.png",
+        "Status": [
+            30020029
+        ],
+        "Csxylic": "SCNonCategorized/2022070"
+    },
+    "202207004": {
+        "_id": 202207004,
+        "Key": "Monster_W2_Xuanlu_01_Config",
+        "Name": "Twig of Wintry Wind",
+        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint",
+        "Stats": {
+            "HP": 3.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Ice",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "Skills": [
+            202207001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2022070.png",
+        "Figure": "monsterfigure/Monster_2022070.png",
+        "Status": [
+            30020029
+        ],
+        "Csxylic": "SCNonCategorized/2022070"
+    },
     "202207101": {
         "_id": 202207101,
         "Key": "Monster_W2_Xuanlu_01_Config_RL",
@@ -17443,6 +19536,84 @@ var _monster_2 = {
         ],
         "Csxylic": "SCNonCategorized/2022080"
     },
+    "202208002": {
+        "_id": 202208002,
+        "Key": "Monster_W2_Xuanlu_02_Config",
+        "Name": "Twig of Marple Leaf",
+        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Fire",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "Skills": [
+            202208001,
+            202208002,
+            202208003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2022080.png",
+        "Figure": "monsterfigure/Monster_2022080.png",
+        "Status": [
+            220220801,
+            220220802
+        ],
+        "Csxylic": "SCNonCategorized/2022080"
+    },
+    "202208003": {
+        "_id": 202208003,
+        "Key": "Monster_W2_Xuanlu_02_Config",
+        "Name": "Twig of Marple Leaf",
+        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint",
+        "Stats": {
+            "HP": 1.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Fire",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "Skills": [
+            202208001,
+            202208002,
+            202208003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2022080.png",
+        "Figure": "monsterfigure/Monster_2022080.png",
+        "Status": [
+            220220801,
+            220220802
+        ],
+        "Csxylic": "SCNonCategorized/2022080"
+    },
     "202208101": {
         "_id": 202208101,
         "Key": "Monster_W2_Xuanlu_02_Config_RL",
@@ -17485,6 +19656,39 @@ var _monster_2 = {
             220220802
         ],
         "IsIllusion": 1
+    },
+    "202209002": {
+        "_id": 202209002,
+        "Key": "Monster_W2_Xuanlu_03_Config",
+        "Name": "Twig of Glorious Blooms",
+        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "Skills": [
+            202209001
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2022090.png",
+        "Figure": "monsterfigure/Monster_2022090.png",
+        "Csxylic": "SCNonCategorized/2022090"
     },
     "202209101": {
         "_id": 202209101,
@@ -17691,6 +19895,44 @@ var _monster_2 = {
             "Fire": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            202211001,
+            202211002,
+            202211003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2022110.png",
+        "Figure": "monsterfigure/Monster_2022110.png",
+        "Status": [
+            220221101
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2022110"
+    },
+    "202211005": {
+        "_id": 202211005,
+        "Key": "Monster_W2_Valkyrie01_01_Config",
+        "Name": "Mara-Struck Warden",
+        "Desc": "A Ten-Lords Commission soldier that has fallen to mara.<br>As long as they are still mortals of flesh and blood, the people of Xianzhou will never be able to escape their fate.",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Ice",
+            "Elec",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Wind": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.1,
@@ -18610,6 +20852,53 @@ var _monster_2 = {
         ],
         "Csxylic": "SCTheXianzhouLuofu/2023020"
     },
+    "202302009": {
+        "_id": 202302009,
+        "Key": "Monster_W2_Beast02_00_Config",
+        "Name": "Abundance Sprite: Malefic Ape",
+        "Desc": "An ape as tall as mountainous boulders with terrifying might.<br>When the Ambrosial Arbor still stood, the Xianzhou people bred many fantastic creatures with their esoteric techniques. Malefic Apes were one of the war beasts that walked alongside the army.",
+        "Stats": {
+            "HP": 12.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 12.0
+        },
+        "StatsExtra": {
+            "SPD": -44.0,
+            "Stance": -3.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            202302001,
+            202302003,
+            202302004,
+            202302002,
+            202302005,
+            202302006
+        ],
+        "Rank": "Elite",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2023020.png",
+        "Figure": "monsterfigure/Monster_2023020.png",
+        "Status": [
+            220230201,
+            220230204,
+            220230205
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2023020"
+    },
     "202303001": {
         "_id": 202303001,
         "Key": "Monster_XP_Elite02_02_Config",
@@ -19081,6 +21370,51 @@ var _monster_2 = {
         ],
         "Csxylic": "SCTheXianzhouLuofu/2023030"
     },
+    "202303012": {
+        "_id": 202303012,
+        "Key": "Monster_XP_Elite02_02_Config",
+        "Name": "The Ascended",
+        "Desc": "The form that the Disciples of Sanctus Medicus crave. A true appearance that cast off the burdens of humanity and has been reforged using the way of immortality.<br>In ancient times, those who sought immortality received wisdom from the Ambrosial Arbor and called themselves Celestials. They lived without restraints and molded the flesh of themselves and others at will. They have long forgotten their original appearances after countless metamorphoses.",
+        "Stats": {
+            "HP": 11.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 14.0
+        },
+        "StatsExtra": {
+            "Stance": -2.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Elec"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Wind": 0.4,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            202303001,
+            202303002,
+            202303003,
+            202303004,
+            202303005
+        ],
+        "Rank": "Elite",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2023030.png",
+        "Figure": "monsterfigure/Monster_2023030.png",
+        "Status": [
+            30020003,
+            30020030,
+            280030603
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2023030"
+    },
     "202401001": {
         "_id": 202401001,
         "Key": "Monster_W2_Xuanlu_00_Config",
@@ -19139,6 +21473,56 @@ var _monster_2 = {
         "Stats": {
             "HP": 11.0,
             "ATK": 14.99994,
+            "DEF": 1.0,
+            "SPD": 115.0,
+            "Stance": 14.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.4,
+            "Wind": 0.4,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "Frozen": 0.5,
+            "Confine": 0.5
+        },
+        "HPCount": 2,
+        "Skills": [
+            202401001,
+            202401002,
+            202401003,
+            202401004,
+            202401005,
+            202401006,
+            202401007,
+            202401008,
+            202401009
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2024010.png",
+        "Figure": "monsterfigure/Monster_2024010.png",
+        "Status": [
+            220221001,
+            220240101
+        ],
+        "Csxylic": "SCTheXianzhouLuofu/2024010"
+    },
+    "202401004": {
+        "_id": 202401004,
+        "Key": "Monster_W2_Xuanlu_00_Config",
+        "Name": "Abundant Ebon Deer",
+        "Desc": "An auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Stats": {
+            "HP": 11.0,
+            "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 115.0,
             "Stance": 14.0
@@ -19293,7 +21677,7 @@ var _monster_2 = {
         "_id": 202401201,
         "Key": "Monster_W2_Xuanlu_10_Config_RL",
         "Name": "Abundant Ebon Deer (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is an auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is an auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
         "Stats": {
             "HP": 20.0,
             "ATK": 18.0,
@@ -19302,8 +21686,8 @@ var _monster_2 = {
             "Stance": 14.0
         },
         "StatsExtra": {
-            "SPD": 96.0,
-            "Stance": 36.0
+            "SPD": 256.0,
+            "Stance": 22.0
         },
         "Weak": [
             "Fire",
@@ -19371,6 +21755,50 @@ var _monster_2 = {
             "Elec": 0.4,
             "Wind": 0.4,
             "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "Frozen": 0.5,
+            "Confine": 0.5
+        },
+        "Skills": [
+            202401401,
+            202401402,
+            202401403,
+            202401404,
+            202401405,
+            202401406,
+            202401407,
+            202401408,
+            202401409
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2024010.png",
+        "Figure": "monsterfigure/Monster_2024010.png"
+    },
+    "202401402": {
+        "_id": 202401402,
+        "Key": "Monster_W2_Xuanlu_00_Config_Pingshu",
+        "Name": "Abundant Ebon Deer",
+        "Desc": "An auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Stats": {
+            "HP": 11.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 115.0,
+            "Stance": 14.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.4,
+            "Wind": 0.4,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.3,
@@ -19651,7 +22079,7 @@ var _monster_2 = {
             "Stance": 0.0
         },
         "StatsExtra": {
-            "SPD": 200.0
+            "SPD": 260.0
         },
         "Weak": [],
         "RESBase": {},
@@ -20167,6 +22595,138 @@ var _monster_2 = {
         ],
         "Csxylic": "SCDreamjoltTroupe/3002010"
     },
+    "300201006": {
+        "_id": 300201006,
+        "Key": "Monster_W3_TV_00_Config",
+        "Name": "Ternary Assimilation Unit",
+        "Desc": "The supercomputer cluster that trampled mathematical principles, gaining control over countless powerful kingdoms by shaking the very foundations of the digital world's existence. They are materialized into the form of televisions during extrapolation. Even an untrained mechanic can master the control workflow of the war gear in a short period of time.",
+        "Stats": {
+            "HP": 100.0,
+            "ATK": 5.9999400000000005,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 47.0
+        },
+        "Weak": [
+            "Ice",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "Skills": [
+            300201001,
+            300201002,
+            300201003,
+            300201004
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002010.png",
+        "Figure": "monsterfigure/Monster_3002010.png",
+        "Status": [
+            230020101,
+            230020102
+        ],
+        "Csxylic": "SCDreamjoltTroupe/3002010"
+    },
+    "300201007": {
+        "_id": 300201007,
+        "Key": "Monster_W3_TV_00_Config",
+        "Name": "Ternary Assimilation Unit",
+        "Desc": "The supercomputer cluster that trampled mathematical principles, gaining control over countless powerful kingdoms by shaking the very foundations of the digital world's existence. They are materialized into the form of televisions during extrapolation. Even an untrained mechanic can master the control workflow of the war gear in a short period of time.",
+        "Stats": {
+            "HP": 100.0,
+            "ATK": 5.9999400000000005,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 47.0
+        },
+        "Weak": [
+            "Ice",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "Skills": [
+            300201001,
+            300201002,
+            300201003,
+            300201004
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002010.png",
+        "Figure": "monsterfigure/Monster_3002010.png",
+        "Status": [
+            230020101,
+            230020102
+        ],
+        "Csxylic": "SCDreamjoltTroupe/3002010"
+    },
+    "300201008": {
+        "_id": 300201008,
+        "Key": "Monster_W3_TV_00_Config",
+        "Name": "Dreamjolt Troupe's Mr. Domescreen",
+        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally an entertainer in TV shows, it is still portraying its ever-changing roles after losing control and continues to bring surprises or scares to the audience.",
+        "Stats": {
+            "HP": 2.75,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Ice",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300201001,
+            300201002,
+            300201003,
+            300201004
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002010.png",
+        "Figure": "monsterfigure/Monster_3002010.png",
+        "Status": [
+            230020101,
+            230020102
+        ],
+        "Csxylic": "SCDreamjoltTroupe/3002010"
+    },
     "300203001": {
         "_id": 300203001,
         "Key": "Monster_W2_Beast01_03_Config",
@@ -20398,6 +22958,82 @@ var _monster_2 = {
         ],
         "Csxylic": "SCDreamjoltTroupe/3002030"
     },
+    "300203007": {
+        "_id": 300203007,
+        "Key": "Monster_W2_Beast01_03_Config",
+        "Name": "Dreamjolt Troupe's Bubble Hound",
+        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a delivery robot of SoulGlad, it is still dispensing sweetness after losing control, inviting everyone to taste this delicacy.",
+        "Stats": {
+            "HP": 6.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec",
+            "Wind"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300203001,
+            300203002,
+            300203003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002030.png",
+        "Figure": "monsterfigure/Monster_3002030.png",
+        "Status": [
+            230020301
+        ],
+        "Csxylic": "SCDreamjoltTroupe/3002030"
+    },
+    "300203008": {
+        "_id": 300203008,
+        "Key": "Monster_W2_Beast01_03_Config",
+        "Name": "Dreamjolt Troupe's Bubble Hound",
+        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a delivery robot of SoulGlad, it is still dispensing sweetness after losing control, inviting everyone to taste this delicacy.",
+        "Stats": {
+            "HP": 1.75,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300203001,
+            300203002,
+            300203003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002030.png",
+        "Figure": "monsterfigure/Monster_3002030.png",
+        "Status": [
+            230020301
+        ],
+        "Csxylic": "SCDreamjoltTroupe/3002030"
+    },
     "300203009": {
         "_id": 300203009,
         "Key": "Monster_W2_Beast01_03_Config",
@@ -20506,6 +23142,41 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_3002040.png",
         "Csxylic": "SCDreamjoltTroupe/3002040"
     },
+    "300204003": {
+        "_id": 300204003,
+        "Key": "Monster_W3_Clock_00_Config",
+        "Name": "Dreamjolt Troupe's Winder Goon",
+        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a waiter in The Reverie, it is still performing its duty of announcing the time after losing control, jolting dreamers awake in the most crude manner.",
+        "Stats": {
+            "HP": 1.75,
+            "ATK": 12.00006,
+            "DEF": 1.0,
+            "SPD": 80.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300204001,
+            300204002,
+            300204003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3002040.png",
+        "Figure": "monsterfigure/Monster_3002040.png",
+        "Csxylic": "SCDreamjoltTroupe/3002040"
+    },
     "300205002": {
         "_id": 300205002,
         "Key": "Monster_W3_Junk_00_Config",
@@ -20520,6 +23191,61 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "Stance": -9.0
+        },
+        "Weak": [],
+        "RESBase": {},
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300205001,
+            300205002,
+            300205003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 7,
+        "Icon": "mostericon/Monster_3002050.png",
+        "Figure": "monsterfigure/Monster_3002050.png",
+        "Csxylic": "SCCosmos/3002050"
+    },
+    "300205003": {
+        "_id": 300205003,
+        "Key": "Monster_W3_Junk_00_Config",
+        "Name": "Lordly Trashcan",
+        "Desc": "A peculiar entity born within the realm of fiction, its story documented in the nameless chronicles: a lone and valiant trashcan bearing the mission of the Garbage King to seek formidable warriors to eliminate all waste that threatens the world.",
+        "Stats": {
+            "HP": 4.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 12.0
+        },
+        "StatsExtra": {
+            "Stance": -9.0
+        },
+        "Weak": [],
+        "RESBase": {},
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300205001,
+            300205002,
+            300205003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 7,
+        "Icon": "mostericon/Monster_3002050.png",
+        "Figure": "monsterfigure/Monster_3002050.png",
+        "Csxylic": "SCCosmos/3002050"
+    },
+    "300205004": {
+        "_id": 300205004,
+        "Key": "Monster_W3_Junk_00_Config",
+        "Name": "Head Judge",
+        "Desc": "The inaugural winner of the Rumbsi culinary competition, his insurmountable culinary skills had once towered above all the trashcans of the universe. There were 666 peers who lost their confidence and wallowed in apathy after tasting his trash works. To prevent such a tragedy from happening again, the nameless king of chefs took off his apron and left the culinary battlefield, and made it his duty to teach his skills to others instead.",
+        "Stats": {
+            "HP": 50.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 12.0
         },
         "Weak": [],
         "RESBase": {},
@@ -20868,11 +23594,47 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_3003020.png",
         "Csxylic": "SCDreamjoltTroupe/3003020"
     },
+    "300302004": {
+        "_id": 300302004,
+        "Key": "Monster_W2_Beast02_01_Config",
+        "Name": "Dreamjolt Troupe's Sweet Gorilla",
+        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a transport robot of SoulGlad, it is still carrying the burden of the delicacy after losing control while launching its gift to guests passing by.",
+        "Stats": {
+            "HP": 18.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Wind",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            300302001,
+            300302002,
+            300302003,
+            300302004
+        ],
+        "Rank": "Elite",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3003020.png",
+        "Figure": "monsterfigure/Monster_3003020.png",
+        "Csxylic": "SCDreamjoltTroupe/3003020"
+    },
     "300303001": {
         "_id": 300303001,
         "Key": "Monster_W3_Figure_02_Config",
         "Name": "\"Past Confined and Caged\"",
-        "Desc": "An artist playing the role of the prisoner in the Sweet Dreams Troupe. It should be performing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Past.\" The bygone days form endless chains that light calm flames within the cage, using the candlelight to attract the powerful ones who control the prison.",
+        "Desc": "An artist playing the role of the prisoner in the Sweet Dreams Troupe. It should be performing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Past.\" The past is an immortal chain, its tranquil flame igniting within a cage, beckoning the jailer's authority with mere candlelight.",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -20910,7 +23672,7 @@ var _monster_2 = {
         "_id": 300303101,
         "Key": "Monster_W3_Figure_02_Config",
         "Name": "\"Past Confined and Caged\"",
-        "Desc": "An artist playing the role of the prisoner in the Sweet Dreams Troupe. It should be performing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Past.\" The bygone days form endless chains that light calm flames within the cage, using the candlelight to attract the powerful ones who control the prison.",
+        "Desc": "An artist playing the role of the prisoner in the Sweet Dreams Troupe. It should be performing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Past.\" The past is an immortal chain, its tranquil flame igniting within a cage, beckoning the jailer's authority with mere candlelight.",
         "Stats": {
             "HP": 17.5,
             "ATK": 18.0,
@@ -20948,7 +23710,7 @@ var _monster_2 = {
         "_id": 300304101,
         "Key": "Monster_W3_Figure_00_Config",
         "Name": "\"Tomorrow in Harmonious Chords\"",
-        "Desc": "A musician responsible for playing the harmonious tune in the Sweet Dreams Troupe. It should be playing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Future.\" Posterity is an eternal song where hope for happiness forms on the string and uses the instrument's music to call for the sovereign who composed the song.",
+        "Desc": "A musician responsible for playing the harmonious tune in the Sweet Dreams Troupe. It should be playing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Future.\" The future is an eternal ballad, a vision of happiness strung together, calling to the composing sovereign with the melody of a harp.",
         "Stats": {
             "HP": 17.5,
             "ATK": 18.0,
@@ -20986,7 +23748,7 @@ var _monster_2 = {
         "_id": 300305001,
         "Key": "Monster_W3_Figure_01_Config",
         "Name": "\"Present Inebriated in Revelry\"",
-        "Desc": "A waiter responsible for entertaining the guests in the Sweet Dreams Troupe. It should be serving in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Present.\" The contemporaneous is an all-night revelry where longing for joy swirls in goblets and the finest wine is offered to the master who set up the feast.",
+        "Desc": "A waiter responsible for entertaining the guests in the Sweet Dreams Troupe. It should be serving in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Present.\" The present is a feast lasting through the night, desire for joy rippling in each cup, offering fine brews to the host who sets the banquet.",
         "Stats": {
             "HP": 6.0,
             "ATK": 18.0,
@@ -21023,11 +23785,49 @@ var _monster_2 = {
         "Icon": "mostericon/Monster_3003050.png",
         "Figure": "monsterfigure/Monster_3003050.png"
     },
+    "300305002": {
+        "_id": 300305002,
+        "Key": "Monster_W3_Figure_01_Config",
+        "Name": "\"Present Inebriated in Revelry\"",
+        "Desc": "A waiter responsible for entertaining the guests in the Sweet Dreams Troupe. It should be serving in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Present.\" The present is a feast lasting through the night, desire for joy rippling in each cup, offering fine brews to the host who sets the banquet.",
+        "Stats": {
+            "HP": 12.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Phys",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            300305001,
+            300305002,
+            300305004,
+            300305005,
+            300305003,
+            300305006,
+            300305007
+        ],
+        "Rank": "Elite",
+        "Camp": 10,
+        "Icon": "mostericon/Monster_3003050.png",
+        "Figure": "monsterfigure/Monster_3003050.png"
+    },
     "300305101": {
         "_id": 300305101,
         "Key": "Monster_W3_Figure_01_Config",
         "Name": "\"Present Inebriated in Revelry\"",
-        "Desc": "A waiter responsible for entertaining the guests in the Sweet Dreams Troupe. It should be serving in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Present.\" The contemporaneous is an all-night revelry where longing for joy swirls in goblets and the finest wine is offered to the master who set up the feast.",
+        "Desc": "A waiter responsible for entertaining the guests in the Sweet Dreams Troupe. It should be serving in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Present.\" The present is a feast lasting through the night, desire for joy rippling in each cup, offering fine brews to the host who sets the banquet.",
         "Stats": {
             "HP": 17.5,
             "ATK": 18.0,
@@ -21160,6 +23960,43 @@ var _monster_2 = {
         ],
         "Csxylic": "SCMemoryZoneMeme/3012020"
     },
+    "301202002": {
+        "_id": 301202002,
+        "Key": "Monster_W3_Clock_01_Config",
+        "Name": "Memory Zone Meme \"Heartbreaker\"",
+        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>Life is parceled in impenetrable barriers, obstructing the intrusion of the alien. But beneath that ironclad shell, there is a region both nameless and fragile.",
+        "Stats": {
+            "HP": 3.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            301202001,
+            301202002
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 11,
+        "Icon": "mostericon/Monster_3012020.png",
+        "Figure": "monsterfigure/Monster_3012020.png",
+        "Status": [
+            230120201
+        ],
+        "Csxylic": "SCMemoryZoneMeme/3012020"
+    },
     "301301001": {
         "_id": 301301001,
         "Key": "Monster_W3_Dinosaur_01_Config",
@@ -21173,7 +24010,47 @@ var _monster_2 = {
             "Stance": 12.0
         },
         "StatsExtra": {
-            "Stance": -7.0
+            "Stance": -6.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            301301001,
+            301301002,
+            301301003,
+            301301004,
+            301301005
+        ],
+        "Rank": "Elite",
+        "Camp": 11,
+        "Icon": "mostericon/Monster_3013010.png",
+        "Figure": "monsterfigure/Monster_3013010.png",
+        "Status": [
+            230130101
+        ],
+        "Csxylic": "SCMemoryZoneMeme/3013010"
+    },
+    "301301002": {
+        "_id": 301301002,
+        "Key": "Monster_W3_Dinosaur_01_Config",
+        "Name": "Memory Zone Meme \"Shell of Faded Rage\"",
+        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>Memories of anguish burn like flames, scorching the heart. When the suffering fades away, the life born from resentment will rise from the ashes, accumulating boundless fury.",
+        "Stats": {
+            "HP": 5.0,
+            "ATK": 9.0,
+            "DEF": 1.0,
+            "SPD": 110.0,
+            "Stance": 12.0
         },
         "Weak": [
             "Elec",
@@ -21365,15 +24242,11 @@ var _monster_2 = {
         "Name": "Memory Zone Meme \"Something Unto Death\"",
         "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
         "Stats": {
-            "HP": 30.0,
+            "HP": 22.0,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 144.0,
             "Stance": 24.0
-        },
-        "StatsExtra": {
-            "SPD": 216.0,
-            "Stance": 50.0
         },
         "Weak": [
             "Fire",
@@ -21427,6 +24300,9 @@ var _monster_2 = {
             "SPD": 144.0,
             "Stance": 24.0
         },
+        "StatsExtra": {
+            "Stance": 2.0
+        },
         "Weak": [
             "Fire",
             "Wind",
@@ -21467,11 +24343,63 @@ var _monster_2 = {
         ],
         "Csxylic": "SCMemoryZoneMeme/3014020"
     },
+    "301402006": {
+        "_id": 301402006,
+        "Key": "Monster_W3_Death_00_Config",
+        "Name": "Memory Zone Meme \"Something Unto Death\"",
+        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Stats": {
+            "HP": 22.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 24.0
+        },
+        "Weak": [
+            "Ice",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "Frozen": 0.5,
+            "Entangle": 0.5
+        },
+        "HPCount": 2,
+        "Skills": [
+            301402001,
+            301402002,
+            301402003,
+            301402004,
+            301402005,
+            301402006,
+            301402007,
+            301402009,
+            301402008
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 11,
+        "Icon": "mostericon/Monster_3014020.png",
+        "Figure": "monsterfigure/Monster_3014020.png",
+        "Status": [
+            230140201,
+            230140202,
+            230140204,
+            230140207
+        ],
+        "Csxylic": "SCMemoryZoneMeme/3014020"
+    },
     "301402201": {
         "_id": 301402201,
         "Key": "Monster_W3_Death_00_Config_RLBoss",
         "Name": "Memory Zone Meme \"Something Unto Death\" (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is one that is imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"Death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is one that is imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"Death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
         "Stats": {
             "HP": 30.0,
             "ATK": 18.0,
@@ -21554,6 +24482,46 @@ var _monster_2 = {
         ],
         "Csxylic": "SCNonCategorized/3021020"
     },
+    "302102002": {
+        "_id": 302102002,
+        "Key": "Monster_W2_ArgentiTotem_01_Config",
+        "Name": "\"The Honored\"",
+        "Desc": "A statue of \"The Honored.\" Legend has it that there was once a rose kissed by the Beauty, imbuing it with everlasting appeal.",
+        "Stats": {
+            "HP": 2.75,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "Skills": [
+            302102001,
+            302102002
+        ],
+        "Rank": "Minion",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3021020.png",
+        "Figure": "monsterfigure/Monster_3021020.png",
+        "Status": [
+            230240102
+        ],
+        "Csxylic": "SCNonCategorized/3021020"
+    },
     "302103001": {
         "_id": 302103001,
         "Key": "Monster_W2_ArgentiTotem_00_Config",
@@ -21576,6 +24544,40 @@ var _monster_2 = {
             "Wind": 0.2,
             "Quantum": 0.2,
             "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "Skills": [
+            302103001,
+            302103002
+        ],
+        "Rank": "Minion",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3021030.png",
+        "Figure": "monsterfigure/Monster_3021030.png",
+        "Csxylic": "SCNonCategorized/3021030"
+    },
+    "302103002": {
+        "_id": 302103002,
+        "Key": "Monster_W2_ArgentiTotem_00_Config",
+        "Name": "\"Speartip\"",
+        "Desc": "A statue of \"The Spear.\" Encircling the Soul of the Beauty, the Spear and Shield are interdependent, and the Spear stands for the courage to pierce through the darkness.",
+        "Stats": {
+            "HP": 1.6,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
         },
         "StatusRESBase": 0.3,
         "Skills": [
@@ -21625,11 +24627,51 @@ var _monster_2 = {
         ],
         "Csxylic": "SCNonCategorized/3021040"
     },
+    "302104002": {
+        "_id": 302104002,
+        "Key": "Monster_W2_ArgentiTotem_02_Config",
+        "Name": "\"The Shield\"",
+        "Desc": "A statue of \"The Shield.\" Encircling the Soul of the Beauty, the Spear and Shield are interdependent, and the Shield stands for the determination to defend the living.",
+        "Stats": {
+            "HP": 1.9,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "Skills": [
+            302104001,
+            302104002
+        ],
+        "Rank": "Minion",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3021040.png",
+        "Figure": "monsterfigure/Monster_3021040.png",
+        "Status": [
+            220230203
+        ],
+        "Csxylic": "SCNonCategorized/3021040"
+    },
     "302401001": {
         "_id": 302401001,
         "Key": "Monster_W2_Argenti_00_Config",
         "Name": "Argenti",
-        "Desc": "A classic knight of the \"Knights of Beauty\" who is piously seeking his missing Aeon Idrila the \"Beauty.\"<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the Cosmos espousing the virtues of Idrila's good name.",
         "Stats": {
             "HP": 15.0,
             "ATK": 16.363619999999997,
@@ -21674,7 +24716,7 @@ var _monster_2 = {
         "_id": 302401002,
         "Key": "Monster_W2_Argenti_00_Config",
         "Name": "Argenti",
-        "Desc": "A classic knight of the \"Knights of Beauty\" who is piously seeking his missing Aeon Idrila the \"Beauty.\"<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the Cosmos espousing the virtues of Idrila's good name.",
         "Stats": {
             "HP": 20.0,
             "ATK": 18.0,
@@ -21719,7 +24761,7 @@ var _monster_2 = {
         "_id": 302401003,
         "Key": "Monster_W2_Argenti_00_Config",
         "Name": "Argenti",
-        "Desc": "A classic knight of the \"Knights of Beauty\" who is piously seeking his missing Aeon Idrila the \"Beauty.\"<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the Cosmos espousing the virtues of Idrila's good name.",
         "Stats": {
             "HP": 12.5,
             "ATK": 16.363619999999997,
@@ -21764,7 +24806,7 @@ var _monster_2 = {
         "_id": 302401004,
         "Key": "Monster_W2_Argenti_00_Config",
         "Name": "Argenti",
-        "Desc": "A classic knight of the \"Knights of Beauty\" who is piously seeking his missing Aeon Idrila the \"Beauty.\"<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the Cosmos espousing the virtues of Idrila's good name.",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -21805,11 +24847,108 @@ var _monster_2 = {
         ],
         "Csxylic": "SCCosmos/3024010"
     },
+    "302401005": {
+        "_id": 302401005,
+        "Key": "Monster_W2_Argenti_00_Config",
+        "Name": "Argenti",
+        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the Cosmos espousing the virtues of Idrila's good name.",
+        "Stats": {
+            "HP": 20.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 16.0
+        },
+        "StatsExtra": {
+            "SPD": -44.0,
+            "Stance": -4.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.5
+        },
+        "HPCount": 2,
+        "Skills": [
+            302401001,
+            302401002,
+            302401003,
+            302401004,
+            302401005,
+            302401007
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 7,
+        "Icon": "mostericon/Monster_3024010.png",
+        "Figure": "monsterfigure/Monster_3024010.png",
+        "Status": [
+            230240101
+        ],
+        "Csxylic": "SCCosmos/3024010"
+    },
+    "302401006": {
+        "_id": 302401006,
+        "Key": "Monster_W2_Argenti_00_Config",
+        "Name": "Argenti",
+        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the Cosmos espousing the virtues of Idrila's good name.",
+        "Stats": {
+            "HP": 15.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 16.0
+        },
+        "StatsExtra": {
+            "SPD": -24.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.5
+        },
+        "HPCount": 2,
+        "Skills": [
+            302401001,
+            302401002,
+            302401003,
+            302401004,
+            302401005,
+            302401007
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 7,
+        "Icon": "mostericon/Monster_3024010.png",
+        "Figure": "monsterfigure/Monster_3024010.png",
+        "Status": [
+            230240101
+        ],
+        "Csxylic": "SCCosmos/3024010"
+    },
     "302401007": {
         "_id": 302401007,
         "Key": "Monster_W2_Argenti_00_Config",
         "Name": "Argenti",
-        "Desc": "A classic knight of the \"Knights of Beauty\" who is piously seeking his missing Aeon Idrila the \"Beauty.\"<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the Cosmos espousing the virtues of Idrila's good name.",
         "Stats": {
             "HP": 22.5,
             "ATK": 18.0,
@@ -21858,7 +24997,7 @@ var _monster_2 = {
         "_id": 302401008,
         "Key": "Monster_W2_Argenti_00_Config",
         "Name": "Argenti",
-        "Desc": "A classic knight of the \"Knights of Beauty\" who is piously seeking his missing Aeon Idrila the \"Beauty.\"<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the Cosmos espousing the virtues of Idrila's good name.",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,
@@ -21907,7 +25046,7 @@ var _monster_2 = {
         "_id": 302401101,
         "Key": "Monster_W2_Argenti_00_Config_RL",
         "Name": "Argenti (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is a paragon among the Knights of Beauty.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is a paragon among the Knights of Beauty.",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -21916,8 +25055,8 @@ var _monster_2 = {
             "Stance": 16.0
         },
         "StatsExtra": {
-            "SPD": 156.0,
-            "Stance": 34.0
+            "SPD": 256.0,
+            "Stance": 14.0
         },
         "Weak": [
             "Phys",
@@ -21956,7 +25095,7 @@ var _monster_2 = {
         "_id": 302401201,
         "Key": "Monster_W2_Argenti_00_Config_Pingshu",
         "Name": "Argenti",
-        "Desc": "A classic knight of the \"Knights of Beauty\" who is piously seeking his missing Aeon Idrila the \"Beauty.\"<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
         "Stats": {
             "HP": 41.5,
             "ATK": 18.0,
@@ -21996,7 +25135,7 @@ var _monster_2 = {
         "_id": 302401202,
         "Key": "Monster_W2_Argenti_00_Config_Pingshu",
         "Name": "Argenti",
-        "Desc": "A classic knight of the \"Knights of Beauty\" who is piously seeking his missing Aeon Idrila the \"Beauty.\"<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
         "Stats": {
             "HP": 22.5,
             "ATK": 18.0,
@@ -22036,13 +25175,299 @@ var _monster_2 = {
         "Icon": "mostericon/Monster_3024010.png",
         "Figure": "monsterfigure/Monster_3024010.png"
     },
+    "302401203": {
+        "_id": 302401203,
+        "Key": "Monster_W2_Argenti_00_Config_Pingshu",
+        "Name": "Argenti",
+        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Stats": {
+            "HP": 35.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 16.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.5
+        },
+        "Skills": [
+            302401201,
+            302401202,
+            302401203,
+            302401204,
+            302401205,
+            302401207
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3024010.png",
+        "Figure": "monsterfigure/Monster_3024010.png"
+    },
+    "302401301": {
+        "_id": 302401301,
+        "Key": "Monster_W2_Argenti_00_Config_IF",
+        "Name": "Silver Knight of Virtuous Gallantry",
+        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Stats": {
+            "HP": 62.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 105.0,
+            "Stance": 28.0
+        },
+        "StatsExtra": {
+            "Stance": -8.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            302401301,
+            302401302,
+            302401305,
+            302401311,
+            302401312,
+            302401313,
+            302401314,
+            302401315,
+            302401316,
+            302401317,
+            302401319,
+            302401303,
+            302401304,
+            302401306,
+            302401307,
+            302401308,
+            302401310,
+            302401318,
+            302401320,
+            302401321,
+            302401322,
+            302401323,
+            302401324,
+            302401325,
+            302401326
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3024010.png",
+        "Figure": "monsterfigure/Monster_3024010.png"
+    },
+    "302401302": {
+        "_id": 302401302,
+        "Key": "Monster_W2_Argenti_00_Config_IF",
+        "Name": "Silver Knight of Virtuous Gallantry",
+        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Stats": {
+            "HP": 62.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 105.0,
+            "Stance": 28.0
+        },
+        "StatsExtra": {
+            "Stance": -4.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            302401301,
+            302401302,
+            302401305,
+            302401311,
+            302401312,
+            302401313,
+            302401314,
+            302401315,
+            302401316,
+            302401317,
+            302401319,
+            302401303,
+            302401304,
+            302401306,
+            302401307,
+            302401308,
+            302401310,
+            302401318,
+            302401320,
+            302401321,
+            302401322,
+            302401323,
+            302401324,
+            302401325,
+            302401326
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3024010.png",
+        "Figure": "monsterfigure/Monster_3024010.png"
+    },
+    "302401303": {
+        "_id": 302401303,
+        "Key": "Monster_W2_Argenti_00_Config_IF",
+        "Name": "Silver Knight of Virtuous Gallantry",
+        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Stats": {
+            "HP": 62.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 105.0,
+            "Stance": 28.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            302401301,
+            302401302,
+            302401305,
+            302401311,
+            302401312,
+            302401313,
+            302401314,
+            302401315,
+            302401316,
+            302401317,
+            302401319,
+            302401303,
+            302401304,
+            302401306,
+            302401307,
+            302401308,
+            302401310,
+            302401318,
+            302401320,
+            302401321,
+            302401322,
+            302401323,
+            302401324,
+            302401325,
+            302401326
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3024010.png",
+        "Figure": "monsterfigure/Monster_3024010.png"
+    },
+    "302401304": {
+        "_id": 302401304,
+        "Key": "Monster_W2_Argenti_00_Config_IF",
+        "Name": "Silver Knight of Virtuous Gallantry",
+        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Stats": {
+            "HP": 62.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 105.0,
+            "Stance": 28.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            302401301,
+            302401302,
+            302401305,
+            302401311,
+            302401312,
+            302401313,
+            302401314,
+            302401315,
+            302401316,
+            302401317,
+            302401319,
+            302401303,
+            302401304,
+            302401306,
+            302401307,
+            302401308,
+            302401310,
+            302401318,
+            302401320,
+            302401321,
+            302401322,
+            302401323,
+            302401324,
+            302401325,
+            302401326
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3024010.png",
+        "Figure": "monsterfigure/Monster_3024010.png"
+    },
     "302402001": {
         "_id": 302402001,
         "Key": "Monster_W3_Sam_00_Config",
         "Name": "Stellaron Hunter: Sam",
         "Desc": "One of the Stellaron Hunters, a mysterious warrior donning formidable armor. The mech suit wields the power to unleash fiery onslaughts, engulfing the battlefield in flames.",
         "Stats": {
-            "HP": 18.0,
+            "HP": 22.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 120.0,
@@ -22106,6 +25531,57 @@ var _monster_2 = {
             "Fire": 0.2,
             "Ice": 0.2,
             "Wind": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.5
+        },
+        "Skills": [
+            302402001,
+            302402002,
+            302402003,
+            302402004,
+            302402005,
+            302402006,
+            302402007
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 5,
+        "Icon": "mostericon/Monster_3024020.png",
+        "Figure": "monsterfigure/Monster_3024020.png",
+        "Status": [
+            230240201,
+            230240202,
+            230240203,
+            230240204
+        ],
+        "Csxylic": "SCStellaronHunters/3024020"
+    },
+    "302402003": {
+        "_id": 302402003,
+        "Key": "Monster_W3_Sam_00_Config",
+        "Name": "Stellaron Hunter: Sam",
+        "Desc": "One of the Stellaron Hunters, a mysterious warrior donning formidable armor. The mech suit wields the power to unleash fiery onslaughts, engulfing the battlefield in flames.",
+        "Stats": {
+            "HP": 50.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 20.0
+        },
+        "StatsExtra": {
+            "Stance": -6.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum",
+            "Phys"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
         },
         "StatusRESBase": 0.3,
         "DebuffRES": {
@@ -22225,6 +25701,58 @@ var _monster_2 = {
         "Camp": 0,
         "Icon": "mostericon/Monster_3024020.png",
         "Figure": "monsterfigure/Monster_3024020.png"
+    },
+    "302501001": {
+        "_id": 302501001,
+        "Key": "Monster_W3_Sunday_00_Config",
+        "Name": "\"Embryo of Philosophy\" Sunday",
+        "Desc": "Using the Harmonious Choir as a foundation, the power of Order and Harmony intertwine to form the shell of an egg, within which the newborn god slumbers. The metaphysical embryo mumbles the olden dreams of childhood as the fetal movement of Paths throbs in the long night, futilely resisting the rising dawn.",
+        "Stats": {
+            "HP": 60.0,
+            "ATK": 19.565279999999998,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 6.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 3,
+        "Skills": [
+            302501001,
+            302501002,
+            302501003,
+            302501004,
+            302501005,
+            302501006,
+            302501008,
+            302501009,
+            302501011,
+            302501012,
+            302501013,
+            302501014,
+            302501007,
+            302501010
+        ],
+        "Rank": "BigBoss",
+        "Camp": 7,
+        "Icon": "mostericon/Monster_3025010.png",
+        "Figure": "monsterfigure/Monster_3025011.png",
+        "Status": [
+            230250105
+        ]
     },
     "800101001": {
         "_id": 800101001,
@@ -23474,6 +27002,42 @@ var _monster_2 = {
             "Ice": 0.4,
             "Elec": 0.2,
             "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            800102001
+        ],
+        "Rank": "Minion",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_9001030.png",
+        "Figure": "monsterfigure/Monster_8001020.png",
+        "Csxylic": "SCFragmentumMonsters/8001020"
+    },
+    "800102017": {
+        "_id": 800102017,
+        "Key": "Monster_XP_Minion01_01_Config",
+        "Name": "Frostspawn",
+        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird releasing eerily low temperatures, freezing everything around it.",
+        "Stats": {
+            "HP": 0.6,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 83.0,
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind",
+            "Phys"
+        ],
+        "RESBase": {
+            "Ice": 0.4,
+            "Elec": 0.2,
+            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.0,
@@ -27198,6 +30762,40 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_8002050.png",
         "Csxylic": "SCCosmos/8002050"
     },
+    "800206101": {
+        "_id": 800206101,
+        "Key": "Monster_XP_Minion04_02_Config",
+        "Name": "Trotter of Destruction",
+        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Stats": {
+            "HP": 3.6,
+            "ATK": 18.0,
+            "DEF": 1.5,
+            "SPD": 83.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "SPD": -14.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {},
+        "StatusRESBase": 0.0,
+        "Skills": [
+            800206101,
+            800206102,
+            800206103,
+            800206104
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_8002050.png",
+        "Figure": "monsterfigure/Monster_8002050.png"
+    },
     "800208101": {
         "_id": 800208101,
         "Key": "Monster_XP_Minion04_04_Config",
@@ -27963,6 +31561,51 @@ var _monster_2 = {
             280030101
         ],
         "Csxylic": "SCFragmentumMonsters/8003010"
+    },
+    "800301101": {
+        "_id": 800301101,
+        "Key": "Monster_XP_Elite01_01_Config_A",
+        "Name": "Ice Out of Space (Bug)",
+        "Desc": "A false projection produced by compromised codes. The original referent entity is an alien life form that was born out of the Fragmentum brought by a Stellaron and feeds on this world's energy. Its armor reflects the gloomy and profound starry sky.<br>In combat, the Ice Out of Space (Bug) will freeze targets it touches and delay their actions.",
+        "Stats": {
+            "HP": 15.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 12.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.4,
+            "Elec": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            800301101,
+            800301102,
+            800301103,
+            800301106,
+            800301104,
+            800301105
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_8003010.png",
+        "Figure": "monsterfigure/Monster_8003010.png",
+        "Status": [
+            30020012,
+            280030101
+        ],
+        "IsBug": 1
     },
     "800302001": {
         "_id": 800302001,
@@ -28817,6 +32460,94 @@ var _monster_2 = {
             280030203
         ],
         "Csxylic": "SCFragmentumMonsters/8003020"
+    },
+    "800302021": {
+        "_id": 800302021,
+        "Key": "Monster_XP_Elite01_00_Config",
+        "Name": "Blaze Out of Space",
+        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Stats": {
+            "HP": 5.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Fire": 0.4,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Burn": 1.0
+        },
+        "Skills": [
+            800302001,
+            800302002,
+            800302003,
+            800302004
+        ],
+        "Rank": "Elite",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_8003020.png",
+        "Figure": "monsterfigure/Monster_8003020.png",
+        "Status": [
+            280030202,
+            280030203
+        ],
+        "Csxylic": "SCFragmentumMonsters/8003020"
+    },
+    "800302101": {
+        "_id": 800302101,
+        "Key": "Monster_XP_Elite01_00_Config_A",
+        "Name": "Blaze Out of Space (Bug)",
+        "Desc": "A false projection produced by compromised codes. The original referent entity is an alien life form that was born out of the Fragmentum brought by a Stellaron and feeds on this world's energy. Its armor carries the flames taken from the core of a star.<br>In combat, the Blaze Out of Space (Bug) will incinerate anything it touches.",
+        "Stats": {
+            "HP": 16.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 12.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Fire": 0.4,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Burn": 1.0
+        },
+        "Skills": [
+            800302101,
+            800302102,
+            800302103,
+            800302104,
+            800302105,
+            800302106
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_8003020.png",
+        "Figure": "monsterfigure/Monster_8003020.png",
+        "Status": [
+            280030202,
+            280030203
+        ],
+        "IsBug": 1
     },
     "800303001": {
         "_id": 800303001,
@@ -29701,6 +33432,52 @@ var _monster_2 = {
         ],
         "IsBug": 1
     },
+    "800303102": {
+        "_id": 800303102,
+        "Key": "Monster_XP_Elite02_00_Config",
+        "Name": "Guardian Shadow (Bug)",
+        "Desc": "A false projection produced by compromised codes. The original referent entity is a shadow manifested by the power of Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A physical manifestation of the desires of intelligent life in the Fragmentum, like a pearl created from a single grain of sand. This force wanders around aimlessly, acting only when executing the will of its master.",
+        "Stats": {
+            "HP": 13.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 12.0
+        },
+        "Weak": [
+            "Phys",
+            "Wind",
+            "Ice"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            800303101,
+            800303102,
+            800303103,
+            800303104,
+            800303105,
+            800303106,
+            800303107,
+            800303108
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_8003030.png",
+        "Figure": "monsterfigure/Monster_8003030.png",
+        "Status": [
+            30020004,
+            280030301,
+            280030302,
+            280030303
+        ],
+        "IsBug": 1
+    },
     "800304001": {
         "_id": 800304001,
         "Key": "Monster_XP_Elite02_01_Config",
@@ -30228,6 +34005,49 @@ var _monster_2 = {
             "Wind": 0.2,
             "Quantum": 0.2,
             "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            800304002,
+            800304003,
+            800304004,
+            800304005,
+            800304006,
+            800304001,
+            800304007
+        ],
+        "Rank": "Elite",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_8003040.png",
+        "Figure": "monsterfigure/Monster_8003040.png",
+        "Status": [
+            30020013,
+            280030405
+        ],
+        "Csxylic": "SCFragmentumMonsters/8003040"
+    },
+    "800304013": {
+        "_id": 800304013,
+        "Key": "Monster_XP_Elite02_01_Config",
+        "Name": "Decaying Shadow",
+        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. However, the desire that drove it has long since been twisted and distorted.",
+        "Stats": {
+            "HP": 10.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 172.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
         },
         "StatusRESBase": 0.2,
         "Skills": [
@@ -30819,6 +34639,49 @@ var _monster_2 = {
             "Wind": 0.4,
             "Quantum": 0.2,
             "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            800305001,
+            800305002,
+            800305003,
+            800305004,
+            800305005,
+            800305006
+        ],
+        "Rank": "Elite",
+        "Camp": 3,
+        "Icon": "mostericon/Monster_8003050.png",
+        "Figure": "monsterfigure/Monster_8003050.png",
+        "Status": [
+            30020003,
+            280130201,
+            280130202
+        ],
+        "Csxylic": "SCFragmentumMonsters/8003050"
+    },
+    "800305016": {
+        "_id": 800305016,
+        "Key": "Monster_AML_Elite01_01_Config",
+        "Name": "Stormbringer",
+        "Desc": "Monsters that have experienced corrosion as the Fragmentum expanded. They now have a more nimble way of fighting after the source of their power mutated.<br>Stormbringers utilize the power of the wind to aid them in battle, enabling them to fire arrows more rapidly.",
+        "Stats": {
+            "HP": 11.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.4,
+            "Quantum": 0.2
         },
         "StatusRESBase": 0.2,
         "Skills": [
@@ -34511,6 +38374,50 @@ var _monster_2 = {
             "SPD": 100.0,
             "Stance": 10.0
         },
+        "StatsExtra": {
+            "Stance": 8.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Wind"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            801301001,
+            801301002,
+            801301003,
+            801301004,
+            801301005
+        ],
+        "Rank": "Elite",
+        "Camp": 6,
+        "Icon": "mostericon/Monster_8013010.png",
+        "Figure": "monsterfigure/Monster_8013010.png",
+        "Status": [
+            30020027,
+            280130101
+        ],
+        "Csxylic": "SCAntimatterRegion/8013010"
+    },
+    "801301023": {
+        "_id": 801301023,
+        "Key": "Monster_AML_Elite01_00_Config",
+        "Name": "Voidranger: Trampler",
+        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Stats": {
+            "HP": 18.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
         "Weak": [
             "Phys",
             "Wind",
@@ -34736,6 +38643,55 @@ var _monster_2 = {
             "Elec": 0.2,
             "Wind": 0.2,
             "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "HPCount": 2,
+        "Skills": [
+            802401101,
+            802401102,
+            802401103,
+            802401104,
+            802401105,
+            802401106,
+            802401109,
+            802401107,
+            802401108,
+            802401110,
+            802401111
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 8,
+        "Icon": "mostericon/Monster_8024010.png",
+        "Figure": "monsterfigure/Monster_8024010.png",
+        "Status": [
+            280240101,
+            280240102,
+            280240103
+        ],
+        "Csxylic": "SCTheSwarm/8024011"
+    },
+    "802401102": {
+        "_id": 802401102,
+        "Key": "Monster_SW_Boss_00_Normal_Config",
+        "Name": "Swarm: True Sting",
+        "Desc": "Mature True Sting. Sir Duroy, a member of the Intelligentsia Guild, explored the starry seas and authored the thirty-volume of the <i>Chronicles of Interdimensional Insects</i>. The book provides detailed records of over a dozen confirmed species of lepisma and countless subspecies spanning across the stars.",
+        "Stats": {
+            "HP": 18.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 16.0
+        },
+        "Weak": [
+            "Ice",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
         },
         "StatusRESBase": 0.3,
         "HPCount": 2,
@@ -35042,6 +38998,44 @@ var _monster_2 = {
         ],
         "Csxylic": "SCInterastralPeaceCorporation/8032010"
     },
+    "803201007": {
+        "_id": 803201007,
+        "Key": "Monster_W1_Soldier02_01_Config",
+        "Name": "Grunt: Field Personnel",
+        "Desc": "An Interastral Peace Corporation grunt worker whose job mainly deals with shady \"business oversights.\" With a meager salary, the only lodging they can afford is a shared room on one of the IPC's enterprise ships.",
+        "Stats": {
+            "HP": 1.6,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 118.0,
+            "Stance": 2.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            803201001,
+            803201002,
+            803201003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 9,
+        "Icon": "mostericon/Monster_8032010.png",
+        "Figure": "monsterfigure/Monster_8032010.png",
+        "Status": [
+            280330101
+        ],
+        "Csxylic": "SCInterastralPeaceCorporation/8032010"
+    },
     "803202001": {
         "_id": 803202001,
         "Key": "Monster_W1_Soldier01_04_Config",
@@ -35256,6 +39250,47 @@ var _monster_2 = {
         "RESBase": {
             "Fire": 0.2,
             "Ice": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.1,
+        "Skills": [
+            803202001,
+            803202002,
+            803202003
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 9,
+        "Icon": "mostericon/Monster_8032020.png",
+        "Figure": "monsterfigure/Monster_8032020.png",
+        "Status": [
+            280330101
+        ],
+        "Csxylic": "SCInterastralPeaceCorporation/8032020"
+    },
+    "803202007": {
+        "_id": 803202007,
+        "Key": "Monster_W1_Soldier01_04_Config",
+        "Name": "Grunt: Security Personnel",
+        "Desc": "An Interastral Peace Corporation grunt worker whose job mainly involves maintaining order in locations ruled by the IPC. With a meager salary, the only lodging they can afford is a shared room on one of the IPC's enterprise ships.",
+        "Stats": {
+            "HP": 2.2,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
             "Quantum": 0.2,
             "Imaginary": 0.2
         },
@@ -35495,6 +39530,51 @@ var _monster_2 = {
         ],
         "Csxylic": "SCInterastralPeaceCorporation/8033010"
     },
+    "803301006": {
+        "_id": 803301006,
+        "Key": "Monster_W1_Mecha03_02_Config",
+        "Name": "Senior Staff: Team Leader",
+        "Desc": "An Interastral Peace Corporation senior staff member with a minimal rank of project team leader. The mech they drive belongs to the IPC. If damaged, its repair fees have to be paid out-of-pocket. With a half-decent salary, they can at least afford to rent a one-bedroom apartment on one of the IPC's enterprise ships.",
+        "Stats": {
+            "HP": 16.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 12.0
+        },
+        "StatsExtra": {
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            803301001,
+            803301002,
+            803301003,
+            803301004,
+            803301005,
+            803301006,
+            803301007
+        ],
+        "Rank": "Elite",
+        "Camp": 9,
+        "Icon": "mostericon/Monster_8033010.png",
+        "Figure": "monsterfigure/Monster_8033010.png",
+        "Status": [
+            280330101
+        ],
+        "Csxylic": "SCInterastralPeaceCorporation/8033010"
+    },
     "803301101": {
         "_id": 803301101,
         "Key": "Monster_W1_Mecha03_02_Config_RLElite",
@@ -35602,7 +39682,6 @@ var _monster_2 = {
             "Elec"
         ],
         "RESBase": {
-            "Fire": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2,
             "Imaginary": 0.4
@@ -35643,7 +39722,7 @@ var _monster_2 = {
         },
         "StatsExtra": {
             "SPD": 120.0,
-            "Stance": 35.0
+            "Stance": 21.0
         },
         "Weak": [
             "Phys",
@@ -35651,7 +39730,6 @@ var _monster_2 = {
             "Elec"
         ],
         "RESBase": {
-            "Fire": 0.2,
             "Ice": 0.2,
             "Quantum": 0.2,
             "Imaginary": 0.4
@@ -35700,7 +39778,6 @@ var _monster_2 = {
             "Elec"
         ],
         "RESBase": {
-            "Fire": 0.2,
             "Ice": 0.2,
             "Quantum": 0.2,
             "Imaginary": 0.4

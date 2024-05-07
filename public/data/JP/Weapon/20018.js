@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "20018": "凝縮された時間から得られる希薄な力。一瞬にも満たない刹那が、壮絶な運命を織りなす。<br><br><i>「虚無は私たちを見つけるかもしれないけど、見つけられない可能性の方が高い」</i>"
+    "20018": "A drop of strength condensed from time itself. All the seemingly insignificant moments come together to form the magnificent choir of fate. <br><br><i>\"The Nihility might find us, but there is a non-zero chance that they might not.\"</i>"
 }
 
 var _weaponskill_ = {
     "20018": {
         "Live": {
-            "Name": "機関",
+            "Name": "Mechanism",
             "Desc": [
-                "戦闘スキルを発動した後、装備キャラの次の通常攻撃が、敵に自身の攻撃力 <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>75.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>105.0%</color> / <color style='color:#f29e38;'>120.0%</color> 分の付加ダメージを与える。"
+                "After using Skill, the wearer's next Basic ATK deals Additional DMG equal to <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>75.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>105.0%</color> / <color style='color:#f29e38;'>120.0%</color>  of ATK to the target enemy."
             ]
         }
     }

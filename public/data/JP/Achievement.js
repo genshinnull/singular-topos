@@ -1,13 +1,14 @@
 // Auto Generated
 
 var _achievementdata = [
+    2.3,
+    881,
     2.2,
-    837,
-    2.1,
-    762
+    837
 ]
 
 var _achievementvers = [
+    "2.3",
     "2.2",
     "2.1",
     "2.0",
@@ -6716,11 +6717,364 @@ var _achievement = [
         "Name": "...",
         "Desc": "...",
         "Reward": 20
+    },
+    {
+        "_id": 4033301,
+        "Ver": 2.3,
+        "Series": 3,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 10
+    },
+    {
+        "_id": 4033302,
+        "Ver": 2.3,
+        "Series": 3,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 10
+    },
+    {
+        "_id": 4033303,
+        "Ver": 2.3,
+        "Series": 3,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 10
+    },
+    {
+        "_id": 4033304,
+        "Ver": 2.3,
+        "Series": 3,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 10
+    },
+    {
+        "_id": 4033305,
+        "Ver": 2.3,
+        "Series": 3,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 10
+    },
+    {
+        "_id": 4033306,
+        "Ver": 2.3,
+        "Series": 3,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 10
+    },
+    {
+        "_id": 4043301,
+        "Ver": 2.3,
+        "Series": 4,
+        "Name": "",
+        "Desc": "",
+        "Reward": 5
+    },
+    {
+        "_id": 4043302,
+        "Ver": 2.3,
+        "Series": 4,
+        "Name": "",
+        "Desc": "",
+        "Reward": 5
+    },
+    {
+        "_id": 4053205,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 10
+    },
+    {
+        "_id": 4053301,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4053302,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4053303,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4053304,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "",
+        "Desc": "",
+        "Reward": 10
+    },
+    {
+        "_id": 4053305,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "",
+        "Desc": "",
+        "Reward": 5
+    },
+    {
+        "_id": 4053306,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "",
+        "Desc": "",
+        "Reward": 5
+    },
+    {
+        "_id": 4053307,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "",
+        "Desc": "",
+        "Reward": 5
+    },
+    {
+        "_id": 4053308,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "",
+        "Desc": "",
+        "Reward": 5
+    },
+    {
+        "_id": 4053309,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "",
+        "Desc": "",
+        "Reward": 5
+    },
+    {
+        "_id": 4053310,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4053311,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4053312,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4053313,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4053315,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4053316,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4053317,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4053318,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4053319,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4053320,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4053321,
+        "Ver": 2.3,
+        "Series": 8,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4053322,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4053323,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4053324,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4053325,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4073301,
+        "Ver": 2.3,
+        "Series": 7,
+        "Name": "",
+        "Desc": "",
+        "Reward": 5
+    },
+    {
+        "_id": 4073302,
+        "Ver": 2.3,
+        "Series": 7,
+        "Name": "",
+        "Desc": "",
+        "Reward": 5
+    },
+    {
+        "_id": 4073303,
+        "Ver": 2.3,
+        "Series": 7,
+        "Name": "",
+        "Desc": "",
+        "Reward": 5
+    },
+    {
+        "_id": 4073304,
+        "Ver": 2.3,
+        "Series": 7,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4073305,
+        "Ver": 2.3,
+        "Series": 7,
+        "Name": "",
+        "Desc": "",
+        "Reward": 5
+    },
+    {
+        "_id": 4083301,
+        "Ver": 2.3,
+        "Series": 8,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4073306,
+        "Ver": 2.3,
+        "Series": 7,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4053326,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4053327,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4053328,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
+    },
+    {
+        "_id": 4053329,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "...",
+        "Desc": "...",
+        "Reward": 5
     }
 ]
 
 var _option = [
     "All",
+    "2.3",
     "2.2",
     "2.1",
     "2.0",
@@ -6736,55 +7090,55 @@ var _option = [
 var _achievementseries = [
     {
         "_id": 1,
-        "Name": "我、開拓者なり",
+        "Name": "I, Trailblazer",
         "Icon": "CultivateAchievementIcon.png",
         "Count": 23
     },
     {
         "_id": 2,
-        "Name": "流星痕",
+        "Name": "Vestige of Luminflux",
         "Icon": "CollectAchievementIcon.png",
         "Count": 13
     },
     {
         "_id": 3,
-        "Name": "星へ続くレイル",
+        "Name": "The Rail Unto the Stars",
         "Icon": "MainLineAchievementIcon.png",
-        "Count": 35
+        "Count": 41
     },
     {
         "_id": 4,
-        "Name": "衆秘探奇",
+        "Name": "Fathom the Unfathomable",
         "Icon": "ExploreAchievementIcon.png",
-        "Count": 104
+        "Count": 106
     },
     {
         "_id": 5,
-        "Name": "君との思い出",
+        "Name": "The Memories We Share",
         "Icon": "ReputationAchievementIcon.png",
-        "Count": 277
+        "Count": 305
     },
     {
         "_id": 6,
-        "Name": "不屈者の栄光",
+        "Name": "Glory of the Unyielding",
         "Icon": "ChallengeAchievementIcon.png",
         "Count": 12
     },
     {
         "_id": 7,
-        "Name": "戦意奔湧",
+        "Name": "Eager for Battle",
         "Icon": "BattleAchievementIcon.png",
-        "Count": 159
+        "Count": 165
     },
     {
         "_id": 8,
-        "Name": "瞬く間の喜び",
+        "Name": "Moment of Joy",
         "Icon": "TrackAchievementIcon.png",
-        "Count": 75
+        "Count": 77
     },
     {
         "_id": 9,
-        "Name": "殻の中の宇宙",
+        "Name": "Universe in a Nutshell",
         "Icon": "RougeAchievementIcon.png",
         "Count": 139
     }

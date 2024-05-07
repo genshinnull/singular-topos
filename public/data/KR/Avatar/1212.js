@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121201": {
         "Pre": {
-            "Name": "빛나는 달빛",
+            "Name": "Lucent Moonglow",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 경류 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 준다",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Jingliu's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121209": {
         "Pre": {
-            "Name": "한천(寒川)에 비친 달",
+            "Name": "Moon On Glacial River",
             "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "확산",
-            "Desc": "지정된 단일 적에게 경류 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 주고 인접한 목표에게 경류 공격력 @<b>#3[p]</b>#만큼의 얼음 속성 피해를 준다. [삭망]을 <b>#2[f]</b>스택 소모한다. 해당 스킬 발동 시 전투 스킬 포인트가 소모되지 않는다",
+            "Type": "Skill",
+            "Tag": "Blast",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Jingliu's ATK to a single enemy, and deals Ice DMG equal to @<b>#3[p]</b># of Jingliu's ATK to adjacent enemies. Consumes <b>#2[f]</b> stack(s) of Syzygy. Using this ability does not consume Skill Points.",
             "Params": [
                 [
                     1.25,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "121202": {
         "Pre": {
-            "Name": "무결의 섬광",
+            "Name": "Transcendent Flash",
             "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 경류 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 주고 [삭망]을 <b>#2[f]</b>스택 획득한다",
+            "Type": "Skill",
+            "Tag": "Single Target",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Jingliu's ATK to a single enemy and obtains <b>#2[f]</b> stack(s) of Syzygy.",
             "Params": [
                 [
                     1.0,
@@ -225,11 +225,11 @@ var _avatarskill_ = {
     },
     "121203": {
         "Pre": {
-            "Name": "담화생멸, 범람하는 은하",
+            "Name": "Florephemeral Dreamflux",
             "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "확산",
-            "Desc": "지정된 단일 적에게 경류 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 주고 인접한 목표에게 경류 공격력 @<b>#3[p]</b>#만큼의 얼음 속성 피해를 준다. 공격 종료 후 [삭망]을 <b>#2[f]</b>스택 획득한다",
+            "Type": "Ultimate",
+            "Tag": "Blast",
+            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Jingliu's ATK to a single enemy, and deals Ice DMG equal to @<b>#3[p]</b># of Jingliu's ATK to any adjacent enemies. Gains <b>#2[f]</b> stack(s) of Syzygy after attack ends.",
             "Params": [
                 [
                     1.8,
@@ -324,7 +324,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 140.0,
             "AttackType": "Ultra",
             "Stance": [
                 2.0,
@@ -336,11 +335,11 @@ var _avatarskill_ = {
     },
     "121204": {
         "Pre": {
-            "Name": "담월전백",
+            "Name": "Crescent Transmigration",
             "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "강화",
-            "Desc": "[삭망] <b>#5[f]</b>스택 보유 시, 경류가 [전백(轉魄)] 상태에 진입하고 행동 게이지가 <b>#6[p]</b> 증가, 치명타 확률이 @<b>#7[p]</b># 증가한다. 이후 전투 스킬 [무결의 섬광]이 [한천(寒川)에 비친 달]로 강화되며 해당 전투 스킬만 사용할 수 있다. [전백] 상태일 때 공격을 발동하면 동료 HP를 각각 동료 HP 최대치의 <b>#2[p]</b>만큼 소모한다(모든 동료의 HP는 최대 1까지 소모 가능). 이번에 모든 아군이 소모한 HP 총량의 <b>#3[p]</b>만큼 경류의 공격력이 증가하고 최대 경류 기초 공격력의 @<b>#4[p]</b>#를 넘지 않는다. 해당 효과는 이번 공격이 종료될 때까지 지속된다. [전백] 상태가 종료되기 전에는 다시 [전백] 상태에 진입할 수 없다. [삭망]은 최대 3스택까지 중첩된다. [삭망] 스택이 0이 되면, [전백] 상태가 종료된다",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "When Jingliu has <b>#5[f]</b> stack(s) of Syzygy, she enters the Spectral Transmigration state with her Action Advanced by <b>#6[p]</b> and her CRIT Rate increases by @<b>#7[p]</b>#. Then, Jingliu's Skill \"Transcendent Flash\" is enhanced to \"Moon On Glacial River,\" and only this enhanced Skill is available for use in battle. When Jingliu uses an attack in the Spectral Transmigration state, she consumes HP from all other allies equal to <b>#2[p]</b> of their respective Max HP (this cannot reduce allies' HP to lower than 1). Jingliu's ATK increases by <b>#3[p]</b> of the total HP consumed from all allies in this attack, capped at @<b>#4[p]</b># of her base ATK, lasting until the current attack ends. Jingliu cannot enter the Spectral Transmigration state again until the current Spectral Transmigration state ends. Syzygy can stack up to 3 times. When Syzygy stacks become 0, Jingliu will exit the Spectral Transmigration state.",
             "Params": [
                 [
                     0.3,
@@ -490,11 +489,11 @@ var _avatarskill_ = {
     },
     "121206": {
         "Pre": {
-            "Name": "공격",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -511,11 +510,11 @@ var _avatarskill_ = {
     },
     "121207": {
         "Pre": {
-            "Name": "참나를 비추는 거울",
+            "Name": "Shine of Truth",
             "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "방해",
-            "Desc": "비술 사용 후 자신의 주위에 <b>#3[f]</b>초 동안 지속되는 특수 영역을 1개 만든다. 특수 영역 내의 적은 빙결 상태에 빠진다. 특수 영역 내의 적과 전투에 진입하면 즉시 자신의 에너지가 <b>#6[f]</b>pt 회복되고, 삭망을 <b>#1[f]</b>스택 획득하며, <b>#2[p]</b>의 <u>기본 확률</u>로 적이 빙결 상태에 빠진다. 지속 시간: <b>#4[f]</b>턴. 빙결 상태일 때 적은 행동할 수 없고, 턴이 시작될 때마다 경류 공격력의 <b>#5[p]</b>만큼 얼음 속성 <u>추가 피해</u>를 받는다. 아군이 만든 영역 효과는 최대 1개만 존재할 수 있다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다",
+            "Type": "Technique",
+            "Tag": "Impair",
+            "Desc": "After using this Technique, creates a special dimension around Jingliu that lasts for <b>#3[f]</b> seconds, and all enemies in this special dimension will become Frozen. After entering combat with enemies in the special dimension, Jingliu immediately regenerates <b>#6[f]</b> Energy and obtains <b>#1[f]</b> stack(s) of Syzygy, with a <b>#2[p]</b> <u>base chance</u> of Freezing enemy targets for <b>#4[f]</b> turn(s). While Frozen, enemy targets cannot take action, and receive Ice <u>Additional DMG</u> equal to <b>#5[p]</b> of Jingliu's ATK at the start of every turn. Only 1 dimension created by allies can exist at the same time.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     1.0,
@@ -548,18 +547,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "사경",
-                "Desc": "[전백(轉魄)] 상태일 때 효과 저항이 <b><color style='color:#f29e38'>35.0%</color></b> 증가한다",
+                "Name": "Deathrealm",
+                "Desc": "While in the Spectral Transmigration state, increases Effect RES by <b><color style='color:#f29e38'>35.0%</color></b>.",
                 "Icon": "SkillIcon_1212_SkillTree1"
             },
             "Tree2": {
-                "Name": "검술의 일인자",
-                "Desc": "[무결의 섬광] 발동 후 다음 행동 게이지가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
+                "Name": "Sword Champion",
+                "Desc": "After using Transcendent Flash, the next action will be Advanced Forward by <b><color style='color:#f29e38'>10.0%</color></b>.",
                 "Icon": "SkillIcon_1212_SkillTree2"
             },
             "Tree3": {
-                "Name": "서리 혼",
-                "Desc": "[전백(轉魄)] 상태일 때 필살기가 가하는 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
+                "Name": "Frost Wraith",
+                "Desc": "While in the Spectral Transmigration state, increases Ultimate DMG by <b><color style='color:#f29e38'>20.0%</color></b>.",
                 "Icon": "SkillIcon_1212_SkillTree3"
             }
         }
@@ -570,48 +569,48 @@ var _avatarrank_ = {
     "121201": {
         "Pre": {
             "Rank": 1,
-            "Name": "천관을 범한 달",
-            "Desc": "필살기를 발동하거나 전투 스킬 강화 시 경류의 치명타 피해가 <b><color style='color:#f29e38'>24.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>1.0</color></b>턴. 적을 1기만 공격하면 해당 목표에게 추가로 경류 공격력의 <b><color style='color:#f29e38'>100.0%</color></b>만큼 얼음 속성 피해를 가한다",
+            "Name": "Moon Crashes Tianguan Gate",
+            "Desc": "When using her Ultimate or Enhanced Skill, Jingliu's CRIT DMG increases by <b><color style='color:#f29e38'>24.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s). If only one enemy target is attacked, the target will additionally be dealt Ice DMG equal to <b><color style='color:#f29e38'>100.0%</color></b> of Jingliu's ATK.",
             "Icon": "SkillIcon_1212_Rank1"
         }
     },
     "121202": {
         "Pre": {
             "Rank": 2,
-            "Name": "칠성을 덮은 삭월의 밤",
-            "Desc": "필살기 발동 후 다음 강화 전투 스킬의 피해가 <b><color style='color:#f29e38'>80.0%</color></b> 증가한다",
+            "Name": "Crescent Shadows Qixing Dipper",
+            "Desc": "After using Ultimate, increases the DMG of the next Enhanced Skill by <b><color style='color:#f29e38'>80.0%</color></b>.",
             "Icon": "SkillIcon_1212_Rank2"
         }
     },
     "121203": {
         "Pre": {
             "Rank": 3,
-            "Name": "차오르는 달",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
+            "Name": "Halfmoon Gapes Mercurial Haze",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1212_Ultra"
         }
     },
     "121204": {
         "Pre": {
             "Rank": 4,
-            "Name": "달의 검을 쥐고",
-            "Desc": "[전백(轉魄)] 상태일 때 동료의 HP를 소모해 획득하는 공격력이 추가로 모든 아군의 HP 소모 총량의 <b><color style='color:#f29e38'>90.0%</color></b>만큼 증가한다. 획득하는 공격력의 최대치가 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다",
+            "Name": "Lunarlance Shines Skyward Dome",
+            "Desc": "During the Spectral Transmigration state, the ATK gained from consuming allies' HP is additionally increased by <b><color style='color:#f29e38'>90.0%</color></b> of the total HP consumed from the entire team. The cap for ATK gained this way also increases by <b><color style='color:#f29e38'>30.0%</color></b>.",
             "Icon": "SkillIcon_1212_Rank4"
         }
     },
     "121205": {
         "Pre": {
             "Rank": 5,
-            "Name": "어둠에 잠긴 삼태성",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
+            "Name": "Night Shades Astral Radiance",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1212_BP"
         }
     },
     "121206": {
         "Pre": {
             "Rank": 6,
-            "Name": "텅 빈 검은 달",
-            "Desc": "경류가 [전백(轉魄)] 상태에 진입 시 [삭망]의 최대 스택이 1스택 증가하고 [삭망]을 <b><color style='color:#f29e38'>1.0</color></b>스택 추가로 획득한다. [전백] 상태일 때 치명타 피해가 <b><color style='color:#f29e38'>50.0%</color></b> 증가한다",
+            "Name": "Eclipse Hollows Corporeal Husk",
+            "Desc": "When Jingliu enters the Spectral Transmigration state, the Syzygy stack limit increases by 1, and Jingliu obtains <b><color style='color:#f29e38'>1.0</color></b> stack(s) of Syzygy. While she is in the Spectral Transmigration state, her CRIT DMG increases by <b><color style='color:#f29e38'>50.0%</color></b>.",
             "Icon": "SkillIcon_1212_Rank6"
         }
     }

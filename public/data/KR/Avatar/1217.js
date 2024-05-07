@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121701": {
         "Pre": {
-            "Name": "깃발•풍우 소환",
+            "Name": "Banner: Stormcaller",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 곽향 HP 최대치의 @<b>#1[p]</b>#만큼 바람 속성 피해를 준다",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Wind DMG equal to @<b>#1[p]</b># of Huohuo's Max HP to a target enemy.",
             "Params": [
                 [
                     0.25
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121702": {
         "Pre": {
-            "Name": "부적•보명호신",
+            "Name": "Talisman: Protection",
             "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "회복",
-            "Desc": "지정된 단일 아군의 <u>디버프 효과</u>를 <b>#5[f]</b>개 해제하고, 지정된 단일 아군의 HP를 즉시 곽향 HP 최대치의 @<b>#1[p]</b>#+@<b>#2[f]</b>#만큼 회복시킨다. 동시에 인접한 목표의 HP를 곽향 HP 최대치의 @<b>#3[p]</b>#+@<b>#4[f]</b>#만큼 회복시킨다<br><br>@<b>디버프 효과</b>#<br>전투 중 디버프 효과가 있는 모든 지속 상태는 특별 설명이 없다면 해제할 수 있다",
+            "Type": "Skill",
+            "Tag": "Restore",
+            "Desc": "Dispels <b>#5[f]</b> <u>debuff(s)</u> from a single target ally and immediately restores this ally's HP by an amount equal to @<b>#1[p]</b># of Huohuo's Max HP plus @<b>#2[f]</b>#. At the same time, restores HP for allies that are adjacent to this target ally by an amount equal to @<b>#3[p]</b># of Huohuo's Max HP plus @<b>#4[f]</b>#.<br><br>@<b>Debuff</b>#<br>Debuffs are negative status effects that render units weaker. Unless otherwise specified, debuffs can be dispelled.",
             "Params": [
                 [
                     0.14,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "121703": {
         "Pre": {
-            "Name": "꼬리•신귀 사역",
+            "Name": "Tail: Spiritual Domination",
             "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "서포트",
-            "Desc": "자신 이외의 동료에게 각자 에너지 최대치의 @<b>#1[p]</b>#만큼 에너지를 회복시키고, 동시에 공격력을 @<b>#2[p]</b># 증가시킨다. 지속 시간: <b>#3[f]</b>턴",
+            "Type": "Ultimate",
+            "Tag": "Support",
+            "Desc": "Regenerates Energy for all allies (excluding this character) by an amount equal to @<b>#1[p]</b># of their respective Max Energy. At the same time, increases their ATK by @<b>#2[p]</b># for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     0.15,
@@ -259,7 +259,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 140.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -271,11 +270,11 @@ var _avatarskill_ = {
     },
     "121704": {
         "Pre": {
-            "Name": "빙의•천기합일",
+            "Name": "Possession: Ethereal Metaflow",
             "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "회복",
-            "Desc": "전투 스킬 발동 후 곽향은 [양명(禳命)]을 획득한다. 지속 시간: <b>#1[f]</b>턴. 곽향의 턴이 시작될 때마다 지속 시간이 1턴 감소한다. 곽향이 [양명]을 보유하고 있으면 아군은 턴 시작 또는 필살기 발동 시, 자신의 HP를 곽향 HP 최대치의 @<b>#3[p]</b>#+@<b>#5[f]</b>#만큼 회복한다. 동시에 현재 HP 백분율이 <b>#6[p]</b> 이하인 모든 아군에게 회복 효과를 1회 생성한다.<br>[양명]을 발동하여 아군에게 치유 제공 시, 해당 대상의 <u>디버프 효과</u>를 <b>#2[f]</b>개 해제한다. 해당 효과는 <b>#7[f]</b>회 발동 가능하다. 전투 스킬을 다시 발동하면 효과 발동 횟수는 갱신된다",
+            "Type": "Talent",
+            "Tag": "Restore",
+            "Desc": "After using her Skill, Huohuo gains Divine Provision, lasting for <b>#1[f]</b> turn(s). This duration reduces by 1 turn at the start of Huohuo's every turn. If Huohuo has Divine Provision when an ally's turn starts or when an ally uses their Ultimate, restores HP for that ally by an amount equal to @<b>#3[p]</b># of Huohuo's Max HP plus @<b>#5[f]</b>#. At the same time, every ally with <b>#6[p]</b> HP or lower receives healing once.<br>When Divine Provision is triggered to heal an ally, dispel <b>#2[f]</b> <u>debuff(s)</u> from that ally. This effect can be triggered up to <b>#7[f]</b> time(s). Using the skill again resets the effect's trigger count.",
             "Params": [
                 [
                     2.0,
@@ -425,11 +424,11 @@ var _avatarskill_ = {
     },
     "121706": {
         "Pre": {
-            "Name": "공격",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -446,11 +445,11 @@ var _avatarskill_ = {
     },
     "121707": {
         "Pre": {
-            "Name": "악귀•귀물 제압",
+            "Name": "Fiend: Impeachment of Evil",
             "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "방해",
-            "Desc": "곽향이 주위의 적을 위협하여 [백산(魄散)] 상태에 빠트린다. [백산] 상태의 적은 곽향에게서 도망친다. 지속 시간: <b>#4[f]</b>초. [백산] 상태의 적과 전투에 진입하면 <b>#1[p]</b>의 <u>기본 확률</u>로 각 단일 적의 공격력을 <b>#2[p]</b> 감소시킨다. 지속 시간: <b>#3[f]</b>턴",
+            "Type": "Technique",
+            "Tag": "Impair",
+            "Desc": "Huohuo terrorizes surrounding enemies, afflicting Horror-Struck on them. Enemies in Horror-Struck will flee away from Huohuo for <b>#4[f]</b> second(s). When entering battle with enemies in Horror-Struck, there is a <b>#1[p]</b> <u>base chance</u> of reducing every single enemy's ATK by <b>#2[p]</b> for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     1.0,
@@ -481,18 +480,18 @@ var _avatarskilltree_ = {
                 "SpeedDelta": 5.0
             },
             "Tree1": {
-                "Name": "나서지 못하는 마음",
-                "Desc": "전투 시작 시, 곽향이 [양명]을 획득한다. 지속 시간: <b><color style='color:#f29e38'>1.0</color></b>턴",
+                "Name": "Fearful to Act",
+                "Desc": "When battle starts, Huohuo gains Divine Provision, lasting for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
                 "Icon": "SkillIcon_1217_SkillTree1"
             },
             "Tree2": {
-                "Name": "불운의 명",
-                "Desc": "제어류 디버프 상태 저항 확률이 <b><color style='color:#f29e38'>35.0%</color></b> 증가한다",
+                "Name": "The Cursed One",
+                "Desc": "The chance to resist Crowd Control Debuffs increases by <b><color style='color:#f29e38'>35.0%</color></b>.",
                 "Icon": "SkillIcon_1217_SkillTree2"
             },
             "Tree3": {
-                "Name": "두려움의 압박",
-                "Desc": "특성을 발동해 아군에게 치유 제공 시 곽향이 에너지를 <b><color style='color:#f29e38'>1.0</color></b>pt 회복한다",
+                "Name": "Stress Reaction to Horror",
+                "Desc": "When her Talent is triggered to heal allies, Huohuo regenerates <b><color style='color:#f29e38'>1.0</color></b> Energy.",
                 "Icon": "SkillIcon_1217_SkillTree3"
             }
         }
@@ -503,48 +502,48 @@ var _avatarrank_ = {
     "121701": {
         "Pre": {
             "Rank": 1,
-            "Name": "세양의 기생, 요괴의 숙주",
-            "Desc": "특성으로 발동한 [양명]의 지속 시간이 <b><color style='color:#f29e38'>1.0</color></b>턴 연장되고, 곽향이 [양명]을 보유할 시 모든 아군의 속도가 <b><color style='color:#f29e38'>12.0%</color></b> 증가한다",
+            "Name": "Anchored to Vessel, Specters Nestled",
+            "Desc": "The duration of Divine Provision produced by the Talent is extended by <b><color style='color:#f29e38'>1.0</color></b> turn(s). When Huohuo possesses Divine Provision, all allies' SPD increases by <b><color style='color:#f29e38'>12.0%</color></b>.",
             "Icon": "SkillIcon_1217_Rank1"
         }
     },
     "121702": {
         "Pre": {
             "Rank": 2,
-            "Name": "판관의 부적, 영혼의 속박",
-            "Desc": "곽향이 [양명]을 보유할 시, 아군은 치명적인 공격을 받아도 전투 불능 상태에 빠지지 않으며, 즉시 자신의 HP 최대치 <b><color style='color:#f29e38'>50.0%</color></b>만큼의 HP를 회복하고 [양명]이 지속되는 턴 횟수를 1회 감소시킨다. 해당 효과는 단일 전투에서 <b><color style='color:#f29e38'>2.0</color></b>회 발동할 수 있다",
+            "Name": "Sealed in Tail, Wraith Subdued",
+            "Desc": "If Huohuo possesses Divine Provision when an ally is struck by a killing blow, the ally will not be knocked down, and their HP will immediately be restored by an amount equal to <b><color style='color:#f29e38'>50.0%</color></b> of their Max HP. This reduces the duration of Divine Provision by 1 turn. This effect can only be triggered <b><color style='color:#f29e38'>2.0</color></b> time(s) per battle.",
             "Icon": "SkillIcon_1217_Rank2"
         }
     },
     "121703": {
         "Pre": {
             "Rank": 3,
-            "Name": "불운의 체질, 반딧불이를 부르는 촛불",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
+            "Name": "Cursed by Fate, Moths to Flame",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1217_Ultra"
         }
     },
     "121704": {
         "Pre": {
             "Rank": 4,
-            "Name": "떠나지 않는 악귀, 불안정한 갈등",
-            "Desc": "전투 스킬 또는 특성을 발동해 아군에게 치유 제공 시, 목표의 현재 HP가 낮을수록 치유량이 증가하며, 곽향이 제공하는 치유량이 최대 <b><color style='color:#f29e38'>80.0%</color></b> 증가한다",
+            "Name": "Tied in Life, Bound to Strife",
+            "Desc": "When healing a target ally via Skill or Talent, the less HP the target ally currently has, the higher the amount of healing they will receive. The maximum increase in healing provided by Huohuo is <b><color style='color:#f29e38'>80.0%</color></b>.",
             "Icon": "SkillIcon_1217_Rank4"
         }
     },
     "121705": {
         "Pre": {
             "Rank": 5,
-            "Name": "요괴 사냥, 시왕의 칙령",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
+            "Name": "Mandated by Edict, Evils Evicted",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1217_BP"
         }
     },
     "121706": {
         "Pre": {
             "Rank": 6,
-            "Name": "동고동락, 언제나 함께",
-            "Desc": "아군에게 치유 제공 시, 목표가 가하는 피해가 <b><color style='color:#f29e38'>50.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
+            "Name": "Woven Together, Cohere Forever",
+            "Desc": "When healing a target ally, increases the target ally's DMG dealt by <b><color style='color:#f29e38'>50.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
             "Icon": "SkillIcon_1217_Rank6"
         }
     }

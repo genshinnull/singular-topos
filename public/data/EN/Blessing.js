@@ -1200,12 +1200,12 @@ var _blessing = [
         "Icon": "/IconRogueWarrior03.png",
         "Name": "Non-Inverse Antimatter Equation",
         "Desc": [
-            "If a character's current HP is below <color style='color:#f29e38;'>50.0%</color>, they are considered to have <color style='color:#f29e38;'>16.0</color> extra stacks of <u class='infou'>Fighting Spirit</u>.",
-            "If a character's current HP is below <color style='color:#f29e38;'>50.0%</color>, they are considered to have <color style='color:#f29e38;'>20.0</color> extra stacks of <u class='infou'>Fighting Spirit</u>. For every <color style='color:#f29e38;'>10.0%</color> further HP lost, gains <color style='color:#f29e38;'>2.0</color> extra stack(s) of <u class='infou'>Fighting Spirit</u>."
+            "If a character's current HP is below <color style='color:#f29e38;'>50.0%</color>, they are considered to have <color style='color:#f29e38;'>16.0</color> extra stacks of <u class='infou'>Grit</u>.",
+            "If a character's current HP is below <color style='color:#f29e38;'>50.0%</color>, they are considered to have <color style='color:#f29e38;'>20.0</color> extra stacks of <u class='infou'>Grit</u>. For every <color style='color:#f29e38;'>10.0%</color> further HP lost, gains <color style='color:#f29e38;'>2.0</color> extra stack(s) of <u class='infou'>Grit</u>."
         ],
         "SimpleDesc": [
-            "If a character's current HP is below <color style='color:#f29e38;'>50.0%</color>, they are considered to have extra stacks of <u class='infou'>Fighting Spirit</u>.",
-            "If a character's current HP is below <color style='color:#f29e38;'>50.0%</color>, they are considered to have extra stacks of <u class='infou'>Fighting Spirit</u>. The lower the character's HP is, the higher the stack becomes."
+            "If a character's current HP is below <color style='color:#f29e38;'>50.0%</color>, they are considered to have extra stacks of <u class='infou'>Grit</u>.",
+            "If a character's current HP is below <color style='color:#f29e38;'>50.0%</color>, they are considered to have extra stacks of <u class='infou'>Grit</u>. The lower the character's HP is, the higher the stack becomes."
         ],
         "Effects": [
             60000005
@@ -1218,12 +1218,12 @@ var _blessing = [
         "Icon": "/IconRogueWarrior03.png",
         "Name": "Universal Heat Death Characteristic",
         "Desc": [
-            "When characters are hit or are losing HP, they gain <color style='color:#f29e38;'>4.0</color> stack(s) of <u class='infou'>Fighting Spirit</u>. When the turn ends, the character loses <color style='color:#f29e38;'>4.0</color> stack(s) of <u class='infou'>Fighting Spirit</u>.",
-            "When characters are hit or are losing HP, the character gains <color style='color:#f29e38;'>4.0</color> stacks of <u class='infou'>Fighting Spirit</u>, and adjacent allies gain <color style='color:#f29e38;'>1.0</color> stacks of <u class='infou'>Fighting Spirit</u>. When the turn ends, the character loses <color style='color:#f29e38;'>4.0</color> stacks of <u class='infou'>Fighting Spirit</u>."
+            "When characters are hit or are losing HP, they gain <color style='color:#f29e38;'>4.0</color> stack(s) of <u class='infou'>Grit</u>. When the turn ends, the character loses <color style='color:#f29e38;'>4.0</color> stack(s) of <u class='infou'>Grit</u>.",
+            "When characters are hit or are losing HP, the character gains <color style='color:#f29e38;'>4.0</color> stacks of <u class='infou'>Grit</u>, and adjacent allies gain <color style='color:#f29e38;'>1.0</color> stacks of <u class='infou'>Grit</u>. When the turn ends, the character loses <color style='color:#f29e38;'>4.0</color> stacks of <u class='infou'>Grit</u>."
         ],
         "SimpleDesc": [
-            "When a character is hit or have their HP lowered, they gain <color style='color:#f29e38;'>4.0</color> stack(s) of <u class='infou'>Fighting Spirit</u>.",
-            "When a character is hit or have their HP lowered, they gain <color style='color:#f29e38;'>4.0</color> stack(s) of <u class='infou'>Fighting Spirit</u>, and any adjacent characters gain <color style='color:#f29e38;'>1.0</color> stack(s) of <u class='infou'>Fighting Spirit</u>."
+            "When a character is hit or have their HP lowered, they gain <color style='color:#f29e38;'>4.0</color> stack(s) of <u class='infou'>Grit</u>.",
+            "When a character is hit or have their HP lowered, they gain <color style='color:#f29e38;'>4.0</color> stack(s) of <u class='infou'>Grit</u>, and any adjacent characters gain <color style='color:#f29e38;'>1.0</color> stack(s) of <u class='infou'>Grit</u>."
         ],
         "Effects": [
             60000005
@@ -1252,12 +1252,12 @@ var _blessing = [
         "Icon": "/IconRogueWarrior01.png",
         "Name": "Incremental Doomsday",
         "Desc": [
-            "After being hit, for each stack of <u class='infou'>Fighting Spirit</u> the character has, the character deals Additional DMG equal to <color style='color:#f29e38;'>4.0%</color> of their ATK to the attacker. This DMG will not be able to defeat the enemy.",
-            "After being hit, for each stack of <u class='infou'>Fighting Spirit</u> the character has, the character deals Additional DMG equal to <color style='color:#f29e38;'>4.0%</color> of their ATK plus <color style='color:#f29e38;'>2.0%</color> of the current HP loss to the attacker. This DMG will not be able to defeat the enemy."
+            "After being hit, for each stack of <u class='infou'>Grit</u> the character has, the character deals Additional DMG equal to <color style='color:#f29e38;'>4.0%</color> of their ATK to the attacker. This DMG will not be able to defeat the enemy.",
+            "After being hit, for each stack of <u class='infou'>Grit</u> the character has, the character deals Additional DMG equal to <color style='color:#f29e38;'>4.0%</color> of their ATK plus <color style='color:#f29e38;'>2.0%</color> of the current HP loss to the attacker. This DMG will not be able to defeat the enemy."
         ],
         "SimpleDesc": [
-            "After a character is hit, deal Additional DMG to the attacker based on their <u class='infou'>Fighting Spirit</u> stack.",
-            "After a character is hit, deal Additional DMG to the attacker based on their <u class='infou'>Fighting Spirit</u> stack, and the HP difference between the character's Max HP and current HP."
+            "After a character is hit, deal Additional DMG to the attacker based on their <u class='infou'>Grit</u> stack.",
+            "After a character is hit, deal Additional DMG to the attacker based on their <u class='infou'>Grit</u> stack, and the HP difference between the character's Max HP and current HP."
         ],
         "Effects": [
             60000005
@@ -1270,12 +1270,12 @@ var _blessing = [
         "Icon": "/IconRogueWarrior01.png",
         "Name": "Catastrophic Resonance",
         "Desc": [
-            "If a character attacks while having <u class='infou'>Fighting Spirit</u>, consumes HP equal to <color style='color:#f29e38;'>10.0%</color> of current HP and deals Additional DMG equal to <color style='color:#f29e38;'>60.0%</color> of the HP lost.",
-            "If a character attacks while having <u class='infou'>Fighting Spirit</u>, consumes HP equal to <color style='color:#f29e38;'>10.0%</color> of current HP and deals Additional DMG equal to <color style='color:#f29e38;'>60.0%</color> of the HP lost. For each stack of <u class='infou'>Fighting Spirit</u>, deals Additional DMG equal to <color style='color:#f29e38;'>1.0%</color> of the HP lost."
+            "If a character attacks while having <u class='infou'>Grit</u>, consumes HP equal to <color style='color:#f29e38;'>10.0%</color> of current HP and deals Additional DMG equal to <color style='color:#f29e38;'>60.0%</color> of the HP lost.",
+            "If a character attacks while having <u class='infou'>Grit</u>, consumes HP equal to <color style='color:#f29e38;'>10.0%</color> of current HP and deals Additional DMG equal to <color style='color:#f29e38;'>60.0%</color> of the HP lost. For each stack of <u class='infou'>Grit</u>, deals Additional DMG equal to <color style='color:#f29e38;'>1.0%</color> of the HP lost."
         ],
         "SimpleDesc": [
             "After a character attacks, consume their own HP to deal Additional DMG based on the HP difference between the character's Max HP and current HP.",
-            "After a character attacks, consume their own HP and deal Additional DMG based on the <u class='infou'>Fighting Spirit</u> stack, and the HP difference between the character's Max HP and current HP."
+            "After a character attacks, consume their own HP and deal Additional DMG based on the <u class='infou'>Grit</u> stack, and the HP difference between the character's Max HP and current HP."
         ],
         "Effects": [
             60000005
@@ -1288,12 +1288,12 @@ var _blessing = [
         "Icon": "/IconRogueWarrior02.png",
         "Name": "Indicative Depth of Field",
         "Desc": [
-            "For each stack of <u class='infou'>Fighting Spirit</u>, reduces the DMG taken by the character by <color style='color:#f29e38;'>0.8%</color>.",
-            "For each stack of <u class='infou'>Fighting Spirit</u>, reduces the DMG taken by characters by <color style='color:#f29e38;'>0.8%</color>. <u class='infou'>Fighting Spirit</u> can stack up to <color style='color:#f29e38;'>45.0</color> time(s)."
+            "For each stack of <u class='infou'>Grit</u>, reduces the DMG taken by the character by <color style='color:#f29e38;'>0.8%</color>.",
+            "For each stack of <u class='infou'>Grit</u>, reduces the DMG taken by characters by <color style='color:#f29e38;'>0.8%</color>. <u class='infou'>Grit</u> can stack up to <color style='color:#f29e38;'>45.0</color> time(s)."
         ],
         "SimpleDesc": [
-            "The higher the <u class='infou'>Fighting Spirit</u> stacks are, the less DMG the character takes.",
-            "The higher the <u class='infou'>Fighting Spirit</u> stacks are, the less DMG the character takes. <u class='infou'>Fighting Spirit</u> stack limit also increases."
+            "The higher the <u class='infou'>Grit</u> stacks are, the less DMG the character takes.",
+            "The higher the <u class='infou'>Grit</u> stacks are, the less DMG the character takes. <u class='infou'>Grit</u> stack limit also increases."
         ],
         "Effects": [
             60000005
@@ -3927,7 +3927,7 @@ var _blessingextra = {
         "Desc": "Buff brought by certain Hunt Blessings.<br>For each stack, increases CRIT Rate by 6.0% and CRIT DMG by 12.0%. Stacks up to 8.0 times. This buff can be transferred to allies when the next turn starts. Stacks reset when any ally is attacked."
     },
     "60000005": {
-        "Name": "Fighting Spirit",
+        "Name": "Grit",
         "Desc": "Buff brought by certain Destruction Blessings.<br>For each stack, increases ATK by 3.0% and DEF by 3.0%. Stacks up to 35.0 times."
     },
     "60000006": {
@@ -4230,6 +4230,58 @@ var _blessingextra = {
         "Name": "Crowd Control debuff",
         "Desc": "Freeze, Entanglement, Imprisonment, Dominated, Outrage, Strong Reverberation, and Alien Dream."
     },
+    "61000200": {
+        "Name": "Quake — Trait",
+        "Desc": "After a character is attacked, deals Quake DMG to the attacker, equal to 100.0%> of the character's Shield effect immediately after the attack. This DMG cannot defeat the enemy."
+    },
+    "61000201": {
+        "Name": "Dissociation — Trait",
+        "Desc": "After characters Freeze enemy targets that are not currently Frozen, there is a 30.0% base chance to inflict Dissociation to it, lasting for 1.0 turn(s)."
+    },
+    "61000202": {
+        "Name": "Suspicion — Trait",
+        "Desc": "Every time an enemy is afflicted with a DoT, apply 3.0 stack(s) of Suspicion. Every time the DoT refreshes, apply 1.0 stack(s) of Suspicion."
+    },
+    "61000203": {
+        "Name": "Dewdrop — Trait",
+        "Desc": "Charges Dewdrop when a character's HP is restored. The Charge value is equal to 50.0% of the amount of excess healing received."
+    },
+    "61000204": {
+        "Name": "Critical Boost — Trait",
+        "Desc": "When a character inflicts Weakness Break on a target, the character gains 1.0 stack(s) of Critical Boost."
+    },
+    "61000205": {
+        "Name": "Fighting Spirit — Trait",
+        "Desc": "Every time a character loses 30.0% of HP in total, they gain 1.0 stack(s) of Fighting Spirit."
+    },
+    "61000206": {
+        "Name": "Aftertaste — Trait",
+        "Desc": "When a character launches a follow-up attack, they deal Aftertaste DMG equal to 25.0%# of their ATK to the attacked enemy target for 1 time."
+    },
+    "61000207": {
+        "Name": "Spores — Trait",
+        "Desc": "For each Skill Point consumed by characters, apply 1.0 Spore(s) to 1.0 random enemy target(s)."
+    },
+    "61000208": {
+        "Name": "Brain in a Vat — Trait",
+        "Desc": "Every time characters unleash an Ultimate in a method other than via Brain in a Vat, charge Brain in a Vat by 20.0%."
+    },
+    "61000300": {
+        "Name": "Amber",
+        "Desc": "When a character with a Shield receives DMG that exceeds the max DMG that can be absorbed by the Shield, the excess DMG becomes invalid. 1 stack of this effect is consumed after each activation."
+    },
+    "61000301": {
+        "Name": "Purgatorial Eradication",
+        "Desc": "Increases Max HP by 150.0% and DMG dealt by 200.0%. Become immune to debuffs."
+    },
+    "61000302": {
+        "Name": "Levitation",
+        "Desc": "When attacking, Basic ATKs and Skills ignore 50.0% of the target's All-Type RES, and deal Additional DMG equal to 500.0% of the character's ATK to the attacked target. This effect only works on the latest target."
+    },
+    "61000303": {
+        "Name": "Central Link",
+        "Desc": "After being attacked by an ally, the attacked enemy and the enemy with the highest Max HP take Ultimate DMG equal to 200.0% of the attacker's ATK for once. This effect will be removed after it has been triggered 50.0 times across all enemies."
+    },
     "23003051": {
         "Name": "Carousal of Wantonness",
         "Desc": "Takes Wind DMG at the start of each turn for a certain number of turns. This effect can be stacked."
@@ -4238,12 +4290,52 @@ var _blessingextra = {
         "Name": "Carousal of Revelry",
         "Desc": "Takes Lightning DMG at the start of each turn for a certain number of turns. This effect can be stacked."
     },
+    "61000401": {
+        "Name": "Embrittlement",
+        "Desc": "SPD decreases by 10.0%. When 10.0 stack(s) of Embrittlement is present, remove Embrittlement and become Frozen, lasting for 1.0 turn(s)."
+    },
+    "61000402": {
+        "Name": "Chord",
+        "Desc": "Removed after using a Basic Attack and deal DMG to the attacked target based on the number of stacks."
+    },
+    "70000301": {
+        "Name": "Freeze",
+        "Desc": "Cannot take action for a certain number of turns and takes Additional Ice DMG at the beginning of each turn."
+    },
+    "70000302": {
+        "Name": "Follow-Up Usage",
+        "Desc": "After using a single-target ability, the unit will re-select the target and use the ability again."
+    },
+    "70000303": {
+        "Name": "Combat Demeanor",
+        "Desc": "The Silver Knight of Virtuous Gallantry will change their status throughout the fight:<br>Chivalric Wrath: Summons Speartip statues and takes less DMG from all sources. When 4 statues are on the field, the knight enters the Toughness Protection state.<br>Golden Harvest: Summons Shield statues and increases the knights DMG dealt from all sources.<br>Medal of Elegance: Summons The Honored statues. When statues exist on the field, the knight cannot be selected as a target."
+    },
+    "70000304": {
+        "Name": "Transfer",
+        "Desc": "Transfers Weakness Type to the target. The Weakness Type is returned after the target is defeated, additionally reducing Toughness."
+    },
+    "70000305": {
+        "Name": "Toughness Protection",
+        "Desc": "Toughness cannot be reduced."
+    },
     "23025014": {
-        "Name": "If We Walk in the Light",
+        "Name": "Walk in the Light",
         "Desc": "A Shield that absorbs DMG taken by all allies. Before the Shield is depleted or its effect expires, enemy targets' attacks won't reduce the Shielded allies' HP."
     },
     "10000015": {
         "Name": "Super Break DMG",
-        "Desc": "Super Break DMG increases with higher Break Effect, higher Toughness-Reducing DMG from this attack, and higher character levels.<br>Super Break DMG cannot CRIT Hit and is not affected by DMG Boost effects."
+        "Desc": "Super Break DMG increases with higher Break Effect, higher Toughness Reduction of the attack, and higher character levels.<br>Super Break DMG cannot CRIT Hit and is not affected by DMG Boost effects."
+    },
+    "280340111": {
+        "Name": "Winds of Fortune",
+        "Desc": "When this unit is attacked by a target that has entered the Gamble, it is guaranteed to receive the number 6 and use Defeat Penalty when the Gamble ends."
+    },
+    "280340112": {
+        "Name": "Fenge's Gift",
+        "Desc": "Each stack increases DMG received."
+    },
+    "280340113": {
+        "Name": "Fenge's Curse",
+        "Desc": "Each stack increases DMG received."
     }
 }

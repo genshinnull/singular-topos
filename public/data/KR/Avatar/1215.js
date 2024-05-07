@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121501": {
         "Pre": {
-            "Name": "명참천필(冥讖天筆)",
+            "Name": "Oracle Brush",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 한아 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 준다",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Hanya's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121502": {
         "Pre": {
-            "Name": "생멸속박",
+            "Name": "Samsara, Locked",
             "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 한아 공격력의 @<b>#1[p]</b>#만큼 물리 속성 피해를 주고, [부담] 상태에 빠트린다.<br>아군이 [부담] 상태의 적에게 일반 공격, 전투 스킬, 필살기를 2회 발동할 때마다 즉시 아군의 전투 스킬 포인트를 1pt 회복한다. [부담]은 가장 최근에 부여된 목표에게만 적용되고, 전투 스킬 포인트 회복 효과를 <b>#2[f]</b>회 발동하면 자동으로 해제된다",
+            "Type": "Skill",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Hanya's ATK to a single target enemy, then applies Burden to them.<br>For every 2 Basic ATKs, Skills, or Ultimates allies use on an enemy with Burden, allies will immediately recover 1 Skill Point. Burden is only active on the latest target it is applied to, and will be dispelled automatically after the Skill Point recovery effect has been triggered <b>#2[f]</b> times.",
             "Params": [
                 [
                     1.2,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "121503": {
         "Pre": {
-            "Name": "시왕의 칙령, 모두 복종하라",
+            "Name": "Ten-Lords' Decree, All Shall Obey",
             "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "강화",
-            "Desc": "지정된 단일 아군의 속도를 한아 속도의 @<b>#3[p]</b>#만큼 증가시키고, 해당 목표의 공격력을 @<b>#1[p]</b># 증가시킨다. 지속 시간: <b>#2[f]</b>턴",
+            "Type": "Ultimate",
+            "Tag": "Enhance",
+            "Desc": "Increases the SPD of a target ally by @<b>#3[p]</b># of Hanya's SPD and increases the same target ally's ATK by @<b>#1[p]</b>#, lasting for <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     0.36,
@@ -214,7 +214,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 140.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -226,11 +225,11 @@ var _avatarskill_ = {
     },
     "121504": {
         "Pre": {
-            "Name": "벌악",
+            "Name": "Sanction",
             "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "서포트",
-            "Desc": "아군이 [부담] 상태에 빠진 적에게 일반 공격, 전투 스킬, 필살기 발동 시, 가하는 피해가 @<b>#1[p]</b># 증가한다. 지속 시간: <b>#2[f]</b>턴",
+            "Type": "Talent",
+            "Tag": "Support",
+            "Desc": "When an ally uses a Basic ATK, Skill, or Ultimate on an enemy inflicted with Burden, the DMG dealt increases by @<b>#1[p]</b>#, lasting for <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     0.15,
@@ -305,11 +304,11 @@ var _avatarskill_ = {
     },
     "121506": {
         "Pre": {
-            "Name": "공격",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -326,11 +325,11 @@ var _avatarskill_ = {
     },
     "121507": {
         "Pre": {
-            "Name": "판명(判冥)",
+            "Name": "Netherworld Judgment",
             "MaxLevel": 1,
-            "Type": "비술",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "적을 바로 공격하며, 전투 진입 후 랜덤 단일 적에게 전투 스킬 효과와 동일한 [부담]을 부여한다",
+            "Desc": "Immediately attacks the enemy. After entering battle, applies Burden equivalent to that applied by the Skill to a random enemy.",
             "Params": [
                 []
             ],
@@ -356,18 +355,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "서기",
-                "Desc": "[부담]의 전투 스킬 포인트 회복 효과를 발동하는 단일 아군의 공격력이 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>1.0</color></b>턴",
+                "Name": "Scrivener",
+                "Desc": "Allies triggering Burden's Skill Point recovery effect have their ATK increased by <b><color style='color:#f29e38'>10.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
                 "Icon": "SkillIcon_1215_SkillTree1"
             },
             "Tree2": {
-                "Name": "명부",
-                "Desc": "[부담]을 보유한 적이 처치될 때, [부담] 효과로 모든 파티원의 전투 스킬 포인트 회복을 발동한 횟수가 <b><color style='color:#f29e38'>1.0</color></b>회 이하이면, 추가로 전투 스킬 포인트를 <b><color style='color:#f29e38'>1.0</color></b>pt 회복한다",
+                "Name": "Netherworld",
+                "Desc": "If the trigger count for the Burden's Skill Point recovery effect is <b><color style='color:#f29e38'>1.0</color></b> or lower when an enemy with Burden is defeated, then additionally recovers <b><color style='color:#f29e38'>1.0</color></b> Skill Point(s).",
                 "Icon": "SkillIcon_1215_SkillTree2"
             },
             "Tree3": {
-                "Name": "환생",
-                "Desc": "[부담]의 전투 스킬 포인트 회복 효과가 발동되면 자신의 에너지가 <b><color style='color:#f29e38'>2.0</color></b>pt 회복된다",
+                "Name": "Reanimated",
+                "Desc": "When Burden's Skill Point recovery effect is triggered, this character regenerates <b><color style='color:#f29e38'>2.0</color></b> Energy.",
                 "Icon": "SkillIcon_1215_SkillTree3"
             }
         }
@@ -378,48 +377,48 @@ var _avatarrank_ = {
     "121501": {
         "Pre": {
             "Rank": 1,
-            "Name": "일심(一心)",
-            "Desc": "필살기 효과를 보유한 아군이 적 처치 시, 한아의 행동 게이지가 <b><color style='color:#f29e38'>15.0%</color></b> 증가한다. 해당 효과는 턴마다 <b><color style='color:#f29e38'>1.0</color></b>회만 발동한다",
+            "Name": "One Heart",
+            "Desc": "When an ally with Hanya's Ultimate's effect defeats an enemy, Hanya's action is Advanced Forward by <b><color style='color:#f29e38'>15.0%</color></b>. This effect can only be triggered <b><color style='color:#f29e38'>1.0</color></b> time(s) per turn.",
             "Icon": "SkillIcon_1215_Rank1"
         }
     },
     "121502": {
         "Pre": {
             "Rank": 2,
-            "Name": "이관(二觀)",
-            "Desc": "전투 스킬 발동 후 속도가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>1.0</color></b>턴",
+            "Name": "Two Views",
+            "Desc": "After using the Skill, this character's SPD increases by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
             "Icon": "SkillIcon_1215_Rank2"
         }
     },
     "121503": {
         "Pre": {
             "Rank": 3,
-            "Name": "삼진(三塵)",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
+            "Name": "Three Temptations",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1215_BP"
         }
     },
     "121504": {
         "Pre": {
             "Rank": 4,
-            "Name": "사제(四諦)",
-            "Desc": "필살기 지속 시간이 추가로 <b><color style='color:#f29e38'>1.0</color></b>턴 증가한다",
+            "Name": "Four Truths",
+            "Desc": "The Ultimate's duration is additionally extended for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
             "Icon": "SkillIcon_1215_Rank4"
         }
     },
     "121505": {
         "Pre": {
             "Rank": 5,
-            "Name": "오음(五陰)",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
+            "Name": "Five Skandhas",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1215_Ultra"
         }
     },
     "121506": {
         "Pre": {
             "Rank": 6,
-            "Name": "육정(六正)",
-            "Desc": "특성의 피해 증가 효과가 추가로 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
+            "Name": "Six Reverences",
+            "Desc": "Increase the DMG Boost effect of the Talent by an additional <b><color style='color:#f29e38'>10.0%</color></b>.",
             "Icon": "SkillIcon_1215_Rank6"
         }
     }

@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "21002": "<i>「오늘 폼폼이 새 옷으로 갈아입었어~ 좋아 좋아~」<br>「오늘은 내 생일이야. 난 올해도 귀여워」<br>「나도 드디어드디어드디어 후배가 생겼다네! 그렇지, {NICKNAME}?」</i><br><br>망설임 없이 셔터를 계속 누른다.<br>당시의 즐거움을 담기 위해서야?<br>아니면 그때의 자신을 담기 위해서야?"
+    "21002": "<i>\"So happy I got to see Pom-Pom in new clothes today! I like it~\"<br>\"Today's my birthday! I'm still as cute as ever.\"<br>\"Today, I finally finally finally have a junior! Isn't that right, Trailblazer?\"</i><br><br>We click the shutter many times without thinking.<br>Do we do that to capture the happiness at that moment?<br>Or to capture ourselves at that moment?"
 }
 
 var _weaponskill_ = {
     "21002": {
         "Live": {
-            "Name": "지금 이 순간",
+            "Name": "At This Very Moment",
             "Desc": [
-                "장착한 캐릭터의 방어력이  <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>24.0%</color>  증가한다. 전투 진입 후 모든 아군의 모든 속성 저항이  <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color>  증가한다. 같은 유형의 스킬 효과는 중복 적용되지 않는다"
+                "Increases the wearer's DEF by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>24.0%</color> . After entering battle, increases All-Type RES of all allies by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> . Effects of the same type cannot stack."
             ]
         }
     }

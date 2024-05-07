@@ -54,7 +54,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Skill",
             "Tag": "Support",
-            "Desc": "After using her Skill, Ruan Mei gains Overtone, lasting for <b>#3[f]</b> turn(s). This duration decreases by 1 at the start of Ruan Mei's turn. When Ruan Mei has Overtone, all allies' DMG increases by @<b>#1[p]</b># and Weakness Break Efficiency increases by <b>#2[p]</b>.",
+            "Desc": "After using her Skill, Ruan Mei gains Overtone, lasting for <b>#3[f]</b> turn(s). This duration reduces by 1 at the start of Ruan Mei's every turn. When Ruan Mei has Overtone, all allies' DMG increases by @<b>#1[p]</b># and Weakness Break Efficiency increases by <b>#2[p]</b>.",
             "Params": [
                 [
                     0.16,
@@ -259,7 +259,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 130.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -375,7 +374,7 @@ var _avatarskill_ = {
             "MaxLevel": 1,
             "Type": "Technique",
             "Tag": "Enhance",
-            "Desc": "After using the Technique, gains Silken Serenade. At the start of the next battle, automatically triggers the Skill for <b>#1[f]</b> time(s) without consuming Skill Points.<br>In Simulated Universe, when Ruan Mei has Silken Serenade, the team actively attacking enemies will always be regarded as attacking their Weakness to enter battle, and this attack can reduce all enemies' Toughness regardless of Weakness types. When breaking Weakness, triggers Weakness Break Effect corresponding to the attacker's Type. For every Blessing in possession (up to a maximum of <b>#4[f]</b> Blessings), additionally increases the Toughness-Reducing DMG of this attack by <b>#2[p]</b>. After breaking an enemy target's Weakness, additionally deals to the enemy target Break DMG equal to <b>#3[p]</b> of Ruan Mei's Ice Break DMG.",
+            "Desc": "After using the Technique, gains Silken Serenade. At the start of the next battle, automatically triggers the Skill for <b>#1[f]</b> time(s) without consuming Skill Points.<br>In Simulated Universe or Divergent Universe, when Ruan Mei has Silken Serenade, the team actively attacking enemies will always be regarded as attacking their Weakness to enter battle, and this attack can reduce all enemies' Toughness regardless of Weakness types. When breaking Weakness, triggers Weakness Break Effect corresponding to the attacker's Type. For every Blessing in possession (up to a maximum of <b>#4[f]</b> Blessings), additionally increases the Toughness Reduction of this attack by <b>#2[p]</b>. After breaking an enemy target's Weakness, additionally deals to the enemy target Break DMG equal to <b>#3[p]</b> of Ruan Mei's Ice Break DMG.",
             "Params": [
                 [
                     1.0,

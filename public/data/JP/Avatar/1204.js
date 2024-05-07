@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120401": {
         "Pre": {
-            "Name": "電光石火",
+            "Name": "Glistening Light",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体に景元の攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Jing Yuan deals Lightning DMG equal to @ <b>#1[p]</b> # of his ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120402": {
         "Pre": {
-            "Name": "紫霄の雷鳴",
+            "Name": "Rifting Zenith",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "全体攻撃",
-            "Desc": "敵全体に景元の攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与え、「神君」の次ターンの攻撃段数+ <b>#2[f]</b> 。",
+            "Type": "Skill",
+            "Tag": "AoE",
+            "Desc": "Deals Lightning DMG equal to @ <b>#1[p]</b> # of Jing Yuan's ATK to all enemies and increases Lightning-Lord's Hits Per Action by  <b>#2[f]</b>  for the next turn.",
             "Params": [
                 [
                     0.5,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "120403": {
         "Pre": {
-            "Name": "我が身の輝き",
+            "Name": "Lightbringer",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "全体攻撃",
-            "Desc": "敵全体に景元の攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与え、「神君」の次ターンの攻撃段数+ <b>#2[f]</b> 。",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Deals Lightning DMG equal to @ <b>#1[p]</b> # of Jing Yuan's ATK to all enemies and increases Lightning-Lord's Hits Per Action by  <b>#2[f]</b>  for the next turn.",
             "Params": [
                 [
                     1.2,
@@ -199,7 +199,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 130.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -211,11 +210,11 @@ var _avatarskill_ = {
     },
     "120404": {
         "Pre": {
-            "Name": "退魔の形神",
+            "Name": "Prana Extirpated",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "バウンド",
-            "Desc": "戦闘開始時に「神君」を召喚する。「神君」の初期速度は <b>#1[f]</b> 、初期攻撃段数は <b>#4[f]</b> 。「神君」が行動すると<u>追加攻撃</u>を行い、1段の攻撃でランダムな敵単体に景元の攻撃力@ <b>#2[p]</b> #分の雷属性ダメージを与え、隣接する敵にメインターゲットに対する <b>#5[p]</b> 分の雷属性ダメージを与える。<br>「神君」の攻撃段数は最大で <b>#6[f]</b> 段。攻撃段数が1増えるごとに速度+ <b>#3[f]</b> 。神君の行動終了後、速度と攻撃段数が初期状態に戻る。<br>景元が<u>戦闘不能状態</u>になると「神君」は消える。<br>景元が<u>行動制限系デバフ</u>を受けている間、「神君」も行動できない。<br><br>@<b>追加攻撃</b>#<br>条件を満たした時に自動で発動し、さらにターゲットに攻撃を1回行う。<br><br>@<b>戦闘不能状態</b>#<br>味方の残りHPが0になるとこの特殊状態に入る。この状態のキャラは戦闘を続けることができない。<br><br>@<b>行動制限系デバフ</b>#<br>凍結、もつれ、禁錮、支配、怒噪、強烈震とう、異夢。",
+            "Type": "Talent",
+            "Tag": "Bounce",
+            "Desc": "Summons Lightning-Lord at the start of the battle. Lightning-Lord has  <b>#1[f]</b>  base SPD and  <b>#4[f]</b>  base Hits Per Action. When the Lightning-Lord takes action, its hits are considered as <u>follow-up attacks</u>, with each hit dealing Lightning DMG equal to @ <b>#2[p]</b> # of Jing Yuan's ATK to a random single enemy, and enemies adjacent to it also receive Lightning DMG equal to  <b>#5[p]</b>  of the DMG dealt to the target enemy.<br>The Lightning-Lord's Hits Per Action can reach a max of  <b>#6[f]</b> . Every time Lightning-Lord's Hits Per Action increases by 1, its SPD increases by  <b>#3[f]</b> . After the Lightning-Lord's action ends, its SPD and Hits Per Action return to their base values.<br>When Jing Yuan is <u>knocked down</u>, the Lightning-Lord will disappear.<br>When Jing Yuan is affected by <u>Crowd Control debuff</u>, the Lightning-Lord is unable to take action.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.<br><br>@<b>Downed State</b>#<br>An ally will be incapacitated once their HP is reduced to 0.<br><br>@<b>Crowd Control debuff</b>#<br>Freeze, Entanglement, Imprisonment, Dominated, Outrage, Strong Reverberation, and Alien Dream.",
             "Params": [
                 [
                     60.0,
@@ -350,11 +349,11 @@ var _avatarskill_ = {
     },
     "120406": {
         "Pre": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -371,11 +370,11 @@ var _avatarskill_ = {
     },
     "120407": {
         "Pre": {
-            "Name": "摂召威霊",
+            "Name": "Spirit Invocation",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "強化",
-            "Desc": "秘技を使用した後、次の戦闘開始時、「神君」の1ターン目の攻撃段数+ <b>#1[f]</b> 。",
+            "Type": "Technique",
+            "Tag": "Enhance",
+            "Desc": "After the Technique is used, the Lightning-Lord's Hits Per Action in the first turn increases by  <b>#1[f]</b>  at the start of the next battle.",
             "Params": [
                 [
                     3.0
@@ -403,18 +402,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "破陣",
-                "Desc": "「神君」の次のターンの攻撃段数が <b><color style='color:#f29e38'>6.0</color></b> 以上の場合、神君の次のターンの会心ダメージ+ <b><color style='color:#f29e38'>25.0%</color></b> 。",
+                "Name": "Battalia Crush",
+                "Desc": "If the Lightning-Lord's Hits Per Action is greater or equal to  <b><color style='color:#f29e38'>6.0</color></b>  in the next turn, its CRIT DMG increases by  <b><color style='color:#f29e38'>25.0%</color></b>  for the next turn.",
                 "Icon": "SkillIcon_1204_SkillTree1"
             },
             "Tree2": {
-                "Name": "先見",
-                "Desc": "戦闘開始時、EPを <b><color style='color:#f29e38'>15.0</color></b> 回復する。",
+                "Name": "Savant Providence",
+                "Desc": "At the start of the battle, immediately regenerates  <b><color style='color:#f29e38'>15.0</color></b>  Energy.",
                 "Icon": "SkillIcon_1204_SkillTree2"
             },
             "Tree3": {
-                "Name": "遣将",
-                "Desc": "戦闘スキルを発動した後、会心率+ <b><color style='color:#f29e38'>10.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
+                "Name": "War Marshal",
+                "Desc": "After the Skill is used, the CRIT Rate increases by  <b><color style='color:#f29e38'>10.0%</color></b>  for  <b><color style='color:#f29e38'>2.0</color></b>  turn(s).",
                 "Icon": "SkillIcon_1204_SkillTree3"
             }
         }
@@ -425,48 +424,48 @@ var _avatarrank_ = {
     "120401": {
         "Pre": {
             "Rank": 1,
-            "Name": "流星雷霆<br>山をも砕く",
-            "Desc": "「神君」が攻撃を行う時、指定した敵単体に隣接する敵に対するダメージ倍率が、メインターゲットに対するダメージ倍率 <b><color style='color:#f29e38'>25.0%</color></b> 分アップする。",
+            "Name": "Slash, Seas Split",
+            "Desc": "When Lightning-Lord attacks, the DMG multiplier on enemies adjacent to the target enemy increases by an extra amount equal to  <b><color style='color:#f29e38'>25.0%</color></b>  of the DMG multiplier against the target enemy.",
             "Icon": "SkillIcon_1204_Rank1"
         }
     },
     "120402": {
         "Pre": {
             "Rank": 2,
-            "Name": "振るいし矛<br>地動かし天開く",
-            "Desc": "「神君」が行動した後、景元の通常攻撃、戦闘スキル、必殺技の与ダメージ+ <b><color style='color:#f29e38'>20.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
+            "Name": "Swing, Skies Squashed",
+            "Desc": "After Lightning-Lord takes action, DMG caused by Jing Yuan's Basic ATK, Skill, and Ultimate increases by  <b><color style='color:#f29e38'>20.0%</color></b>  for  <b><color style='color:#f29e38'>2.0</color></b>  turn(s).",
             "Icon": "SkillIcon_1204_Rank2"
         }
     },
     "120403": {
         "Pre": {
             "Rank": 3,
-            "Name": "峰を移りし激雷<br>天穿つ",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "Strike, Suns Subdued",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_1204_Ultra"
         }
     },
     "120404": {
         "Pre": {
             "Rank": 4,
-            "Name": "刃、雲を巻き<br>玉沙に落ちる",
-            "Desc": "「神君」が1段の攻撃を行うたび、景元はEPを <b><color style='color:#f29e38'>2.0</color></b> 回復する。",
+            "Name": "Spin, Stars Sieged",
+            "Desc": "For each hit performed by the Lightning-Lord when it takes action, Jing Yuan regenerates  <b><color style='color:#f29e38'>2.0</color></b>  Energy.",
             "Icon": "SkillIcon_1204_Rank4"
         }
     },
     "120405": {
         "Pre": {
             "Rank": 5,
-            "Name": "百戦経て捨てし躯<br>生死軽んず",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "Stride, Spoils Seized",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_1204_BP"
         }
     },
     "120406": {
         "Pre": {
             "Rank": 6,
-            "Name": "威光纏う神霊<br>敵屠る",
-            "Desc": "「神君」が1段の攻撃を行うたび、メインターゲットを被ダメージアップ状態にする。<br>被ダメージアップ状態の敵の被ダメージ+ <b><color style='color:#f29e38'>12.0%</color></b> 、「神君」のその回の攻撃が終了するまで継続、最大で <b><color style='color:#f29e38'>3.0</color></b> 回累積できる。",
+            "Name": "Sweep, Souls Slain",
+            "Desc": "Each hit performed by the Lightning-Lord when it takes action will make the target enemy Vulnerable.<br>While Vulnerable, enemies receive  <b><color style='color:#f29e38'>12.0%</color></b>  more DMG until the end of the Lightning-Lord's current turn, stacking up to  <b><color style='color:#f29e38'>3.0</color></b>  time(s).",
             "Icon": "SkillIcon_1204_Rank6"
         }
     }

@@ -324,7 +324,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 140.0,
             "AttackType": "Ultra",
             "Stance": [
                 2.0,
@@ -515,7 +514,7 @@ var _avatarskill_ = {
             "MaxLevel": 1,
             "Type": "Technique",
             "Tag": "Impair",
-            "Desc": "After using this Technique, creates a dimension around Jingliu that lasts for <b>#3[f]</b> seconds, and all enemies in this dimension will become Frozen. After entering combat with enemies in the dimension, Jingliu immediately regenerates <b>#6[f]</b> Energy and obtains <b>#1[f]</b> stack(s) of Syzygy, with a <b>#2[p]</b> <u>base chance</u> of Freezing enemy targets for <b>#4[f]</b> turn(s). While Frozen, enemy targets cannot take action, and receive Ice <u>Additional DMG</u> equal to <b>#5[p]</b> of Jingliu's ATK at the start of every turn. Only 1 dimension created by allies can exist at the same time.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
+            "Desc": "After using this Technique, creates a special dimension around Jingliu that lasts for <b>#3[f]</b> seconds, and all enemies in this special dimension will become Frozen. After entering combat with enemies in the special dimension, Jingliu immediately regenerates <b>#6[f]</b> Energy and obtains <b>#1[f]</b> stack(s) of Syzygy, with a <b>#2[p]</b> <u>base chance</u> of Freezing enemy targets for <b>#4[f]</b> turn(s). While Frozen, enemy targets cannot take action, and receive Ice <u>Additional DMG</u> equal to <b>#5[p]</b> of Jingliu's ATK at the start of every turn. Only 1 dimension created by allies can exist at the same time.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     1.0,

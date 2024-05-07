@@ -214,7 +214,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 130.0,
             "AttackType": "Ultra",
             "Stance": [
                 3.0,
@@ -230,7 +229,7 @@ var _avatarskill_ = {
             "MaxLevel": 15,
             "Type": "Talent",
             "Tag": "Enhance",
-            "Desc": "Basic ATK additionally deals Imaginary DMG equal to @<b>#1[p]</b># of Yukong's ATK, and increases the Toughness-Reducing DMG of this attack by <b>#2[p]</b>. This effect can be triggered again after <b>#3[f]</b> turn(s).",
+            "Desc": "Basic ATK additionally deals Imaginary DMG equal to @<b>#1[p]</b># of Yukong's ATK, and increases the Toughness Reduction of this attack by <b>#2[p]</b>. This effect can be triggered again after <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     0.4,
@@ -341,7 +340,7 @@ var _avatarskill_ = {
     },
     "120707": {
         "Pre": {
-            "Name": "Chasing the Wind",
+            "Name": "Windchaser",
             "MaxLevel": 1,
             "Type": "Technique",
             "Tag": "Enhance",

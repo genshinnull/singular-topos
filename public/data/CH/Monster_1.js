@@ -3,7 +3,7 @@
 var _kingdoms = [
     {
         "_id": 9999,
-        "Name": "<b>2.2 新增</b>"
+        "Name": "<b>2.3 新增</b>"
     },
     {
         "_id": 1000,
@@ -966,6 +966,58 @@ var _monster = {
         "Figure": "monsterfigure/Monster_1004010.png",
         "IsIllusion": 1
     },
+    "100401401": {
+        "_id": 100401401,
+        "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
+        "Name": "无望冽风的幻灭者",
+        "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>无望冽风的幻灭者秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
+        "Stats": {
+            "HP": 65.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "Stance": -4.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            100401401,
+            100401402,
+            100401403,
+            100401404,
+            100401405,
+            100401406,
+            100401407,
+            100401409,
+            100401410,
+            100401411,
+            100401412,
+            100401413,
+            100401414
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1004010.png",
+        "Figure": "monsterfigure/Monster_1004010.png",
+        "New": true
+    },
     "1004020": {
         "_id": 1004020,
         "Key": "Monster_W1_Gepard_00_Config",
@@ -1265,6 +1317,46 @@ var _monster = {
         "Icon": "mostericon/Monster_1003020.png",
         "Figure": "monsterfigure/Monster_1004020.png",
         "IsIllusion": 1
+    },
+    "1004026": {
+        "_id": 1004026,
+        "Key": "Monster_W1_Gepard_00_IF_04_Config",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会为士兵提供抵挡攻击伤害的护盾。",
+        "Stats": {
+            "HP": 30.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 125.0,
+            "Stance": 20.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "Skills": [
+            100402601,
+            100402602,
+            100402603,
+            100402608,
+            100402607
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1003020.png",
+        "Figure": "monsterfigure/Monster_1004020.png",
+        "New": true
     },
     "1004027": {
         "_id": 1004027,
@@ -1633,6 +1725,61 @@ var _monster = {
         "Icon": "mostericon/Monster_1005010.png",
         "Figure": "monsterfigure/Monster_1005010.png",
         "IsIllusion": 1
+    },
+    "100501401": {
+        "_id": 100501401,
+        "Key": "Monster_W1_CocoliaP2_00_IF_02_Config",
+        "Name": "无望冽风的幻灭者 · 虚妄之母",
+        "Desc": "受「星核」漫溢的裂界能量同化之后，大守护者幻化为操控虚数能量的歌者，亦是祂所承诺的「新世界」的代言人。",
+        "Stats": {
+            "HP": 65.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 125.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "Stance": -4.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            100501402,
+            100501403,
+            100501405,
+            100501407,
+            100501408,
+            100501409,
+            100501411,
+            100501401,
+            100501404,
+            100501406,
+            100501410,
+            100501413,
+            100501414,
+            100501415,
+            100501416,
+            100501417
+        ],
+        "Rank": "BigBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1005010.png",
+        "Figure": "monsterfigure/Monster_1005010.png",
+        "New": true
     },
     "1012010": {
         "_id": 1012010,
@@ -4841,7 +4988,7 @@ var _monster = {
         "Name": "丰饶玄鹿",
         "Desc": "由「建木」化生，拱卫其根系的灵瑞之兽，履迹所之，和泽滋生，枝杪郁敷。<br>自毁于太古时代的战争后，「建木」终于在星核的修补下再度生长。彼时仙人们所造的珍禽奇兽纷至沓来，宛如旧梦重临。",
         "Stats": {
-            "HP": 27.5,
+            "HP": 32.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 115.0,
@@ -4879,6 +5026,58 @@ var _monster = {
         "Icon": "mostericon/Monster_2024010.png",
         "Figure": "monsterfigure/Monster_2024010.png"
     },
+    "2024015": {
+        "_id": 2024015,
+        "Key": "Monster_W2_Xuanlu_10_Config_RL",
+        "Name": "丰饶玄鹿（完整）",
+        "Desc": "代码受到影响后的完整投影。参照本体为由「建木」化生，拱卫其根系的灵瑞之兽，履迹所之，和泽滋生，枝杪郁敷。<br>自毁于太古时代的战争后，「建木」终于在星核的修补下再度生长。彼时仙人们所造的珍禽奇兽纷至沓来，宛如旧梦重临。",
+        "Stats": {
+            "HP": 7.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 14.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "Frozen": 0.5,
+            "Confine": 0.5
+        },
+        "HPCount": 3,
+        "Skills": [
+            202401505,
+            202401506,
+            202401507,
+            202401508,
+            202401510,
+            202401511,
+            202401512,
+            202401513,
+            202401514,
+            202401501,
+            202401502,
+            202401503,
+            202401504,
+            202401509
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2024010.png",
+        "Figure": "monsterfigure/Monster_2024010.png",
+        "New": true,
+        "IsComplete": 1
+    },
     "2024020": {
         "_id": 2024020,
         "Key": "Monster_W2_Fuyan_00_Config",
@@ -4907,6 +5106,36 @@ var _monster = {
         "Icon": "mostericon/Monster_2024020.png",
         "Figure": "monsterfigure/Monster_2024020.png",
         "Csxylic": "SCTheXianzhouLuofu/2024020"
+    },
+    "2024021": {
+        "_id": 2024021,
+        "Key": "Monster_W2_Fuyan_00_Config_RLBoss",
+        "Name": "浮烟（完整）",
+        "Desc": "代码受到影响后的完整投影。参照本体为大岁阳「燎原」的碎片。融聚众多岁阳碎片，试图重现「燎原」之气魄。",
+        "Stats": {
+            "HP": 15.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 0.0
+        },
+        "Weak": [],
+        "RESBase": {},
+        "StatusRESBase": 1.0,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "Skills": [
+            202402101,
+            202402102,
+            202402103
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2024020.png",
+        "Figure": "monsterfigure/Monster_2024020.png",
+        "New": true,
+        "IsComplete": 1
     },
     "3001010": {
         "_id": 3001010,
@@ -5052,7 +5281,6 @@ var _monster = {
         "Camp": 10,
         "Icon": "mostericon/Monster_3002020.png",
         "Figure": "monsterfigure/Monster_3002020.png",
-        "New": true,
         "Csxylic": "SCDreamjoltTroupe/3002020"
     },
     "3002030": {
@@ -5178,6 +5406,35 @@ var _monster = {
         "Camp": 0,
         "Icon": "mostericon/Monster_3002050.png",
         "Figure": "monsterfigure/Monster_3002050.png"
+    },
+    "3002052": {
+        "_id": 3002052,
+        "Key": "Monster_W3_Junk_00_Config",
+        "Name": "王下一桶",
+        "Desc": "于虚构中诞生的古怪之物，它的故事记录于无名的史书：孤高悍勇的一桶承载着垃圾之王的使命，寻觅强而有力的战士，扫除危害世间的废料。",
+        "Stats": {
+            "HP": 150.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 12.0
+        },
+        "StatsExtra": {
+            "SPD": -24.0,
+            "Stance": 28.0
+        },
+        "Weak": [],
+        "RESBase": {},
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300205201,
+            300205202,
+            300205203
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3002052.png",
+        "New": true
     },
     "3002089": {
         "_id": 3002089,
@@ -5487,8 +5744,7 @@ var _monster = {
         "Rank": "Elite",
         "Camp": 10,
         "Icon": "mostericon/Monster_3003030.png",
-        "Figure": "monsterfigure/Monster_3003030.png",
-        "New": true
+        "Figure": "monsterfigure/Monster_3003030.png"
     },
     "3003031": {
         "_id": 3003031,
@@ -5532,6 +5788,89 @@ var _monster = {
             0
         ]
     },
+    "3003032": {
+        "_id": 3003032,
+        "Key": "Monster_W3_Figure_02_Config_RLElite",
+        "Name": "「身陷樊笼的往昔」（错误）",
+        "Desc": "代码受到影响后的错误投影。参照本体为美梦剧团中扮饰囚徒的艺者。本应于「谐乐大典」之中献演，如今却被「秩序」所缚，上演着关于「过去」的剧目。往昔是不朽的锁链，安宁的火苗在笼中点亮，以烛光招引司狱的权臣。",
+        "Stats": {
+            "HP": 22.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            300303201,
+            300303202,
+            300303203,
+            300303204,
+            300303206,
+            300303205,
+            300303207
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3003030.png",
+        "Figure": "monsterfigure/Monster_3003030.png",
+        "New": true,
+        "IsBug": 1
+    },
+    "3003033": {
+        "_id": 3003033,
+        "Key": "Monster_W3_Figure_02_Config_RLElite",
+        "Name": "「身陷樊笼的往昔」（错误）",
+        "Desc": "代码受到影响后的错误投影。参照本体为美梦剧团中扮饰囚徒的艺者。本应于「谐乐大典」之中献演，如今却被「秩序」所缚，上演着关于「过去」的剧目。往昔是不朽的锁链，安宁的火苗在笼中点亮，以烛光招引司狱的权臣。",
+        "Stats": {
+            "HP": 9.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 12.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.5
+        },
+        "HPCount": 3,
+        "Skills": [
+            300303301,
+            300303302,
+            300303303,
+            300303304,
+            300303305,
+            300303306,
+            300303307
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3003030.png",
+        "Figure": "monsterfigure/Monster_3003030.png",
+        "IsBug": 1
+    },
     "3003040": {
         "_id": 3003040,
         "Key": "Monster_W3_Figure_00_Config",
@@ -5568,8 +5907,7 @@ var _monster = {
         "Rank": "Elite",
         "Camp": 10,
         "Icon": "mostericon/Monster_3003040.png",
-        "Figure": "monsterfigure/Monster_3003040.png",
-        "New": true
+        "Figure": "monsterfigure/Monster_3003040.png"
     },
     "3003041": {
         "_id": 3003041,
@@ -5613,6 +5951,91 @@ var _monster = {
             0
         ]
     },
+    "3003042": {
+        "_id": 3003042,
+        "Key": "Monster_W3_Figure_00_Config_RLElite",
+        "Name": "「同音共律的来日」（错误）",
+        "Desc": "代码受到影响后的错误投影。参照本体为美梦剧团中演奏谐乐的琴师。本应于「谐乐大典」之中献奏，如今却被「秩序」所缚，上演着关于「未来」的剧目。来日是永恒的长歌，幸福的愿景汇于弦上，以琴声呼唤谱曲的君王。",
+        "Stats": {
+            "HP": 16.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            300304201,
+            300304202,
+            300304203,
+            300304204,
+            300304205,
+            300304208,
+            300304206,
+            300304207
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3003040.png",
+        "Figure": "monsterfigure/Monster_3003040.png",
+        "New": true,
+        "IsBug": 1
+    },
+    "3003043": {
+        "_id": 3003043,
+        "Key": "Monster_W3_Figure_00_Config_RLElite",
+        "Name": "「同音共律的来日」（错误）",
+        "Desc": "代码受到影响后的错误投影。参照本体为美梦剧团中演奏谐乐的琴师。本应于「谐乐大典」之中献奏，如今却被「秩序」所缚，上演着关于「未来」的剧目。来日是永恒的长歌，幸福的愿景汇于弦上，以琴声呼唤谱曲的君王。",
+        "Stats": {
+            "HP": 9.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 12.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.75
+        },
+        "HPCount": 3,
+        "Skills": [
+            300304301,
+            300304302,
+            300304303,
+            300304304,
+            300304305,
+            300304308,
+            300304306,
+            300304307
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3003040.png",
+        "Figure": "monsterfigure/Monster_3003040.png",
+        "IsBug": 1
+    },
     "3003050": {
         "_id": 3003050,
         "Key": "Monster_W3_Figure_01_Config",
@@ -5649,8 +6072,7 @@ var _monster = {
         "Rank": "Elite",
         "Camp": 10,
         "Icon": "mostericon/Monster_3003050.png",
-        "Figure": "monsterfigure/Monster_3003050.png",
-        "New": true
+        "Figure": "monsterfigure/Monster_3003050.png"
     },
     "3003051": {
         "_id": 3003051,
@@ -5694,6 +6116,89 @@ var _monster = {
             0
         ]
     },
+    "3003052": {
+        "_id": 3003052,
+        "Key": "Monster_W3_Figure_01_Config_RLElite",
+        "Name": "「醉于盛会的此刻」（错误）",
+        "Desc": "代码受到影响后的错误投影。参照本体为美梦剧团中取悦宾客的酒侍。本应于「谐乐大典」之中献杯，如今却被「秩序」所缚，上演着关于「当下」的剧目。此刻是彻夜的欢宴，喜乐的渴望在杯中荡漾，以佳酿进献设宴的主人。",
+        "Stats": {
+            "HP": 16.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            300305201,
+            300305202,
+            300305204,
+            300305205,
+            300305203,
+            300305206,
+            300305207
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3003050.png",
+        "Figure": "monsterfigure/Monster_3003050.png",
+        "New": true,
+        "IsBug": 1
+    },
+    "3003053": {
+        "_id": 3003053,
+        "Key": "Monster_W3_Figure_01_Config_RLElite",
+        "Name": "「醉于盛会的此刻」（错误）",
+        "Desc": "代码受到影响后的错误投影。参照本体为美梦剧团中取悦宾客的酒侍。本应于「谐乐大典」之中献杯，如今却被「秩序」所缚，上演着关于「当下」的剧目。此刻是彻夜的欢宴，喜乐的渴望在杯中荡漾，以佳酿进献设宴的主人。",
+        "Stats": {
+            "HP": 9.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 12.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.5
+        },
+        "HPCount": 3,
+        "Skills": [
+            300305301,
+            300305302,
+            300305304,
+            300305305,
+            300305303,
+            300305306,
+            300305307
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3003050.png",
+        "Figure": "monsterfigure/Monster_3003050.png",
+        "IsBug": 1
+    },
     "3004010": {
         "_id": 3004010,
         "Key": "Monster_W3_FigureBoss_00_Config",
@@ -5724,8 +6229,38 @@ var _monster = {
         "HPForTrend": [
             33,
             11
+        ]
+    },
+    "3004011": {
+        "_id": 3004011,
+        "Key": "Monster_W3_FigureBoss_00_Config_RLBOSS",
+        "Name": "昔在、今在、永在的剧目（完整）",
+        "Desc": "代码受到影响后的错误投影。参照本体为美梦剧团的演员们，蒙受了「秩序」的恩典，化作宣明法度的傀儡。它们在至高的诫命下起舞，献演迎接乐园的剧目。",
+        "Stats": {
+            "HP": 24.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 0.0,
+            "Stance": 0.0
+        },
+        "Weak": [],
+        "RESBase": {},
+        "StatusRESBase": 0.2,
+        "HPCount": 3,
+        "Skills": [
+            300401101,
+            300401102,
+            300401103,
+            300401104,
+            300401105,
+            300401106
         ],
-        "New": true
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/BattleEvent_Marionette.png",
+        "Figure": "monsterfigure/Monster_Marionette.png",
+        "New": true,
+        "IsComplete": 1
     },
     "3011010": {
         "_id": 3011010,
@@ -5940,8 +6475,7 @@ var _monster = {
         "Rank": "MinionLv2",
         "Camp": 11,
         "Icon": "mostericon/Monster_3012040.png",
-        "Figure": "monsterfigure/Monster_3012040.png",
-        "New": true
+        "Figure": "monsterfigure/Monster_3012040.png"
     },
     "3013010": {
         "_id": 3013010,
@@ -6174,6 +6708,52 @@ var _monster = {
         "Figure": "monsterfigure/Monster_3014020.png",
         "IsComplete": 1
     },
+    "3014024": {
+        "_id": 3014024,
+        "Key": "Monster_W3_Death_00_Config_StarBattle",
+        "Name": "忆域迷因「何物朝向死亡」",
+        "Desc": "蕴含特定认知的实体，由忆域中的潜意识碎片堆积而成。<br>神秘危险的忆域迷因，被视作梦中不应存在的「死亡」。它的邪影游荡于十二时分，所及之处必有不测之祸，以利刃散布噩耗，以死荫笼罩美梦。",
+        "Stats": {
+            "HP": 22.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 24.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "Frozen": 0.5,
+            "Entangle": 0.5
+        },
+        "HPCount": 2,
+        "Skills": [
+            301402401,
+            301402402,
+            301402403,
+            301402404,
+            301402405,
+            301402406,
+            301402407,
+            301402409,
+            301402408
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 11,
+        "Icon": "mostericon/Monster_3014020.png",
+        "Figure": "monsterfigure/Monster_3014020.png",
+        "New": true
+    },
     "3021020": {
         "_id": 3021020,
         "Key": "Monster_W2_ArgentiTotem_01_Config",
@@ -6244,6 +6824,39 @@ var _monster = {
         "Icon": "mostericon/Monster_3021020.png",
         "Figure": "monsterfigure/Monster_3021020.png"
     },
+    "3021022": {
+        "_id": 3021022,
+        "Key": "Monster_W2_ArgentiTotem_01_Config_IF",
+        "Name": "「授勋」",
+        "Desc": "「授勋」的雕塑：传言曾有一朵被女神亲吻过的玫瑰，它的美永不凋零。",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 90.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "Skills": [
+            302102201,
+            302102202
+        ],
+        "Rank": "Minion",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3021020.png",
+        "Figure": "monsterfigure/Monster_3021020.png"
+    },
     "3021030": {
         "_id": 3021030,
         "Key": "Monster_W2_ArgentiTotem_00_Config",
@@ -6305,6 +6918,38 @@ var _monster = {
         "Skills": [
             302103101,
             302103102
+        ],
+        "Rank": "Minion",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3021030.png",
+        "Figure": "monsterfigure/Monster_3021030.png"
+    },
+    "3021032": {
+        "_id": 3021032,
+        "Key": "Monster_W2_ArgentiTotem_00_Config_IF",
+        "Name": "「枪尖」",
+        "Desc": "「枪」的雕塑；萦绕着纯美灵魂，枪与盾相依，枪是击破黯淡的勇气。",
+        "Stats": {
+            "HP": 3.75,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "Skills": [
+            302103201,
+            302103202
         ],
         "Rank": "Minion",
         "Camp": 0,
@@ -6381,14 +7026,46 @@ var _monster = {
         "Icon": "mostericon/Monster_3021040.png",
         "Figure": "monsterfigure/Monster_3021040.png"
     },
+    "3021042": {
+        "_id": 3021042,
+        "Key": "Monster_W2_ArgentiTotem_02_Config_IF",
+        "Name": "「盾」",
+        "Desc": "「盾」的雕塑；萦绕着纯美灵魂，枪与盾相依，盾是捍卫生灵的决心。",
+        "Stats": {
+            "HP": 4.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 90.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "Skills": [
+            302104201,
+            302104202
+        ],
+        "Rank": "Minion",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3021040.png",
+        "Figure": "monsterfigure/Monster_3021040.png"
+    },
     "3022010": {
         "_id": 3022010,
         "Key": "Monster_W3_SundayPart_00_Config",
-        "Name": "匹诺康尼Boss的召唤物",
-        "Desc": "……",
+        "Name": "旧梦的回声",
+        "Desc": "某人对至亲记忆之余音。迢迢长夜里，它们与他同在——昔在、今在，以后永在。",
         "Stats": {
             "HP": 3.0,
-            "ATK": 18.0,
+            "ATK": 19.565279999999998,
             "DEF": 1.0,
             "SPD": 144.0,
             "Stance": 3.0
@@ -6412,8 +7089,7 @@ var _monster = {
         "Rank": "MinionLv2",
         "Camp": 0,
         "Icon": "mostericon/Monster_3022010.png",
-        "Figure": "monsterfigure/Monster_3022010.png",
-        "New": true
+        "Figure": "monsterfigure/Monster_3022010.png"
     },
     "3024010": {
         "_id": 3024010,
@@ -6544,6 +7220,67 @@ var _monster = {
         "Camp": 0,
         "Icon": "mostericon/Monster_3024010.png",
         "Figure": "monsterfigure/Monster_3024010.png"
+    },
+    "3024013": {
+        "_id": 3024013,
+        "Key": "Monster_W2_Argenti_00_Config_IF",
+        "Name": "芒寒色正的银骑士",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
+        "Stats": {
+            "HP": 62.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 105.0,
+            "Stance": 28.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            302401301,
+            302401302,
+            302401305,
+            302401311,
+            302401312,
+            302401313,
+            302401314,
+            302401315,
+            302401316,
+            302401317,
+            302401319,
+            302401303,
+            302401304,
+            302401306,
+            302401307,
+            302401308,
+            302401310,
+            302401318,
+            302401320,
+            302401321,
+            302401322,
+            302401323,
+            302401324,
+            302401325,
+            302401326
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3024010.png",
+        "Figure": "monsterfigure/Monster_3024010.png",
+        "New": true
     },
     "3024020": {
         "_id": 3024020,
@@ -6682,11 +7419,58 @@ var _monster = {
         "Icon": "mostericon/Monster_3024020.png",
         "Figure": "monsterfigure/Monster_3024020.png"
     },
+    "3024023": {
+        "_id": 3024023,
+        "Key": "Monster_W3_Sam_00_RLBoss_Config",
+        "Name": "「星核猎手」萨姆（完整）",
+        "Desc": "代码受到影响后的完整投影。参照本体为「星核猎手」的一员，身着沉重装甲的神秘战士。他的铁甲能够释放炽焰，点燃战场，发动烈火般的攻势。",
+        "Stats": {
+            "HP": 17.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 24.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.75
+        },
+        "HPCount": 3,
+        "Skills": [
+            302402301,
+            302402302,
+            302402303,
+            302402304,
+            302402305,
+            302402306,
+            302402307,
+            302402308,
+            302402309,
+            302402310
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3024020.png",
+        "Figure": "monsterfigure/Monster_3024020.png",
+        "New": true,
+        "IsComplete": 1
+    },
     "3025010": {
         "_id": 3025010,
         "Key": "Monster_W3_Sunday_00_Config",
-        "Name": "匹诺康尼Boss",
-        "Desc": "……",
+        "Name": "「齐响诗班」神主日",
+        "Desc": "「齐响诗班」众愿之多米尼克斯，是为「同谐」希佩的众相化身之一，因「秩序」的干扰展现出不同以往的面貌。作为集群意识对愿望的回应，他指挥的颂歌能依照万千愿望重塑世界，建立新的法则，而所有许愿者都会成为其力量的来源。",
         "Stats": {
             "HP": 60.0,
             "ATK": 19.565279999999998,
@@ -6734,64 +7518,11 @@ var _monster = {
             230250105
         ]
     },
-    "302501001": {
-        "_id": 302501001,
-        "Key": "Monster_W3_Sunday_00_Config",
-        "Name": "匹诺康尼Boss",
-        "Desc": "……",
-        "Stats": {
-            "HP": 60.0,
-            "ATK": 19.565279999999998,
-            "DEF": 1.0,
-            "SPD": 144.0,
-            "Stance": 6.0
-        },
-        "Weak": [
-            "Fire",
-            "Elec",
-            "Imaginary"
-        ],
-        "RESBase": {
-            "Phys": 0.2,
-            "Ice": 0.2,
-            "Wind": 0.2,
-            "Quantum": 0.2
-        },
-        "StatusRESBase": 0.3,
-        "DebuffRES": {
-            "CTRL": 1.0
-        },
-        "HPCount": 3,
-        "Skills": [
-            302501001,
-            302501002,
-            302501003,
-            302501004,
-            302501005,
-            302501006,
-            302501008,
-            302501009,
-            302501011,
-            302501012,
-            302501013,
-            302501014,
-            302501007,
-            302501010
-        ],
-        "Rank": "BigBoss",
-        "Camp": 7,
-        "Icon": "mostericon/Monster_3025010.png",
-        "Figure": "monsterfigure/Monster_3025011.png",
-        "Status": [
-            230250105
-        ],
-        "New": true
-    },
     "3025011": {
         "_id": 3025011,
         "Key": "Monster_W3_Sunday_01_Config",
-        "Name": "匹诺康尼Boss",
-        "Desc": "……",
+        "Name": "「齐响诗班」神主日",
+        "Desc": "「齐响诗班」众愿之多米尼克斯，是为「同谐」希佩的众相化身之一，因「秩序」的干扰展现出不同以往的面貌。作为集群意识对愿望的回应，他指挥的颂歌能依照万千愿望重塑世界，建立新的法则，而所有许愿者都会成为其力量的来源。",
         "Stats": {
             "HP": 60.0,
             "ATK": 19.565279999999998,
@@ -6831,8 +7562,8 @@ var _monster = {
     "3025012": {
         "_id": 3025012,
         "Key": "Monster_W3_Sunday_02_Config",
-        "Name": "匹诺康尼Boss",
-        "Desc": "……",
+        "Name": "「齐响诗班」神主日",
+        "Desc": "「齐响诗班」众愿之多米尼克斯，是为「同谐」希佩的众相化身之一，因「秩序」的干扰展现出不同以往的面貌。作为集群意识对愿望的回应，他指挥的颂歌能依照万千愿望重塑世界，建立新的法则，而所有许愿者都会成为其力量的来源。",
         "Stats": {
             "HP": 60.0,
             "ATK": 19.565279999999998,
@@ -6878,8 +7609,7 @@ var _monster = {
         "Figure": "monsterfigure/Monster_3025010.png",
         "Status": [
             230250105
-        ],
-        "New": true
+        ]
     },
     "8001010": {
         "_id": 8001010,
@@ -10030,6 +10760,55 @@ var _monster = {
         "Figure": "monsterfigure/Monster_8032030.png",
         "Csxylic": "SCNonCategorized/8032030"
     },
+    "8032031": {
+        "_id": 8032031,
+        "Key": "Monster_W3_AventurinePart_00_Config_RL",
+        "Name": "「所有或一无所有」",
+        "Desc": "「诡弈砂金」所化博弈之骰，于赌局中裁断博徒们的命运。",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 0.0
+        },
+        "Weak": [],
+        "RESBase": {},
+        "StatusRESBase": 0.0,
+        "Skills": [
+            803203101,
+            803203102,
+            803203103
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_8032030.png",
+        "Figure": "monsterfigure/Monster_8032030.png"
+    },
+    "8032032": {
+        "_id": 8032032,
+        "Key": "Monster_W3_AventurinePart_01_Config_RL",
+        "Name": "「所有或一无所有」",
+        "Desc": "「诡弈砂金」所化博弈之骰，于赌局中裁断博徒们的命运。",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 0.0
+        },
+        "Weak": [],
+        "RESBase": {},
+        "StatusRESBase": 0.0,
+        "Skills": [
+            803203201,
+            803203202
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_8032030.png",
+        "Figure": "monsterfigure/Monster_8032030.png"
+    },
     "8033010": {
         "_id": 8033010,
         "Key": "Monster_W1_Mecha03_02_Config",
@@ -10133,7 +10912,6 @@ var _monster = {
             "Elec"
         ],
         "RESBase": {
-            "Fire": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2,
             "Imaginary": 0.4
@@ -10159,19 +10937,73 @@ var _monster = {
         "Icon": "mostericon/Monster_8034010.png",
         "Figure": "monsterfigure/Monster_8034010.png",
         "Csxylic": "SCInterastralPeaceCorporation/8034010"
+    },
+    "8034011": {
+        "_id": 8034011,
+        "Key": "Monster_W3_Aventurine_00_Config_RL",
+        "Name": "「石心十人」诡弈砂金（完整）",
+        "Desc": "代码受到影响后的完整投影。参照本体为星际和平公司「战略投资部」的高级干部，「石心十人」之一。借由基石分得「存护」令使的权能，以身作骰，置之死地而后生。",
+        "Stats": {
+            "HP": 15.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 20.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Elec"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.4
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.75
+        },
+        "HPCount": 3,
+        "Skills": [
+            803401101,
+            803401102,
+            803401103,
+            803401104,
+            803401105,
+            803401106,
+            803401107,
+            803401108,
+            803401109,
+            803401110,
+            803401111,
+            803401112
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 9,
+        "Icon": "mostericon/Monster_8034010.png",
+        "Figure": "monsterfigure/Monster_8034010.png",
+        "New": true,
+        "IsComplete": 1
     }
 }
 
 var _monsterlist = [
-    3004010,
-    3003030,
-    3003040,
-    3003050,
-    3002020,
-    3012040,
-    3025012,
-    302501001,
-    3022010,
+    3024013,
+    100401401,
+    100501401,
+    1004026,
+    3024023,
+    8034011,
+    3004011,
+    3003032,
+    3003052,
+    3003042,
+    3002052,
+    2024015,
+    2024021,
+    3014024,
     1000042,
     1002011,
     100201101,
@@ -10181,12 +11013,28 @@ var _monsterlist = [
     1002014,
     1002015,
     100201501,
+    100201502,
+    100201503,
+    100201504,
+    100201505,
     1002016,
     100201601,
+    100201602,
+    100201603,
+    100201604,
+    100201605,
     1002017,
     100201702,
+    100201703,
+    100201704,
+    100201705,
+    100201706,
     1002018,
     100201802,
+    100201803,
+    100201804,
+    100201805,
+    100201806,
     1002020,
     100202001,
     100202002,
@@ -10224,8 +11072,10 @@ var _monsterlist = [
     100203013,
     100203016,
     100203017,
+    100203018,
     100203019,
     100203020,
+    100203021,
     1002040,
     100204001,
     100204002,
@@ -10252,6 +11102,7 @@ var _monsterlist = [
     100204023,
     100204024,
     100204025,
+    100204026,
     100204027,
     1002041,
     100204101,
@@ -10277,8 +11128,25 @@ var _monsterlist = [
     100205019,
     100205020,
     100205021,
+    100205022,
     100205023,
     100205024,
+    100206001,
+    100206002,
+    100206003,
+    100206004,
+    100206101,
+    100206102,
+    100206103,
+    100206104,
+    100206201,
+    100206202,
+    100206203,
+    100206204,
+    100206301,
+    100206302,
+    100206303,
+    100206304,
     1003010,
     100301001,
     100301002,
@@ -10304,6 +11172,7 @@ var _monsterlist = [
     100301022,
     100301023,
     100301024,
+    100301025,
     1003011,
     100301101,
     1003012,
@@ -10316,9 +11185,13 @@ var _monsterlist = [
     100401005,
     100401006,
     100401007,
+    100401008,
     1004011,
     1004012,
     1004013,
+    100401402,
+    100401403,
+    100401404,
     1004020,
     100402001,
     100402002,
@@ -10336,6 +11209,10 @@ var _monsterlist = [
     1004023,
     1004024,
     1004025,
+    100402601,
+    100402602,
+    100402603,
+    100402604,
     1004027,
     100402701,
     100402702,
@@ -10345,6 +11222,7 @@ var _monsterlist = [
     100403003,
     100403004,
     100403005,
+    100403006,
     1004031,
     100403101,
     100403102,
@@ -10353,6 +11231,9 @@ var _monsterlist = [
     1005011,
     1005012,
     1005013,
+    100501402,
+    100501403,
+    100501404,
     1012010,
     101201001,
     101201002,
@@ -10468,6 +11349,7 @@ var _monsterlist = [
     101302027,
     101302028,
     101302029,
+    101302030,
     1013021,
     1013022,
     1013023,
@@ -10487,7 +11369,6 @@ var _monsterlist = [
     101401012,
     1014011,
     1014012,
-    101401201,
     1014013,
     101401301,
     101401302,
@@ -10559,6 +11440,7 @@ var _monsterlist = [
     102302003,
     102302004,
     102302005,
+    102302007,
     1023021,
     102302101,
     2002010,
@@ -10583,6 +11465,7 @@ var _monsterlist = [
     200203002,
     200203003,
     200203004,
+    200203005,
     2002031,
     200203103,
     200203201,
@@ -10609,7 +11492,6 @@ var _monsterlist = [
     2004021,
     2004022,
     200402201,
-    200402202,
     2004023,
     2004024,
     200402401,
@@ -10648,6 +11530,7 @@ var _monsterlist = [
     201302004,
     201302006,
     201302007,
+    201302008,
     201302009,
     2013021,
     2022010,
@@ -10692,17 +11575,24 @@ var _monsterlist = [
     202206004,
     202206005,
     202206006,
+    202206007,
     202206008,
     202206009,
     2022070,
     202207001,
+    202207002,
+    202207003,
+    202207004,
     2022071,
     202207101,
     2022080,
     202208001,
+    202208002,
+    202208003,
     2022081,
     202208101,
     2022090,
+    202209002,
     2022091,
     202209101,
     2022100,
@@ -10713,6 +11603,7 @@ var _monsterlist = [
     202211002,
     202211003,
     202211004,
+    202211005,
     2023010,
     202301001,
     202301002,
@@ -10737,6 +11628,7 @@ var _monsterlist = [
     202302006,
     202302007,
     202302008,
+    202302009,
     2023021,
     2023030,
     202303001,
@@ -10750,10 +11642,12 @@ var _monsterlist = [
     202303009,
     202303010,
     202303011,
+    202303012,
     2023031,
     2024010,
     202401001,
     202401002,
+    202401004,
     202401005,
     202401006,
     2024011,
@@ -10762,6 +11656,7 @@ var _monsterlist = [
     2024013,
     2024014,
     202401401,
+    202401402,
     202401403,
     202401404,
     2024020,
@@ -10787,6 +11682,10 @@ var _monsterlist = [
     300201003,
     300201004,
     300201005,
+    300201006,
+    300201007,
+    300201008,
+    3002020,
     3002030,
     300203001,
     300203002,
@@ -10794,12 +11693,17 @@ var _monsterlist = [
     300203004,
     300203005,
     300203006,
+    300203007,
+    300203008,
     300203009,
     3002040,
     300204001,
     300204002,
+    300204003,
     3002050,
     300205002,
+    300205003,
+    300205004,
     3002051,
     3002089,
     3003010,
@@ -10814,26 +11718,38 @@ var _monsterlist = [
     300302001,
     300302002,
     300302003,
+    300302004,
     3003021,
     3003022,
+    3003030,
     300303001,
     3003031,
     300303101,
+    3003033,
+    3003040,
     3003041,
     300304101,
+    3003043,
+    3003050,
     300305001,
+    300305002,
     3003051,
     300305101,
+    3003053,
+    3004010,
     300401001,
     3011010,
     3012010,
     301201001,
     3012020,
     301202001,
+    301202002,
     3012030,
     3012031,
+    3012040,
     3013010,
     301301001,
+    301301002,
     3013011,
     3014020,
     301402001,
@@ -10841,23 +11757,33 @@ var _monsterlist = [
     301402003,
     301402004,
     301402005,
+    301402006,
     3014021,
     3014022,
     301402201,
     3021020,
     302102001,
+    302102002,
     3021021,
+    3021022,
     3021030,
     302103001,
+    302103002,
     3021031,
+    3021032,
     3021040,
     302104001,
+    302104002,
     3021041,
+    3021042,
+    3022010,
     3024010,
     302401001,
     302401002,
     302401003,
     302401004,
+    302401005,
+    302401006,
     302401007,
     302401008,
     3024011,
@@ -10865,15 +11791,23 @@ var _monsterlist = [
     3024012,
     302401201,
     302401202,
+    302401203,
+    302401301,
+    302401302,
+    302401303,
+    302401304,
     3024020,
     302402001,
     302402002,
+    302402003,
     302402004,
     3024021,
     3024022,
     302402201,
     3025010,
+    302501001,
     3025011,
+    3025012,
     8001010,
     800101001,
     800101002,
@@ -10910,6 +11844,7 @@ var _monsterlist = [
     800102014,
     800102015,
     800102016,
+    800102017,
     8001030,
     800103001,
     800103002,
@@ -11025,6 +11960,7 @@ var _monsterlist = [
     8002059,
     8002060,
     8002061,
+    800206101,
     8002070,
     8002071,
     8002080,
@@ -11054,6 +11990,7 @@ var _monsterlist = [
     800301015,
     800301016,
     8003011,
+    800301101,
     8003020,
     800302001,
     800302002,
@@ -11074,7 +12011,9 @@ var _monsterlist = [
     800302017,
     800302019,
     800302020,
+    800302021,
     8003021,
+    800302101,
     8003030,
     800303001,
     800303002,
@@ -11095,6 +12034,7 @@ var _monsterlist = [
     800303018,
     8003031,
     800303101,
+    800303102,
     8003040,
     800304001,
     800304002,
@@ -11108,6 +12048,7 @@ var _monsterlist = [
     800304010,
     800304011,
     800304012,
+    800304013,
     8003041,
     8003042,
     8003050,
@@ -11124,6 +12065,7 @@ var _monsterlist = [
     800305011,
     800305012,
     800305015,
+    800305016,
     800305017,
     800305018,
     8003051,
@@ -11241,6 +12183,7 @@ var _monsterlist = [
     801301019,
     801301021,
     801301022,
+    801301023,
     8013011,
     8013012,
     8013013,
@@ -11260,6 +12203,7 @@ var _monsterlist = [
     8024010,
     8024011,
     802401101,
+    802401102,
     8024012,
     8025010,
     802501001,
@@ -11270,6 +12214,7 @@ var _monsterlist = [
     803201004,
     803201005,
     803201006,
+    803201007,
     8032020,
     803202001,
     803202002,
@@ -11277,13 +12222,17 @@ var _monsterlist = [
     803202004,
     803202005,
     803202006,
+    803202007,
     8032030,
+    8032031,
+    8032032,
     8033010,
     803301001,
     803301002,
     803301003,
     803301004,
     803301005,
+    803301006,
     8033011,
     803301101,
     803301202,
@@ -11479,7 +12428,7 @@ var _status = {
     "210040224": {
         "Name": "弱点无效",
         "Modifier": "MAvatar_Gepard_00_RL_ShieldIcon2",
-        "Desc": "在【全体护盾】消失前，敌方目标的韧性无法受到伤害。",
+        "Desc": "在【全体护盾】消失前，敌方目标的韧性无法被削减。",
         "Type": "Buff",
         "CanNotDispel": true
     },
@@ -11617,13 +12566,13 @@ var _status = {
     "220040204": {
         "Name": "剑阵",
         "Modifier": "MMonster_W2_Yanqing_00_Skill02_UnknownWeakPoint_Core",
-        "Desc": "彦卿的韧性无法受到伤害且速度提高<color style='color:#f29e38;'> [MDF_SpeedDelta] </color>点。消灭所有的【飞剑】可以解除该效果并对彦卿造成伤害。",
+        "Desc": "彦卿的韧性无法被削减且速度提高<color style='color:#f29e38;'> [MDF_SpeedDelta] </color>点。消灭所有的【飞剑】可以解除该效果并对彦卿造成伤害。",
         "CanNotDispel": true
     },
     "220040211": {
         "Name": "剑阵",
         "Modifier": "MMonster_W2_Yanqing_00_Skill02_UnknownWeakPoint_Core_RL",
-        "Desc": "彦卿的韧性无法受到伤害且速度提高<color style='color:#f29e38;'> [MDF_SpeedDelta] </color>点。消灭所有的【飞剑】可以解除该效果并对彦卿造成伤害。",
+        "Desc": "彦卿的韧性无法被削减且速度提高<color style='color:#f29e38;'> [MDF_SpeedDelta] </color>点。消灭所有的【飞剑】可以解除该效果并对彦卿造成伤害。",
         "CanNotDispel": true
     },
     "220040212": {
@@ -11642,7 +12591,7 @@ var _status = {
     "220130102": {
         "Name": "罚恶模式",
         "Modifier": "MMonster_W2_Mecha03_00_Overdrive_On",
-        "Desc": "金人司阍的韧性无法受到伤害且速度提高<color style='color:#f29e38;'> [MDF_SpeedAddedValue] </color>点，并开启使用技能：戒退和缚束。",
+        "Desc": "金人司阍的韧性无法被削减且速度提高<color style='color:#f29e38;'> [MDF_SpeedAddedValue] </color>点，并开启使用技能：戒退和缚束。",
         "Type": "Buff",
         "CanNotDispel": true
     },
@@ -11655,7 +12604,7 @@ var _status = {
     "220130112": {
         "Name": "罚恶模式•慎刑",
         "Modifier": "Monster_W2_Mecha03_00_Overdrive_On_RLElite",
-        "Desc": "金人司阍的韧性无法受到伤害且速度提高<color style='color:#f29e38;'> [MDF_SpeedUpRatio] </color>，并开启使用技能：追摄。",
+        "Desc": "金人司阍的韧性无法被削减且速度提高<color style='color:#f29e38;'> [MDF_SpeedUpRatio] </color>，并开启使用技能：追摄。",
         "Type": "Buff",
         "CanNotDispel": true
     },
@@ -11753,7 +12702,7 @@ var _status = {
     "220240101": {
         "Name": "蕉覆",
         "Modifier": "MMonster_W2_Xuanlu_00_Skill07_NoWeakness",
-        "Desc": "防御力提高，韧性无法受到伤害。",
+        "Desc": "防御力提高，韧性无法被削减。",
         "Type": "Buff"
     },
     "220240111": {
@@ -11863,7 +12812,7 @@ var _status = {
     "230240202": {
         "Name": "弱点无效",
         "Modifier": "Monster_W3_Sam_00_WeakPointProtected",
-        "Desc": "进入【次级燃烧】前，萨姆的韧性无法受到伤害。",
+        "Desc": "进入【次级燃烧】前，萨姆的韧性无法被削减。",
         "CanNotDispel": true
     },
     "230240203": {
@@ -12068,7 +13017,7 @@ var _status = {
     "280150208": {
         "Name": "弱点无效",
         "Modifier": "Monster_W2_HuanlongPart_01_WeakControl",
-        "Desc": "当【破灭玄莲】不处于【绽放】状态时，自身韧性无法受到伤害。",
+        "Desc": "当【破灭玄莲】不处于【绽放】状态时，自身韧性无法被削减。",
         "CanNotDispel": true
     },
     "280240101": {

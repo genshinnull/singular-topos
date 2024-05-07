@@ -48,11 +48,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_Normal"
         },
         "Live": {
-            "Name": "ど…退いてくださーい！",
+            "Name": "E—Excuse Me, Please!",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体にミーシャの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Ice DMG equal to @ <b>#1[p]</b> # of Misha's ATK to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -188,11 +188,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_BP"
         },
         "Live": {
-            "Name": "ル…ルームサービスです！",
+            "Name": "R—Room Service!",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "拡散攻撃",
-            "Desc": "ミーシャの次の必殺技の攻撃段数+ <b>#3[f]</b> 。指定した敵単体にミーシャの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与え、隣接する敵にミーシャの攻撃力@ <b>#2[p]</b> #分の氷属性ダメージを与える。",
+            "Type": "Skill",
+            "Tag": "Blast",
+            "Desc": "Increases the Hits Per Action for Misha's next Ultimate by  <b>#3[f]</b>  hit(s). Deals Ice DMG equal to @ <b>#1[p]</b> # of Misha's ATK to a single target enemy, and Ice DMG equal to @ <b>#2[p]</b> # of Misha's ATK to adjacent targets.",
             "Params": [
                 [
                     1.0,
@@ -407,11 +407,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_Ultra"
         },
         "Live": {
-            "Name": "ち…遅刻する！",
+            "Name": "G—Gonna Be Late!",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "バウンド",
-            "Desc": "初期状態の攻撃段数は <b>#1[f]</b> 。最初に1段の攻撃を行い、指定した敵単体にミーシャの攻撃力@ <b>#2[p]</b> #分の氷属性ダメージを与え、以降の各段攻撃は、ランダムな敵単体にミーシャの攻撃力@ <b>#2[p]</b> #分の氷属性ダメージを与える。各段攻撃の前に、@ <b>#3[p]</b> #の<u>基礎確率</u>で敵を凍結状態にする、1ターン継続。<br>凍結状態の敵は行動できず、ターンが回ってくるたびにミーシャの攻撃力@ <b>#4[p]</b> #分の氷属性<u>付加ダメージ</u>を受ける。<br>必殺技の最大攻撃段数は <b>#5[f]</b> 。必殺技を発動した後、攻撃段数が初期状態にリセットされる。<br><br>@<b>付加ダメージ</b>#<br>攻撃を受けたターゲットがさらにダメージを1回受ける。このダメージは攻撃とは見なされない。",
+            "Type": "Ultimate",
+            "Tag": "Bounce",
+            "Desc": "Has  <b>#1[f]</b>  Hits Per Action by default. First, uses 1 hit to deal Ice DMG equal to @ <b>#2[p]</b> # of Misha's ATK to a single target enemy. Then, the rest of the hits each deals Ice DMG equal to @ <b>#2[p]</b> # of Misha's ATK to a single random enemy. Just before each hit lands, there is a @ <b>#3[p]</b> # <u>base chance</u> to Freeze the target, lasting for 1 turn.<br>While Frozen, enemy targets cannot take any actions, and at the start of their turn, they receive <u>Additional Ice DMG</u> equal to @ <b>#4[p]</b> # of Misha's ATK.<br>This Ultimate can possess up to  <b>#5[f]</b>  Hits Per Action. After the Ultimate is used, its Hits Per Action will be reset to the default level.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     3.0,
@@ -521,7 +521,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 100.0,
             "AttackType": "Ultra",
             "Stance": [
                 1.0,
@@ -610,11 +609,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_Passive"
         },
         "Live": {
-            "Name": "脱進機",
+            "Name": "Horological Escapement",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "強化",
-            "Desc": "味方がSPを1消費するたびに、ミーシャの次の必殺技の攻撃段数+ <b>#2[f]</b> 、ミーシャのEPを@ <b>#1[f]</b> #回復する。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "For every 1 Skill Point allies consume, Misha's next Ultimate delivers  <b>#2[f]</b>  more Hit(s) Per Action, and Misha regenerates @ <b>#1[f]</b> # Energy.",
             "Params": [
                 [
                     1.0,
@@ -708,11 +707,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_Normal"
         },
         "Live": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -751,11 +750,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1312_Maze"
         },
         "Live": {
-            "Name": "時よ止まれ、アナタは美しい",
+            "Name": "Wait, You Are So Beautiful!",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "妨害",
-            "Desc": "秘技を使用した後、 <b>#1[f]</b> 秒間継続する特殊領域を作り出す。特殊領域内にいる敵は「夢の牢屋」を付与される。「夢の牢屋」状態の敵は行動を停止する。「夢の牢屋」状態の敵と戦闘に入った後、ミーシャの次の必殺技の攻撃段数+ <b>#2[f]</b> 。味方が作り出した領域は1つまで存在できる。",
+            "Type": "Technique",
+            "Tag": "Impair",
+            "Desc": "After using the Technique, creates a special dimension that lasts for  <b>#1[f]</b>  seconds. Enemies caught in the special dimension are inflicted with Dream Prison and stop all their actions. Upon entering battle against enemies afflicted with Dream Prison, increases the Hits Per Action for Misha's next Ultimate by  <b>#2[f]</b>  hit(s). Only 1 dimension created by allies can exist at the same time.",
             "Params": [
                 [
                     15.0,
@@ -806,18 +805,18 @@ var _avatarskilltree_ = {
                 "CriticalChanceBase": 0.067
             },
             "Tree1": {
-                "Name": "リリース",
-                "Desc": "必殺技の1段目の攻撃の前に、敵を凍結状態にする基礎確率+ <b><color style='color:#f29e38'>80.0%</color></b> 。",
+                "Name": "Release",
+                "Desc": "Before the Ultimate's first hit lands, increases the base chance of Freezing the target by  <b><color style='color:#f29e38'>80.0%</color></b> .",
                 "Icon": "SkillIcon_1312_SkillTree1"
             },
             "Tree2": {
-                "Name": "インターロック",
-                "Desc": "必殺技を発動する時、効果命中+ <b><color style='color:#f29e38'>60.0%</color></b> 、その回の必殺技が終了するまで継続。",
+                "Name": "Interlock",
+                "Desc": "When using the Ultimate, increases the Effect Hit Rate by  <b><color style='color:#f29e38'>60.0%</color></b> , lasting until the end of the current Ultimate's action.",
                 "Icon": "SkillIcon_1312_SkillTree2"
             },
             "Tree3": {
-                "Name": "トランスミッション",
-                "Desc": "凍結状態の敵に対する会心ダメージ+ <b><color style='color:#f29e38'>30.0%</color></b> 。",
+                "Name": "Transmission",
+                "Desc": "When dealing DMG to Frozen enemies, increases CRIT DMG by  <b><color style='color:#f29e38'>30.0%</color></b> .",
                 "Icon": "SkillIcon_1312_SkillTree3"
             }
         }
@@ -834,8 +833,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 1,
-            "Name": "揺らめく幻影",
-            "Desc": "必殺技を発動する時、フィールド上にいる敵1体につき、この回の必殺技の攻撃段数+ <b><color style='color:#f29e38'>1.0</color></b> 、最大で+ <b><color style='color:#f29e38'>5.0</color></b> 。",
+            "Name": "Whimsicality of Fancy",
+            "Desc": "When using the Ultimate, for every enemy on the field, additionally increases the Hits Per Action for the current Ultimate by  <b><color style='color:#f29e38'>1.0</color></b>  hit(s), up to a maximum increase of  <b><color style='color:#f29e38'>5.0</color></b>  hit(s).",
             "Icon": "SkillIcon_1312_Rank1"
         }
     },
@@ -848,8 +847,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 2,
-            "Name": "青春の悲しい眺望",
-            "Desc": "必殺技の各段攻撃の前に、 <b><color style='color:#f29e38'>24.0%</color></b> の基礎確率で敵の防御力- <b><color style='color:#f29e38'>16.0%</color></b> 、 <b><color style='color:#f29e38'>3.0</color></b> ターン継続。",
+            "Name": "Yearning of Youth",
+            "Desc": "Before each hit of the Ultimate lands, there is a  <b><color style='color:#f29e38'>24.0%</color></b>  base chance of reducing the target's DEF by  <b><color style='color:#f29e38'>16.0%</color></b>  for  <b><color style='color:#f29e38'>3.0</color></b>  turn(s).",
             "Icon": "SkillIcon_1312_Rank2"
         }
     },
@@ -862,8 +861,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 3,
-            "Name": "忘れられない時代の名残",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "Vestige of Happiness",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_1312_Ultra"
         }
     },
@@ -876,8 +875,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 4,
-            "Name": "よく知る面影",
-            "Desc": "必殺技の各段攻撃のダメージ倍率+ <b><color style='color:#f29e38'>6.0%</color></b> 。",
+            "Name": "Visage of Kinship",
+            "Desc": "Increases the DMG multiplier for each hit of the Ultimate by  <b><color style='color:#f29e38'>6.0%</color></b> .",
             "Icon": "SkillIcon_1312_Rank4"
         }
     },
@@ -890,8 +889,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 5,
-            "Name": "初めての愛情と友情",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "Genesis of First Love",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_1312_BP"
         }
     },
@@ -904,8 +903,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 6,
-            "Name": "久しく忘れていた憧れ",
-            "Desc": "必殺技を発動する時、自身の与ダメージ+ <b><color style='color:#f29e38'>30.0%</color></b> 、自身の次のターンが終了するまで継続。次の戦闘スキルを発動した後、SPを <b><color style='color:#f29e38'>1.0</color></b> 回復する。",
+            "Name": "Estrangement of Dream",
+            "Desc": "When using the Ultimate, increases own DMG by  <b><color style='color:#f29e38'>30.0%</color></b> , lasting until the end of the turn. In addition, the next time the Skill is used, recovers  <b><color style='color:#f29e38'>1.0</color></b>  Skill Point(s) for the team.",
             "Icon": "SkillIcon_1312_Rank6"
         }
     }

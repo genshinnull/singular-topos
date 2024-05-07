@@ -183,11 +183,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_Normal"
         },
         "Live": {
-            "Name": "콜키지",
+            "Name": "Corkage Fee",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 갤러거 공격력의 @<b>#1[p]</b>#만큼 화염 속성 피해를 가한다",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -482,11 +482,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_Normal02"
         },
         "Live": {
-            "Name": "솟구치는 거품",
+            "Name": "Nectar Blitz",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 갤러거 공격력의 @<b>#1[p]</b>#만큼 화염 속성 피해를 가하고, 목표의 공격력을 @<b>#2[p]</b># 감소시킨다. 지속 시간: <b>#3[f]</b>턴",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to a single target enemy. Reduces the target's ATK by @<b>#2[p]</b>#, lasting for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     1.25,
@@ -799,11 +799,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_BP"
         },
         "Live": {
-            "Name": "특제 캔 음료",
+            "Name": "Special Brew",
             "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "회복",
-            "Desc": "즉시 지정된 단일 아군의 HP를 @<b>#1[f]</b>#pt 회복한다",
+            "Type": "Skill",
+            "Tag": "Restore",
+            "Desc": "Immediately heals a target ally for @<b>#1[f]</b># HP.",
             "Params": [
                 [
                     200.0
@@ -1180,11 +1180,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_Ultra"
         },
         "Live": {
-            "Name": "샴페인 에티켓",
+            "Name": "Champagne Etiquette",
             "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "범위 공격",
-            "Desc": "모든 적을 [만취] 상태에 빠트린다. 지속 시간: <b>#2[f]</b>턴. 동시에 모든 적에게 갤러거 공격력의 @<b>#1[p]</b>#만큼 화염 속성 피해를 가하고, 다음번 일반 공격을 [솟구치는 거품]으로 강화한다",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Inflicts Besotted on all enemies, lasting for <b>#2[f]</b> turn(s). At the same time, deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to all enemies, and enhances his next Basic ATK to Nectar Blitz.",
             "Params": [
                 [
                     0.75,
@@ -1249,7 +1249,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 110.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -1569,11 +1568,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_Passive"
         },
         "Live": {
-            "Name": "통쾌한 전투",
+            "Name": "Tipsy Tussle",
             "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "회복",
-            "Desc": "[만취]는 목표가 받는 <u>격파 피해</u>를 @<b>#1[p]</b># 증가시킨다. [만취] 상태의 목표가 아군 캐릭터의 공격을 받을 때마다 공격자는 HP를 @<b>#2[f]</b>#pt 회복한다<br><br>@<b>격파 피해</b>#<br>격파 특수효과, 목표의 강인성 최대치, 캐릭터 레벨이 높을수록 가하는 격파 피해가 증가한다.\\n격파 피해는 치명타가 발동하지 않으며, 피해 증가류 효과의 영향을 받지 않는다",
+            "Type": "Talent",
+            "Tag": "Restore",
+            "Desc": "The Besotted state makes targets receive @<b>#1[p]</b># more <u>Break DMG</u>. Every time a Besotted target gets attacked by an ally, the attacking ally's HP is restored by @<b>#2[f]</b>#.<br><br>@<b>Break DMG</b>#<br>Break DMG increases with higher Break Effect, higher target max Toughness, and higher character levels.<br>Break DMG cannot CRIT Hit and is not affected by DMG Boost effects.",
             "Params": [
                 [
                     0.06,
@@ -1724,11 +1723,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_Normal"
         },
         "Live": {
-            "Name": "공격",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -1833,11 +1832,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_Maze"
         },
         "Live": {
-            "Name": "빈티지 개봉",
+            "Name": "Artisan Elixir",
             "MaxLevel": 1,
-            "Type": "비술",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "적을 바로 공격하며, 전투 진입 후 모든 적을 [만취] 상태에 빠트린다. 지속 시간: <b>#1[f]</b>턴. 또한, 모든 적에게 갤러거 공격력의 <b>#2[p]</b>만큼 화염 속성 피해를 가한다",
+            "Desc": "Immediately attacks the enemy. Upon entering battle, inflicts Besotted on all enemies, lasting for <b>#1[f]</b> turn(s). And deals Fire DMG equal to <b>#2[p]</b> of Gallagher's ATK to all enemies.",
             "Params": [
                 [
                     2.0,
@@ -1954,18 +1953,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.18
             },
             "Tree1": {
-                "Name": "새로운 레시피",
-                "Desc": "자신이 제공하는 치유량이 격파 특수효과의 <b><color style='color:#f29e38'>50.0%</color></b>만큼 증가한다. 제공하는 치유량은 최대 <b><color style='color:#f29e38'>75.0%</color></b> 증가한다",
+                "Name": "Novel Concoction",
+                "Desc": "Increases this unit's Outgoing Healing by an amount equal to <b><color style='color:#f29e38'>50.0%</color></b> of Break Effect, up to a maximum Outgoing Healing increase of <b><color style='color:#f29e38'>75.0%</color></b>.",
                 "Icon": "SkillIcon_1301_SkillTree1"
             },
             "Tree2": {
-                "Name": "천연 효모",
-                "Desc": "필살기 발동 후 즉시 자신의 행동 게이지가 <b><color style='color:#f29e38'>100%</color></b> 증가한다",
+                "Name": "Organic Yeast",
+                "Desc": "After using the Ultimate, immediately Advances Forward this unit's Action by <b><color style='color:#f29e38'>100%</color></b>.",
                 "Icon": "SkillIcon_1301_SkillTree2"
             },
             "Tree3": {
-                "Name": "위하여!",
-                "Desc": "갤러거가 [솟구치는 거품]을 발동하여 [만취] 상태에 빠진 목표를 공격하면 이번에 특성이 제공하는 HP 회복 효과가 아군 동료에게도 적용된다",
+                "Name": "Bottoms Up",
+                "Desc": "When Gallagher uses Nectar Blitz to attack Besotted enemies, the HP Restore effect of his Talent will also apply to other allies for this time.",
                 "Icon": "SkillIcon_1301_SkillTree3"
             }
         }
@@ -2000,8 +1999,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 1,
-            "Name": "솔티 도그",
-            "Desc": "갤러거가 전투 진입 후 에너지를 <b><color style='color:#f29e38'>20.0</color></b>pt 회복하고, 효과 저항이 <b><color style='color:#f29e38'>50.0%</color></b> 증가한다",
+            "Name": "Salty Dog",
+            "Desc": "When entering the battle, Gallagher regenerates <b><color style='color:#f29e38'>20.0</color></b> Energy and increases Effect RES by <b><color style='color:#f29e38'>50.0%</color></b>.",
             "Icon": "SkillIcon_1301_Rank1"
         }
     },
@@ -2032,8 +2031,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 2,
-            "Name": "라이온스 테일",
-            "Desc": "전투 스킬 발동 시 지정된 단일 아군의 디버프 효과를 <b><color style='color:#f29e38'>1.0</color></b>개 해제하고, 해당 아군의 효과 저항을 <b><color style='color:#f29e38'>30.0%</color></b> 증가시킨다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
+            "Name": "Lion's Tail",
+            "Desc": "When using the Skill, removes <b><color style='color:#f29e38'>1.0</color></b> debuff(s) from the target ally. At the same time, increases their Effect RES by <b><color style='color:#f29e38'>30.0%</color></b>, lasting for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
             "Icon": "SkillIcon_1301_Rank2"
         }
     },
@@ -2064,8 +2063,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 3,
-            "Name": "코프스 리바이버",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
+            "Name": "Corpse Reviver",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1301_BP"
         }
     },
@@ -2096,8 +2095,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 4,
-            "Name": "라스트 워드",
-            "Desc": "갤러거가 필살기로 가하는 [만취] 상태의 지속 시간이 <b><color style='color:#f29e38'>1.0</color></b>턴 증가한다",
+            "Name": "Last Word",
+            "Desc": "Extends the duration of the Besotted state inflicted by Gallagher's Ultimate by <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
             "Icon": "SkillIcon_1301_Rank4"
         }
     },
@@ -2128,8 +2127,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 5,
-            "Name": "데스 인 디 애프터눈",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
+            "Name": "Death in the Afternoon",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1301_Ultra"
         }
     },
@@ -2160,8 +2159,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 6,
-            "Name": "블러드 앤 샌드",
-            "Desc": "갤러거의 격파 특수효과가 <b><color style='color:#f29e38'>20.0%</color></b> 증가하고, 약점 격파 효율이 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
+            "Name": "Blood and Sand",
+            "Desc": "Increases Gallagher's Break Effect by <b><color style='color:#f29e38'>20.0%</color></b> and Weakness Break Efficiency by <b><color style='color:#f29e38'>20.0%</color></b>.",
             "Icon": "SkillIcon_1301_Rank6"
         }
     }

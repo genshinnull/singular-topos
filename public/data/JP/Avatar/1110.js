@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "111001": {
         "Pre": {
-            "Name": "アイスクライミングテクニック",
+            "Name": "Ice Crampon Technique",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体に自身の最大HP@ <b>#1[p]</b> #分の量子属性ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Quantum DMG equal to @ <b>#1[p]</b> # of this character's Max HP to a single enemy.",
             "Params": [
                 [
                     0.25
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "111002": {
         "Pre": {
-            "Name": "塩漬け野営缶詰",
+            "Name": "Salted Camping Cans",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "回復",
-            "Desc": "指定した味方単体に「サバイバル反応」を付与し、最大HPをリンクスの最大HP@ <b>#1[p]</b> #+@ <b>#2[f]</b> #分アップさせる。その味方が「壊滅」または「存護」の運命にある場合、敵に攻撃される確率が大幅アップ。「サバイバル反応」は <b>#3[f]</b> ターン継続。<br>「サバイバル反応」を付与された味方は、HPをリンクスの最大HP@ <b>#4[p]</b> #+@ <b>#5[f]</b> #回復する。",
+            "Type": "Skill",
+            "Tag": "Restore",
+            "Desc": "Applies \"Survival Response\" to a single target ally and increases their Max HP by @ <b>#1[p]</b> # of Lynx's Max HP plus @ <b>#2[f]</b> #. If the target ally is a character on the Path of Destruction or Preservation, the chance of them being attacked by enemies will greatly increase. \"Survival Response\" lasts for  <b>#3[f]</b>  turn(s).<br>Restores the target's HP by @ <b>#4[p]</b> # of Lynx's Max HP plus @ <b>#5[f]</b> #.",
             "Params": [
                 [
                     0.05,
@@ -190,11 +190,11 @@ var _avatarskill_ = {
     },
     "111003": {
         "Pre": {
-            "Name": "雪原救急処置",
+            "Name": "Snowfield First Aid",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "回復",
-            "Desc": "味方全体の<u>デバフ</u>を <b>#1[f]</b> つ解除し、味方全体のHPをリンクスの最大HP@ <b>#2[p]</b> #+@ <b>#3[f]</b> #回復する。<br><br>@<b>デバフ</b>#<br>戦闘に不利な効果をもたらす持続状態。特殊な説明がない限り解除可能。",
+            "Type": "Ultimate",
+            "Tag": "Restore",
+            "Desc": "Dispels  <b>#1[f]</b>  <u>debuff(s)</u> from all allies and immediately restores their respective HP by an amount equal to @ <b>#2[p]</b> # of Lynx's Max HP plus @ <b>#3[f]</b> #.<br><br>@<b>Debuff</b>#<br>Debuffs are negative status effects that render units weaker. Unless otherwise specified, debuffs can be dispelled.",
             "Params": [
                 [
                     1.0,
@@ -274,7 +274,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 100.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -286,11 +285,11 @@ var _avatarskill_ = {
     },
     "111004": {
         "Pre": {
-            "Name": "野外サバイバル経験",
+            "Name": "Outdoor Survival Experience",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "回復",
-            "Desc": "戦闘スキルまたは必殺技を発動した時、ターゲットに <b>#1[f]</b> ターン継続する持続治癒効果を付与する。その味方のターンが回ってくるたびに、リンクスの最大HP@ <b>#2[p]</b> #+@ <b>#3[f]</b> #のHPを回復する。味方が「サバイバル反応」を持つ場合、持続治癒効果がさらにリンクスの最大HP@ <b>#4[p]</b> #+@ <b>#5[f]</b> #アップする。",
+            "Type": "Talent",
+            "Tag": "Restore",
+            "Desc": "When using Lynx's Skill or Ultimate, applies continuous healing to the target ally for  <b>#1[f]</b>  turn(s), restoring the target ally's HP by an amount equal to @ <b>#2[p]</b> # of Lynx's Max HP plus @ <b>#3[f]</b> # at the start of each turn. If the target has \"Survival Response,\" the continuous healing effect additionally restores HP by an amount equal to @ <b>#4[p]</b> # of Lynx's Max HP plus @ <b>#5[f]</b> #.",
             "Params": [
                 [
                     2.0,
@@ -410,11 +409,11 @@ var _avatarskill_ = {
     },
     "111006": {
         "Pre": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
-            "Tag": "単体攻撃",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Tag": "Single Target",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -431,11 +430,11 @@ var _avatarskill_ = {
     },
     "111007": {
         "Pre": {
-            "Name": "チョコエネルギーバー",
+            "Name": "Chocolate Energy Bar",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "回復",
-            "Desc": "秘技を使用した後、次の戦闘開始時、味方全体にリンクスの天賦による持続治癒効果を付与する、 <b>#1[f]</b> ターン継続。",
+            "Type": "Technique",
+            "Tag": "Restore",
+            "Desc": "After Lynx uses her Technique, at the start of the next battle, all allies are granted her Talent's continuous healing effect, lasting for  <b>#1[f]</b>  turn(s).",
             "Params": [
                 [
                     2.0
@@ -463,18 +462,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "事前調査",
-                "Desc": "「サバイバル反応」を持つターゲットが攻撃を受けた後、リンクスはEPを <b><color style='color:#f29e38'>2.0</color></b> 回復する。",
+                "Name": "Advance Surveying",
+                "Desc": "After a target with \"Survival Response\" is hit, Lynx regenerates  <b><color style='color:#f29e38'>2.0</color></b>  Energy immediately.",
                 "Icon": "SkillIcon_1110_SkillTree1"
             },
             "Tree2": {
-                "Name": "探検テクニック",
-                "Desc": "行動制限系デバフに抵抗する確率+ <b><color style='color:#f29e38'>35.0%</color></b> 。",
+                "Name": "Exploration Techniques",
+                "Desc": "Increases the chance to resist Crowd Control debuffs by  <b><color style='color:#f29e38'>35.0%</color></b> .",
                 "Icon": "SkillIcon_1110_SkillTree2"
             },
             "Tree3": {
-                "Name": "エクストリームサバイバル",
-                "Desc": "天賦による持続治癒効果の継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。",
+                "Name": "Survival in the Extreme",
+                "Desc": "Extends the duration of the continuous healing effect granted by Talent for  <b><color style='color:#f29e38'>1.0</color></b>  turn(s).",
                 "Icon": "SkillIcon_1110_SkillTree3"
             }
         }
@@ -485,48 +484,48 @@ var _avatarrank_ = {
     "111001": {
         "Pre": {
             "Rank": 1,
-            "Name": "杖を手に雪道を行く早朝",
-            "Desc": "残りHPが <b><color style='color:#f29e38'>50.0%</color></b> 以下の味方に治癒を行う時、リンクスの治癒量+ <b><color style='color:#f29e38'>20.0%</color></b> 。この効果は持続治癒効果にも有効。",
+            "Name": "Morning of Snow Hike",
+            "Desc": "When healing allies with HP equal to or lower than  <b><color style='color:#f29e38'>50.0%</color></b> , Lynx's Outgoing Healing increases by  <b><color style='color:#f29e38'>20.0%</color></b> . This effect also works on continuous healing.",
             "Icon": "SkillIcon_1110_Rank1"
         }
     },
     "111002": {
         "Pre": {
             "Rank": 2,
-            "Name": "ストーブの傍で過ごす正午",
-            "Desc": "「サバイバル反応」を持つターゲットはデバフを付与された時、それを <b><color style='color:#f29e38'>1.0</color></b> 回抵抗できる。",
+            "Name": "Noon of Portable Furnace",
+            "Desc": "A target with \"Survival Response\" can resist debuff application for  <b><color style='color:#f29e38'>1.0</color></b>  time(s).",
             "Icon": "SkillIcon_1110_Rank2"
         }
     },
     "111003": {
         "Pre": {
             "Rank": 3,
-            "Name": "雪崩ビーコンの鳴る午後",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "Afternoon of Avalanche Beacon",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_1110_BP"
         }
     },
     "111004": {
         "Pre": {
             "Rank": 4,
-            "Name": "野外で篝火を焚く夕暮れ",
-            "Desc": "「サバイバル反応」を獲得した時、ターゲットの攻撃力がリンクスの最大HPの <b><color style='color:#f29e38'>3.0%</color></b> 分アップする。 <b><color style='color:#f29e38'>1.0</color></b> ターン継続。",
+            "Name": "Dusk of Warm Campfire",
+            "Desc": "When \"Survival Response\" is gained, increases the target's ATK by an amount equal to  <b><color style='color:#f29e38'>3.0%</color></b>  of Lynx's Max HP for  <b><color style='color:#f29e38'>1.0</color></b>  turn(s).",
             "Icon": "SkillIcon_1110_Rank4"
         }
     },
     "111005": {
         "Pre": {
             "Rank": 5,
-            "Name": "紅茶とオーロラを楽しむ夜",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "Night of Aurora Tea",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_1110_Ultra"
         }
     },
     "111006": {
         "Pre": {
             "Rank": 6,
-            "Name": "製図中に迎える夜明け",
-            "Desc": "「サバイバル反応」の最大HPアップ効果が、さらにリンクスの最大HPの <b><color style='color:#f29e38'>6.0%</color></b> 分アップする。「サバイバル反応」を持つ味方の効果抵抗+ <b><color style='color:#f29e38'>30.0%</color></b> 。",
+            "Name": "Dawn of Explorers' Chart",
+            "Desc": "Additionally boosts the Max HP increasing effect of \"Survival Response\" by an amount equal to  <b><color style='color:#f29e38'>6.0%</color></b>  of Lynx's Max HP and increases Effect RES by  <b><color style='color:#f29e38'>30.0%</color></b> .",
             "Icon": "SkillIcon_1110_Rank6"
         }
     }

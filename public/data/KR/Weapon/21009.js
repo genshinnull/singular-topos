@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "21009": "<i>「다신 거기 가지 마라, 알았니! 평민들이랑 어울려서 뭘 배우겠다고!」<br>「하지만 그 사람들이 처음 듣는 벨로보그 이야기를 해줬어요…」</i><br><br>그녀는 아직도 변론하고 싶은 동생을 끌어다 자신 뒤에 숨겼다.<br><i>「너희는 랜도의 일원이다. 특히나 서벌 너도 언젠간 선택을 내려야 해」</i><br><br>그녀는 동생이 아무 잘못도 없다는 걸 알고 있지만 어떻게 반박해야 할지 몰랐다.<br>온종일 치미는 울분을 가라앉힌 후 그녀는 결심했다.<br><i>「내가 어른이 되면 그땐 내릴 수 있겠지……」<br>「나만의 선택을」</i>"
+    "21009": "<i>\"Did you not hear me? Don't go there ever again! What could you possibly be learning from those commoners!\"<br>\"But I've never heard any of the stories they tell about Belobog before...\"</i><br><br>She pulled her brother behind her, denying him the chance to talk back.<br><i>\"You are both Landaus! One day, you'll face hard choices. Especially you, Serval.\"</i><br><br>She knew that her brother did nothing wrong, but she couldn't think of a rebuttal.<br>She went to bed angry after the argument, vowing to herself:<br><i>\"I will be a grown-up one day. And when that day comes, I will make choices...\"<br>\"My own choices...\"</i>"
 }
 
 var _weaponskill_ = {
     "21009": {
         "Live": {
-            "Name": "빠른 세월",
+            "Name": "Time Fleets Away",
             "Desc": [
-                "장착한 캐릭터가 피격될 확률이 증가하고 받는 피해가  <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>24.0%</color>  감소한다"
+                "The wearer is more likely to be attacked, and DMG taken is reduced by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>24.0%</color> ."
             ]
         }
     }

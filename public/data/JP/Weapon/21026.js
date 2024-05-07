@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "21026": "残念ながら、まだ誰も気づいていない…<br>彼が鼻を鳴らしながらあちこちを嗅ぎまわり、人のいない路地に入り込んでいったのを。<br><br>残念ながら、まだ誰も気づいていない…<br>彼が爪を収めパスワードを入力し、自由を抱くところを。<br><br>まだ誰も気づいていないのだろうか…<br>成長した子犬は宇宙を散歩できるのだ！"
+    "21026": "Pity that no one has seen it...<br>Seen it screw up its nose and sniff around and dive into an empty path.<br><br>Pity that no one has seen it...<br>Seen it retract its claws, enter the password, and leap into the embraces of freedom.<br><br>Has nobody seen it still...?<br>A grown dog can now walk itself in space!"
 }
 
 var _weaponskill_ = {
     "21026": {
         "Live": {
-            "Name": "さっさと逃げる",
+            "Name": "Run!",
             "Desc": [
-                "装備キャラの攻撃力+ <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.5%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>17.5%</color> / <color style='color:#f29e38;'>20.0%</color> 、燃焼状態または裂創状態の敵に対する与ダメージ+ <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> 、この効果は持続ダメージにも有効。"
+                "Increases the wearer's ATK by <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.5%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>17.5%</color> / <color style='color:#f29e38;'>20.0%</color> , and increases their DMG to enemies afflicted with Burn or Bleed by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> . This also applies to DoT."
             ]
         }
     }

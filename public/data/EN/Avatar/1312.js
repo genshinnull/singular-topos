@@ -521,7 +521,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 100.0,
             "AttackType": "Ultra",
             "Stance": [
                 1.0,
@@ -755,7 +754,7 @@ var _avatarskill_ = {
             "MaxLevel": 1,
             "Type": "Technique",
             "Tag": "Impair",
-            "Desc": "After using the Technique, creates a dimension that lasts for <b>#1[f]</b> seconds. Enemies caught in the dimension are inflicted with Dream Prison and stop all their actions. Upon entering battle against enemies afflicted with Dream Prison, increases the Hits Per Action for Misha's next Ultimate by <b>#2[f]</b> hit(s). Only 1 dimension created by allies can exist at the same time.",
+            "Desc": "After using the Technique, creates a special dimension that lasts for <b>#1[f]</b> seconds. Enemies caught in the special dimension are inflicted with Dream Prison and stop all their actions. Upon entering battle against enemies afflicted with Dream Prison, increases the Hits Per Action for Misha's next Ultimate by <b>#2[f]</b> hit(s). Only 1 dimension created by allies can exist at the same time.",
             "Params": [
                 [
                     15.0,

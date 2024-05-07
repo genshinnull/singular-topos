@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121401": {
         "Pre": {
-            "Name": "파마추",
+            "Name": "Mara-Sunder Awl",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 설의 공격력의 @<b>#1[p]</b>#만큼 양자 속성 피해를 준다",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals @<b>#1[p]</b># of Xueyi's ATK as Quantum DMG to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121402": {
         "Pre": {
-            "Name": "죄악 진압",
+            "Name": "Iniquity Obliteration",
             "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "확산",
-            "Desc": "지정된 단일 적에게 설의 공격력의 @<b>#1[p]</b>#만큼 양자 속성 피해를 주고, 동시에 인접한 목표에게 설의 공격력의 @<b>#2[p]</b>#만큼 양자 속성 피해를 준다",
+            "Type": "Skill",
+            "Tag": "Blast",
+            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Xueyi's ATK to a single enemy, and Quantum DMG equal to @<b>#2[p]</b># of Xueyi's ATK to any adjacent enemies.",
             "Params": [
                 [
                     0.7,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "121403": {
         "Pre": {
-            "Name": "관통하는 천벌",
+            "Name": "Divine Castigation",
             "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "단일 공격",
-            "Desc": "지정된 단일 적에게 설의 공격력의 @<b>#1[p]</b>#만큼 양자 속성 피해를 준다. 이번 공격은 약점 속성을 무시하고 단일 적의 강인성을 소모시킨다. 약점 격파 시 양자 속성의 약점 격파 효과가 발동된다.<br>이번 공격에서 소모된 강인성이 많을수록 가하는 피해가 증가하며, 최대 @<b>#3[p]</b># 증가한다",
+            "Type": "Ultimate",
+            "Tag": "Single Target",
+            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Xueyi's ATK to a single target enemy. This attack ignores Weakness Types and reduces the enemy's Toughness. When the enemy's Weakness is Broken, the Quantum Weakness Break effect is triggered.<br>In this attack, the more Toughness is reduced, the higher the DMG will be dealt, up to a max of @<b>#3[p]</b># increase.",
             "Params": [
                 [
                     1.5,
@@ -214,7 +214,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 4.0,
@@ -226,11 +225,11 @@ var _avatarskill_ = {
     },
     "121404": {
         "Pre": {
-            "Name": "시왕의 심판, 업보 불변",
+            "Name": "Karmic Perpetuation",
             "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "바운스",
-            "Desc": "설의의 공격으로 적의 강인성을 소모하면, [업보] 스택 수를 중첩한다. 소모된 강인성이 많을수록 중첩되는 [업보] 스택 수가 증가한다. 최대 중첩수: <b>#1[f]</b>스택<br>설의 동료의 공격으로 적의 강인성을 소모하면, 설의는 [업보]를 <b>#3[f]</b>스택 중첩한다.<br>[업보]를 최대치까지 중첩하면 현재 모든 [업보]를 소모하고 즉시 적에게 <u>추가 공격</u>을 발동해 피해를 3회 주고, 피해를 줄 때마다 랜덤 단일 적에게 설의 공격력의 @<b>#2[p]</b>#만큼 양자 속성 피해를 준다. 해당 추가 공격은 [업보]를 중첩할 수 없다<br><br>@<b>추가 공격</b>#<br>조건을 만족하면 자동으로 발동되는 효과. 목표에게 추가로 공격을 1회 발동한다",
+            "Type": "Talent",
+            "Tag": "Bounce",
+            "Desc": "When Xueyi reduces enemy Toughness with attacks, Karma will be stacked. The more Toughness is reduced, the more stacks of Karma are added, up to <b>#1[f]</b> stacks.<br>When Xueyi's allies reduce enemy Toughness with attacks, Xueyi gains <b>#3[f]</b> stack(s) of Karma.<br>When Karma reaches the max number of stacks, consumes all current Karma stacks and immediately launches a <u>follow-up attack</u> against an enemy target, dealing DMG for 3 times, with each time dealing Quantum DMG equal to @<b>#2[p]</b># of Xueyi's ATK to a single random enemy. This follow-up attack will not add Karma stacks.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
             "Params": [
                 [
                     8.0,
@@ -320,11 +319,11 @@ var _avatarskill_ = {
     },
     "121406": {
         "Pre": {
-            "Name": "공격",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -341,11 +340,11 @@ var _avatarskill_ = {
     },
     "121407": {
         "Pre": {
-            "Name": "즉참",
+            "Name": "Summary Execution",
             "MaxLevel": 1,
-            "Type": "비술",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "적을 바로 공격하며, 전투 진입 후 모든 적에게 설의 공격력의 <b>#1[p]</b>만큼 양자 속성 피해를 준다",
+            "Desc": "Immediately attacks the enemy. After entering combat, deals <b>#1[p]</b> of Xueyi's ATK as Quantum DMG to all enemies.",
             "Params": [
                 [
                     0.8
@@ -373,18 +372,18 @@ var _avatarskilltree_ = {
                 "QuantumAddedRatio": 0.08
             },
             "Tree1": {
-                "Name": "예지 장치",
-                "Desc": "자신이 가하는 피해를 격파 특수효과의 <b><color style='color:#f29e38'>100.0%</color></b>만큼 증가시킨다. 최대 <b><color style='color:#f29e38'>240.0%</color></b> 증가한다",
+                "Name": "Clairvoyant Loom",
+                "Desc": "Increases DMG dealt by this unit by an amount equal to <b><color style='color:#f29e38'>100.0%</color></b> of Break Effect, up to a maximum DMG increase of <b><color style='color:#f29e38'>240.0%</color></b>.",
                 "Icon": "SkillIcon_1214_SkillTree1"
             },
             "Tree2": {
-                "Name": "서슬 축수",
-                "Desc": "적의 현재 강인성이 본인 강인성 최대치의 <b><color style='color:#f29e38'>50.0%</color></b> 이상일 경우, 필살기로 가하는 피해가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
+                "Name": "Intrepid Rollerbearings",
+                "Desc": "If the enemy target's Toughness is equal to or higher than <b><color style='color:#f29e38'>50.0%</color></b> of their Max Toughness, deals <b><color style='color:#f29e38'>10.0%</color></b> more DMG when using Ultimate.",
                 "Icon": "SkillIcon_1214_SkillTree2"
             },
             "Tree3": {
-                "Name": "분석 중추",
-                "Desc": "설의는 초과한 [업보] 스택을 누적한다. 최대 누적수: <b><color style='color:#f29e38'>6.0</color></b>스택. 설의는 특성 발동 후 초과한 스택의 [업보]를 획득한다",
+                "Name": "Perspicacious Mainframe",
+                "Desc": "Xueyi will keep a tally of the number of Karma stacks that exceed the max stack limit, up to <b><color style='color:#f29e38'>6.0</color></b> stacks in the tally. After Xueyi's Talent is triggered, she will gain a corresponding number of tallied Karma stacks.",
                 "Icon": "SkillIcon_1214_SkillTree3"
             }
         }
@@ -395,48 +394,48 @@ var _avatarrank_ = {
     "121401": {
         "Pre": {
             "Rank": 1,
-            "Name": "심마 속박",
-            "Desc": "특성의 추가 공격으로 가하는 피해가 <b><color style='color:#f29e38'>40.0%</color></b> 증가한다",
+            "Name": "Dvesha, Inhibited",
+            "Desc": "Increases the DMG dealt by the Talent's follow-up attack by <b><color style='color:#f29e38'>40.0%</color></b>.",
             "Icon": "SkillIcon_1214_Rank1"
         }
     },
     "121402": {
         "Pre": {
             "Rank": 2,
-            "Name": "오진(五塵) 극복",
-            "Desc": "특성의 추가 공격이 약점 속성을 무시하고 적의 강인성을 소모시키며, 동시에 설의 HP 최대치의 <b><color style='color:#f29e38'>5.0%</color></b>만큼 HP를 회복한다. 약점 격파 시 양자 속성의 약점 격파 효과가 발동된다",
+            "Name": "Klesha, Breached",
+            "Desc": "Talent's follow-up attack reduces enemy Toughness regardless of Weakness types. At the same time, restores Xueyi's HP by an amount equal to <b><color style='color:#f29e38'>5.0%</color></b> of her Max HP. When breaking Weakness, triggers the Quantum Break Effect.",
             "Icon": "SkillIcon_1214_Rank2"
         }
     },
     "121403": {
         "Pre": {
             "Rank": 3,
-            "Name": "고제(苦諦) 알절",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
+            "Name": "Duḥkha, Ceased",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1214_BP"
         }
     },
     "121404": {
         "Pre": {
             "Rank": 4,
-            "Name": "악업 단절",
-            "Desc": "필살기 발동 시 격파 특수효과가 <b><color style='color:#f29e38'>40.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
+            "Name": "Karma, Severed",
+            "Desc": "When using Ultimate, increases Break Effect by <b><color style='color:#f29e38'>40.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
             "Icon": "SkillIcon_1214_Rank4"
         }
     },
     "121405": {
         "Pre": {
             "Rank": 5,
-            "Name": "영신(靈神) 인도",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
+            "Name": "Deva, Enthralled",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1214_Ultra"
         }
     },
     "121406": {
         "Pre": {
             "Rank": 6,
-            "Name": "생사 주관",
-            "Desc": "[업보]의 최대 스택 수가 <b><color style='color:#f29e38'>6.0</color></b>스택으로 감소한다",
+            "Name": "Saṃsāra, Mastered",
+            "Desc": "The max stack limit for Karma decreases to <b><color style='color:#f29e38'>6.0</color></b>.",
             "Icon": "SkillIcon_1214_Rank6"
         }
     }

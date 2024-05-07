@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121401": {
         "Pre": {
-            "Name": "破魔錐",
+            "Name": "Mara-Sunder Awl",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体に雪衣の攻撃力@ <b>#1[p]</b> #分の量子属性ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals @ <b>#1[p]</b> # of Xueyi's ATK as Quantum DMG to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121402": {
         "Pre": {
-            "Name": "諸悪摂伏",
+            "Name": "Iniquity Obliteration",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "拡散攻撃",
-            "Desc": "指定した敵単体に雪衣の攻撃力@ <b>#1[p]</b> #分の量子属性ダメージを与え、隣接する敵に雪衣の攻撃力@ <b>#2[p]</b> #分の量子属性ダメージを与える。",
+            "Type": "Skill",
+            "Tag": "Blast",
+            "Desc": "Deals Quantum DMG equal to @ <b>#1[p]</b> # of Xueyi's ATK to a single enemy, and Quantum DMG equal to @ <b>#2[p]</b> # of Xueyi's ATK to any adjacent enemies.",
             "Params": [
                 [
                     0.7,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "121403": {
         "Pre": {
-            "Name": "身を貫く天罰",
+            "Name": "Divine Castigation",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体に雪衣の攻撃力@ <b>#1[p]</b> #分の量子属性ダメージを与え、弱点属性を無視して敵の靭性を削る。敵を弱点撃破した時、量子属性の弱点撃破効果を触発する。<br>削った靭性が多いほど、その回の攻撃の与ダメージがアップする、最大で与ダメージ+@ <b>#3[p]</b> #。",
+            "Type": "Ultimate",
+            "Tag": "Single Target",
+            "Desc": "Deals Quantum DMG equal to @ <b>#1[p]</b> # of Xueyi's ATK to a single target enemy. This attack ignores Weakness Types and reduces the enemy's Toughness. When the enemy's Weakness is Broken, the Quantum Weakness Break effect is triggered.<br>In this attack, the more Toughness is reduced, the higher the DMG will be dealt, up to a max of @ <b>#3[p]</b> # increase.",
             "Params": [
                 [
                     1.5,
@@ -214,7 +214,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 4.0,
@@ -226,11 +225,11 @@ var _avatarskill_ = {
     },
     "121404": {
         "Pre": {
-            "Name": "十王の聖裁、業報は常に在り",
+            "Name": "Karmic Perpetuation",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "バウンド",
-            "Desc": "雪衣が攻撃を行って敵の靭性を削った時、「悪業」を獲得する。削った靭性が多いほど、獲得する「悪業」層数がアップする、最大で <b>#1[f]</b> 層獲得できる。<br>雪衣以外の味方が攻撃を行って敵の靭性を削った後、雪衣は「悪業」を <b>#3[f]</b> 層獲得する。<br>「悪業」が上限に達した時、すべての「悪業」を消費して敵に<u>追加攻撃</u>を行い、3ヒットする。1ヒットごとにランダムな敵単体に雪衣の攻撃力@ <b>#2[p]</b> #分の量子属性ダメージを与える。この追加攻撃で「悪業」を獲得することはできない。<br><br>@<b>追加攻撃</b>#<br>条件を満たした時に自動で発動し、さらにターゲットに攻撃を1回行う。",
+            "Type": "Talent",
+            "Tag": "Bounce",
+            "Desc": "When Xueyi reduces enemy Toughness with attacks, Karma will be stacked. The more Toughness is reduced, the more stacks of Karma are added, up to  <b>#1[f]</b>  stacks.<br>When Xueyi's allies reduce enemy Toughness with attacks, Xueyi gains  <b>#3[f]</b>  stack(s) of Karma.<br>When Karma reaches the max number of stacks, consumes all current Karma stacks and immediately launches a <u>follow-up attack</u> against an enemy target, dealing DMG for 3 times, with each time dealing Quantum DMG equal to @ <b>#2[p]</b> # of Xueyi's ATK to a single random enemy. This follow-up attack will not add Karma stacks.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
             "Params": [
                 [
                     8.0,
@@ -320,11 +319,11 @@ var _avatarskill_ = {
     },
     "121406": {
         "Pre": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -341,11 +340,11 @@ var _avatarskill_ = {
     },
     "121407": {
         "Pre": {
-            "Name": "斬、即決",
+            "Name": "Summary Execution",
             "MaxLevel": 1,
-            "Type": "秘技",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘開始後、敵全体に雪衣の攻撃力 <b>#1[p]</b> 分の量子属性ダメージを与える。",
+            "Desc": "Immediately attacks the enemy. After entering combat, deals  <b>#1[p]</b>  of Xueyi's ATK as Quantum DMG to all enemies.",
             "Params": [
                 [
                     0.8
@@ -373,18 +372,18 @@ var _avatarskilltree_ = {
                 "QuantumAddedRatio": 0.08
             },
             "Tree1": {
-                "Name": "予兆の絡繰り",
-                "Desc": "自身の与ダメージを、撃破特効の <b><color style='color:#f29e38'>100.0%</color></b> 分アップする、最大で与ダメージ+ <b><color style='color:#f29e38'>240.0%</color></b> 。",
+                "Name": "Clairvoyant Loom",
+                "Desc": "Increases DMG dealt by this unit by an amount equal to  <b><color style='color:#f29e38'>100.0%</color></b>  of Break Effect, up to a maximum DMG increase of  <b><color style='color:#f29e38'>240.0%</color></b> .",
                 "Icon": "SkillIcon_1214_SkillTree1"
             },
             "Tree2": {
-                "Name": "砕鋒の軸受",
-                "Desc": "必殺技を発動した時、残り靭性が最大靭性 <b><color style='color:#f29e38'>50.0%</color></b> 以上の敵への与ダメージ+ <b><color style='color:#f29e38'>10.0%</color></b> 。",
+                "Name": "Intrepid Rollerbearings",
+                "Desc": "If the enemy target's Toughness is equal to or higher than  <b><color style='color:#f29e38'>50.0%</color></b>  of their Max Toughness, deals  <b><color style='color:#f29e38'>10.0%</color></b>  more DMG when using Ultimate.",
                 "Icon": "SkillIcon_1214_SkillTree2"
             },
             "Tree3": {
-                "Name": "機会を伺う中枢",
-                "Desc": "雪衣は累積上限を超えた「悪業」層数をカウントする、最大で <b><color style='color:#f29e38'>6.0</color></b> 層カウントできる。雪衣が天賦を発動した後、超過分の「悪業」層数を獲得する。",
+                "Name": "Perspicacious Mainframe",
+                "Desc": "Xueyi will keep a tally of the number of Karma stacks that exceed the max stack limit, up to  <b><color style='color:#f29e38'>6.0</color></b>  stacks in the tally. After Xueyi's Talent is triggered, she will gain a corresponding number of tallied Karma stacks.",
                 "Icon": "SkillIcon_1214_SkillTree3"
             }
         }
@@ -395,48 +394,48 @@ var _avatarrank_ = {
     "121401": {
         "Pre": {
             "Rank": 1,
-            "Name": "心魔縛り",
-            "Desc": "天賦の追加攻撃の与ダメージ+ <b><color style='color:#f29e38'>40.0%</color></b> 。",
+            "Name": "Dvesha, Inhibited",
+            "Desc": "Increases the DMG dealt by the Talent's follow-up attack by  <b><color style='color:#f29e38'>40.0%</color></b> .",
             "Icon": "SkillIcon_1214_Rank1"
         }
     },
     "121402": {
         "Pre": {
             "Rank": 2,
-            "Name": "五塵破り",
-            "Desc": "天賦の追加攻撃は敵の弱点属性を無視して靭性を削り、自身の最大HP <b><color style='color:#f29e38'>5.0%</color></b> 分のHPを回復する。敵を弱点撃破した時、量子属性の弱点撃破効果を発動する。",
+            "Name": "Klesha, Breached",
+            "Desc": "Talent's follow-up attack reduces enemy Toughness regardless of Weakness types. At the same time, restores Xueyi's HP by an amount equal to  <b><color style='color:#f29e38'>5.0%</color></b>  of her Max HP. When breaking Weakness, triggers the Quantum Break Effect.",
             "Icon": "SkillIcon_1214_Rank2"
         }
     },
     "121403": {
         "Pre": {
             "Rank": 3,
-            "Name": "苦諦止め",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "Duḥkha, Ceased",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_1214_BP"
         }
     },
     "121404": {
         "Pre": {
             "Rank": 4,
-            "Name": "業根断ち",
-            "Desc": "必殺技を発動した時、撃破特効+ <b><color style='color:#f29e38'>40.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
+            "Name": "Karma, Severed",
+            "Desc": "When using Ultimate, increases Break Effect by  <b><color style='color:#f29e38'>40.0%</color></b>  for  <b><color style='color:#f29e38'>2.0</color></b>  turn(s).",
             "Icon": "SkillIcon_1214_Rank4"
         }
     },
     "121405": {
         "Pre": {
             "Rank": 5,
-            "Name": "霊神囚え",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "Deva, Enthralled",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_1214_Ultra"
         }
     },
     "121406": {
         "Pre": {
             "Rank": 6,
-            "Name": "生死司る",
-            "Desc": "「悪業」の累積上限が <b><color style='color:#f29e38'>6.0</color></b> 層になる。",
+            "Name": "Saṃsāra, Mastered",
+            "Desc": "The max stack limit for Karma decreases to  <b><color style='color:#f29e38'>6.0</color></b> .",
             "Icon": "SkillIcon_1214_Rank6"
         }
     }

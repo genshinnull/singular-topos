@@ -1,7 +1,7 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "21041": "—Who witnessed his death?<br>—Me! I spied it with my little eyes!<br>—Who took his blood?<br>—Me! I used my little saucer!<br>—Who dug his grave?<br>—Me! Using my chisel and shovel!<br><br>The wise uses all techniques in their arsenal, the sovereign soothes their heart with power, the hero views themselves to be righteous, and the Fool laughs ceaselessly—<br>\"Now, let us welcome Ms. Sparkle to bring us the performance of the year — Penacony's Night of Fright!\""
+    "21041": "—Who witnessed his death?<br>—Me! I spied it with my little eyes!<br>—Who took his blood?<br>—Me! I used my little saucer!<br>—Who dug his grave?<br>—Me! Using my chisel and shovel!<br><br>The wise uses all techniques in their arsenal, the sovereign soothes their heart with power, the hero views themselves to be righteous, and the Fool laughs ceaselessly—<br><i>\"Now, let us welcome Ms. Sparkle to bring us the performance of the year — Penacony's Night of Fright!\"</i>"
 }
 
 var _weaponskill_ = {

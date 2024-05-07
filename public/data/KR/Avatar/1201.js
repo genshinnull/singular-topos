@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120101": {
         "Pre": {
-            "Name": "판쓸이",
+            "Name": "Flower Pick",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "단일 공격",
-            "Desc": "가장 적은 문양의 경옥패 1장을 사용해 지정된 단일 적에게 청작 공격력 @<b>#1[p]</b>#만큼의 양자 속성 피해를 가한다",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Tosses 1 jade tile from the suit with the fewest tiles in hand to deal Quantum DMG equal to @<b>#1[p]</b># of Qingque's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120108": {
         "Pre": {
-            "Name": "아싸~ 가오리!",
+            "Name": "Cherry on Top!",
             "MaxLevel": 9,
-            "Type": "일반 공격",
-            "Tag": "확산",
-            "Desc": "지정된 단일 적에게 청작 공격력 @<b>#1[p]</b>#만큼의 양자 속성 피해를 가하고, 인접한 목표에게 청작 공격력 @<b>#2[p]</b>#만큼의 양자 속성 피해를 준다.<br>[아싸~ 가오리!]는 전투 스킬 포인트를 회복할 수 없다",
+            "Type": "Basic ATK",
+            "Tag": "Blast",
+            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Qingque's ATK to a single enemy, and deals Quantum DMG equal to @<b>#2[p]</b># of Qingque's ATK to enemies adjacent to it.<br>\"Cherry on Top!\" cannot recover Skill Points.",
             "Params": [
                 [
                     1.2,
@@ -106,11 +106,11 @@ var _avatarskill_ = {
     },
     "120102": {
         "Pre": {
-            "Name": "끝내기 조합",
+            "Name": "A Scoop of Moon",
             "MaxLevel": 15,
-            "Type": "전투 스킬",
-            "Tag": "강화",
-            "Desc": "즉시 경옥패를 <b>#1[f]</b>장 뽑는다. 자신이 가하는 피해가 @<b>#2[p]</b># 증가하며, 이번 턴이 끝날 때까지 지속된다. 최대 중첩수: <b>#3[f]</b>스택. 해당 전투 스킬 발동 후 그 턴은 종료되지 않는다",
+            "Type": "Skill",
+            "Tag": "Enhance",
+            "Desc": "Immediately draws <b>#1[f]</b> jade tile(s) and increases DMG by @<b>#2[p]</b># until the end of the current turn. This effect can stack up to <b>#3[f]</b> time(s). The turn will not end after this Skill is used.",
             "Params": [
                 [
                     2.0,
@@ -201,11 +201,11 @@ var _avatarskill_ = {
     },
     "120103": {
         "Pre": {
-            "Name": "물고기 4장? 났다!",
+            "Name": "A Quartet? Woo-hoo!",
             "MaxLevel": 15,
-            "Type": "필살기",
-            "Tag": "범위 공격",
-            "Desc": "모든 적에게 청작 공격력 @<b>#1[p]</b>#만큼의 양자 속성 피해를 가하며, 같은 문양의 경옥패를 4장 획득한다",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Qingque's ATK to all enemies, and obtains 4 jade tiles of the same suit.",
             "Params": [
                 [
                     1.2
@@ -255,7 +255,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 140.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -267,11 +266,11 @@ var _avatarskill_ = {
     },
     "120104": {
         "Pre": {
-            "Name": "제원 경옥",
+            "Name": "Celestial Jade",
             "MaxLevel": 15,
-            "Type": "특성",
-            "Tag": "강화",
-            "Desc": "아군 턴 시작 시 청작은 3가지 각각 다른 문양의 경옥패에서 랜덤으로 1장을 뽑는다. 경옥패는 최대 4장까지 보유할 수 있다.<br>청작의 턴이 시작될 때 보유 중인 경옥패의 수가 4개고 문양이 모두 동일할 경우 경옥패를 전부 소모해서 [꿀조합]에 진입한다.<br>[꿀조합] 상태일 때는 전투 스킬을 다시 발동할 수 없으며 자신의 공격력이 @<b>#1[p]</b># 증가하고, 일반 공격 [판쓸이]가 [아싸~ 가오리!]로 강화되며 [아싸~ 가오리!] 발동 후 [꿀조합] 상태는 종료된다",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "When an ally's turn starts, Qingque randomly draws 1 tile from 3 different suits and can hold up to 4 tiles at one time.<br>If Qingque starts her turn with 4 tiles of the same suit, she consumes all tiles to enter the \"Hidden Hand\" state.<br>While in this state, Qingque cannot use her Skill again. At the same time, Qingque's ATK increases by @<b>#1[p]</b>#, and her Basic ATK \"Flower Pick\" is enhanced, becoming \"Cherry on Top!\" The \"Hidden Hand\" state ends after using \"Cherry on Top!\".",
             "Params": [
                 [
                     0.36
@@ -331,11 +330,11 @@ var _avatarskill_ = {
     },
     "120106": {
         "Pre": {
-            "Name": "공격",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -352,11 +351,11 @@ var _avatarskill_ = {
     },
     "120107": {
         "Pre": {
-            "Name": "나 홀로 대결의 즐거움",
+            "Name": "Game Solitaire",
             "MaxLevel": 1,
-            "Type": "비술",
-            "Tag": "강화",
-            "Desc": "비술을 사용한 이후에 전투에 진입할 경우 청작이 경옥패를 <b>#1[f]</b>장 뽑는다",
+            "Type": "Technique",
+            "Tag": "Enhance",
+            "Desc": "After using Technique, Qingque draws <b>#1[f]</b> jade tile(s) when the battle starts.",
             "Params": [
                 [
                     2.0
@@ -384,18 +383,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "순위 경쟁",
-                "Desc": "전투 스킬 발동 시 전투 스킬 포인트를 1pt 회복한다. 해당 효과는 단일 전투에서 1회만 발동한다",
+                "Name": "Tile Battle",
+                "Desc": "Restores 1 Skill Point when using the Skill. This effect can only be triggered 1 time per battle.",
                 "Icon": "SkillIcon_1201_SkillTree1"
             },
             "Tree2": {
-                "Name": "한 끗 차",
-                "Desc": "전투 스킬로 자신이 가하는 피해 증가 효과가 추가로 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
+                "Name": "Bide Time",
+                "Desc": "Using the Skill increases DMG Boost effect of attacks by an extra <b><color style='color:#f29e38'>10.0%</color></b>.",
                 "Icon": "SkillIcon_1201_SkillTree2"
             },
             "Tree3": {
-                "Name": "맞불",
-                "Desc": "일반 공격 강화 발동 후 청작의 속도가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다. 지속 시간: 1턴",
+                "Name": "Winning Hand",
+                "Desc": "Qingque's SPD increases by <b><color style='color:#f29e38'>10.0%</color></b> for 1 turn after using the Enhanced Basic ATK.",
                 "Icon": "SkillIcon_1201_SkillTree3"
             }
         }
@@ -406,48 +405,48 @@ var _avatarrank_ = {
     "120101": {
         "Pre": {
             "Rank": 1,
-            "Name": "용감무쌍 물고기",
-            "Desc": "필살기가 가하는 피해가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
+            "Name": "Rise Through the Tiles",
+            "Desc": "Ultimate deals <b><color style='color:#f29e38'>10.0%</color></b> more DMG.",
             "Icon": "SkillIcon_1201_Rank1"
         }
     },
     "120102": {
         "Pre": {
             "Rank": 2,
-            "Name": "놀이판은 숙면 도우미",
-            "Desc": "청작이 패 뽑기를 발동할 때마다 즉각 에너지를 <b><color style='color:#f29e38'>1.0</color></b>pt 회복한다",
+            "Name": "Sleep on the Tiles",
+            "Desc": "Every time Draw Tile is triggered, Qingque immediately regenerates <b><color style='color:#f29e38'>1.0</color></b> Energy.",
             "Icon": "SkillIcon_1201_Rank2"
         }
     },
     "120103": {
         "Pre": {
             "Rank": 3,
-            "Name": "무아지경 판쓸이",
-            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
+            "Name": "Read Between the Tiles",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1201_Ultra"
         }
     },
     "120104": {
         "Pre": {
             "Rank": 4,
-            "Name": "운명을 건 마지막 패",
-            "Desc": "전투 스킬 발동 후 <b><color style='color:#f29e38'>24.0%</color></b>의 고정 확률로 [불구인] 상태를 획득하며, 이번 턴이 끝날 때까지 지속된다.<br>[불구인] 상태에서 일반 공격이나 일반 공격 강화 발동 후 즉시 1회 추가 공격을 진행하고, 해당 목표에게 일반 공격이나 일반 공격 강화 피해 <b><color style='color:#f29e38'>100%</color></b>만큼의 양자 속성 피해를 가한다",
+            "Name": "Right on the Tiles",
+            "Desc": "After this character's Skill is used, there is a <b><color style='color:#f29e38'>24.0%</color></b> fixed chance to gain Self-Sufficer, which lasts until the end of the current turn. <br>With Self-Sufficer, using Basic ATK or Enhanced Basic ATK immediately launches 1 follow-up attack on the same target, dealing Quantum DMG equal to <b><color style='color:#f29e38'>100%</color></b> of the previous Basic ATK (or Enhanced Basic ATK)'s DMG.",
             "Icon": "SkillIcon_1201_Rank4"
         }
     },
     "120105": {
         "Pre": {
             "Rank": 5,
-            "Name": "운발에 맡긴 승부",
-            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
+            "Name": "Gambit for the Tiles",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1201_BP"
         }
     },
     "120106": {
         "Pre": {
             "Rank": 6,
-            "Name": "승리를 위한 기다림",
-            "Desc": "일반 공격 강화 발동 후 전투 스킬 포인트를 1pt 회복한다",
+            "Name": "Prevail Beyond the Tiles",
+            "Desc": "Recovers 1 Skill Point after using Enhanced Basic ATK.",
             "Icon": "SkillIcon_1201_Rank6"
         }
     }

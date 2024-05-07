@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "20007": "세월에서 추출한 희박한 힘. 보잘것없는 찰나의 순간들이 모여 엮어진 장렬한 운명.<br><br><i>「전쟁은 시작되었고 다음 화살의 목표를 찾아야 한다」</i>"
+    "20007": "A drop of strength condensed from time itself. All the seemingly insignificant moments come together to form the magnificent choir of fate. <br><br><i>\"The battle has begun. Arrows are thirsty for blood.\"</i>"
 }
 
 var _weaponskill_ = {
     "20007": {
         "Live": {
-            "Name": "호각",
+            "Name": "War Cry",
             "Desc": [
-                "장착한 캐릭터는 적을 처치한 후 공격력이  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color>  증가한다. 지속 시간: <b>3.0</b>턴"
+                "When the wearer defeats an enemy, increases ATK by <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color>  for <b>3.0</b> turn(s)."
             ]
         }
     }

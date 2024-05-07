@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "20015": "세월에서 추출한 희박한 힘. 보잘것없는 찰나의 순간들이 모여 엮어진 장렬한 운명.<br><br><i>「생명이 그 의미를 잃을 때, 계속 생명을 주시옵소서」</i>"
+    "20015": "A drop of strength condensed from time itself. All the seemingly insignificant moments come together to form the magnificent choir of fate.<br><br><i>\"When life has lost its meaning, please continue to bestow life upon it.\"</i>"
 }
 
 var _weaponskill_ = {
     "20015": {
         "Live": {
-            "Name": "풍요의 백성",
+            "Name": "Denizens of Abundance",
             "Desc": [
-                "장착한 캐릭터가 일반 공격 발동 후 다음번 행동 게이지가  <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color>  증가한다"
+                "After the wearer uses their Basic ATK, their next action will be Advanced Forward by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>20.0%</color> ."
             ]
         }
     }

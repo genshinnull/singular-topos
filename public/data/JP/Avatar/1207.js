@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120701": {
         "Pre": {
-            "Name": "流鏑",
+            "Name": "Arrowslinger",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体に御空の攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals @ <b>#1[p]</b> # of Yukong's ATK as Imaginary DMG to a target enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120702": {
         "Pre": {
-            "Name": "天宮に鳴り響む弦",
+            "Name": "Emboldening Salvo",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "サポート",
-            "Desc": "「鳴弦号令」を <b>#1[f]</b> 層獲得する。「鳴弦号令」は最大で2層累積できる。御空に「鳴弦号令」がある時、味方全体の攻撃力+@ <b>#2[p]</b> #。味方のターンが終了するたびに、御空の「鳴弦号令」が1層減る。<br>御空が戦闘スキルで「鳴弦号令」を獲得したターン、「鳴弦号令」は減らない。",
+            "Type": "Skill",
+            "Tag": "Support",
+            "Desc": "Obtains  <b>#1[f]</b>  stack(s) of \"Roaring Bowstrings\" (to a maximum of 2 stacks). When \"Roaring Bowstrings\" is active, the ATK of all allies increases by @ <b>#2[p]</b> #, and every time an ally's turn (including Yukong's) ends, Yukong loses 1 stack of \"Roaring Bowstrings.\"<br>When it's the turn where Yukong gains \"Roaring Bowstrings\" by using Skill, \"Roaring Bowstrings\" will not be removed.",
             "Params": [
                 [
                     2.0,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "120703": {
         "Pre": {
-            "Name": "貫雲箭",
+            "Name": "Diving Kestrel",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "単体攻撃",
-            "Desc": "必殺技を発動した時、御空に「鳴弦号令」がある場合、さらに味方全体の会心率+@ <b>#2[p]</b> #、会心ダメージ+@ <b>#3[p]</b> #。指定した敵単体に御空の攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与える。",
+            "Type": "Ultimate",
+            "Tag": "Single Target",
+            "Desc": "If \"Roaring Bowstrings\" is active on Yukong when her Ultimate is used, additionally increases all allies' CRIT Rate by @ <b>#2[p]</b> # and CRIT DMG by @ <b>#3[p]</b> #. At the same time, deals Imaginary DMG equal to @ <b>#1[p]</b> # of Yukong's ATK to a single enemy.",
             "Params": [
                 [
                     2.28,
@@ -214,7 +214,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 130.0,
             "AttackType": "Ultra",
             "Stance": [
                 3.0,
@@ -226,11 +225,11 @@ var _avatarskill_ = {
     },
     "120704": {
         "Pre": {
-            "Name": "徹札矢",
+            "Name": "Seven Layers, One Arrow",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "強化",
-            "Desc": "通常攻撃を行うと、さらに御空の攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与え、その回の攻撃の削靭ダメージ+ <b>#2[p]</b> 、この効果は <b>#3[f]</b> ターン後に再度発動できる。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "Basic ATK additionally deals Imaginary DMG equal to @ <b>#1[p]</b> # of Yukong's ATK, and increases the Toughness Reduction of this attack by  <b>#2[p]</b> . This effect can be triggered again after  <b>#3[f]</b>  turn(s).",
             "Params": [
                 [
                     0.4,
@@ -320,11 +319,11 @@ var _avatarskill_ = {
     },
     "120706": {
         "Pre": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -341,11 +340,11 @@ var _avatarskill_ = {
     },
     "120707": {
         "Pre": {
-            "Name": "風追う雲鳶",
+            "Name": "Windchaser",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "強化",
-            "Desc": "秘技を使用した後、 <b>#1[f]</b> 秒の疾走状態に入る。疾走状態では、自身の移動速度+ <b>#2[p]</b> 、敵を先制攻撃して戦闘に入る時、御空は「鳴弦号令」を <b>#3[f]</b> 層獲得する。",
+            "Type": "Technique",
+            "Tag": "Enhance",
+            "Desc": "After using her Technique, Yukong enters Sprint mode for  <b>#1[f]</b>  seconds. In Sprint mode, her Movement SPD increases by  <b>#2[p]</b> , and Yukong gains  <b>#3[f]</b>  stack(s) of \"Roaring Bowstrings\" when she enters battle by attacking enemies.",
             "Params": [
                 [
                     20.0,
@@ -375,18 +374,18 @@ var _avatarskilltree_ = {
                 "AttackAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "襄尺",
-                "Desc": "デバフを付与された時、御空はそれを1回抵抗できる。この効果は <b><color style='color:#f29e38'>2.0</color></b> ターン後に再度発動できる。",
+                "Name": "Archerion",
+                "Desc": "Yukong can resist 1 debuff application for 1 time. This effect can be triggered again after  <b><color style='color:#f29e38'>2.0</color></b>  turn(s).",
                 "Icon": "SkillIcon_1207_SkillTree1"
             },
             "Tree2": {
-                "Name": "遅彝",
-                "Desc": "御空がフィールド上にいる時、味方全体の虚数属性与ダメージ+ <b><color style='color:#f29e38'>12.0%</color></b> 。",
+                "Name": "Bowmaster",
+                "Desc": "When Yukong is on the field, Imaginary DMG dealt by all allies increases by  <b><color style='color:#f29e38'>12.0%</color></b> .",
                 "Icon": "SkillIcon_1207_SkillTree2"
             },
             "Tree3": {
-                "Name": "気壮",
-                "Desc": "「鳴弦号令」がある時、味方が行動した後、御空はEPを <b><color style='color:#f29e38'>2.0</color></b> 回復する。",
+                "Name": "Majestas",
+                "Desc": "When \"Roaring Bowstrings\" is active, Yukong regenerates  <b><color style='color:#f29e38'>2.0</color></b>  additional Energy every time an ally takes action.",
                 "Icon": "SkillIcon_1207_SkillTree3"
             }
         }
@@ -397,48 +396,48 @@ var _avatarrank_ = {
     "120701": {
         "Pre": {
             "Rank": 1,
-            "Name": "天舟の飛将<br>弓枕き戦を待つ",
-            "Desc": "戦闘に入る時、味方全体の速度+ <b><color style='color:#f29e38'>10.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
+            "Name": "Aerial Marshal",
+            "Desc": "At the start of battle, increases the SPD of all allies by  <b><color style='color:#f29e38'>10.0%</color></b>  for  <b><color style='color:#f29e38'>2.0</color></b>  turn(s).",
             "Icon": "SkillIcon_1207_Rank1"
         }
     },
     "120702": {
         "Pre": {
             "Rank": 2,
-            "Name": "青霄を駆け<br>蒼穹を御す",
-            "Desc": "任意の味方のEPが満タンの時、御空はさらにEPを <b><color style='color:#f29e38'>5.0</color></b> 回復する。この効果は味方1名につき1回まで発動できる。御空が必殺技を発動した後、この効果の発動可能回数がリセットされる。",
+            "Name": "Skyward Command",
+            "Desc": "When any ally's current energy is equal to its energy limit, Yukong regenerates an additional  <b><color style='color:#f29e38'>5.0</color></b>  energy. This effect can only be triggered once for each ally. The trigger count is reset after Yukong uses her Ultimate.",
             "Icon": "SkillIcon_1207_Rank2"
         }
     },
     "120703": {
         "Pre": {
             "Rank": 3,
-            "Name": "断絶せぬ危弓<br>止まぬ飛矢",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "Torrential Fusillade",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_1207_BP"
         }
     },
     "120704": {
         "Pre": {
             "Rank": 4,
-            "Name": "百里の風拾い<br>九曲の鏑鳴らす",
-            "Desc": "「鳴弦号令」がある時、御空の与ダメージ+ <b><color style='color:#f29e38'>30.0%</color></b> 。",
+            "Name": "Zephyrean Echoes",
+            "Desc": "When \"Roaring Bowstrings\" is active, Yukong deals  <b><color style='color:#f29e38'>30.0%</color></b>  more DMG to enemies.",
             "Icon": "SkillIcon_1207_Rank4"
         }
     },
     "120705": {
         "Pre": {
             "Rank": 5,
-            "Name": "井儀の四矢<br>参連の疾羽",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "August Deadshot",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_1207_Ultra"
         }
     },
     "120706": {
         "Pre": {
             "Rank": 6,
-            "Name": "雷の如き弓弦<br>激動する銑弓",
-            "Desc": "御空が必殺技を発動した時、先に「鳴弦号令」を <b><color style='color:#f29e38'>1.0</color></b> 層獲得する。",
+            "Name": "Bowstring Thunderclap",
+            "Desc": "When Yukong uses her Ultimate, she immediately gains  <b><color style='color:#f29e38'>1.0</color></b>  stack(s) of \"Roaring Bowstrings.\"",
             "Icon": "SkillIcon_1207_Rank6"
         }
     }

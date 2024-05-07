@@ -244,7 +244,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 100.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -385,7 +384,7 @@ var _avatarskilltree_ = {
                 "Icon": "SkillIcon_1104_SkillTree2"
             },
             "Tree3": {
-                "Name": "Fighting Spirit",
+                "Name": "Grit",
                 "Desc": "Gepard's ATK increases by <b><color style='color:#f29e38'>35.0%</color></b> of his current DEF. This effect will refresh at the start of each turn.",
                 "Icon": "SkillIcon_1104_SkillTree3"
             }

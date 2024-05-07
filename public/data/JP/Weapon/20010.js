@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "20010": "凝縮された時間から得られる希薄な力。一瞬にも満たない刹那が、壮絶な運命を織りなす。<br><br><i>「城壁の後ろにいる頑強な民たちは、防御も勝利に至る術の1つであることを証明した」</i>"
+    "20010": "A drop of strength condensed from time itself. All the seemingly insignificant moments come together to form the magnificent choir of fate. <br><br><i>\"If you ever doubt these walls will lead us to victory, just look at these brave souls standing atop them.\"</i>"
 }
 
 var _weaponskill_ = {
     "20010": {
         "Live": {
-            "Name": "復興",
+            "Name": "Revitalization",
             "Desc": [
-                "装備キャラが必殺技を発動した時、HPを最大HP <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color> 分回復する。"
+                "When the wearer unleashes their Ultimate, they restore HP by <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color>  of their Max HP."
             ]
         }
     }

@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120101": {
         "Pre": {
-            "Name": "門前清",
+            "Name": "Flower Pick",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "数が一番少ない絵柄の美玉牌を1枚使用し、指定した敵単体に青雀の攻撃力@ <b>#1[p]</b> #分の量子属性ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Tosses 1 jade tile from the suit with the fewest tiles in hand to deal Quantum DMG equal to @ <b>#1[p]</b> # of Qingque's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120108": {
         "Pre": {
-            "Name": "嶺上開花！",
+            "Name": "Cherry on Top!",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "拡散攻撃",
-            "Desc": "指定した敵単体に青雀の攻撃力@ <b>#1[p]</b> #分の量子属性ダメージを与え、隣接する敵に青雀の攻撃力@ <b>#2[p]</b> #分の量子属性ダメージを与える。<br>「嶺上開花！」はSPを回復できない。",
+            "Type": "Basic ATK",
+            "Tag": "Blast",
+            "Desc": "Deals Quantum DMG equal to @ <b>#1[p]</b> # of Qingque's ATK to a single enemy, and deals Quantum DMG equal to @ <b>#2[p]</b> # of Qingque's ATK to enemies adjacent to it.<br>\"Cherry on Top!\" cannot recover Skill Points.",
             "Params": [
                 [
                     1.2,
@@ -106,11 +106,11 @@ var _avatarskill_ = {
     },
     "120102": {
         "Pre": {
-            "Name": "海底撈月",
+            "Name": "A Scoop of Moon",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "強化",
-            "Desc": "牌を <b>#1[f]</b> 枚取り、自身の与ダメージ+@ <b>#2[p]</b> #、このターンが終了するまで継続。この効果は最大で <b>#3[f]</b> 層累積できる。この戦闘スキルを発動した後、ターンは終了しない。",
+            "Type": "Skill",
+            "Tag": "Enhance",
+            "Desc": "Immediately draws  <b>#1[f]</b>  jade tile(s) and increases DMG by @ <b>#2[p]</b> # until the end of the current turn. This effect can stack up to  <b>#3[f]</b>  time(s). The turn will not end after this Skill is used.",
             "Params": [
                 [
                     2.0,
@@ -201,11 +201,11 @@ var _avatarskill_ = {
     },
     "120103": {
         "Pre": {
-            "Name": "幺魚暗カン？アガリ！",
+            "Name": "A Quartet? Woo-hoo!",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "全体攻撃",
-            "Desc": "敵全体に青雀の攻撃力@ <b>#1[p]</b> #分の量子属性ダメージを与え、同じ絵柄の美玉牌を4枚獲得する。",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Deals Quantum DMG equal to @ <b>#1[p]</b> # of Qingque's ATK to all enemies, and obtains 4 jade tiles of the same suit.",
             "Params": [
                 [
                     1.2
@@ -255,7 +255,6 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
-            "SPNeed": 140.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -267,11 +266,11 @@ var _avatarskill_ = {
     },
     "120104": {
         "Pre": {
-            "Name": "帝垣美玉",
+            "Name": "Celestial Jade",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "強化",
-            "Desc": "味方のターンが回ってきた時、青雀は3つの絵柄の美玉牌の中からランダムに1枚取る、手持ちの美玉牌は最大で4枚まで。<br>青雀のターンが回ってきた時、手持ちに同じ絵柄の美玉牌が4枚ある場合、青雀はすべての美玉牌を消費して「暗カン」状態に入る。<br>「暗カン」状態の時は戦闘スキルを発動できず、自身の攻撃力+@ <b>#1[p]</b> #、通常攻撃「門前清」が「嶺上開花！」に強化される。「暗カン」状態は「嶺上開花！」を発動した後に終了する。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "When an ally's turn starts, Qingque randomly draws 1 tile from 3 different suits and can hold up to 4 tiles at one time.<br>If Qingque starts her turn with 4 tiles of the same suit, she consumes all tiles to enter the \"Hidden Hand\" state.<br>While in this state, Qingque cannot use her Skill again. At the same time, Qingque's ATK increases by @ <b>#1[p]</b> #, and her Basic ATK \"Flower Pick\" is enhanced, becoming \"Cherry on Top!\" The \"Hidden Hand\" state ends after using \"Cherry on Top!\".",
             "Params": [
                 [
                     0.36
@@ -331,11 +330,11 @@ var _avatarskill_ = {
     },
     "120106": {
         "Pre": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -352,11 +351,11 @@ var _avatarskill_ = {
     },
     "120107": {
         "Pre": {
-            "Name": "独奕の楽しみ",
+            "Name": "Game Solitaire",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "強化",
-            "Desc": "秘技を使用した後、戦闘に入る時、青雀は美玉牌を <b>#1[f]</b> 枚取る。",
+            "Type": "Technique",
+            "Tag": "Enhance",
+            "Desc": "After using Technique, Qingque draws  <b>#1[f]</b>  jade tile(s) when the battle starts.",
             "Params": [
                 [
                     2.0
@@ -384,18 +383,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "争番",
-                "Desc": "戦闘スキルを発動した時、SPを1回復する。この効果は一度の戦闘で1回まで発動できる。",
+                "Name": "Tile Battle",
+                "Desc": "Restores 1 Skill Point when using the Skill. This effect can only be triggered 1 time per battle.",
                 "Icon": "SkillIcon_1201_SkillTree1"
             },
             "Tree2": {
-                "Name": "聴牌",
-                "Desc": "戦闘スキルによる、自身の与ダメージアップ効果がさらに <b><color style='color:#f29e38'>10.0%</color></b> アップする。",
+                "Name": "Bide Time",
+                "Desc": "Using the Skill increases DMG Boost effect of attacks by an extra  <b><color style='color:#f29e38'>10.0%</color></b> .",
                 "Icon": "SkillIcon_1201_SkillTree2"
             },
             "Tree3": {
-                "Name": "チャンカン",
-                "Desc": "強化通常攻撃を行った後、青雀の速度+ <b><color style='color:#f29e38'>10.0%</color></b> 、1ターン継続。",
+                "Name": "Winning Hand",
+                "Desc": "Qingque's SPD increases by  <b><color style='color:#f29e38'>10.0%</color></b>  for 1 turn after using the Enhanced Basic ATK.",
                 "Icon": "SkillIcon_1201_SkillTree3"
             }
         }
@@ -406,48 +405,48 @@ var _avatarrank_ = {
     "120101": {
         "Pre": {
             "Rank": 1,
-            "Name": "幺魚と戯れる孤兵",
-            "Desc": "必殺技の与ダメージ+ <b><color style='color:#f29e38'>10.0%</color></b> 。",
+            "Name": "Rise Through the Tiles",
+            "Desc": "Ultimate deals  <b><color style='color:#f29e38'>10.0%</color></b>  more DMG.",
             "Icon": "SkillIcon_1201_Rank1"
         }
     },
     "120102": {
         "Pre": {
             "Rank": 2,
-            "Name": "碁盤は枕、快眠の助け",
-            "Desc": "青雀は牌を取るたびにEPを <b><color style='color:#f29e38'>1.0</color></b> 回復する。",
+            "Name": "Sleep on the Tiles",
+            "Desc": "Every time Draw Tile is triggered, Qingque immediately regenerates  <b><color style='color:#f29e38'>1.0</color></b>  Energy.",
             "Icon": "SkillIcon_1201_Rank2"
         }
     },
     "120103": {
         "Pre": {
             "Rank": 3,
-            "Name": "無我夢中に門前清",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "Read Between the Tiles",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_1201_Ultra"
         }
     },
     "120104": {
         "Pre": {
             "Rank": 4,
-            "Name": "地獄待ちも穏やかに",
-            "Desc": "戦闘スキルを発動した後、 <b><color style='color:#f29e38'>24.0%</color></b> の固定確率で「門前ツモ」状態に入る、このターンが終了するまで継続。<br>「門前ツモ」状態では、通常攻撃または強化通常攻撃を行った後に追加攻撃を1回行い、敵にその通常攻撃または強化通常攻撃のダメージ <b><color style='color:#f29e38'>100%</color></b> 分の量子属性ダメージを与える。",
+            "Name": "Right on the Tiles",
+            "Desc": "After this character's Skill is used, there is a  <b><color style='color:#f29e38'>24.0%</color></b>  fixed chance to gain Self-Sufficer, which lasts until the end of the current turn. <br>With Self-Sufficer, using Basic ATK or Enhanced Basic ATK immediately launches 1 follow-up attack on the same target, dealing Quantum DMG equal to  <b><color style='color:#f29e38'>100%</color></b>  of the previous Basic ATK (or Enhanced Basic ATK)'s DMG.",
             "Icon": "SkillIcon_1201_Rank4"
         }
     },
     "120105": {
         "Pre": {
             "Rank": 5,
-            "Name": "世渡りは豪運任せ",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "Gambit for the Tiles",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_1201_BP"
         }
     },
     "120106": {
         "Pre": {
             "Rank": 6,
-            "Name": "悠長に構えて流れを待つ",
-            "Desc": "強化通常攻撃を行った後、SPを1回復する。",
+            "Name": "Prevail Beyond the Tiles",
+            "Desc": "Recovers 1 Skill Point after using Enhanced Basic ATK.",
             "Icon": "SkillIcon_1201_Rank6"
         }
     }

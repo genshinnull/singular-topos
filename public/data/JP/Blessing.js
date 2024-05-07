@@ -6,14 +6,14 @@ var _blessing = [
         "Path": 120,
         "Rarity": 3,
         "Icon": "/IconRogueKnight01.png",
-        "Name": "神性構築・共鳴伝達",
+        "Name": "Divine Construct: Resonance Transfer",
         "Desc": [
-            "キャラが攻撃を行った後、攻撃を受けた敵にキャラのバリア耐久値<color style='color:#f29e38;'> 100.0% </color>分の「<u class='infou'>反震</u>」ダメージを与える。",
-            "キャラが攻撃を行った後、攻撃を受けた敵にキャラのバリア耐久値<color style='color:#f29e38;'> 100.0% </color>+パーティの総バリア耐久値<color style='color:#f29e38;'> 20.0% </color>分の「<u class='infou'>反震</u>」ダメージを与える。"
+            "After a character launches an attack, deals <u class='infou'>Quake</u> DMG equal to <color style='color:#f29e38;'> 100.0% </color> of the character's current Shield to the hit enemies.",
+            "After a character launches an attack, deals <u class='infou'>Quake</u> DMG equal to <color style='color:#f29e38;'> 100.0% </color> of the character's current Shield effect plus <color style='color:#f29e38;'> 20.0% </color> of the total Shield effect of the character's allies to the hit enemies."
         ],
         "SimpleDesc": [
-            "キャラが敵を攻撃した後、自身のバリア耐久値に応じた「<u class='infou'>反震</u>」ダメージを与える。",
-            "キャラが敵を攻撃した後、味方全体のバリア耐久値に応じた「<u class='infou'>反震</u>」ダメージを与える。"
+            "After attacking enemies, the attacking character deals <u class='infou'>Quake</u> DMG based on the current Shield effect on the character.",
+            "After attacking enemies, the attacking character deals <u class='infou'>Quake</u> DMG based on the current total Shield effect on the ally team."
         ],
         "Effects": [
             60000001
@@ -24,14 +24,14 @@ var _blessing = [
         "Path": 120,
         "Rarity": 3,
         "Icon": "/IconRogueKnight01.png",
-        "Name": "神性構築・不静定構造",
+        "Name": "Divine Construct: Metastatic Field",
         "Desc": [
-            "キャラが攻撃を受けた後、攻撃者に対して、自身のバリア耐久値<color style='color:#f29e38;'> 340.0% </color>分の「<u class='infou'>反震</u>」ダメージを与える。このダメージで敵を倒すことはできない。",
-            "キャラが攻撃を受けた後、攻撃者に対して、攻撃を受ける前の自身のバリア耐久値<color style='color:#f29e38;'> 420.0% </color>分の「<u class='infou'>反震</u>」ダメージを与える。このダメージで敵を倒すことはできない。"
+            "After a character is hit, deals <u class='infou'>Quake</u> DMG to the attacker, equal to <color style='color:#f29e38;'> 340.0% </color> of the character's current Shield effect. This DMG cannot defeat the enemy.",
+            "After a character is attacked, deals <u class='infou'>Quake</u> DMG to the attacker, equal to <color style='color:#f29e38;'> 420.0% </color> of the character's Shield effect just before the attack. This DMG cannot defeat the enemy."
         ],
         "SimpleDesc": [
-            "キャラが攻撃を受けた後、自身のバリア耐久値に応じた「<u class='infou'>反震</u>」ダメージを与える。",
-            "キャラが攻撃を受けた後、攻撃を受ける前のバリア耐久値に応じた「<u class='infou'>反震</u>」ダメージを与える。"
+            "After a character is hit by an attack, deals <u class='infou'>Quake</u> DMG based on the current Shield effect on the attacked character.",
+            "After a character is hit by an attack, deals <u class='infou'>Quake</u> DMG on the attacking enemy based on the total Shield effect on the character before they were hit."
         ],
         "Effects": [
             60000001
@@ -42,14 +42,14 @@ var _blessing = [
         "Path": 120,
         "Rarity": 3,
         "Icon": "/IconRogueKnight02.png",
-        "Name": "神性構築・マクロ偏析",
+        "Name": "Divine Construct: Macrosegregation",
         "Desc": [
-            "戦闘開始時、キャラは最大HP<color style='color:#f29e38;'> 1.0% </color>分の耐久力を持つ特殊バリアを獲得する。他のバリアを獲得した時、この特殊バリアは同量の耐久値をアップする。この特殊バリアは<color style='color:#f29e38;'> 2.0 </color>ターンごとに解除され、その後再度獲得する。",
-            "戦闘開始時、キャラは最大HP<color style='color:#f29e38;'> 10.0% </color>分の耐久力を持つ特殊バリアを獲得する。他のバリアを獲得した時、この特殊バリアは、獲得したバリアの耐久値<color style='color:#f29e38;'> 130.0% </color>分の耐久値をアップする。この特殊バリアは<color style='color:#f29e38;'> 2.0 </color>ターンごとに解除され、その後再度獲得する。"
+            "At the start of the battle, characters gain a special Shield that can absorb DMG equal to <color style='color:#f29e38;'> 1.0% </color> of their Max HP. Whenever another Shield is gained, this special Shield will also strengthen in equal value. For every <color style='color:#f29e38;'> 2.0 </color> turn(s), this will be removed, and then this special Shield can be regained.",
+            "At the start of the battle, characters gain a special Shield that can absorb DMG equal to <color style='color:#f29e38;'> 10.0% </color> of their Max HP. Whenever another Shield is gained, this special Shield will also strengthen by <color style='color:#f29e38;'> 130.0% </color>. For every <color style='color:#f29e38;'> 2.0 </color> turn(s), this will be removed, and then this special Shield can be regained."
         ],
         "SimpleDesc": [
-            "戦闘開始時、キャラは累積できる特殊バリアを1つ獲得する、このバリアは<color style='color:#f29e38;'> 2.0 </color>ターンごとにリセットされる。",
-            "戦闘開始時、キャラは累積できる特殊バリアを1つ獲得する、このバリアは<color style='color:#f29e38;'> 2.0 </color>ターンごとにリセットされる。"
+            "When entering battle, characters gain a stackable special Shield. This Shield is reset every <color style='color:#f29e38;'> 2.0 </color> turn(s).",
+            "When entering battle, characters gain a stackable special Shield. This Shield is reset every <color style='color:#f29e38;'> 2.0 </color> turn(s)."
         ],
         "Effects": []
     },
@@ -58,14 +58,14 @@ var _blessing = [
         "Path": 120,
         "Rarity": 2,
         "Icon": "/IconRogueKnight01.png",
-        "Name": "星間構築・剪断構造",
+        "Name": "Interstellar Construct: Shear Structure",
         "Desc": [
-            "キャラが敵に与える「<u class='infou'>反震</u>」ダメージ+<color style='color:#f29e38;'> 10.0% </color>、隣接する敵にもメインターゲットに対する<color style='color:#f29e38;'> 25.0% </color>分の「<u class='infou'>反震</u>」ダメージを与える。",
-            "キャラが敵に与える「<u class='infou'>反震</u>」ダメージ+<color style='color:#f29e38;'> 15.0% </color>、他の敵にもメインターゲットに対する<color style='color:#f29e38;'> 30.0% </color>分の「<u class='infou'>反震</u>」ダメージを与える。"
+            "Characters deal <color style='color:#f29e38;'> 10.0% </color> increased <u class='infou'>Quake</u> DMG to their target enemy, and enemies adjacent to it also take <u class='infou'>Quake</u> DMG equal to <color style='color:#f29e38;'> 25.0% </color> of DMG dealt to the target enemy.",
+            "Characters deal <color style='color:#f29e38;'> 15.0% </color> increased <u class='infou'>Quake</u> DMG to their target, and other targets also take <u class='infou'>Quake</u> DMG equal to <color style='color:#f29e38;'> 30.0% </color> of DMG dealt to the target enemy."
         ],
         "SimpleDesc": [
-            "「<u class='infou'>反震</u>」の与ダメージアップ、隣接する敵に拡散する。",
-            "「<u class='infou'>反震</u>」の与ダメージアップ、敵全体に拡散する。"
+            "<u class='infou'>Quake</u> DMG increases and affects enemies adjacent to the target enemy.",
+            "<u class='infou'>Quake</u> DMG increases and is Blasted to all enemies."
         ],
         "Effects": [
             60000001
@@ -76,14 +76,14 @@ var _blessing = [
         "Path": 120,
         "Rarity": 2,
         "Icon": "/IconRogueKnight01.png",
-        "Name": "星間構築・格子欠陥",
+        "Name": "Interstellar Construct: Burst Lattice",
         "Desc": [
-            "キャラが敵に「<u class='infou'>反震</u>」ダメージを与えた時、<color style='color:#f29e38;'> 65.0% </color>の基礎確率でその敵を裂創状態にする。",
-            "キャラが敵に「<u class='infou'>反震</u>」ダメージを与えた時、<color style='color:#f29e38;'> 100.0% </color>の基礎確率でその敵を裂創状態にする。"
+            "When a character deals <u class='infou'>Quake</u> DMG to an enemy target, there is a <color style='color:#f29e38;'> 65.0% </color> base chance to cause the target to Bleed.",
+            "When a character deals <u class='infou'>Quake</u> DMG to an enemy target, there is a <color style='color:#f29e38;'> 100.0% </color> base chance to cause the target to Bleed."
         ],
         "SimpleDesc": [
-            "「<u class='infou'>反震</u>」は確率で敵を裂創状態にする。",
-            "「<u class='infou'>反震</u>」は高確率で敵を裂創状態にする。"
+            "<u class='infou'>Quake</u> has a chance of applying Bleed on the enemy.",
+            "<u class='infou'>Quake</u> has a high chance of applying Bleed to enemies."
         ],
         "Effects": [
             60000001
@@ -94,14 +94,14 @@ var _blessing = [
         "Path": 120,
         "Rarity": 2,
         "Icon": "/IconRogueKnight01.png",
-        "Name": "星間構築・固溶強化",
+        "Name": "Interstellar Construct: Solid Solution",
         "Desc": [
-            "キャラが「<u class='infou'>反震</u>」で敵に与えるダメージが、キャラの現在の防御力<color style='color:#f29e38;'> 80.0% </color>分アップする。",
-            "キャラが「<u class='infou'>反震</u>」で敵に与えるダメージが、キャラの現在の防御力<color style='color:#f29e38;'> 120.0% </color>分アップする。"
+            "Deals increased <u class='infou'>Quake</u> DMG to enemies. The amount of DMG increased is equal to <color style='color:#f29e38;'> 80.0% </color> of the character's current DEF.",
+            "Deals increased <u class='infou'>Quake</u> DMG to enemies. The amount of DMG increased is equal to <color style='color:#f29e38;'> 120.0% </color> of the character's current DEF."
         ],
         "SimpleDesc": [
-            "キャラの防御力に応じて、「<u class='infou'>反震</u>」ダメージがアップする。",
-            "キャラの防御力に応じて、「<u class='infou'>反震</u>」ダメージがアップする。"
+            "The DMG <u class='infou'>Quake</u> deals increases with the character's DEF.",
+            "The DMG <u class='infou'>Quake</u> deals increases with the character's DEF."
         ],
         "Effects": [
             60000001
@@ -112,14 +112,14 @@ var _blessing = [
         "Path": 120,
         "Rarity": 2,
         "Icon": "/IconRogueKnight01.png",
-        "Name": "星間構築・安全荷重",
+        "Name": "Interstellar Construct: Safe Load",
         "Desc": [
-            "バリアを持つキャラの攻撃力が、自身のバリア耐久値<color style='color:#f29e38;'> 40.0% </color>分アップする。最大で基礎攻撃力の<color style='color:#f29e38;'> 120.0% </color>までアップできる。",
-            "バリアを持つキャラの攻撃力が、自身のバリア耐久値<color style='color:#f29e38;'> 60.0% </color>分アップする。最大で基礎攻撃力の<color style='color:#f29e38;'> 160.0% </color>までアップできる。"
+            "Shielded characters increase their ATK by <color style='color:#f29e38;'> 40.0% </color> of the Shield effect on them, up to a maximum of <color style='color:#f29e38;'> 120.0% </color> of their Base ATK.",
+            "Shielded characters increase their ATK by <color style='color:#f29e38;'> 60.0% </color> of the Shield effect on them, up to a maximum of <color style='color:#f29e38;'> 160.0% </color> of their Base ATK."
         ],
         "SimpleDesc": [
-            "自身のバリア耐久値に応じて、キャラの攻撃力がアップする。",
-            "自身のバリア耐久値に応じて、キャラの攻撃力がアップする。"
+            "Shielded characters increase their ATK based on the max DMG that can be absorbed by their current Shields.",
+            "Shielded characters increase their ATK based on the max DMG that can be absorbed by their current Shields."
         ],
         "Effects": []
     },
@@ -128,14 +128,14 @@ var _blessing = [
         "Path": 120,
         "Rarity": 2,
         "Icon": "/IconRogueKnight02.png",
-        "Name": "星間構築・反作用庇護",
+        "Name": "Interstellar Construct: Sanctuary",
         "Desc": [
-            "ターン終了時、キャラは<color style='color:#f29e38;'> 80.0% </color>の固定確率で自身の最大HP<color style='color:#f29e38;'> 12.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
-            "ターン終了時、キャラは自身の最大HP<color style='color:#f29e38;'> 15.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
+            "At the end of the turn, there is <color style='color:#f29e38;'> 80.0% </color> fixed chance for characters to gain a Shield equal to <color style='color:#f29e38;'> 12.0% </color> of their Max HP, lasting for <color style='color:#f29e38;'> 1.0 </color> turn(s).",
+            "At the end of the turn, characters gain a special Shield that can absorb DMG equal to <color style='color:#f29e38;'> 15.0% </color> of their Max HP, lasting for <color style='color:#f29e38;'> 1.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "ターン終了時、キャラは高確率でバリアを獲得する。",
-            "ターン終了時、キャラはバリアを獲得する。"
+            "Characters have a high chance of receiving a Shield at the end of the turn.",
+            "Characters receive a Shield at the end of the turn."
         ],
         "Effects": []
     },
@@ -144,14 +144,14 @@ var _blessing = [
         "Path": 120,
         "Rarity": 2,
         "Icon": "/IconRogueKnight02.png",
-        "Name": "星間構築・四角錐",
+        "Name": "Interstellar Construct: Quadrangular Pyramid",
         "Desc": [
-            "キャラが付与するバリアの耐久値+<color style='color:#f29e38;'> 30.0% </color>。",
-            "バリアを獲得した時、キャラが獲得するバリアの耐久値+<color style='color:#f29e38;'> 35.0% </color>。"
+            "Increase the max DMG that can be absorbed by Shields created by characters by <color style='color:#f29e38;'> 30.0% </color>.",
+            "When characters' gain a Shield, increases the max DMG that can be absorbed by the Shield by <color style='color:#f29e38;'> 35.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラが付与するバリアの耐久値がアップする。",
-            "バリアを獲得した時、キャラのバリア耐久値がアップする。"
+            "Increases the max DMG that can be absorbed by Shields created by characters.",
+            "When a character receives a Shield, increases the max DMG that can be absorbed by the Shield."
         ],
         "Effects": []
     },
@@ -160,14 +160,14 @@ var _blessing = [
         "Path": 120,
         "Rarity": 2,
         "Icon": "/IconRogueKnight02.png",
-        "Name": "星間構築・亜共晶",
+        "Name": "Interstellar Construct: Hypoeutectoid",
         "Desc": [
-            "キャラが味方にバリアを付与した時、自身もそのバリアの耐久値<color style='color:#f29e38;'> 24.0% </color>分のバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。",
-            "キャラが味方にバリアを付与した時、自身もそのバリアの耐久値<color style='color:#f29e38;'> 36.0% </color>分のバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+            "When a character provides Shields to allies, this character gains a Shield that can absorb DMG equal to <color style='color:#f29e38;'> 24.0% </color> of the provided Shield for <color style='color:#f29e38;'> 2.0 </color> turn(s).",
+            "When a character provides Shields to allies, this character gains a Shield that can absorb DMG equal to <color style='color:#f29e38;'> 36.0% </color> of the provided Shield for <color style='color:#f29e38;'> 2.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "キャラが味方にバリアを付与した時、自身もバリアを獲得する。",
-            "キャラが味方にバリアを付与した時、自身もバリアを獲得する。"
+            "Characters also receive a Shield when creating Shield(s) for allied targets.",
+            "Characters also receive a Shield when creating Shield(s) for allied targets."
         ],
         "Effects": []
     },
@@ -176,14 +176,14 @@ var _blessing = [
         "Path": 120,
         "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
-        "Name": "構築・集塑",
+        "Name": "Construct: Assemble",
         "Desc": [
-            "所持する「存護」の祝福1個につき、キャラの防御力+<color style='color:#f29e38;'> 6.0% </color>、最大で<color style='color:#f29e38;'> 6.0 </color>層累積できる。",
-            "所持する「存護」の祝福1個につき、キャラの防御力+<color style='color:#f29e38;'> 8.0% </color>、最大で<color style='color:#f29e38;'> 9.0 </color>層累積できる。"
+            "Characters gain a <color style='color:#f29e38;'> 6.0% </color> DEF increase for each Preservation Blessing, stacking up to a max of <color style='color:#f29e38;'> 6.0 </color> time(s).",
+            "Characters gain a <color style='color:#f29e38;'> 8.0% </color> DEF increase for each Preservation Blessing, stacking up to a max of <color style='color:#f29e38;'> 9.0 </color> time(s)."
         ],
         "SimpleDesc": [
-            "「存護」の祝福の数が多いほど、キャラの防御力がアップする。",
-            "「存護」の祝福の数が多いほど、キャラの防御力がアップする。"
+            "The more Blessings of Preservation the team has, the higher the characters' DEF becomes.",
+            "The more Blessings of Preservation the team has, the higher the characters' DEF becomes."
         ],
         "Effects": []
     },
@@ -192,14 +192,14 @@ var _blessing = [
         "Path": 120,
         "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
-        "Name": "構築・哨戒",
+        "Name": "Construct: Sentinel",
         "Desc": [
-            "戦闘に入る時、キャラは最大HP<color style='color:#f29e38;'> 16.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。",
-            "戦闘に入る時、キャラは最大HP<color style='color:#f29e38;'> 24.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+            "Upon entering battle, characters gain a Shield equal to <color style='color:#f29e38;'> 16.0% </color> of their Max HP, lasting for <color style='color:#f29e38;'> 2.0 </color> turn(s).",
+            "Upon entering battle, characters gain a Shield equal to <color style='color:#f29e38;'> 24.0% </color> of their Max HP, lasting for <color style='color:#f29e38;'> 2.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "戦闘に入る時、味方全体がバリアを獲得する。",
-            "戦闘に入る時、味方全体がバリアを獲得する。"
+            "When entering battle, all characters gain a Shield.",
+            "Upon entering battle, all characters gain a Shield."
         ],
         "Effects": []
     },
@@ -208,14 +208,14 @@ var _blessing = [
         "Path": 120,
         "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
-        "Name": "構築・溶着",
+        "Name": "Construct: Patch",
         "Desc": [
-            "キャラが攻撃を受けた後、その回の攻撃で失ったHP<color style='color:#f29e38;'> 18.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
-            "キャラが攻撃を受けた後、その回の攻撃で失ったHP<color style='color:#f29e38;'> 18.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+            "After a character is attacked, they gain a Shield that can absorb DMG equal to <color style='color:#f29e38;'> 18.0% </color> of the HP lost during this attack, lasting for <color style='color:#f29e38;'> 1.0 </color> turn(s).",
+            "After a character is attacked, they gain a Shield that can absorb DMG equal to <color style='color:#f29e38;'> 18.0% </color> of the HP lost during this attack, lasting for <color style='color:#f29e38;'> 2.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "キャラが攻撃を受けた後、その回の攻撃により失ったHPの量に応じて、バリアを獲得する。",
-            "キャラが攻撃を受けた後、その回の攻撃により失ったHPの量に応じて、バリアを獲得する。"
+            "After being hit, characters gain a Shield based on the HP lost in this attack.",
+            "After being hit, characters gain a Shield based on the HP lost in this attack."
         ],
         "Effects": []
     },
@@ -224,14 +224,14 @@ var _blessing = [
         "Path": 120,
         "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
-        "Name": "構築・補填",
+        "Name": "Construct: Compensation",
         "Desc": [
-            "キャラが敵を弱点撃破した後、最大HP<color style='color:#f29e38;'> 14.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。",
-            "キャラが敵を弱点撃破した後、最大HP<color style='color:#f29e38;'> 18.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 3.0 </color>ターン継続。"
+            "After a character inflicts Weakness Break on an enemy, characters gain a Shield that can absorb DMG equal to <color style='color:#f29e38;'> 14.0% </color> of their Max HP, lasting for <color style='color:#f29e38;'> 2.0 </color> turn(s).",
+            "After a character inflicts Weakness Break on an enemy, characters gain a Shield that can absorb DMG equal to <color style='color:#f29e38;'> 18.0% </color> of their Max HP, lasting for <color style='color:#f29e38;'> 3.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "キャラが敵を弱点撃破した後、バリアを獲得する。",
-            "キャラが敵を弱点撃破した後、バリアを獲得する。"
+            "When a character inflicts Weakness Break on a target, the character gains a Shield.",
+            "When a character inflicts Weakness Break on a target, the character gains a Shield."
         ],
         "Effects": []
     },
@@ -240,14 +240,14 @@ var _blessing = [
         "Path": 120,
         "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
-        "Name": "構築・確固",
+        "Name": "Construct: Firmness",
         "Desc": [
-            "バリアを持つキャラの被ダメージ-<color style='color:#f29e38;'> 16.0% </color>。",
-            "バリアを持つキャラの被ダメージ-<color style='color:#f29e38;'> 24.0% </color>。"
+            "Shielded characters take <color style='color:#f29e38;'> 16.0% </color> less DMG.",
+            "Shielded characters take <color style='color:#f29e38;'> 24.0% </color> less DMG."
         ],
         "SimpleDesc": [
-            "バリアを持つキャラの被ダメージダウン。",
-            "バリアを持つキャラの被ダメージダウン。"
+            "Shielded Characters receive reduced DMG.",
+            "Shielded Characters receive reduced DMG."
         ],
         "Effects": []
     },
@@ -256,14 +256,14 @@ var _blessing = [
         "Path": 120,
         "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
-        "Name": "構築・回転",
+        "Name": "Construct: Rotation",
         "Desc": [
-            "キャラがバリアを獲得した時、<color style='color:#f29e38;'> 20.0% </color>の固定確率で自身のデバフを1つ解除する。",
-            "キャラがバリアを獲得した時、<color style='color:#f29e38;'> 30.0% </color>の固定確率で自身のデバフを1つ解除する。"
+            "When a character gains a Shield, there is a <color style='color:#f29e38;'> 20.0% </color> fixed chance to dispel 1 debuff that is currently placed on the character.",
+            "When a character gains a Shield, there is a <color style='color:#f29e38;'> 30.0% </color> fixed chance to dispel 1 debuff that is currently placed on the character."
         ],
         "SimpleDesc": [
-            "キャラがバリアを獲得した時、低確率でデバフを1つ解除する。",
-            "キャラがバリアを獲得した時、低確率でデバフを1つ解除する。"
+            "When a character receives a shield, there is a small chance of removing a debuff currently on them.",
+            "When a character receives a Shield, there is a small chance of removing a debuff currently on them."
         ],
         "Effects": []
     },
@@ -272,14 +272,14 @@ var _blessing = [
         "Path": 120,
         "Rarity": 1,
         "Icon": "/IconRogueKnight01.png",
-        "Name": "構築・勃発",
+        "Name": "Construct: Burst",
         "Desc": [
-            "バリアを持つキャラの会心ダメージ+<color style='color:#f29e38;'> 30.0% </color>。",
-            "バリアを持つキャラの会心ダメージ+<color style='color:#f29e38;'> 45.0% </color>。"
+            "Increases the CRIT DMG of Shielded characters by <color style='color:#f29e38;'> 30.0% </color>.",
+            "Increases the CRIT DMG of Shielded characters by <color style='color:#f29e38;'> 45.0% </color>."
         ],
         "SimpleDesc": [
-            "バリアを持つキャラの会心ダメージアップ。",
-            "バリアを持つキャラの会心ダメージアップ。"
+            "Shielded Characters have increased CRIT DMG.",
+            "Shielded Characters have increased CRIT DMG."
         ],
         "Effects": []
     },
@@ -288,14 +288,14 @@ var _blessing = [
         "Path": 120,
         "Rarity": 1,
         "Icon": "/IconRogueKnight01.png",
-        "Name": "構築・専念",
+        "Name": "Construct: Concentration",
         "Desc": [
-            "バリアを持つキャラの会心率+<color style='color:#f29e38;'> 16.0% </color>。",
-            "バリアを持つキャラの会心率+<color style='color:#f29e38;'> 24.0% </color>。"
+            "Increases the CRIT Rate of Shielded characters by <color style='color:#f29e38;'> 16.0% </color>.",
+            "Increases the CRIT Rate of Shielded characters by <color style='color:#f29e38;'> 24.0% </color>."
         ],
         "SimpleDesc": [
-            "バリアを持つキャラの会心率アップ。",
-            "バリアを持つキャラの会心率アップ。"
+            "Shielded Characters have increased CRIT Rate.",
+            "Shielded Characters have increased CRIT Rate."
         ],
         "Effects": []
     },
@@ -304,14 +304,14 @@ var _blessing = [
         "Path": 122,
         "Rarity": 3,
         "Icon": "/IconRogueWarlock04.png",
-        "Name": "感覚追奉者の葬式",
+        "Name": "Funeral of Sensory Pursuivant",
         "Desc": [
-            "敵は持続ダメージを1回受けるたびに、「<u class='infou'>懐疑</u>」効果を<color style='color:#f29e38;'> 1.0 </color>層付与される。",
-            "敵は持続ダメージを1回受けるたびに、「<u class='infou'>懐疑</u>」効果を<color style='color:#f29e38;'> 1.0 </color>層付与される。「<u class='infou'>懐疑</u>」効果の層数が減少しなくなる。"
+            "Every time an enemy takes DMG from a DoT, applies <color style='color:#f29e38;'> 1.0 </color> stack(s) of <u class='infou'>Suspicion</u>.",
+            "Every time an enemy receives DoT, apply <color style='color:#f29e38;'> 1.0 </color> stack(s) of <u class='infou'>Suspicion</u>. <u class='infou'>Suspicion</u> stacks will not be reduced."
         ],
         "SimpleDesc": [
-            "敵は持続ダメージを1回受けるたび、「<u class='infou'>懐疑</u>」を<color style='color:#f29e38;'> 1.0 </color>層付与される。",
-            "敵は持続ダメージを1回受けるたび、「<u class='infou'>懐疑</u>」を<color style='color:#f29e38;'> 1.0 </color>層付与される。「<u class='infou'>懐疑</u>」の層数が減少しなくなる。"
+            "Every time an enemy takes DMG from a DoT, apply <color style='color:#f29e38;'> 1.0 </color> stack(s) of <u class='infou'>Suspicion</u> on them.",
+            "Every time an enemy takes DMG from a DoT, applies <color style='color:#f29e38;'> 1.0 </color> stack(s) of <u class='infou'>Suspicion</u> on the enemy. <u class='infou'>Suspicion</u> stacks cannot be reduced."
         ],
         "Effects": [
             60000012
@@ -322,14 +322,14 @@ var _blessing = [
         "Path": 122,
         "Rarity": 3,
         "Icon": "/IconRogueWarlock04.png",
-        "Name": "箱に入った人",
+        "Name": "The Man in the Cover",
         "Desc": [
-            "敵は持続ダメージ系デバフを付与されるたびに、「<u class='infou'>懐疑</u>」効果を<color style='color:#f29e38;'> 3.0 </color>層付与される。",
-            "敵は持続ダメージ系デバフを付与されるたびに、「<u class='infou'>懐疑</u>」効果を<color style='color:#f29e38;'> 3.0 </color>層付与される。敵に付与された持続ダメージ系デバフが更新された時、「<u class='infou'>懐疑</u>」効果を<color style='color:#f29e38;'> 1.0 </color>層付与される。"
+            "Every time an enemy is afflicted with a DoT, apply <color style='color:#f29e38;'> 3.0 </color> stack(s) of <u class='infou'>Suspicion</u>.",
+            "Every time an enemy is afflicted with a DoT, apply <color style='color:#f29e38;'> 3.0 </color> stack(s) of <u class='infou'>Suspicion</u>. Every time the DoT refreshes, apply <color style='color:#f29e38;'> 1.0 </color> stack(s) of <u class='infou'>Suspicion</u>."
         ],
         "SimpleDesc": [
-            "敵は持続ダメージ系デバフを付与されるたび、「<u class='infou'>懐疑</u>」を<color style='color:#f29e38;'> 3.0 </color>層付与される。",
-            "敵は持続ダメージ系デバフを付与されるたび、「<u class='infou'>懐疑</u>」を<color style='color:#f29e38;'> 3.0 </color>層付与される。更新された時、「<u class='infou'>懐疑</u>」を<color style='color:#f29e38;'> 1.0 </color>層付与される。"
+            "Every time an enemy is afflicted with a DoT state, apply <color style='color:#f29e38;'> 3.0 </color> stack(s) of <u class='infou'>Suspicion</u> on them.",
+            "Every time an enemy is afflicted with a DoT state, apply <color style='color:#f29e38;'> 3.0 </color> stack(s) of <u class='infou'>Suspicion</u> on them. Every time the DoT countdown timer refreshes, apply <color style='color:#f29e38;'> 1.0 </color> stack(s) of <u class='infou'>Suspicion</u> on them."
         ],
         "Effects": [
             60000012
@@ -340,14 +340,14 @@ var _blessing = [
         "Path": 122,
         "Rarity": 3,
         "Icon": "/IconRogueWarlock04.png",
-        "Name": "なぜすべては消えぬか",
+        "Name": "Why Hasn't Everything Already Disappeared?",
         "Desc": [
-            "敵のターンが回ってきた時、持続ダメージをさらに<color style='color:#f29e38;'> 1.0 </color>回発生させ、その敵に付与された持続ダメージ系デバフが、本来のダメージ<color style='color:#f29e38;'> 90.0% </color>分のダメージを発生する。",
-            "敵のターンが回ってきた時、持続ダメージをさらに<color style='color:#f29e38;'> 1.0 </color>回発生させ、その敵に付与された持続ダメージ系デバフが、本来のダメージ<color style='color:#f29e38;'> 135.0% </color>分のダメージを発生する。"
+            "At the beginning of an enemy's turn, trigger extra DoT <color style='color:#f29e38;'> 1.0 </color> times, dealing DMG equal to <color style='color:#f29e38;'> 90.0% </color> of the original DoT.",
+            "At the beginning of an enemy's turn, trigger extra DoT <color style='color:#f29e38;'> 1.0 </color> times, dealing DMG equal to <color style='color:#f29e38;'> 135.0% </color> of the original DoT."
         ],
         "SimpleDesc": [
-            "敵のターンが回ってきた時、持続ダメージがさらに<color style='color:#f29e38;'> 1.0 </color>回発生する。",
-            "敵のターンが回ってきた時、持続ダメージがさらに<color style='color:#f29e38;'> 1.0 </color>回発生する。"
+            "At the start of an enemy's turn, all DoT sources on it are triggered <color style='color:#f29e38;'> 1.0 </color> extra time(s).",
+            "At the start of an enemy's turn, all DoT sources on it are triggered <color style='color:#f29e38;'> 1.0 </color> extra time(s)."
         ],
         "Effects": []
     },
@@ -356,14 +356,14 @@ var _blessing = [
         "Path": 122,
         "Rarity": 2,
         "Icon": "/IconRogueWarlock05.png",
-        "Name": "発端と結末",
+        "Name": "Beginning and End",
         "Desc": [
-            "「<u class='infou'>懐疑</u>」効果を付与された敵が倒された時、それ以外のランダム<color style='color:#f29e38;'> 1.0 </color>体の敵は、倒された敵と同じ層数の「<u class='infou'>懐疑</u>」効果を付与される。",
-            "「<u class='infou'>懐疑</u>」効果を付与された敵が倒された時、それ以外のランダム<color style='color:#f29e38;'> 2.0 </color>体の敵は、倒された敵と同じ層数の「<u class='infou'>懐疑</u>」効果を付与される。"
+            "When an enemy inflicted with <u class='infou'>Suspicion</u> is defeated, inflicts the same number of stacks of <u class='infou'>Suspicion</u> the defeated enemy has on <color style='color:#f29e38;'> 1.0 </color> random enemy target(s).",
+            "When an enemy inflicted with <u class='infou'>Suspicion</u> is defeated, inflicts the same number of stacks of <u class='infou'>Suspicion</u> the defeated enemy has on <color style='color:#f29e38;'> 2.0 </color> random enemy target(s)."
         ],
         "SimpleDesc": [
-            "「<u class='infou'>懐疑</u>」効果を受けた敵が倒された時、「<u class='infou'>懐疑</u>」の層数をランダムな敵<color style='color:#f29e38;'> 1.0 </color>体に移す。",
-            "「<u class='infou'>懐疑</u>」効果を受けた敵が倒された時、「<u class='infou'>懐疑</u>」の層数をランダムな敵<color style='color:#f29e38;'> 2.0 </color>体に移す。"
+            "When an enemy afflicted with <u class='infou'>Suspicion</u> is defeated, transfers the defeated enemy's <u class='infou'>Suspicion</u> stacks to <color style='color:#f29e38;'> 1.0 </color> random enemy target(s).",
+            "When an enemy afflicted with <u class='infou'>Suspicion</u> is defeated, transfers the defeated enemy's <u class='infou'>Suspicion</u> stacks to <color style='color:#f29e38;'> 2.0 </color> random enemy target(s)."
         ],
         "Effects": [
             60000012
@@ -374,14 +374,14 @@ var _blessing = [
         "Path": 122,
         "Rarity": 2,
         "Icon": "/IconRogueWarlock05.png",
-        "Name": "自己欺瞞カフェ",
+        "Name": "Café Self-Deceit",
         "Desc": [
-            "敵は「<u class='infou'>懐疑</u>」効果を付与される時、さらに<color style='color:#f29e38;'> 1.0 </color>層の「<u class='infou'>懐疑</u>」効果を付与される。",
-            "敵は「<u class='infou'>懐疑</u>」効果を付与される時、倍の層数の「<u class='infou'>懐疑</u>」効果を付与される。"
+            "When an enemy has <u class='infou'>Suspicion</u> on them, inflicts <color style='color:#f29e38;'> 1.0 </color> extra stack(s) of <u class='infou'>Suspicion</u>.",
+            "When an enemy is inflicted with <u class='infou'>Suspicion</u>, the stacks it gains are doubled."
         ],
         "SimpleDesc": [
-            "敵は「<u class='infou'>懐疑</u>」状態を付与される時、さらに<color style='color:#f29e38;'> 1.0 </color>層付与される。",
-            "敵は「<u class='infou'>懐疑</u>」を付与される時、倍の層数の「<u class='infou'>懐疑</u>」を付与される。"
+            "When an enemy becomes afflicted with <u class='infou'>Suspicion</u>, apply <color style='color:#f29e38;'> 1.0 </color> extra stack(s) of <u class='infou'>Suspicion</u> on them.",
+            "When an enemy is afflicted with <u class='infou'>Suspicion</u>, the stacks they gains is doubled."
         ],
         "Effects": [
             60000012
@@ -392,14 +392,14 @@ var _blessing = [
         "Path": 122,
         "Rarity": 2,
         "Icon": "/IconRogueWarlock04.png",
-        "Name": "広野の呼び声",
+        "Name": "Call of the Wilderness",
         "Desc": [
-            "敵全体にある「<u class='infou'>懐疑</u>」効果1層につき、攻撃力-<color style='color:#f29e38;'> 0.3% </color>、最大で-<color style='color:#f29e38;'> 30.0% </color>。",
-            "敵全体にある「<u class='infou'>懐疑</u>」効果1層につき、攻撃力-<color style='color:#f29e38;'> 0.4% </color>、最大で-<color style='color:#f29e38;'> 30.0% </color>。効果抵抗-<color style='color:#f29e38;'> 0.4% </color>、最大で-<color style='color:#f29e38;'> 30.0% </color>。"
+            "For every stack of <u class='infou'>Suspicion</u> the enemies have, reduces their ATK by <color style='color:#f29e38;'> 0.3% </color>, up to a max of <color style='color:#f29e38;'> 30.0% </color>.",
+            "For every stack of <u class='infou'>Suspicion</u> the enemies have, reduces their ATK by <color style='color:#f29e38;'> 0.4% </color>, up to a max of <color style='color:#f29e38;'> 30.0% </color>, and reduces their Effect RES by <color style='color:#f29e38;'> 0.4% </color>, up to a max of <color style='color:#f29e38;'> 30.0% </color>."
         ],
         "SimpleDesc": [
-            "敵全体の「<u class='infou'>懐疑</u>」の総層数に応じて、攻撃力がダウンする。",
-            "敵全体の「<u class='infou'>懐疑</u>」の総層数に応じて、攻撃力と効果抵抗がダウンする。"
+            "Decreases the target enemy's ATK based on the total stacks of <u class='infou'>Suspicion</u> on the enemy team.",
+            "Decreases the target enemy's ATK and Effect RES based on the total stacks of <u class='infou'>Suspicion</u> on the enemy team."
         ],
         "Effects": [
             60000012
@@ -410,14 +410,14 @@ var _blessing = [
         "Path": 122,
         "Rarity": 2,
         "Icon": "/IconRogueWarlock03.png",
-        "Name": "焚火の外の夜",
+        "Name": "Night Beyond Pyre",
         "Desc": [
-            "キャラの弱点撃破効率+<color style='color:#f29e38;'> 30.0% </color>。",
-            "キャラの弱点撃破効率+<color style='color:#f29e38;'> 45.0% </color>。"
+            "Increases Weakness Break efficiency by <color style='color:#f29e38;'> 30.0% </color>.",
+            "Increases Weakness Break efficiency by <color style='color:#f29e38;'> 45.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラの弱点撃破効率アップ。",
-            "キャラの弱点撃破効率アップ。"
+            "Characters' Weakness Break efficiency increases.",
+            "Characters' Weakness Break efficiency increases."
         ],
         "Effects": []
     },
@@ -426,14 +426,14 @@ var _blessing = [
         "Path": 122,
         "Rarity": 2,
         "Icon": "/IconRogueWarlock05.png",
-        "Name": "他人は地獄",
+        "Name": "Hell is Other People",
         "Desc": [
-            "キャラが敵を弱点撃破した時、隣接する敵にも同じ属性の弱点撃破効果を触発させる。",
-            "キャラが敵を弱点撃破した時、敵全体にも同じ属性の弱点撃破効果を触発させる。"
+            "When a character inflicts Weakness Break on an enemy, the same type of Weakness Break effect is applied to enemies adjacent to it.",
+            "When a character inflicts Weakness Break on an enemy, the same type of Weakness Break effect is applied to all enemies."
         ],
         "SimpleDesc": [
-            "キャラが敵を弱点撃破した時、隣接する敵も弱点撃破の効果を受ける。",
-            "キャラが敵を弱点撃破した時、敵全体が弱点撃破の効果を受ける。"
+            "When a character Breaks an enemy's Weakness, enemies adjacent to it will also have their Weaknesses Broken.",
+            "When a character Breaks an enemy's Weakness, all enemies will also have their Weaknesses Broken."
         ],
         "Effects": []
     },
@@ -442,14 +442,14 @@ var _blessing = [
         "Path": 122,
         "Rarity": 2,
         "Icon": "/IconRogueWarlock04.png",
-        "Name": "存在の黄昏",
+        "Name": "Twilight of Existence",
         "Desc": [
-            "敵が攻撃を受けた後、弱点撃破状態にある場合、<color style='color:#f29e38;'> 75.0% </color>の基礎確率で燃焼、感電、裂創、風化状態の内1つを付与される、<color style='color:#f29e38;'> 2.0 </color>ターン継続。",
-            "敵が攻撃を受けた後、弱点撃破状態にある場合、<color style='color:#f29e38;'> 75.0% </color>の基礎確率で燃焼、感電、裂創、風化状態の内1つを付与される、<color style='color:#f29e38;'> 2.0 </color>ターン継続。そして、攻撃者のデバフを1つ解除する。"
+            "When hitting a Weakness Broken enemy, there is a <color style='color:#f29e38;'> 75.0% </color> base chance to apply Burn, Shock, Bleed, or Wind Shear on the enemy for <color style='color:#f29e38;'> 2.0 </color> turn(s).",
+            "When hitting a Weakness Broken enemy, there is a <color style='color:#f29e38;'> 75.0% </color> base chance to inflict Burn, Shock, Bleed, or Wind Shear on the enemy for <color style='color:#f29e38;'> 2.0 </color> turn(s), and dispels 1 debuff currently on the attacker."
         ],
         "SimpleDesc": [
-            "敵が攻撃を受けた後、弱点撃破状態にある場合、確率でランダムな持続ダメージ系デバフを付与される。",
-            "敵が攻撃を受けた後、弱点撃破状態にある場合、確率でランダムな持続ダメージ系デバフを付与され、攻撃者のデバフを1つ解除する。"
+            "If an enemy's Weakness is Broken after receiving an attack, there is a chance for them to be inflicted with a random DoT.",
+            "When hitting a Weakness Broken enemy, there's a chance of inflicting a random DoT and at the same time 1 debuff will be removed from the attacker."
         ],
         "Effects": []
     },
@@ -458,14 +458,14 @@ var _blessing = [
         "Path": 122,
         "Rarity": 2,
         "Icon": "/IconRogueWarlock04.png",
-        "Name": "根拠なき賛歌",
+        "Name": "All Things are Possible",
         "Desc": [
-            "敵が攻撃を受けた後、持続ダメージ系デバフがある場合、ランダムな持続ダメージ系デバフ1つが、本来のダメージ<color style='color:#f29e38;'> 100.0% </color>分のダメージを発生する。",
-            "敵が攻撃を受けた後、持続ダメージ系デバフがある場合、ランダムな持続ダメージ系デバフ1つが、本来のダメージ<color style='color:#f29e38;'> 150.0% </color>分のダメージを発生する。"
+            "If an enemy is attacked while under any DoT statuses, a random DoT will be triggered, dealing DMG equal to <color style='color:#f29e38;'> 100.0% </color> of the DoT.",
+            "If an enemy is attacked while under any DoT statuses, a random DoT will be triggered, dealing DMG equal to <color style='color:#f29e38;'> 150.0% </color> of the DoT."
         ],
         "SimpleDesc": [
-            "敵が攻撃を受けた後、持続ダメージ系デバフにある場合、ランダムに持続ダメージが1つ発生する。",
-            "敵が攻撃を受けた後、持続ダメージ系デバフにある場合、ランダムに持続ダメージが1つ発生する。"
+            "If an enemy is under any DoT status when receiving an attack, they will take DMG from a random DoT on them.",
+            "If an enemy is under any DoT status when receiving an attack, they will take DMG from a random DoT on them."
         ],
         "Effects": []
     },
@@ -474,14 +474,14 @@ var _blessing = [
         "Path": 122,
         "Rarity": 1,
         "Icon": "/IconRogueWarlock01.png",
-        "Name": "漠視主義",
+        "Name": "Ignosticism",
         "Desc": [
-            "所持する「虚無」の祝福1個につき、キャラの持続与ダメージ+<color style='color:#f29e38;'> 6.0% </color>、この効果は最大で<color style='color:#f29e38;'> 6.0 </color>層累積できる。",
-            "所持する「虚無」の祝福1個につき、キャラの持続与ダメージ+<color style='color:#f29e38;'> 8.0% </color>、この効果は最大で<color style='color:#f29e38;'> 9.0 </color>層累積できる。"
+            "Gains a <color style='color:#f29e38;'> 6.0% </color> DoT increase for each Nihility Blessing. This effect can stack up to a max of <color style='color:#f29e38;'> 6.0 </color> time(s).",
+            "Gains a <color style='color:#f29e38;'> 8.0% </color> DoT increase for each Nihility Blessing. This effect can stack up to a max of <color style='color:#f29e38;'> 9.0 </color> time(s)."
         ],
         "SimpleDesc": [
-            "「虚無」の祝福の数が多いほど、キャラの持続与ダメージがアップする。",
-            "「虚無」の祝福の数が多いほど、キャラの持続与ダメージがアップする。"
+            "The more Blessings of Nihility the team has, the higher the characters' DoT becomes.",
+            "The more Blessings of Nihility the team has, the higher the characters' DoT becomes."
         ],
         "Effects": []
     },
@@ -490,14 +490,14 @@ var _blessing = [
         "Path": 122,
         "Rarity": 1,
         "Icon": "/IconRogueWarlock03.png",
-        "Name": "意義への詰問",
+        "Name": "Questioning of Purpose",
         "Desc": [
-            "キャラの撃破特効+<color style='color:#f29e38;'> 50.0% </color>。",
-            "キャラの撃破特効+<color style='color:#f29e38;'> 75.0% </color>。"
+            "Increases characters' Break Effect by <color style='color:#f29e38;'> 50.0% </color>.",
+            "Increases characters' Break Effect by <color style='color:#f29e38;'> 75.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラの撃破特効アップ。",
-            "キャラの撃破特効アップ。"
+            "Increases Break Effect.",
+            "Increases Break Effect."
         ],
         "Effects": []
     },
@@ -506,14 +506,14 @@ var _blessing = [
         "Path": 122,
         "Rarity": 1,
         "Icon": "/IconRogueWarlock04.png",
-        "Name": "盲目の視界",
+        "Name": "Blind Vision",
         "Desc": [
-            "敵の効果抵抗-<color style='color:#f29e38;'> 12.0% </color>。",
-            "敵の効果抵抗-<color style='color:#f29e38;'> 18.0% </color>。"
+            "Reduces enemies' Effect RES by <color style='color:#f29e38;'> 12.0% </color>.",
+            "Reduces enemies' Effect RES by <color style='color:#f29e38;'> 18.0% </color>."
         ],
         "SimpleDesc": [
-            "敵の効果抵抗ダウン。",
-            "敵の効果抵抗ダウン。"
+            "Reduces target enemy's Effect RES.",
+            "Reduces target enemy's Effect RES."
         ],
         "Effects": []
     },
@@ -522,14 +522,14 @@ var _blessing = [
         "Path": 122,
         "Rarity": 1,
         "Icon": "/IconRogueWarlock04.png",
-        "Name": "悲劇講座",
+        "Name": "Tragic Lecture",
         "Desc": [
-            "敵の持続被ダメージ+<color style='color:#f29e38;'> 10.0% </color>。",
-            "敵の持続被ダメージ+<color style='color:#f29e38;'> 15.0% </color>。"
+            "Increases DoT taken by enemies by <color style='color:#f29e38;'> 10.0% </color>.",
+            "Increases DoT taken by enemies by <color style='color:#f29e38;'> 15.0% </color>."
         ],
         "SimpleDesc": [
-            "敵の持続被ダメージアップ。",
-            "敵の持続被ダメージアップ。"
+            "Enemies take increased DMG from DoTs.",
+            "Enemies take increased DMG from DoTs."
         ],
         "Effects": []
     },
@@ -538,14 +538,14 @@ var _blessing = [
         "Path": 122,
         "Rarity": 1,
         "Icon": "/IconRogueWarlock04.png",
-        "Name": "知覚の壁",
+        "Name": "Sensory Labyrinth",
         "Desc": [
-            "敵が受ける風化/裂創/感電/燃焼状態の継続時間+<color style='color:#f29e38;'> 1.0 </color>ターン。",
-            "敵が受ける風化/裂創/感電/燃焼状態の継続時間+<color style='color:#f29e38;'> 2.0 </color>ターン。"
+            "Extends the duration of Wind Shear, Bleed, Shock, and Burn on enemies by <color style='color:#f29e38;'> 1.0 </color> turn(s).",
+            "Extends the duration of Wind Shear, Bleed, Shock, and Burn on enemies by <color style='color:#f29e38;'> 2.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "敵が受ける風化/裂創/感電/燃焼状態の継続時間+<color style='color:#f29e38;'> 1.0 </color>ターン。",
-            "敵が受ける風化/裂創/感電/燃焼状態の継続時間+<color style='color:#f29e38;'> 2.0 </color>ターン。"
+            "Extends the duration of Wind Shear, Bleed, Shock, and Burn on enemies by <color style='color:#f29e38;'> 1.0 </color> turn(s).",
+            "Extends the duration of Wind Shear, Bleed, Shock, and Burn on enemies by <color style='color:#f29e38;'> 2.0 </color> turn(s)."
         ],
         "Effects": []
     },
@@ -554,14 +554,14 @@ var _blessing = [
         "Path": 122,
         "Rarity": 1,
         "Icon": "/IconRogueWarlock04.png",
-        "Name": "情緒捨離",
+        "Name": "Emotional Decluttering",
         "Desc": [
-            "敵に付与された持続ダメージ系デバフが1つにつき、被ダメージ+<color style='color:#f29e38;'> 3.0% </color>、この効果は最大で<color style='color:#f29e38;'> 4.0 </color>層累積できる。",
-            "敵に付与された持続ダメージ系デバフが1つにつき、被ダメージ+<color style='color:#f29e38;'> 4.0% </color>、この効果は最大で<color style='color:#f29e38;'> 5.0 </color>層累積できる。"
+            "Every time an enemy target is afflicted with a DoT status, the DMG taken by them increases by <color style='color:#f29e38;'> 3.0% </color>. This effect can stack up to <color style='color:#f29e38;'> 4.0 </color> time(s).",
+            "Every time an enemy target is afflicted with a DoT status, the DMG taken by them increases by <color style='color:#f29e38;'> 4.0% </color>. This effect can stack up to <color style='color:#f29e38;'> 5.0 </color> time(s)."
         ],
         "SimpleDesc": [
-            "敵にある持続ダメージ系デバフが多いほど、被ダメージがアップする。",
-            "敵にある持続ダメージ系デバフが多いほど、被ダメージがアップする。"
+            "The more DoTs the enemy has, the more DMG they will receive from all sources.",
+            "The more DoTs the enemy has, the more DMG they will receive from all sources."
         ],
         "Effects": []
     },
@@ -570,14 +570,14 @@ var _blessing = [
         "Path": 122,
         "Rarity": 1,
         "Icon": "/IconRogueWarlock02.png",
-        "Name": "虚妄の供物",
+        "Name": "Offerings of Deception",
         "Desc": [
-            "敵が持続ダメージを受けるたびに、味方全体のHPをそれぞれの最大HP<color style='color:#f29e38;'> 1.0% </color>分回復する。",
-            "敵が持続ダメージを受けるたびに、味方全体のHPをそれぞれの最大HP<color style='color:#f29e38;'> 1.5% </color>分回復する。"
+            "Every time an enemy takes DMG from a DoT, all allies restore HP equal to <color style='color:#f29e38;'> 1.0% </color> of their respective Max HP.",
+            "Every time an enemy takes DMG from a DoT, all allies restore HP equal to <color style='color:#f29e38;'> 1.5% </color> of their respective Max HP."
         ],
         "SimpleDesc": [
-            "敵が持続ダメージを受けるたび、味方全体はHPを回復する。",
-            "敵が持続ダメージを受けるたび、味方全体はHPを回復する。"
+            "Every time an enemy takes DMG from a DoT, all characters restore HP.",
+            "Every time an enemy takes DMG from a DoT, all characters restore HP."
         ],
         "Effects": []
     },
@@ -586,14 +586,14 @@ var _blessing = [
         "Path": 122,
         "Rarity": 1,
         "Icon": "/IconRogueWarlock03.png",
-        "Name": "日の出前",
+        "Name": "Before Sunrise",
         "Desc": [
-            "敵が持続ダメージを受けるたびに、ランダムな味方はEPを<color style='color:#f29e38;'> 2.0 </color>回復する。",
-            "敵が持続ダメージを受けるたびに、ランダムな味方はEPを<color style='color:#f29e38;'> 3.0 </color>回復する。"
+            "Every time an enemy receives a DoT, <color style='color:#f29e38;'> 2.0 </color> Energy is regenerated for a random ally.",
+            "Every time an enemy receives a DoT, <color style='color:#f29e38;'> 3.0 </color> Energy is regenerated for a random ally."
         ],
         "SimpleDesc": [
-            "敵が持続ダメージを受けるたび、ランダムな味方はEPを回復する。",
-            "敵が持続ダメージを受けるたび、ランダムな味方はEPを回復する。"
+            "Every time an enemy takes DMG from a DoT, a random ally regenerates Energy.",
+            "Every time an enemy takes DMG from a DoT, a random ally regenerates Energy."
         ],
         "Effects": []
     },
@@ -602,14 +602,14 @@ var _blessing = [
         "Path": 123,
         "Rarity": 3,
         "Icon": "/IconRoguePirest01.png",
-        "Name": "彼の遐齢を延さん",
+        "Name": "Prosperity, Longevity",
         "Desc": [
-            "キャラが治癒を受けた時、「<u class='infou'>珠露</u>」をチャージする。チャージ量は回復量の<color style='color:#f29e38;'> 100.0% </color>。",
-            "キャラが治癒を受けた時、「<u class='infou'>珠露</u>」をチャージする。チャージ量は回復量の<color style='color:#f29e38;'> 100.0% </color>。「<u class='infou'>珠露</u>」の与ダメージ+<color style='color:#f29e38;'> 40.0% </color>。"
+            "Charges <u class='infou'>Dewdrop</u> when a character's HP is restored. The Charge value is equal to <color style='color:#f29e38;'> 100.0% </color> of the amount of healing received.",
+            "Charges <u class='infou'>Dewdrop</u> when a character's HP is restored. The Charge value is equal to <color style='color:#f29e38;'> 100.0% </color> of the amount of healing received, and increases the DMG of <u class='infou'>Dewdrop</u> by <color style='color:#f29e38;'> 40.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラが治癒を受けた時、回復量に応じて「<u class='infou'>珠露</u>」をチャージする。",
-            "キャラが治癒を受けた時、回復量に応じて「<u class='infou'>珠露</u>」をチャージする。「<u class='infou'>珠露</u>」の与ダメージがアップする。"
+            "When a character's HP is restored, <u class='infou'>Dewdrop</u> is Charged according to the amount of healing received.",
+            "When a character's HP is restored, <u class='infou'>Dewdrop</u> is Charged according to the amount of healing received, and DMG done by <u class='infou'>Dewdrop</u> is increased."
         ],
         "Effects": [
             60000013
@@ -620,14 +620,14 @@ var _blessing = [
         "Path": 123,
         "Rarity": 3,
         "Icon": "/IconRoguePirest01.png",
-        "Name": "若の罪福、皆に施願を",
+        "Name": "Mudra of Blessing",
         "Desc": [
-            "キャラのターンが回ってきた時、「<u class='infou'>珠露</u>」をチャージする。チャージ量は、キャラの残りHPの<color style='color:#f29e38;'> 60.0% </color>。",
-            "キャラのターンが回ってきた時、「<u class='infou'>珠露</u>」をチャージする。チャージ量は、キャラの最大HPの<color style='color:#f29e38;'> 70.0% </color>。"
+            "Charges <u class='infou'>Dewdrop</u> at the beginning of a character's turn. The Charge value is equal to <color style='color:#f29e38;'> 60.0% </color> of their current HP.",
+            "Charges <u class='infou'>Dewdrop</u> at the beginning of a character's turn. The Charge value is equal to <color style='color:#f29e38;'> 70.0% </color> of their Max HP."
         ],
         "SimpleDesc": [
-            "キャラのターンが回ってきた時、残りHPに応じて「<u class='infou'>珠露</u>」をチャージする。",
-            "キャラのターンが回ってきた時、最大HPに応じて「<u class='infou'>珠露</u>」をチャージする。"
+            "When a character's turn begins, <u class='infou'>Dewdrop</u> is Charged based on the character's current HP.",
+            "When a character's turn begins, <u class='infou'>Dewdrop</u> is Charged based on the character's Max HP."
         ],
         "Effects": [
             60000013
@@ -638,14 +638,14 @@ var _blessing = [
         "Path": 123,
         "Rarity": 3,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "衆生に豊穣を",
+        "Name": "Being of Abundance, Becoming One Mind",
         "Desc": [
-            "キャラが治癒を行う時、治癒対象以外の味方も回復量<color style='color:#f29e38;'> 30.0% </color>分のHPを回復する。",
-            "キャラが治癒を行う時、治癒対象以外の味方も回復量<color style='color:#f29e38;'> 30.0% </color>分のHPを回復する。味方全体の攻撃力が、回復量<color style='color:#f29e38;'> 15.0% </color>分アップする、この効果は累積できるが、最大でそれぞれの基礎攻撃力の<color style='color:#f29e38;'> 80.0% </color>を超えない、次のターン終了まで継続。"
+            "When a character provides healing, allies other than the healed target will also gain HP equal to <color style='color:#f29e38;'> 30.0% </color> of the Outgoing Healing.",
+            "When a character provides healing, allies other than the healed target will also restore HP equal to <color style='color:#f29e38;'> 30.0% </color> of the amount healed. Increases the ATK of all allies by <color style='color:#f29e38;'> 15.0% </color> of the amount healed, stacking up to no more than <color style='color:#f29e38;'> 80.0% </color> of each ally's respective Base ATK and lasts until the end of the next turn."
         ],
         "SimpleDesc": [
-            "キャラの治癒効果が味方全体に拡散する。",
-            "キャラの治癒効果が味方全体に拡散し、回復量に応じて攻撃力がアップする。"
+            "Healing effects provided by characters can be Blasted to all allies.",
+            "Healing effects provided by characters can be Blasted to all allies and increase ATK based on HP restored."
         ],
         "Effects": []
     },
@@ -654,14 +654,14 @@ var _blessing = [
         "Path": 123,
         "Rarity": 2,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "滅罪生善",
+        "Name": "Good Deeds Come After Old Sins",
         "Desc": [
-            "「<u class='infou'>珠露</u>」が破裂した時、キャラのHPをチャージ値<color style='color:#f29e38;'> 20.0% </color>分回復する。回復量はキャラの最大HPの<color style='color:#f29e38;'> 18.0% </color>を超えない。",
-            "「<u class='infou'>珠露</u>」が破裂した時、キャラのHPをチャージ値<color style='color:#f29e38;'> 20.0% </color>分回復する。回復量はキャラの最大HPの<color style='color:#f29e38;'> 24.0% </color>を超えず、キャラの最大HPの<color style='color:#f29e38;'> 12.0% </color>を下回らない。"
+            "Restores HP to the character equal to <color style='color:#f29e38;'> 20.0% </color> of the Charge value when <u class='infou'>Dewdrop</u> ruptures, up to <color style='color:#f29e38;'> 18.0% </color> of the character's Max HP.",
+            "Restores HP equal to <color style='color:#f29e38;'> 20.0% </color> of the Charge value when <u class='infou'>Dewdrop</u> ruptures, up to <color style='color:#f29e38;'> 24.0% </color> of the character's Max HP and no less than <color style='color:#f29e38;'> 12.0% </color> of their Max HP."
         ],
         "SimpleDesc": [
-            "「<u class='infou'>珠露</u>」が破裂した時、キャラのHPを回復する。",
-            "「<u class='infou'>珠露</u>」が破裂した時、キャラのHPを回復する。最低回復量が設けられる。"
+            "Restores the character's HP when <u class='infou'>Dewdrop</u> breaks.",
+            "Restores the character's HP to above a minimum value when <u class='infou'>Dewdrop</u> breaks."
         ],
         "Effects": [
             60000013
@@ -672,14 +672,14 @@ var _blessing = [
         "Path": 123,
         "Rarity": 2,
         "Icon": "/IconRoguePirest05.png",
-        "Name": "天人不動衆",
+        "Name": "Mortals of the Buddha-Field",
         "Desc": [
-            "キャラのHPが満タンの時、「<u class='infou'>珠露</u>」のチャージ効率+<color style='color:#f29e38;'> 80.0% </color>。",
-            "キャラのHPが満タンの時、「<u class='infou'>珠露</u>」のチャージ効率+<color style='color:#f29e38;'> 120.0% </color>。"
+            "When a character's HP is full, increases the Charging Efficiency for <u class='infou'>Dewdrop</u> by <color style='color:#f29e38;'> 80.0% </color>.",
+            "When a character's HP is full, increases the Charging Efficiency for <u class='infou'>Dewdrop</u> by <color style='color:#f29e38;'> 120.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラのHPが満タンの場合、「<u class='infou'>珠露</u>」のチャージ効率アップ。",
-            "キャラのHPが満タンの場合、「<u class='infou'>珠露</u>」のチャージ効率アップ。"
+            "When a character's HP is full, <u class='infou'>Dewdrop</u>'s Charging Efficiency increases.",
+            "When a character's HP is full, <u class='infou'>Dewdrop</u>'s Charging Efficiency increases."
         ],
         "Effects": [
             60000013
@@ -690,14 +690,14 @@ var _blessing = [
         "Path": 123,
         "Rarity": 2,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "慧海を渡る慈航",
+        "Name": "Salvation From Damnation",
         "Desc": [
-            "「<u class='infou'>珠露</u>」が1つ破裂するたびに、<color style='color:#f29e38;'> 65.0% </color>の固定確率で自身のデバフを1つ解除する。",
-            "「<u class='infou'>珠露</u>」が1つ破裂するたびに、<color style='color:#f29e38;'> 100.0% </color>の固定確率で自身のデバフを1つ解除する。"
+            "When a <u class='infou'>Dewdrop</u> breaks, there is a <color style='color:#f29e38;'> 65.0% </color> fixed chance to remove 1 debuff on the character.",
+            "When a <u class='infou'>Dewdrop</u> breaks, there is a <color style='color:#f29e38;'> 100.0% </color> fixed chance to remove 1 debuff on the character."
         ],
         "SimpleDesc": [
-            "「<u class='infou'>珠露</u>」が破裂した時、確率でデバフを1つ解除する。",
-            "「<u class='infou'>珠露</u>」が破裂した時、デバフを1つ解除する。"
+            "There is a chance of removing 1 debuff when <u class='infou'>Dewdrop</u> breaks.",
+            "Removes 1 debuff when <u class='infou'>Dewdrop</u> breaks."
         ],
         "Effects": [
             60000013
@@ -708,14 +708,14 @@ var _blessing = [
         "Path": 123,
         "Rarity": 2,
         "Icon": "/IconRoguePirest01.png",
-        "Name": "日月を燭らす宝光",
+        "Name": "Precious Moon-Like Candlelight",
         "Desc": [
-            "キャラが味方に治癒を行う時、自身と治癒対象の攻撃力+<color style='color:#f29e38;'> 50.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
-            "キャラが味方に治癒を行う時、味方全体の攻撃力+<color style='color:#f29e38;'> 50.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
+            "When a character provides healing to allies, increases the ATK of both units by <color style='color:#f29e38;'> 50.0% </color> for <color style='color:#f29e38;'> 1.0 </color> turn(s).",
+            "When a character provides healing to allies, increases the ATK of all allies by <color style='color:#f29e38;'> 50.0% </color> for <color style='color:#f29e38;'> 1.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "キャラが味方に治癒を行う時、自身と治癒対象の攻撃力アップ。",
-            "キャラが味方に治癒を行う時、味方全体の攻撃力アップ。"
+            "When a character restores an ally's HP, both units' ATK increases.",
+            "When a character restores an ally's HP, all allies' ATK increases."
         ],
         "Effects": []
     },
@@ -724,14 +724,14 @@ var _blessing = [
         "Path": 123,
         "Rarity": 2,
         "Icon": "/IconRoguePirest01.png",
-        "Name": "邪穢の苦を厭離す",
+        "Name": "Aversion to Suffering",
         "Desc": [
-            "キャラが攻撃を行った後、攻撃を受けた敵に、自身の残りHP<color style='color:#f29e38;'> 36.0% </color>分の付加ダメージを与える。",
-            "キャラが攻撃を行った後、攻撃を受けた敵に、自身の最大HP<color style='color:#f29e38;'> 42.0% </color>分の付加ダメージを与える。"
+            "After launching attacks, characters deal Additional DMG equal to <color style='color:#f29e38;'> 36.0% </color> of their current HP.",
+            "Whenever a character attacks, deals Additional DMG to the enemy equal to <color style='color:#f29e38;'> 42.0% </color> of the character's Max HP."
         ],
         "SimpleDesc": [
-            "キャラが攻撃を行った後、自身の残りHPに応じて付加ダメージを与える。",
-            "キャラが攻撃を行った後、自身の最大HPに応じて付加ダメージを与える。"
+            "After a character uses an attack, they deal Additional DMG based on their current HP.",
+            "After a character uses an attack, they deal Additional DMG based on their Max HP."
         ],
         "Effects": []
     },
@@ -740,14 +740,14 @@ var _blessing = [
         "Path": 123,
         "Rarity": 2,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "明澄琉璃の身",
+        "Name": "Clear Lucite Body",
         "Desc": [
-            "キャラのHPが満タンの時、被ダメージ-<color style='color:#f29e38;'> 36.0% </color>。",
-            "キャラのHPが満タンの時、被ダメージ-<color style='color:#f29e38;'> 36.0% </color>、効果抵抗+<color style='color:#f29e38;'> 27.0% </color>。"
+            "When a character's HP is full, reduces their DMG taken by <color style='color:#f29e38;'> 36.0% </color>.",
+            "When a character's HP is full, reduces their DMG taken by <color style='color:#f29e38;'> 36.0% </color>, and increases their Effect RES by <color style='color:#f29e38;'> 27.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラのHPが満タンの場合、被ダメージダウン。",
-            "キャラのHPが満タンの場合、被ダメージダウン、効果抵抗アップ。"
+            "When a character's HP is full, their DMG received is reduced.",
+            "When a character's HP is full, their DMG received is reduced and Effect RES is increased."
         ],
         "Effects": []
     },
@@ -756,14 +756,14 @@ var _blessing = [
         "Path": 123,
         "Rarity": 2,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "大愿、般若の船",
+        "Name": "Prajna Boat",
         "Desc": [
-            "キャラが味方の治癒を受けた後、さらに回復量<color style='color:#f29e38;'> 30.0% </color>分のHPを回復する。",
-            "キャラが味方の治癒を受けた後、さらに回復量<color style='color:#f29e38;'> 45.0% </color>分のHPを回復する。"
+            "When being healed by an ally, characters restore extra HP equal to <color style='color:#f29e38;'> 30.0% </color> of the amount of HP healed.",
+            "When being healed by an ally, characters restore extra HP equal to <color style='color:#f29e38;'> 45.0% </color> of the amount of HP healed."
         ],
         "SimpleDesc": [
-            "キャラが味方の治癒を受けた後、さらにHPを回復する。",
-            "キャラが味方の治癒を受けた後、さらにHPを回復する。"
+            "Characters that have their HP restored by an ally also restore extra HP.",
+            "Characters that have their HP restored by an ally also restore extra HP."
         ],
         "Effects": []
     },
@@ -772,14 +772,14 @@ var _blessing = [
         "Path": 123,
         "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "法雨",
+        "Name": "Rain of Truth",
         "Desc": [
-            "所持する「豊穣」の祝福1個につき、キャラの最大HP+<color style='color:#f29e38;'> 5.0% </color>、この効果は最大で<color style='color:#f29e38;'> 6.0 </color>層累積できる。",
-            "所持する「豊穣」の祝福1個につき、キャラの最大HP+<color style='color:#f29e38;'> 7.0% </color>、この効果は最大で<color style='color:#f29e38;'> 9.0 </color>層累積できる。"
+            "For each Abundance Blessing, increase allies' respective Max HP by <color style='color:#f29e38;'> 5.0% </color>. This effect can stack up to a max of <color style='color:#f29e38;'> 6.0 </color> time(s).",
+            "For each Abundance Blessing, increase allies' respective Max HP by <color style='color:#f29e38;'> 7.0% </color>. This effect can stack up to a max of <color style='color:#f29e38;'> 9.0 </color> time(s)."
         ],
         "SimpleDesc": [
-            "「豊穣」の祝福の数が多いほど、キャラの最大HPがアップする。",
-            "「豊穣」の祝福の数が多いほど、キャラの最大HPがアップする。"
+            "The more Blessings of Abundance the team has, the higher the characters' Max HP becomes.",
+            "The more Blessings of Abundance the team has, the higher the characters' Max HP becomes."
         ],
         "Effects": []
     },
@@ -788,14 +788,14 @@ var _blessing = [
         "Path": 123,
         "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "甘露",
+        "Name": "Sweet Dew",
         "Desc": [
-            "キャラのHP回復量+<color style='color:#f29e38;'> 12.0% </color>。",
-            "キャラのHP回復量+<color style='color:#f29e38;'> 18.0% </color>。"
+            "Increases Incoming Healing by <color style='color:#f29e38;'> 12.0% </color>.",
+            "Increases Incoming Healing by <color style='color:#f29e38;'> 18.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラのHP回復量アップ。",
-            "キャラのHP回復量アップ。"
+            "Increases the amount of HP restored by characters.",
+            "Increases the amount of HP restored by characters."
         ],
         "Effects": []
     },
@@ -804,14 +804,14 @@ var _blessing = [
         "Path": 123,
         "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "延寿",
+        "Name": "Extended Life",
         "Desc": [
-            "戦闘に入る時、キャラのHPを最大HP<color style='color:#f29e38;'> 24.0% </color>分回復する。",
-            "戦闘に入る時、キャラのHPを最大HP<color style='color:#f29e38;'> 36.0% </color>分回復する。"
+            "Upon entering battle, characters restore HP equal to <color style='color:#f29e38;'> 24.0% </color> of their Max HP.",
+            "Upon entering battle, characters restore HP equal to <color style='color:#f29e38;'> 36.0% </color> of their Max HP."
         ],
         "SimpleDesc": [
-            "戦闘に入る時、キャラのHPを回復する。",
-            "戦闘に入る時、キャラのHPを回復する。"
+            "When entering battle, all characters restore HP.",
+            "When entering battle, all characters restore HP."
         ],
         "Effects": []
     },
@@ -820,14 +820,14 @@ var _blessing = [
         "Path": 123,
         "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "願印",
+        "Name": "Seal",
         "Desc": [
-            "キャラが敵を弱点撃破した後、HPを最大HP<color style='color:#f29e38;'> 16.0% </color>分回復する。",
-            "キャラが敵を弱点撃破した後、HPを最大HP<color style='color:#f29e38;'> 24.0% </color>分回復する。"
+            "After a character inflicts Weakness Break on an enemy, restores HP to the character equal to <color style='color:#f29e38;'> 16.0% </color> of their Max HP.",
+            "After a character inflicts Weakness Break on an enemy, restores HP to the character equal to <color style='color:#f29e38;'> 24.0% </color> of their Max HP."
         ],
         "SimpleDesc": [
-            "キャラが敵を弱点撃破した後、HPを回復する。",
-            "キャラが敵を弱点撃破した後、HPを回復する。"
+            "Characters restore HP after inflicting Weakness Break on enemies.",
+            "Characters restore HP after inflicting Weakness Break on enemies."
         ],
         "Effects": []
     },
@@ -836,14 +836,14 @@ var _blessing = [
         "Path": 123,
         "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "厄払い",
+        "Name": "Dispel Disaster",
         "Desc": [
-            "キャラが治癒を受けた後、防御力+<color style='color:#f29e38;'> 24.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
-            "キャラが治癒を受けた後、防御力+<color style='color:#f29e38;'> 36.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
+            "After a character is healed, increases their DEF by <color style='color:#f29e38;'> 24.0% </color> for <color style='color:#f29e38;'> 1.0 </color> turn(s).",
+            "After a character is healed, increases their DEF by <color style='color:#f29e38;'> 36.0% </color> for <color style='color:#f29e38;'> 1.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "キャラが治癒を受けた後、防御力アップ。",
-            "キャラが治癒を受けた後、防御力アップ。"
+            "After having their HP restored, the character's DEF increases.",
+            "After having their HP restored, the character's DEF increases."
         ],
         "Effects": []
     },
@@ -852,14 +852,14 @@ var _blessing = [
         "Path": 123,
         "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "回生",
+        "Name": "Rebirth",
         "Desc": [
-            "キャラが治癒を行った後、HPを最大HP<color style='color:#f29e38;'> 12.0% </color>分回復する、この効果は1回の行動で1回まで発動できる。",
-            "キャラが治癒を行った後、HPを最大HP<color style='color:#f29e38;'> 18.0% </color>回復する、この効果は1回の行動で1回まで発動できる。"
+            "After a character provides healing, they restore HP equal to <color style='color:#f29e38;'> 12.0% </color> of their Max HP. This effect can only trigger once per action.",
+            "After a character provides healing, they restore HP equal to <color style='color:#f29e38;'> 18.0% </color> of their Max HP. This effect can only trigger once per action."
         ],
         "SimpleDesc": [
-            "キャラが治癒を行った後、自身のHPを回復する。",
-            "キャラが治癒を行った後、自身のHPを回復する。"
+            "After restoring an ally's HP, the healer character also restores HP.",
+            "After restoring an ally's HP, the healer character also restores HP."
         ],
         "Effects": []
     },
@@ -868,14 +868,14 @@ var _blessing = [
         "Path": 123,
         "Rarity": 1,
         "Icon": "/IconRoguePirest03.png",
-        "Name": "勝軍",
+        "Name": "Victorious Force",
         "Desc": [
-            "キャラが治癒を受けた後、速度+<color style='color:#f29e38;'> 10.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
-            "キャラが治癒を受けた後、速度+<color style='color:#f29e38;'> 15.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
+            "After a character is healed, increases their SPD by <color style='color:#f29e38;'> 10.0% </color> for <color style='color:#f29e38;'> 1.0 </color> turn(s).",
+            "After a character is healed, increases their SPD by <color style='color:#f29e38;'> 15.0% </color> for <color style='color:#f29e38;'> 1.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "キャラが治癒を受けた後、速度アップ。",
-            "キャラが治癒を受けた後、速度アップ。"
+            "After having their HP restored, the character's SPD increases.",
+            "After having their HP restored, the character's SPD increases."
         ],
         "Effects": []
     },
@@ -884,14 +884,14 @@ var _blessing = [
         "Path": 123,
         "Rarity": 1,
         "Icon": "/IconRoguePirest03.png",
-        "Name": "加持",
+        "Name": "Blessing",
         "Desc": [
-            "キャラが治癒を行った後、<color style='color:#f29e38;'> 30.0% </color>の固定確率でSPを1回復する、この効果は1回の行動で1回まで発動できる。",
-            "キャラが治癒を行った後、<color style='color:#f29e38;'> 45.0% </color>の固定確率でSPを1回復する、この効果は1回の行動で1回まで発動できる。"
+            "After a character provides healing, there is a <color style='color:#f29e38;'> 30.0% </color> fixed chance to recover 1 Skill Point. This effect can only trigger once per action.",
+            "After a character provides healing, there is a <color style='color:#f29e38;'> 45.0% </color> fixed chance to recover 1 Skill Point. This effect can only trigger once per action."
         ],
         "SimpleDesc": [
-            "キャラが治癒を行った後、低確率でSPを回復する。",
-            "キャラが治癒を行った後、低確率でSPを回復する。"
+            "After restoring an ally's HP, there is a small chance of recovering a Skill Point.",
+            "After restoring an ally's HP, there is a small chance of recovering a Skill Point."
         ],
         "Effects": []
     },
@@ -900,14 +900,14 @@ var _blessing = [
         "Path": 124,
         "Rarity": 3,
         "Icon": "/IconRogueRogue03.png",
-        "Name": "帝星臨めば穹桑を制す",
+        "Name": "Imperial Reign",
         "Desc": [
-            "キャラのターンが回ってきた時、「<u class='infou'>会心</u>」を<color style='color:#f29e38;'> 1.0 </color>層獲得する。",
-            "キャラのターンが回ってきた時、「<u class='infou'>会心</u>」を<color style='color:#f29e38;'> 1.0 </color>層獲得する。「<u class='infou'>会心</u>」の累積上限が<color style='color:#f29e38;'> 12.0 </color>になる。"
+            "When a character's turn begins, they gain <color style='color:#f29e38;'> 1.0 </color> stack(s) of <u class='infou'>Critical Boost</u>.",
+            "When a character's turn begins, they gain <color style='color:#f29e38;'> 1.0 </color> stack(s) of <u class='infou'>Critical Boost</u> and increases the stack limit of <u class='infou'>Critical Boost</u> to <color style='color:#f29e38;'> 12.0 </color>."
         ],
         "SimpleDesc": [
-            "キャラのターンが回ってきた時、「<u class='infou'>会心</u>」を<color style='color:#f29e38;'> 1.0 </color>層獲得する。",
-            "キャラのターンが回ってきた時、「<u class='infou'>会心</u>」を<color style='color:#f29e38;'> 1.0 </color>層獲得し、「<u class='infou'>会心</u>」の上限がアップする。"
+            "When a character's turn begins, they gain <color style='color:#f29e38;'> 1.0 </color> stack(s) of <u class='infou'>Critical Boost</u>.",
+            "When a character's turn begins, they gain <color style='color:#f29e38;'> 1.0 </color> stack(s) of <u class='infou'>Critical Boost</u> and raises the stack limit of <u class='infou'>Critical Boost</u>."
         ],
         "Effects": [
             60000004
@@ -918,14 +918,14 @@ var _blessing = [
         "Path": 124,
         "Rarity": 3,
         "Icon": "/IconRogueRogue03.png",
-        "Name": "光越す制勝の帝車",
+        "Name": "Imperishable Victory",
         "Desc": [
-            "キャラが敵を倒した後、自身の行動順が 100% 早まり、次のターンが回ってきた時に「<u class='infou'>会心</u>」効果を<color style='color:#f29e38;'> 4.0 </color>層獲得する。",
-            "キャラが敵を倒した後、自身の行動順が 100% 早まり、次のターンが回ってきた時に「<u class='infou'>会心</u>」効果を<color style='color:#f29e38;'> 7.0 </color>層獲得する。"
+            "After a character defeats an enemy, their action is Advanced Forward by  100% . At the beginning of the next turn, they gain <color style='color:#f29e38;'> 4.0 </color> stack(s) of <u class='infou'>Critical Boost</u>.",
+            "After a character defeats an enemy, their action is Advanced Forward by  100% . At the beginning of the next turn, they gain <color style='color:#f29e38;'> 7.0 </color> stack(s) of <u class='infou'>Critical Boost</u>."
         ],
         "SimpleDesc": [
-            "キャラが敵を倒した後、行動順が 100% 早まり、次のターンが回ってきた時に「<u class='infou'>会心</u>」を<color style='color:#f29e38;'> 4.0 </color>層獲得する。",
-            "キャラが敵を倒した後、行動順が 100% 早まり、次のターンが回ってきた時に「<u class='infou'>会心</u>」を<color style='color:#f29e38;'> 7.0 </color>層獲得する。"
+            "After defeating an enemy, the character's action is Advanced Forward by  100% . At the beginning of the next turn, they gain <color style='color:#f29e38;'> 4.0 </color> stack(s) of <u class='infou'>Critical Boost</u>.",
+            "After defeating an enemy, the character's action is Advanced Forward by  100% . At the beginning of the next turn, they gain <color style='color:#f29e38;'> 7.0 </color> stack(s) of <u class='infou'>Critical Boost</u>."
         ],
         "Effects": [
             60000004
@@ -936,14 +936,14 @@ var _blessing = [
         "Path": 124,
         "Rarity": 3,
         "Icon": "/IconRogueRogue03.png",
-        "Name": "太清を徹す断空の帝弓",
+        "Name": "Celestial Annihilation",
         "Desc": [
-            "キャラが敵を弱点撃破した後、自身の行動順が 100% 早まり、次の攻撃の与ダメージ+<color style='color:#f29e38;'> 50.0% </color>。",
-            "キャラが敵を弱点撃破した後、自身の行動順が 100% 早まり、次の攻撃の与ダメージ+<color style='color:#f29e38;'> 75.0% </color>。その敵が精鋭エネミーの場合、味方全体の行動順が 100% 早まる。"
+            "After a character inflicts Weakness Break on an enemy, their action Advances Forward by  100%  and increases the DMG dealt by their next attack by <color style='color:#f29e38;'> 50.0% </color>.",
+            "After a character inflicts Weakness Break on an enemy, their action Advances Forward by  100%  and increases the DMG dealt by their next attack by <color style='color:#f29e38;'> 75.0% </color>. If the Weakness Broken enemy is an Elite Enemy, then Action Advances for all allies."
         ],
         "SimpleDesc": [
-            "キャラが敵を弱点撃破した後、行動順が 100% 早まり、次の攻撃の与ダメージアップ。",
-            "キャラが敵を弱点撃破した後、行動順が 100% 早まり、次の攻撃の与ダメージアップ。精鋭エネミーを弱点撃破した時、味方全体の行動順が早まる。"
+            "After a character inflicts Weakness Break on an enemy, their action Advances Forward by  100%  and increases the DMG dealt by their next attack.",
+            "After a character inflicts Weakness Break on an enemy, their action Advances Forward by  100% , and the DMG dealt by their next attack increases. When an Elite Enemy's Weakness is Broken, the Advance Forward effect applies to all allies."
         ],
         "Effects": []
     },
@@ -952,14 +952,14 @@ var _blessing = [
         "Path": 124,
         "Rarity": 2,
         "Icon": "/IconRogueRogue03.png",
-        "Name": "夙敵繳める天舟",
+        "Name": "Battle Against the Old Foe",
         "Desc": [
-            "キャラの会心率が 100% を超えた時、自身に「<u class='infou'>会心</u>」がある場合、1%超過するにつき、会心ダメージ+<color style='color:#f29e38;'> 3.0% </color>、最大で+<color style='color:#f29e38;'> 150.0% </color>。",
-            "キャラの会心率が 100% を超えた時、自身に「<u class='infou'>会心</u>」がある場合、1%超過するにつき、会心ダメージ+<color style='color:#f29e38;'> 3.0% </color>、さらに「<u class='infou'>会心</u>」1層につき会心ダメージ+<color style='color:#f29e38;'> 0.2% </color>、最大で+<color style='color:#f29e38;'> 200.0% </color>。"
+            "If a character has higher than  100%  CRIT Rate and currently has <u class='infou'>Critical Boost</u>, for every 1% CRIT Rate that exceeds  100% , CRIT DMG increases by <color style='color:#f29e38;'> 3.0% </color>. CRIT DMG can be increased this way by up to <color style='color:#f29e38;'> 150.0% </color>.",
+            "If a character has higher than  100%  CRIT Rate and currently has <u class='infou'>Critical Boost</u>, for every 1% CRIT Rate that exceeds  100% , CRIT DMG increases by <color style='color:#f29e38;'> 3.0% </color>. For every stack of <u class='infou'>Critical Boost</u>, CRIT DMG increases by an extra <color style='color:#f29e38;'> 0.2% </color>. CRIT DMG can be increased this way by up to <color style='color:#f29e38;'> 200.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラに「<u class='infou'>会心</u>」がある時、 100% を超えた部分の会心率を会心ダメージに転換する。",
-            "キャラに「<u class='infou'>会心</u>」がある時、「<u class='infou'>会心</u>」の層数に応じて、 100% を超えた部分の会心率を会心ダメージに転換する。"
+            "When a character has <u class='infou'>Critical Boost</u>, their excess CRIT Rate turns into CRIT DMG.",
+            "When a character has <u class='infou'>Critical Boost</u>, convert excess CRIT Rate into CRIT DMG based on the number of <u class='infou'>Critical Boost</u> stacks."
         ],
         "Effects": [
             60000004
@@ -970,14 +970,14 @@ var _blessing = [
         "Path": 124,
         "Rarity": 2,
         "Icon": "/IconRogueRogue02.png",
-        "Name": "射御を決する白矢",
+        "Name": "Archery Duel",
         "Desc": [
-            "キャラのターンが回ってきた時、「<u class='infou'>会心</u>」1層につき、HPを最大HP<color style='color:#f29e38;'> 5.0% </color>分回復する。",
-            "キャラのターンが回ってきた時、または必殺技を発動した後、「<u class='infou'>会心</u>」1層につき、HPを最大HP<color style='color:#f29e38;'> 5.0% </color>分回復する。"
+            "When a character's turn begins, every stack of <u class='infou'>Critical Boost</u> restores the character's HP equal to <color style='color:#f29e38;'> 5.0% </color> of their Max HP.",
+            "When a character's turn begins, or after they used their Ultimate, restores the character's HP equal to <color style='color:#f29e38;'> 5.0% </color> of their Max HP for every stack of <u class='infou'>Critical Boost</u>."
         ],
         "SimpleDesc": [
-            "キャラのターンが回ってきた時、「<u class='infou'>会心</u>」の層数に応じてHPを回復する。",
-            "キャラのターンが回ってきた時、または必殺技を発動した後、「<u class='infou'>会心</u>」の層数に応じてHPを回復する。"
+            "When a character's turn begins, their HP is restored based on the number of <u class='infou'>Critical Boost</u> stacks they have.",
+            "When a character's turn begins, or after they use their Ultimate, they restore HP based on the number of <u class='infou'>Critical Boost</u> stacks they have."
         ],
         "Effects": [
             60000004
@@ -988,14 +988,14 @@ var _blessing = [
         "Path": 124,
         "Rarity": 2,
         "Icon": "/IconRogueRogue05.png",
-        "Name": "遅彝弓を執る序師",
+        "Name": "Adept's Bow",
         "Desc": [
-            "味方キャラが必殺技を発動した時、そのキャラは「<u class='infou'>会心</u>」効果を受け継ぎ、「<u class='infou'>会心</u>」の層数+<color style='color:#f29e38;'> 1.0 </color>。",
-            "味方キャラが追加攻撃または必殺技を発動した時、そのキャラは「<u class='infou'>会心</u>」効果を受け継ぎ、「<u class='infou'>会心</u>」の層数+<color style='color:#f29e38;'> 1.0 </color>。"
+            "When any ally uses their Ultimate, they can inherit <u class='infou'>Critical Boost</u>, and the number of <u class='infou'>Critical Boost</u> stacks increases by <color style='color:#f29e38;'> 1.0 </color>.",
+            "When any ally uses their Ultimate or performs a follow-up attack, they can inherit <u class='infou'>Critical Boost</u>, and the number of <u class='infou'>Critical Boost</u> stacks increases by <color style='color:#f29e38;'> 1.0 </color>."
         ],
         "SimpleDesc": [
-            "必殺技で「<u class='infou'>会心</u>」を受け継ぎ、層数をアップする。",
-            "追加攻撃または必殺技で「<u class='infou'>会心</u>」を受け継ぎ、層数をアップする。"
+            "Ultimates can inherit and increase <u class='infou'>Critical Boost</u> stacks.",
+            "Follow-up attacks and Ultimates can inherit and increase <u class='infou'>Critical Boost</u> stacks."
         ],
         "Effects": [
             60000004
@@ -1006,14 +1006,14 @@ var _blessing = [
         "Path": 124,
         "Rarity": 2,
         "Icon": "/IconRogueRogue01.png",
-        "Name": "忌み物を追う流嵐",
+        "Name": "Flowing Mist",
         "Desc": [
-            "同じキャラが連続で行動した時、攻撃力+<color style='color:#f29e38;'> 40.0% </color>、この効果は最大で<color style='color:#f29e38;'> 2.0 </color>層累積できる。",
-            "同じキャラが連続で行動した時、攻撃力+<color style='color:#f29e38;'> 40.0% </color>、最大で<color style='color:#f29e38;'> 2.0 </color>層累積できる。さらに<color style='color:#f29e38;'> 50.0% </color>の固定確率でSPを1回復する、この効果は重複して発動できない。"
+            "When the same character acts consecutively, their ATK increases by <color style='color:#f29e38;'> 40.0% </color>. This effect can stack up to <color style='color:#f29e38;'> 2.0 </color> time(s).",
+            "When the same character acts consecutively, their ATK increases by <color style='color:#f29e38;'> 40.0% </color>. This effect can stack up to <color style='color:#f29e38;'> 2.0 </color> times and gives a <color style='color:#f29e38;'> 50.0% </color> fixed chance to recover 1 Skill Point. This effect cannot be triggered repeatedly."
         ],
         "SimpleDesc": [
-            "同じキャラが連続で行動した時、攻撃力がアップする。",
-            "同じキャラが連続で行動した時、攻撃力がアップする。そして確率でSPを回復する。"
+            "When the same character acts consecutively, their ATK increases.",
+            "When the same character acts consecutively, their ATK increases, and there's a chance of recovering a Skill Point."
         ],
         "Effects": []
     },
@@ -1022,14 +1022,14 @@ var _blessing = [
         "Path": 124,
         "Rarity": 2,
         "Icon": "/IconRogueRogue03.png",
-        "Name": "狩月を助ける景星",
+        "Name": "Auspicious Star",
         "Desc": [
-            "キャラが敵を倒した後、EPを<color style='color:#f29e38;'> 60.0% </color>回復する。",
-            "キャラが敵を倒した後、EPを<color style='color:#f29e38;'> 100.0% </color>回復する。"
+            "When a character defeats an enemy, regenerates Energy equal to <color style='color:#f29e38;'> 60.0% </color> of the character's Max Energy.",
+            "When a character defeats an enemy, regenerates Energy equal to <color style='color:#f29e38;'> 100.0% </color> of the character's Max Energy."
         ],
         "SimpleDesc": [
-            "敵を倒した後、大量のEPを回復する。",
-            "敵を倒した後、EPを最大まで回復する。"
+            "After a character defeats an enemy, they regenerate a massive amount of Energy.",
+            "After a character defeats an enemy, they regenerate Energy to Max Energy."
         ],
         "Effects": []
     },
@@ -1038,14 +1038,14 @@ var _blessing = [
         "Path": 124,
         "Rarity": 2,
         "Icon": "/IconRogueRogue03.png",
-        "Name": "歩離を駆逐せし雲鏑",
+        "Name": "Ejecting the Borisin",
         "Desc": [
-            "味方全体で<color style='color:#f29e38;'> 6.0 </color>ターン経過するたびに、カウントの<color style='color:#f29e38;'> 6.0 </color>ターン目に行動したキャラは、行動終了後に行動順が 100% 早まる。この効果を同じキャラが連続して発動することはできない。",
-            "味方全体で<color style='color:#f29e38;'> 6.0 </color>ターン経過するたびに、カウントの<color style='color:#f29e38;'> 6.0 </color>ターン目に行動したキャラは、行動終了後に行動順が 100% 早まる。この効果を同じキャラが連続して発動することはできない。戦闘に入る時、既に<color style='color:#f29e38;'> 5.0 </color>ターン経過していると見なされる。"
+            "After every <color style='color:#f29e38;'> 6.0 </color> turn(s) conducted by all allies, the current character's action is Advanced Forward by  100% . The effect cannot be triggered repeatedly by the same character.",
+            "After every <color style='color:#f29e38;'> 6.0 </color> turn(s) conducted by all allies, the current character's action is Advanced Forward by  100% . The effect cannot be triggered repeatedly by the same character. Upon entering battle, <color style='color:#f29e38;'> 5.0 </color> turn(s) are considered to have already passed."
         ],
         "SimpleDesc": [
-            "味方全体で一定ターン経過するたびに、現在のキャラの行動順が 100% 早まる。",
-            "味方全体で一定ターン経過するたびに、現在のキャラの行動順が 100% 早まる。戦闘に入る時、既に一定ターン経過したと見なされる。"
+            "Every time a certain number of turns had passed, the current character's action is Advanced Forward by  100% .",
+            "Every time a certain number of turns had passed, the current character's action is Advanced Forward by  100% . Upon entering a battle, a certain number of turns is considered to have already passed."
         ],
         "Effects": []
     },
@@ -1054,14 +1054,14 @@ var _blessing = [
         "Path": 124,
         "Rarity": 2,
         "Icon": "/IconRogueRogue02.png",
-        "Name": "鑿齒を誅つ飛虹",
+        "Name": "Monster-Expelling Rainbow",
         "Desc": [
-            "キャラが敵を倒した後、HPを最大HP<color style='color:#f29e38;'> 48.0% </color>分回復する。",
-            "キャラが敵を弱点撃破した後、HPを最大HP<color style='color:#f29e38;'> 18.0% </color>分回復する。キャラが敵を倒した後、HPを最大HP<color style='color:#f29e38;'> 48.0% </color>分回復する。"
+            "When a character defeats an enemy, restores their HP equal to <color style='color:#f29e38;'> 48.0% </color> of their Max HP.",
+            "After a character inflicts Weakness Break on an enemy, restores HP equal to <color style='color:#f29e38;'> 18.0% </color> of their Max HP. When a character defeats an enemy, restores HP equal to <color style='color:#f29e38;'> 48.0% </color> of their Max HP."
         ],
         "SimpleDesc": [
-            "キャラが敵を倒した後、HPを回復する。",
-            "キャラが敵を倒す、または弱点撃破した後、HPを回復する。"
+            "After a character defeats a target enemy, restore the character's HP.",
+            "After a character Breaks the Weakness of an enemy or defeats an enemy, restores the character's HP."
         ],
         "Effects": []
     },
@@ -1070,14 +1070,14 @@ var _blessing = [
         "Path": 124,
         "Rarity": 1,
         "Icon": "/IconRogueRogue03.png",
-        "Name": "緋弓素矢",
+        "Name": "Vermeil Bow and White Arrow",
         "Desc": [
-            "所持する「巡狩」の祝福1個につき、キャラの速度+<color style='color:#f29e38;'> 3.0% </color>、この効果は最大で<color style='color:#f29e38;'> 6.0 </color>層累積できる。",
-            "所持する「巡狩」の祝福1個につき、キャラの速度+<color style='color:#f29e38;'> 4.0% </color>、この効果は最大で<color style='color:#f29e38;'> 9.0 </color>層累積できる。"
+            "For every Blessing from The Hunt, increases SPD by <color style='color:#f29e38;'> 3.0% </color>. This effect can stack up to a max of <color style='color:#f29e38;'> 6.0 </color> time(s).",
+            "For every Blessing from The Hunt, increases SPD by <color style='color:#f29e38;'> 4.0% </color>. This effect can stack up to a max of <color style='color:#f29e38;'> 9.0 </color> time(s)."
         ],
         "SimpleDesc": [
-            "「巡狩」の祝福の数が多いほど、キャラの速度がアップする。",
-            "「巡狩」の祝福の数が多いほど、キャラの速度がアップする。"
+            "The more Blessings of The Hunt the team has, the higher the characters' SPD becomes.",
+            "The more Blessings of The Hunt the team has, the higher the characters' SPD becomes."
         ],
         "Effects": []
     },
@@ -1086,14 +1086,14 @@ var _blessing = [
         "Path": 124,
         "Rarity": 1,
         "Icon": "/IconRogueRogue01.png",
-        "Name": "背生撃死",
+        "Name": "Skirting Life and Death",
         "Desc": [
-            "キャラの会心率+<color style='color:#f29e38;'> 11.0% </color>。",
-            "キャラの会心率+<color style='color:#f29e38;'> 16.0% </color>。"
+            "Increases CRIT Rate by <color style='color:#f29e38;'> 11.0% </color>.",
+            "Increases CRIT Rate by <color style='color:#f29e38;'> 16.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラ会心率アップ。",
-            "キャラ会心率アップ。"
+            "Increases CRIT Rate.",
+            "Increases CRIT Rate."
         ],
         "Effects": []
     },
@@ -1102,14 +1102,14 @@ var _blessing = [
         "Path": 124,
         "Rarity": 1,
         "Icon": "/IconRogueRogue01.png",
-        "Name": "背孤撃虚",
+        "Name": "Shrewd Arrangement",
         "Desc": [
-            "キャラの会心ダメージ+<color style='color:#f29e38;'> 20.0% </color>。",
-            "キャラの会心ダメージ+<color style='color:#f29e38;'> 30.0% </color>。"
+            "Increases CRIT DMG by <color style='color:#f29e38;'> 20.0% </color>.",
+            "Increases CRIT DMG by <color style='color:#f29e38;'> 30.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラの会心ダメージアップ。",
-            "キャラの会心ダメージアップ。"
+            "Increases CRIT DMG.",
+            "Increases CRIT DMG."
         ],
         "Effects": []
     },
@@ -1118,14 +1118,14 @@ var _blessing = [
         "Path": 124,
         "Rarity": 1,
         "Icon": "/IconRogueRogue04.png",
-        "Name": "雷車動地",
+        "Name": "Thundering Chariot",
         "Desc": [
-            "キャラが敵を弱点撃破した後、敵の行動順が<color style='color:#f29e38;'> 20.0% </color>遅延される。",
-            "キャラが敵を弱点撃破した後、敵の行動順が<color style='color:#f29e38;'> 30.0% </color>遅延される。"
+            "After a character inflicts Weakness Break on an enemy, delays the enemy's action by <color style='color:#f29e38;'> 20.0% </color>.",
+            "After a character inflicts Weakness Break on an enemy, delays the enemy's action by <color style='color:#f29e38;'> 30.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラが敵を弱点撃破した後、敵の行動順を遅延させる。",
-            "キャラが敵を弱点撃破した後、敵の行動順を遅延させる。"
+            "After a character inflicts Weakness Break on an enemy, the enemy's action is delayed.",
+            "After a character inflicts Weakness Break on an enemy, the enemy's action is delayed."
         ],
         "Effects": []
     },
@@ -1134,14 +1134,14 @@ var _blessing = [
         "Path": 124,
         "Rarity": 1,
         "Icon": "/IconRogueRogue03.png",
-        "Name": "牛斗射る紫電",
+        "Name": "Constellation Surge",
         "Desc": [
-            "戦闘に入る時、キャラの速度+<color style='color:#f29e38;'> 30.0% </color>、効果はそれぞれのキャラが攻撃を受けるまで継続。",
-            "戦闘に入る時、キャラの速度+<color style='color:#f29e38;'> 45.0% </color>、効果はそれぞれのキャラが攻撃を受けるまで継続。"
+            "Upon entering battle, characters' SPD increases by <color style='color:#f29e38;'> 30.0% </color> until they are attacked.",
+            "Upon entering battle, characters' SPD increases by <color style='color:#f29e38;'> 45.0% </color> until they are attacked."
         ],
         "SimpleDesc": [
-            "戦闘に入る時、キャラの速度アップ、キャラが攻撃を受けるまで継続。",
-            "戦闘に入る時、キャラの速度アップ、キャラが攻撃を受けるまで継続。"
+            "Upon entering battle, characters' SPD is increased until they are attacked.",
+            "Upon entering battle, characters' SPD is increased until they are attacked."
         ],
         "Effects": []
     },
@@ -1150,14 +1150,14 @@ var _blessing = [
         "Path": 124,
         "Rarity": 1,
         "Icon": "/IconRogueRogue03.png",
-        "Name": "危宮へ歩む天棓",
+        "Name": "Catastrophic Constellation",
         "Desc": [
-            "キャラのターン終了時、行動順が<color style='color:#f29e38;'> 8.0% </color>早まる。",
-            "キャラのターン終了時、行動順が<color style='color:#f29e38;'> 12.0% </color>早まる。"
+            "At the end of a character's turn, their next action is Advanced Forward by <color style='color:#f29e38;'> 8.0% </color>.",
+            "At the end of a character's turn, their next action is Advanced Forward by <color style='color:#f29e38;'> 12.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラのターン終了時、行動順が早まる。",
-            "キャラのターン終了時、行動順が早まる。"
+            "When a character's turn ends, their action is Advanced Forward.",
+            "When a character's turn ends, their action is Advanced Forward."
         ],
         "Effects": []
     },
@@ -1166,14 +1166,14 @@ var _blessing = [
         "Path": 124,
         "Rarity": 1,
         "Icon": "/IconRogueRogue03.png",
-        "Name": "桑弧蓬矢",
+        "Name": "Vaulting Ambition",
         "Desc": [
-            "キャラのターンが回ってきた時、EPを<color style='color:#f29e38;'> 4.0 </color>回復する。",
-            "キャラのターンが回ってきた時、EPを<color style='color:#f29e38;'> 6.0 </color>回復する。"
+            "At the beginning of a character's turn, they regenerate <color style='color:#f29e38;'> 4.0 </color> Energy.",
+            "At the beginning of a character's turn, they regenerate <color style='color:#f29e38;'> 6.0 </color> Energy."
         ],
         "SimpleDesc": [
-            "キャラのターンが回ってきた時、EPを回復する。",
-            "キャラのターンが回ってきた時、EPを回復する。"
+            "When a character's turn begins, regenerate their Energy.",
+            "When a character's turn begins, regenerate their Energy."
         ],
         "Effects": []
     },
@@ -1182,14 +1182,14 @@ var _blessing = [
         "Path": 124,
         "Rarity": 1,
         "Icon": "/IconRogueRogue01.png",
-        "Name": "烏号綦箭",
+        "Name": "Blessed Bow and Arrow",
         "Desc": [
-            "キャラのターンが回ってきた時、自身の攻撃力が、一つ前に行動した味方の攻撃力<color style='color:#f29e38;'> 10.0% </color>分アップする、この効果は次のターンが回ってくるまで継続。",
-            "キャラのターンが回ってきた時、自身の攻撃力が、一つ前に行動した味方の攻撃力<color style='color:#f29e38;'> 15.0% </color>分アップする、この効果は次のターンが回ってくるまで継続。"
+            "At the beginning of a character's turn, receives an ATK boost equal to <color style='color:#f29e38;'> 10.0% </color> of the last-acting ally's ATK. This will last until the next turn starts.",
+            "At the beginning of a character's turn, receives an ATK boost equal to <color style='color:#f29e38;'> 15.0% </color> of the last-acting ally's ATK. This will last until the next turn starts."
         ],
         "SimpleDesc": [
-            "キャラのターンが回ってきた時、一つ前に行動した味方キャラの攻撃力に応じて、攻撃力がアップする。",
-            "キャラのターンが回ってきた時、一つ前に行動した味方キャラの攻撃力に応じて、攻撃力がアップする。"
+            "When a character's turn begins after an ally has completed their turn, increase ATK based on the previous ally who had acted.",
+            "When a character's turn begins after an ally has completed their turn, increase ATK based on the previous ally who had acted."
         ],
         "Effects": []
     },
@@ -1198,14 +1198,14 @@ var _blessing = [
         "Path": 125,
         "Rarity": 3,
         "Icon": "/IconRogueWarrior03.png",
-        "Name": "反物質非可逆方程式",
+        "Name": "Non-Inverse Antimatter Equation",
         "Desc": [
-            "キャラの残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の時、追加で<color style='color:#f29e38;'> 16.0 </color>層の「<u class='infou'>戦意</u>」効果があると見なされる。",
-            "キャラの残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の時、追加で<color style='color:#f29e38;'> 20.0 </color>層の「<u class='infou'>戦意</u>」効果があると見なされる。HPがさらに<color style='color:#f29e38;'> 10.0% </color>減少するにつき、さらに追加で<color style='color:#f29e38;'> 2.0 </color>層の「<u class='infou'>戦意</u>」効果があると見なされる。"
+            "If a character's current HP is below <color style='color:#f29e38;'> 50.0% </color>, they are considered to have <color style='color:#f29e38;'> 16.0 </color> extra stacks of <u class='infou'>Grit</u>.",
+            "If a character's current HP is below <color style='color:#f29e38;'> 50.0% </color>, they are considered to have <color style='color:#f29e38;'> 20.0 </color> extra stacks of <u class='infou'>Grit</u>. For every <color style='color:#f29e38;'> 10.0% </color> further HP lost, gains <color style='color:#f29e38;'> 2.0 </color> extra stack(s) of <u class='infou'>Grit</u>."
         ],
         "SimpleDesc": [
-            "キャラの残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の時、追加の「<u class='infou'>戦意</u>」層数を所持していると見なされる。",
-            "キャラの残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の時、追加の「<u class='infou'>戦意</u>」層数を所持していると見なされる。キャラのHPが低いほど、みなし所持数が増える。"
+            "If a character's current HP is below <color style='color:#f29e38;'> 50.0% </color>, they are considered to have extra stacks of <u class='infou'>Grit</u>.",
+            "If a character's current HP is below <color style='color:#f29e38;'> 50.0% </color>, they are considered to have extra stacks of <u class='infou'>Grit</u>. The lower the character's HP is, the higher the stack becomes."
         ],
         "Effects": [
             60000005
@@ -1216,14 +1216,14 @@ var _blessing = [
         "Path": 125,
         "Rarity": 3,
         "Icon": "/IconRogueWarrior03.png",
-        "Name": "熱的死の固有値",
+        "Name": "Universal Heat Death Characteristic",
         "Desc": [
-            "キャラが攻撃を受ける、またはHPを消費した後、「<u class='infou'>戦意</u>」効果を<color style='color:#f29e38;'> 4.0 </color>層獲得する。ターン終了時、キャラは「<u class='infou'>戦意</u>」効果を<color style='color:#f29e38;'> 4.0 </color>層失う。",
-            "キャラが攻撃を受ける、またはHPを消費した後、「<u class='infou'>戦意</u>」効果を<color style='color:#f29e38;'> 4.0 </color>層獲得し、隣接する味方キャラは「<u class='infou'>戦意</u>」効果を<color style='color:#f29e38;'> 1.0 </color>層獲得する。ターン終了時、キャラは「<u class='infou'>戦意</u>」効果を<color style='color:#f29e38;'> 4.0 </color>層失う。"
+            "When characters are hit or are losing HP, they gain <color style='color:#f29e38;'> 4.0 </color> stack(s) of <u class='infou'>Grit</u>. When the turn ends, the character loses <color style='color:#f29e38;'> 4.0 </color> stack(s) of <u class='infou'>Grit</u>.",
+            "When characters are hit or are losing HP, the character gains <color style='color:#f29e38;'> 4.0 </color> stacks of <u class='infou'>Grit</u>, and adjacent allies gain <color style='color:#f29e38;'> 1.0 </color> stacks of <u class='infou'>Grit</u>. When the turn ends, the character loses <color style='color:#f29e38;'> 4.0 </color> stacks of <u class='infou'>Grit</u>."
         ],
         "SimpleDesc": [
-            "キャラが攻撃を受ける、またはHPを消費した後、「<u class='infou'>戦意</u>」を<color style='color:#f29e38;'> 4.0 </color>層獲得する。",
-            "キャラが攻撃を受ける、またはHPを消費した後、「<u class='infou'>戦意</u>」を<color style='color:#f29e38;'> 4.0 </color>層獲得する。隣接するキャラも「<u class='infou'>戦意</u>」を<color style='color:#f29e38;'> 1.0 </color>層獲得する。"
+            "When a character is hit or have their HP lowered, they gain <color style='color:#f29e38;'> 4.0 </color> stack(s) of <u class='infou'>Grit</u>.",
+            "When a character is hit or have their HP lowered, they gain <color style='color:#f29e38;'> 4.0 </color> stack(s) of <u class='infou'>Grit</u>, and any adjacent characters gain <color style='color:#f29e38;'> 1.0 </color> stack(s) of <u class='infou'>Grit</u>."
         ],
         "Effects": [
             60000005
@@ -1234,14 +1234,14 @@ var _blessing = [
         "Path": 125,
         "Rarity": 3,
         "Icon": "/IconRogueWarrior02.png",
-        "Name": "対消滅回帰不等式",
+        "Name": "Regression Inequality of Annihilation",
         "Desc": [
-            "キャラが攻撃を受けた時、ダメージを味方全体で分担する。",
-            "キャラの被ダメージ-<color style='color:#f29e38;'> 15.0% </color>。キャラが攻撃を受けた時、ダメージを味方全体で分担する。"
+            "When player characters are hit, DMG taken by the characters is equally distributed among all allies.",
+            "Receives <color style='color:#f29e38;'> 15.0% </color> less DMG. When player characters are hit, DMG taken by the characters is equally distributed among all allies."
         ],
         "SimpleDesc": [
-            "味方全体でダメージを分担する。",
-            "味方全体でダメージを分担する。味方全体の被ダメージダウン。"
+            "All allies split incoming DMG.",
+            "All allies split incoming DMG, and reduces the DMG taken by targeted character."
         ],
         "Effects": []
     },
@@ -1250,14 +1250,14 @@ var _blessing = [
         "Path": 125,
         "Rarity": 2,
         "Icon": "/IconRogueWarrior01.png",
-        "Name": "逓増的終末",
+        "Name": "Incremental Doomsday",
         "Desc": [
-            "キャラが攻撃を受けた後、「<u class='infou'>戦意</u>」効果1層につき、攻撃者にキャラの攻撃力<color style='color:#f29e38;'> 4.0% </color>分の付加ダメージを与える。このダメージで敵を倒すことはできない。",
-            "キャラが攻撃を受けた後、「<u class='infou'>戦意</u>」効果1層につき、攻撃者にキャラの攻撃力<color style='color:#f29e38;'> 4.0% </color>+失ったHP<color style='color:#f29e38;'> 2.0% </color>分の付加ダメージを与える。このダメージで敵を倒すことはできない。"
+            "After being hit, for each stack of <u class='infou'>Grit</u> the character has, the character deals Additional DMG equal to <color style='color:#f29e38;'> 4.0% </color> of their ATK to the attacker. This DMG will not be able to defeat the enemy.",
+            "After being hit, for each stack of <u class='infou'>Grit</u> the character has, the character deals Additional DMG equal to <color style='color:#f29e38;'> 4.0% </color> of their ATK plus <color style='color:#f29e38;'> 2.0% </color> of the current HP loss to the attacker. This DMG will not be able to defeat the enemy."
         ],
         "SimpleDesc": [
-            "キャラが攻撃を受けた後、「<u class='infou'>戦意</u>」の層数に応じて、敵に付加ダメージを与える。",
-            "キャラが攻撃を受けた後、「<u class='infou'>戦意</u>」の層数と失ったHPに応じて、敵に付加ダメージを与える。"
+            "After a character is hit, deal Additional DMG to the attacker based on their <u class='infou'>Grit</u> stack.",
+            "After a character is hit, deal Additional DMG to the attacker based on their <u class='infou'>Grit</u> stack, and the HP difference between the character's Max HP and current HP."
         ],
         "Effects": [
             60000005
@@ -1268,14 +1268,14 @@ var _blessing = [
         "Path": 125,
         "Rarity": 2,
         "Icon": "/IconRogueWarrior01.png",
-        "Name": "災難的共振",
+        "Name": "Catastrophic Resonance",
         "Desc": [
-            "キャラが攻撃を行った後、「<u class='infou'>戦意</u>」効果がある場合、残りHPを<color style='color:#f29e38;'> 10.0% </color>消費して、ターゲットに失ったHP<color style='color:#f29e38;'> 60.0% </color>分の付加ダメージを与える。",
-            "キャラが攻撃を行った後、「<u class='infou'>戦意</u>」効果がある場合、残りHPを<color style='color:#f29e38;'> 10.0% </color>消費して、ターゲットに失ったHP<color style='color:#f29e38;'> 60.0% </color>分の付加ダメージを与える。「<u class='infou'>戦意</u>」効果1層につき、さらに失ったHP<color style='color:#f29e38;'> 1.0% </color>分の付加ダメージを与える。"
+            "If a character attacks while having <u class='infou'>Grit</u>, consumes HP equal to <color style='color:#f29e38;'> 10.0% </color> of current HP and deals Additional DMG equal to <color style='color:#f29e38;'> 60.0% </color> of the HP lost.",
+            "If a character attacks while having <u class='infou'>Grit</u>, consumes HP equal to <color style='color:#f29e38;'> 10.0% </color> of current HP and deals Additional DMG equal to <color style='color:#f29e38;'> 60.0% </color> of the HP lost. For each stack of <u class='infou'>Grit</u>, deals Additional DMG equal to <color style='color:#f29e38;'> 1.0% </color> of the HP lost."
         ],
         "SimpleDesc": [
-            "キャラが攻撃を行った後、HPを消費し、失ったHPに応じて付加ダメージを与える。",
-            "キャラが攻撃を行った後、HPを消費し、「<u class='infou'>戦意</u>」の層数と失ったHPに応じて付加ダメージを与える。"
+            "After a character attacks, consume their own HP to deal Additional DMG based on the HP difference between the character's Max HP and current HP.",
+            "After a character attacks, consume their own HP and deal Additional DMG based on the <u class='infou'>Grit</u> stack, and the HP difference between the character's Max HP and current HP."
         ],
         "Effects": [
             60000005
@@ -1286,14 +1286,14 @@ var _blessing = [
         "Path": 125,
         "Rarity": 2,
         "Icon": "/IconRogueWarrior02.png",
-        "Name": "予兆的被写界深度",
+        "Name": "Indicative Depth of Field",
         "Desc": [
-            "「<u class='infou'>戦意</u>」効果1層につき、キャラの被ダメージ-<color style='color:#f29e38;'> 0.8% </color>。",
-            "「<u class='infou'>戦意</u>」効果1層につき、キャラの被ダメージ-<color style='color:#f29e38;'> 0.8% </color>。「<u class='infou'>戦意</u>」効果が最大で<color style='color:#f29e38;'> 45.0 </color>層累積できるようになる。"
+            "For each stack of <u class='infou'>Grit</u>, reduces the DMG taken by the character by <color style='color:#f29e38;'> 0.8% </color>.",
+            "For each stack of <u class='infou'>Grit</u>, reduces the DMG taken by characters by <color style='color:#f29e38;'> 0.8% </color>. <u class='infou'>Grit</u> can stack up to <color style='color:#f29e38;'> 45.0 </color> time(s)."
         ],
         "SimpleDesc": [
-            "「<u class='infou'>戦意</u>」の層数が高いほど、キャラの被ダメージダウン。",
-            "「<u class='infou'>戦意</u>」の層数が高いほど、キャラの被ダメージダウン。「<u class='infou'>戦意</u>」の累積上限がアップする。"
+            "The higher the <u class='infou'>Grit</u> stacks are, the less DMG the character takes.",
+            "The higher the <u class='infou'>Grit</u> stacks are, the less DMG the character takes. <u class='infou'>Grit</u> stack limit also increases."
         ],
         "Effects": [
             60000005
@@ -1304,14 +1304,14 @@ var _blessing = [
         "Path": 125,
         "Rarity": 2,
         "Icon": "/IconRogueWarrior01.png",
-        "Name": "壊滅的降着",
+        "Name": "Devastating Accretion",
         "Desc": [
-            "キャラはHPを1%失うごとに、攻撃力+<color style='color:#f29e38;'> 0.8% </color>。",
-            "キャラはHPを1%失うごとに、攻撃力+<color style='color:#f29e38;'> 0.8% </color>、防御力+<color style='color:#f29e38;'> 0.5% </color>。"
+            "For every 1% of the difference between a character's Max HP and current HP, their ATK increases by <color style='color:#f29e38;'> 0.8% </color>.",
+            "For every 1% of a character's Max HP that is lost, their ATK increases by <color style='color:#f29e38;'> 0.8% </color> and DEF by <color style='color:#f29e38;'> 0.5% </color>."
         ],
         "SimpleDesc": [
-            "キャラの残りHPが低いほど、攻撃力アップ。",
-            "キャラの残りHPが低いほど、攻撃力と防御力アップ。"
+            "The lower a character's current HP is, the higher their ATK becomes.",
+            "The lower a character's current HP is, the higher their ATK and DEF become."
         ],
         "Effects": []
     },
@@ -1320,14 +1320,14 @@ var _blessing = [
         "Path": 125,
         "Rarity": 2,
         "Icon": "/IconRogueWarrior01.png",
-        "Name": "破壊的フレア",
+        "Name": "Destructive Flare",
         "Desc": [
-            "キャラの残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の時、与ダメージ+<color style='color:#f29e38;'> 40.0% </color>。",
-            "キャラの残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の時、与ダメージ+<color style='color:#f29e38;'> 50.0% </color>。<color style='color:#f29e38;'> 35.0% </color>未満の時、さらに与ダメージ+<color style='color:#f29e38;'> 20.0% </color>。"
+            "When a character's HP is lower than <color style='color:#f29e38;'> 50.0% </color>, deals <color style='color:#f29e38;'> 40.0% </color> increased DMG.",
+            "When a character's HP is lower than <color style='color:#f29e38;'> 50.0% </color>, deals <color style='color:#f29e38;'> 50.0% </color> increased DMG. When HP's lower than <color style='color:#f29e38;'> 35.0% </color>, DMG dealt further increases by <color style='color:#f29e38;'> 20.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラの残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の時、与ダメージアップ。",
-            "キャラの残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の時、与ダメージアップ。<color style='color:#f29e38;'> 35.0% </color>未満の時、さらに与ダメージアップ。"
+            "When a character's HP percentage is lower than <color style='color:#f29e38;'> 50.0% </color>, they deal increased DMG.",
+            "When a character's current HP percentage is lower than <color style='color:#f29e38;'> 50.0% </color>, they deal increased DMG. When their HP is lower than <color style='color:#f29e38;'> 35.0% </color>, they deal further increased DMG."
         ],
         "Effects": []
     },
@@ -1336,14 +1336,14 @@ var _blessing = [
         "Path": 125,
         "Rarity": 2,
         "Icon": "/IconRogueWarrior02.png",
-        "Name": "戒律的フラッシュ",
+        "Name": "Disciplinary Flicker",
         "Desc": [
-            "キャラが攻撃を受ける、またはHPを消費した後、残りHPが<color style='color:#f29e38;'> 35.0% </color>未満の場合、HPを最大HP<color style='color:#f29e38;'> 12.0% </color>分回復する。",
-            "キャラが攻撃を受ける、またはHPを消費した後、残りHPが<color style='color:#f29e38;'> 35.0% </color>未満の場合、HPを最大HP<color style='color:#f29e38;'> 12.0% </color>分回復する。残りHPの割合が低いほど回復量がアップする、最大で<color style='color:#f29e38;'> 20.0% </color>まで。"
+            "If a character's HP is lower than <color style='color:#f29e38;'> 35.0% </color> after being attacked or losing HP, restores their HP by <color style='color:#f29e38;'> 12.0% </color> of their Max HP.",
+            "If a character's HP is lower than <color style='color:#f29e38;'> 35.0% </color> after being attacked or losing HP, restores their HP by <color style='color:#f29e38;'> 12.0% </color> of their Max HP. The lower the current HP is, the more HP will be restored this way, but no more than <color style='color:#f29e38;'> 20.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラが攻撃を受ける、またはHPを消費した後、残りHPが<color style='color:#f29e38;'> 35.0% </color>未満の場合、HPを回復する。",
-            "キャラが攻撃を受ける、またはHPを消費した後、残りHPが<color style='color:#f29e38;'> 35.0% </color>未満の場合、HPを回復する。HPが低いほど、回復量アップ。"
+            "When a character is hit or have their HP lowered, their HP is restored if their current HP percentage is lower than <color style='color:#f29e38;'> 35.0% </color>.",
+            "When a character is hit or have their HP lowered, their HP is restored if their current HP is lower than <color style='color:#f29e38;'> 35.0% </color>. The lower their HP is, the more HP is restored."
         ],
         "Effects": []
     },
@@ -1352,14 +1352,14 @@ var _blessing = [
         "Path": 125,
         "Rarity": 2,
         "Icon": "/IconRogueWarrior02.png",
-        "Name": "危害的余光",
+        "Name": "Hazardous Lucent Residue",
         "Desc": [
-            "キャラが必殺技を発動した後、失ったHP<color style='color:#f29e38;'> 25.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。",
-            "キャラが必殺技を発動した後、失ったHP<color style='color:#f29e38;'> 25.0% </color>+最大HP<color style='color:#f29e38;'> 7.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+            "After a character uses their Ultimate, they gain a Shield that can absorb DMG equal to <color style='color:#f29e38;'> 25.0% </color> of the HP difference between their Max HP and current HP, lasting for <color style='color:#f29e38;'> 2.0 </color> turn(s).",
+            "After a character uses their Ultimate, they gain a Shield that can absorb DMG equal to <color style='color:#f29e38;'> 25.0% </color> of the HP difference between their Max HP and current HP, plus <color style='color:#f29e38;'> 7.0% </color> of their Max HP, lasting for <color style='color:#f29e38;'> 2.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "キャラが必殺技を発動した後、失ったHPに応じてバリアを獲得する。",
-            "キャラが必殺技を発動した後、失ったHPと最大HPに応じてバリアを獲得する。"
+            "After using their Ultimate, characters gain a Shield based on the HP difference between their Max HP and current HP.",
+            "After a character uses their Ultimate, they gain a Shield based on the HP difference between their Max HP and current HP."
         ],
         "Effects": []
     },
@@ -1368,14 +1368,14 @@ var _blessing = [
         "Path": 125,
         "Rarity": 1,
         "Icon": "/IconRogueWarrior01.png",
-        "Name": "原始ブラックホール",
+        "Name": "Primordial Black Hole",
         "Desc": [
-            "所持する「壊滅」の祝福1個につき、キャラの攻撃力+<color style='color:#f29e38;'> 5.0% </color>、この効果は最大で<color style='color:#f29e38;'> 6.0 </color>層累積できる。",
-            "所持する「壊滅」の祝福1個につき、キャラの攻撃力+<color style='color:#f29e38;'> 7.0% </color>、この効果は最大で<color style='color:#f29e38;'> 9.0 </color>層累積できる。"
+            "Characters gain a <color style='color:#f29e38;'> 5.0% </color> ATK increase for each Destruction Blessing. This effect can stack up to a max of <color style='color:#f29e38;'> 6.0 </color> time(s).",
+            "Characters gain a <color style='color:#f29e38;'> 7.0% </color> ATK increase for each Destruction Blessing. This effect can stack up to a max of <color style='color:#f29e38;'> 9.0 </color> time(s)."
         ],
         "SimpleDesc": [
-            "「壊滅」の祝福の数が多いほど、キャラの攻撃力アップ。",
-            "「壊滅」の祝福の数が多いほど、キャラの攻撃力アップ。"
+            "The more Blessings of Destruction the team has, the higher the characters' ATK becomes.",
+            "The more Blessings of Destruction the team has, the higher the characters' ATK becomes."
         ],
         "Effects": []
     },
@@ -1384,14 +1384,14 @@ var _blessing = [
         "Path": 125,
         "Rarity": 1,
         "Icon": "/IconRogueWarrior02.png",
-        "Name": "光壊変",
+        "Name": "Reflection",
         "Desc": [
-            "味方はHPが0になる攻撃を受けた時、戦闘不能状態にならず、HPを<color style='color:#f29e38;'> 1.0% </color>まで回復する。この効果は味方全体で、一度の戦闘で<color style='color:#f29e38;'> 1.0 </color>回まで発動できる。",
-            "味方はHPが0になる攻撃を受けた時、戦闘不能状態にならず、HPを<color style='color:#f29e38;'> 30.0% </color>まで回復する。この効果は味方全体で、一度の戦闘で<color style='color:#f29e38;'> 1.0 </color>回まで発動できる。"
+            "When struck with a killing blow, instead of becoming downed, characters immediately restore HP by <color style='color:#f29e38;'> 1.0% </color> of their Max HP. The allied team can only trigger this effect <color style='color:#f29e38;'> 1.0 </color> time(s) per battle.",
+            "When struck with a killing blow, instead of becoming downed, characters immediately restore HP by <color style='color:#f29e38;'> 30.0% </color> of their Max HP. The allied team can only trigger this effect <color style='color:#f29e38;'> 1.0 </color> time(s) per battle."
         ],
         "SimpleDesc": [
-            "キャラは戦闘不能状態を防ぎ、HPを回復できる。この効果の発動回数は味方全体で共有される。",
-            "キャラは戦闘不能状態を防ぎ、HPを回復できる。この効果の発動回数は味方全体で共有される。"
+            "Characters can resist fatal attacks and restore their own HP. This can take effect a limited number of times among all allies.",
+            "Characters can resist fatal attacks and restore their own HP. This can take effect a limited number of times among all allies."
         ],
         "Effects": []
     },
@@ -1400,14 +1400,14 @@ var _blessing = [
         "Path": 125,
         "Rarity": 1,
         "Icon": "/IconRogueWarrior02.png",
-        "Name": "軌道赤方偏移",
+        "Name": "Orbital Redshift",
         "Desc": [
-            "キャラの最大HP+<color style='color:#f29e38;'> 16.0% </color>。",
-            "キャラの最大HP+<color style='color:#f29e38;'> 24.0% </color>。"
+            "Increases Max HP by <color style='color:#f29e38;'> 16.0% </color>.",
+            "Increases Max HP by <color style='color:#f29e38;'> 24.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラの最大HPアップ。",
-            "キャラの最大HPアップ。"
+            "Increases Max HP.",
+            "Increases Max HP."
         ],
         "Effects": []
     },
@@ -1416,14 +1416,14 @@ var _blessing = [
         "Path": 125,
         "Rarity": 1,
         "Icon": "/IconRogueWarrior03.png",
-        "Name": "不安定帯",
+        "Name": "Instability Strip",
         "Desc": [
-            "キャラが攻撃を受ける、またはHPを消費した後、EPを<color style='color:#f29e38;'> 4.0 </color>回復する。",
-            "キャラが攻撃を受ける、またはHPを消費した後、EPを<color style='color:#f29e38;'> 6.0 </color>回復する。"
+            "When characters are hit or have lost HP, <color style='color:#f29e38;'> 4.0 </color> Energy is regenerated.",
+            "When characters are hit or have lost HP, <color style='color:#f29e38;'> 6.0 </color> Energy is regenerated."
         ],
         "SimpleDesc": [
-            "キャラが攻撃を受ける、またはHPを消費した後、EPを回復する。",
-            "キャラが攻撃を受ける、またはHPを消費した後、EPを回復する。"
+            "When characters are hit or are losing HP, their Energy is regenerated.",
+            "When characters are hit or are losing HP, their Energy is regenerated."
         ],
         "Effects": []
     },
@@ -1432,14 +1432,14 @@ var _blessing = [
         "Path": 125,
         "Rarity": 1,
         "Icon": "/IconRogueWarrior02.png",
-        "Name": "備蓄計量",
+        "Name": "Metric Reservation",
         "Desc": [
-            "戦闘に入る時、自身が失ったHP<color style='color:#f29e38;'> 36.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。",
-            "戦闘に入る時、自身が失ったHP<color style='color:#f29e38;'> 54.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+            "Upon entering battle, characters gain a Shield that can absorb DMG equal to <color style='color:#f29e38;'> 36.0% </color> the HP difference between the character's Max HP and current HP, lasting for <color style='color:#f29e38;'> 2.0 </color> turn(s).",
+            "Upon entering battle, characters gain a Shield that can absorb DMG equal to <color style='color:#f29e38;'> 54.0% </color> the HP difference between the character's Max HP and current HP, lasting for <color style='color:#f29e38;'> 2.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "戦闘に入る時、失ったHPの量に応じて、バリアを獲得する。",
-            "戦闘に入る時、失ったHPの量に応じて、バリアを獲得する。"
+            "Upon entering battle, characters gain a Shield based on the HP difference between the character's Max HP and current HP.",
+            "Upon entering battle, characters gain a Shield based on the HP difference between the character's Max HP and current HP."
         ],
         "Effects": []
     },
@@ -1448,14 +1448,14 @@ var _blessing = [
         "Path": 125,
         "Rarity": 1,
         "Icon": "/IconRogueWarrior02.png",
-        "Name": "哨戒衛星",
+        "Name": "Sentinel Satellite",
         "Desc": [
-            "キャラの残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の時、最大HP<color style='color:#f29e38;'> 20.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。この効果はキャラ1人につき、一度の戦闘で<color style='color:#f29e38;'> 1.0 </color>回まで発動できる。",
-            "キャラの残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の時、最大HP<color style='color:#f29e38;'> 30.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。この効果はキャラ1人につき、一度の戦闘で<color style='color:#f29e38;'> 1.0 </color>回まで発動できる。"
+            "When a character's HP is lower than <color style='color:#f29e38;'> 50.0% </color>, they gain a Shield that can absorb DMG equal to <color style='color:#f29e38;'> 20.0% </color> of their Max HP for <color style='color:#f29e38;'> 2.0 </color> turn(s). This effect can only be triggered <color style='color:#f29e38;'> 1.0 </color> time(s) by each character per battle.",
+            "When a character's HP is lower than <color style='color:#f29e38;'> 50.0% </color>, they gain a Shield that can absorb DMG equal to <color style='color:#f29e38;'> 30.0% </color> of their Max HP for <color style='color:#f29e38;'> 2.0 </color> turn(s). This effect can only be triggered <color style='color:#f29e38;'> 1.0 </color> time(s) by each character per battle."
         ],
         "SimpleDesc": [
-            "キャラの残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の時、バリアを獲得する。発動回数に制限あり。",
-            "キャラの残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の時、バリアを獲得する。発動回数に制限あり。"
+            "When a character's current HP percentage is lower than <color style='color:#f29e38;'> 50.0% </color>, they receive a Shield. This buff can only be triggered a limited number of times.",
+            "When a character's current HP percentage is lower than <color style='color:#f29e38;'> 50.0% </color>, they receive a Shield. This buff can only be triggered a limited number of times."
         ],
         "Effects": []
     },
@@ -1464,14 +1464,14 @@ var _blessing = [
         "Path": 125,
         "Rarity": 1,
         "Icon": "/IconRogueWarrior02.png",
-        "Name": "偏光受容体",
+        "Name": "Polarization Receptor",
         "Desc": [
-            "キャラはHPを1%失うごとに、防御力+<color style='color:#f29e38;'> 0.4% </color>。",
-            "キャラはHPを1%失うごとに、防御力+<color style='color:#f29e38;'> 0.6% </color>。"
+            "For every 1% of HP lost by a character, their DEF increases by <color style='color:#f29e38;'> 0.4% </color>.",
+            "For every 1% of HP lost by a character, their DEF increases by <color style='color:#f29e38;'> 0.6% </color>."
         ],
         "SimpleDesc": [
-            "キャラの残りHPが低いほど、防御力アップ。",
-            "キャラの残りHPが低いほど、防御力アップ。"
+            "The lower a character's current HP is, the higher their DEF becomes.",
+            "The lower a character's current HP is, the higher their DEF becomes."
         ],
         "Effects": []
     },
@@ -1480,14 +1480,14 @@ var _blessing = [
         "Path": 125,
         "Rarity": 1,
         "Icon": "/IconRogueWarrior03.png",
-        "Name": "永久崩壊天体",
+        "Name": "Eternally Collapsing Object",
         "Desc": [
-            "キャラはHPを1%失うごとに、効果抵抗+<color style='color:#f29e38;'> 0.3% </color>。",
-            "キャラはHPを1%失うごとに、効果抵抗+<color style='color:#f29e38;'> 0.45% </color>。"
+            "For every 1% of HP lost by a character, their Effect RES increases by <color style='color:#f29e38;'> 0.3% </color>.",
+            "For every 1% of HP lost by a character, their Effect RES increases by <color style='color:#f29e38;'> 0.45% </color>."
         ],
         "SimpleDesc": [
-            "キャラの残りHPが低いほど、効果抵抗アップ。",
-            "キャラの残りHPが低いほど、効果抵抗アップ。"
+            "The lower a character's current HP is, the higher their Effect RES becomes.",
+            "The lower a character's current HP is, the higher their Effect RES becomes."
         ],
         "Effects": []
     },
@@ -1496,14 +1496,14 @@ var _blessing = [
         "Path": 121,
         "Rarity": 3,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "完璧体験：浮黎",
+        "Name": "Perfect Experience: Fuli",
         "Desc": [
-            "キャラが凍結状態の敵に攻撃を行った後、<color style='color:#f29e38;'> 100.0% </color>の基礎確率で敵を「<u class='infou'>離神</u>」状態にする。<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
-            "キャラが凍結状態の敵に攻撃を行った後、<color style='color:#f29e38;'> 100.0% </color>の基礎確率で敵を「<u class='infou'>離神</u>」状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。さらに「<u class='infou'>離神</u>」状態解除時のダメージ<color style='color:#f29e38;'> 20.0% </color>分のダメージを与える。"
+            "When attacking Frozen enemies, there is a <color style='color:#f29e38;'> 100.0% </color> base chance to inflict <u class='infou'>Dissociation</u> for <color style='color:#f29e38;'> 1.0 </color> turn(s).",
+            "When attacking Frozen enemies, there is a <color style='color:#f29e38;'> 100.0% </color> base chance to apply <u class='infou'>Dissociation</u> to the enemy for <color style='color:#f29e38;'> 1.0 </color> turn(s). DMG dealt when <u class='infou'>Dissociation</u> is removed +<color style='color:#f29e38;'> 20.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラが凍結状態の敵に攻撃を行った後、敵を「<u class='infou'>離神</u>」状態にする。",
-            "キャラが凍結状態の敵に攻撃を行った後、敵を「<u class='infou'>離神</u>」状態にし、さらにダメージを与える。"
+            "After attacking a Frozen enemy, apply <u class='infou'>Dissociation</u> on them.",
+            "After attacking a Frozen enemy, apply <u class='infou'>Dissociation</u> on them and deal extra DMG."
         ],
         "Effects": [
             60000002
@@ -1514,14 +1514,14 @@ var _blessing = [
         "Path": 121,
         "Rarity": 3,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "完璧体験：純真",
+        "Name": "Perfect Experience: Innocence",
         "Desc": [
-            "キャラが敵を弱点撃破した後、<color style='color:#f29e38;'> 100.0% </color>の基礎確率で敵を「<u class='infou'>離神</u>」状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
-            "キャラが敵を弱点撃破した後、<color style='color:#f29e38;'> 100.0% </color>の基礎確率で敵を「<u class='infou'>離神</u>」状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。この効果は敵が凍結状態に抵抗する確率を無視する。"
+            "After a character inflicts Weakness Break on an enemy, there is a <color style='color:#f29e38;'> 100.0% </color> base chance to apply <u class='infou'>Dissociation</u> on the enemy for <color style='color:#f29e38;'> 1.0 </color> turn(s).",
+            "After a character inflicts Weakness Break on an enemy, there is a <color style='color:#f29e38;'> 100.0% </color> base chance to apply <u class='infou'>Dissociation</u> on the enemy for <color style='color:#f29e38;'> 1.0 </color> turn(s). This effect ignores enemies' chance to resist Frozen."
         ],
         "SimpleDesc": [
-            "キャラが敵を弱点撃破した後、敵に「<u class='infou'>離神</u>」状態を付与する。",
-            "キャラが敵を弱点撃破した後、敵の凍結状態耐性を無視して「<u class='infou'>離神</u>」状態を付与する。"
+            "After a character inflicts Weakness Break on an enemy, apply <u class='infou'>Dissociation</u> on them.",
+            "After a character inflicts Weakness Break on an enemy, ignore the enemy's Freeze RES and apply <u class='infou'>Dissociation</u> on them."
         ],
         "Effects": [
             60000002
@@ -1532,14 +1532,14 @@ var _blessing = [
         "Path": 121,
         "Rarity": 3,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "完璧体験：沈黙",
+        "Name": "Perfect Experience: Reticence",
         "Desc": [
-            "敵は攻撃を<color style='color:#f29e38;'> 6.0 </color>回受けた後、<color style='color:#f29e38;'> 120.0% </color>の基礎確率で凍結状態になる、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
-            "敵は攻撃を<color style='color:#f29e38;'> 5.0 </color>回受けた後、<color style='color:#f29e38;'> 150.0% </color>の基礎確率で凍結状態になる、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
+            "After an enemy is attacked <color style='color:#f29e38;'> 6.0 </color> time(s), they have a <color style='color:#f29e38;'> 120.0% </color> base chance to become Frozen for <color style='color:#f29e38;'> 1.0 </color> turn(s).",
+            "After an enemy is attacked <color style='color:#f29e38;'> 5.0 </color> time(s), they have a <color style='color:#f29e38;'> 150.0% </color> base chance to become Frozen for <color style='color:#f29e38;'> 1.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "敵は攻撃を<color style='color:#f29e38;'> 6.0 </color>回受けるたび、高確率で凍結状態になる。",
-            "敵は攻撃を<color style='color:#f29e38;'> 5.0 </color>回受けるたび、高確率で凍結状態になる。"
+            "The enemy has a high chance to become Frozen for every <color style='color:#f29e38;'> 6.0 </color> attack(s) it receives.",
+            "The enemy has a high chance to become Frozen for every <color style='color:#f29e38;'> 5.0 </color> attack(s) it receives."
         ],
         "Effects": []
     },
@@ -1548,14 +1548,14 @@ var _blessing = [
         "Path": 121,
         "Rarity": 2,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "極端体験：茫然自失",
+        "Name": "Ultimate Experience: Melancholia",
         "Desc": [
-            "キャラが「<u class='infou'>離神</u>」状態の敵を攻撃した後、敵の「<u class='infou'>離神</u>」状態を解除する。同時に、「<u class='infou'>離神</u>」状態解除時のダメージが、本来のダメージの<color style='color:#f29e38;'> 150.0% </color>になる。",
-            "キャラが「<u class='infou'>離神</u>」状態の敵を攻撃した後、敵の「<u class='infou'>離神</u>」状態を解除する。同時に、「<u class='infou'>離神</u>」状態解除時のダメージが、本来のダメージの<color style='color:#f29e38;'> 200.0% </color>になる。"
+            "Attacking an enemy with <u class='infou'>Dissociation</u> will remove <u class='infou'>Dissociation</u>, and deal DMG equal to <color style='color:#f29e38;'> 150.0% </color> of the <u class='infou'>Dissociation</u> removal DMG.",
+            "Attacking an enemy with <u class='infou'>Dissociation</u> will remove <u class='infou'>Dissociation</u>, and deal DMG equal to <color style='color:#f29e38;'> 200.0% </color> of the <u class='infou'>Dissociation</u> removal DMG."
         ],
         "SimpleDesc": [
-            "キャラが「<u class='infou'>離神</u>」状態の敵を攻撃した後、「<u class='infou'>離神</u>」状態を解除し、解除時のダメージをアップする。",
-            "キャラが「<u class='infou'>離神</u>」状態の敵を攻撃した後、「<u class='infou'>離神</u>」状態を解除し、解除時のダメージをアップする。"
+            "When a character attacks an enemy with <u class='infou'>Dissociation</u>, remove <u class='infou'>Dissociation</u> from the enemy and increase the DMG received when this status is removed.",
+            "When a character attacks an enemy with <u class='infou'>Dissociation</u>, remove <u class='infou'>Dissociation</u> from the enemy and increase the DMG received when this status is removed."
         ],
         "Effects": [
             60000002
@@ -1566,14 +1566,14 @@ var _blessing = [
         "Path": 121,
         "Rarity": 2,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "極端体験：眩暈",
+        "Name": "Ultimate Experience: Dizziness",
         "Desc": [
-            "「<u class='infou'>離神</u>」状態の敵の被ダメージ+<color style='color:#f29e38;'> 36.0% </color>。この効果は「<u class='infou'>離神</u>」状態が解除された後も1ターン継続する。",
-            "「<u class='infou'>離神</u>」状態の敵の被ダメージ+<color style='color:#f29e38;'> 54.0% </color>。この効果は「<u class='infou'>離神</u>」状態が解除された後も1ターン継続する。"
+            "Increases the DMG taken by enemies with <u class='infou'>Dissociation</u> by <color style='color:#f29e38;'> 36.0% </color>. This effect will remain for 1 turn after <u class='infou'>Dissociation</u> is removed.",
+            "Increases the DMG taken by enemies with <u class='infou'>Dissociation</u> by <color style='color:#f29e38;'> 54.0% </color>. This effect will remain for 1 turn after <u class='infou'>Dissociation</u> is removed."
         ],
         "SimpleDesc": [
-            "「<u class='infou'>離神</u>」状態の敵の被ダメージアップ。",
-            "「<u class='infou'>離神</u>」状態の敵の被ダメージアップ。"
+            "Enemies with <u class='infou'>Dissociation</u> take increased DMG.",
+            "Enemies with <u class='infou'>Dissociation</u> take increased DMG."
         ],
         "Effects": [
             60000002
@@ -1584,14 +1584,14 @@ var _blessing = [
         "Path": 121,
         "Rarity": 2,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "極端体験：無感覚",
+        "Name": "Ultimate Experience: Insensitivity",
         "Desc": [
-            "敵の「<u class='infou'>離神</u>」状態が解除された後、敵は<color style='color:#f29e38;'> 50.0% </color>の基礎確率で凍結状態になる。<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
-            "敵の「<u class='infou'>離神</u>」状態が解除された後、敵は<color style='color:#f29e38;'> 75.0% </color>の基礎確率で凍結状態になる。<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
+            "After <u class='infou'>Dissociation</u> is removed from an enemy, there is a <color style='color:#f29e38;'> 50.0% </color> base chance to Freeze the enemy for <color style='color:#f29e38;'> 1.0 </color> turn(s).",
+            "After <u class='infou'>Dissociation</u> is removed from an enemy, there is a <color style='color:#f29e38;'> 75.0% </color> base chance to Freeze the enemy for <color style='color:#f29e38;'> 1.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "敵の「<u class='infou'>離神</u>」状態が解除された後、確率で凍結状態になる。",
-            "敵の「<u class='infou'>離神</u>」状態が解除された後、高確率で凍結状態になる。"
+            "When <u class='infou'>Dissociation</u> is removed from an enemy, there is a chance for them to become Frozen.",
+            "After <u class='infou'>Dissociation</u> is removed from an enemy, there is a high chance for them to become Frozen."
         ],
         "Effects": [
             60000002
@@ -1602,14 +1602,14 @@ var _blessing = [
         "Path": 121,
         "Rarity": 2,
         "Icon": "/IconRogueMemory01.png",
-        "Name": "極端体験：多感",
+        "Name": "Ultimate Experience: Sentimentality",
         "Desc": [
-            "敵が氷属性ダメージを受けた後、隣接する敵も本来のダメージ<color style='color:#f29e38;'> 20.0% </color>分のダメージを受ける。",
-            "敵が氷属性ダメージを受けた後、他の敵も本来のダメージ<color style='color:#f29e38;'> 24.0% </color>分のダメージを受ける。"
+            "After an enemy receives Ice DMG, enemies adjacent to it also receive DMG equal to <color style='color:#f29e38;'> 20.0% </color> of the DMG taken by the target enemy.",
+            "After an enemy receives Ice DMG, all other enemies also receive DMG equal to <color style='color:#f29e38;'> 24.0% </color> of the DMG taken by the target enemy."
         ],
         "SimpleDesc": [
-            "敵が受ける氷属性ダメージが、隣接する敵に拡散する。",
-            "敵が受ける氷属性ダメージが、敵全体に拡散する。"
+            "Ice DMG taken by enemies can affect enemies adjacent to the target enemy.",
+            "Ice DMG dealt to an enemy can be Blasted to all enemies."
         ],
         "Effects": []
     },
@@ -1618,14 +1618,14 @@ var _blessing = [
         "Path": 121,
         "Rarity": 2,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "極端体験：感銘",
+        "Name": "Ultimate Experience: Indelibility",
         "Desc": [
-            "キャラが敵にダメージを与えた時、<color style='color:#f29e38;'> 2.0% </color>の基礎確率で敵を凍結状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
-            "敵が凍結状態に抵抗する確率-<color style='color:#f29e38;'> 20.0% </color>。キャラが敵にダメージを与えた時、<color style='color:#f29e38;'> 2.5% </color>の基礎確率で敵を凍結状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
+            "When a character deals DMG to an enemy, there's a <color style='color:#f29e38;'> 2.0% </color> base chance to Freeze the hit enemy for <color style='color:#f29e38;'> 1.0 </color> turn(s).",
+            "Enemies' chance to resist Frozen decreases by <color style='color:#f29e38;'> 20.0% </color>. When a character deals DMG to an enemy, there is a <color style='color:#f29e38;'> 2.5% </color> base chance to Freeze the hit enemy for <color style='color:#f29e38;'> 1.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "キャラがダメージを与えた時、低確率で敵を凍結状態にする。",
-            "敵の凍結状態耐性ダウン。キャラがダメージを与えた時、低確率で敵を凍結状態にする。"
+            "When characters deal DMG to enemies, there is a small chance to Freeze the enemy.",
+            "Reduce the enemy's Freeze RES. When characters deal DMG to enemies, there is a small chance to Freeze the enemy."
         ],
         "Effects": []
     },
@@ -1634,14 +1634,14 @@ var _blessing = [
         "Path": 121,
         "Rarity": 2,
         "Icon": "/IconRogueMemory05.png",
-        "Name": "極端体験：戦慄",
+        "Name": "Ultimate Experience: Shudder",
         "Desc": [
-            "キャラが必殺技を発動した後、<color style='color:#f29e38;'> 70.0% </color>の基礎確率で氷属性を弱点として、ランダムな敵単体に付与する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。",
-            "キャラが必殺技を発動した後、<color style='color:#f29e38;'> 70.0% </color>の基礎確率で氷属性を弱点として、氷属性弱点がないランダムな敵単体に付与する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+            "After a character uses their Ultimate, there is a <color style='color:#f29e38;'> 70.0% </color> base chance to apply Ice Weakness to a random enemy for <color style='color:#f29e38;'> 2.0 </color> turn(s).",
+            "After a character uses their Ultimate, there is a <color style='color:#f29e38;'> 70.0% </color> base chance to apply Ice Weakness to a random enemy who has no Ice Weakness for <color style='color:#f29e38;'> 2.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "キャラが必殺技を発動した後、氷属性を弱点としてランダムな敵単体に付与する。",
-            "キャラが必殺技を発動した後、氷属性を弱点として、氷属性弱点がないランダムな敵単体に付与する。"
+            "After a character uses their Ultimate, a random enemy gains Ice Weakness.",
+            "After a character uses their Ultimate, a random enemy without Ice Weakness gains Ice Weakness."
         ],
         "Effects": []
     },
@@ -1650,14 +1650,14 @@ var _blessing = [
         "Path": 121,
         "Rarity": 2,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "極端体験：異端児",
+        "Name": "Ultimate Experience: Maverick",
         "Desc": [
-            "戦闘に入る時、敵単体それぞれが<color style='color:#f29e38;'> 150.0% </color>の基礎確率で凍結状態になる、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
-            "戦闘に入る時、敵単体それぞれが<color style='color:#f29e38;'> 150.0% </color>の基礎確率で凍結状態になり、速度-<color style='color:#f29e38;'> 30.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
+            "Upon entering battle, there is a <color style='color:#f29e38;'> 150.0% </color> base chance for all enemies to become Frozen for <color style='color:#f29e38;'> 1.0 </color> turn(s).",
+            "Upon entering battle, there is a <color style='color:#f29e38;'> 150.0% </color> base chance for all enemies to become Frozen and have their SPD reduced by <color style='color:#f29e38;'> 30.0% </color>, lasting for <color style='color:#f29e38;'> 1.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "戦闘に入る時、高確率で敵全体を凍結状態にする。",
-            "戦闘に入る時、高確率で敵全体を凍結状態にし、速度をダウンさせる。"
+            "Upon entering battle, there is a high chance of inflicting Freeze on all enemies.",
+            "Upon entering battle, there is a high chance of inflicting Freeze on all enemy units, as well as lowering their SPD."
         ],
         "Effects": []
     },
@@ -1666,14 +1666,14 @@ var _blessing = [
         "Path": 121,
         "Rarity": 1,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "体験：言えない恥",
+        "Name": "Experience: Unspeakable Shame",
         "Desc": [
-            "所持する「記憶」の祝福1個につき、敵が凍結状態に抵抗する確率-<color style='color:#f29e38;'> 6.0% </color>、最大で<color style='color:#f29e38;'> 6.0 </color>層累積できる。",
-            "所持する「記憶」の祝福1個につき、敵が凍結状態に抵抗する確率-<color style='color:#f29e38;'> 8.0% </color>、最大で<color style='color:#f29e38;'> 9.0 </color>層累積できる。"
+            "For every Blessing of Remembrance the team has, enemies' chance to resist Frozen decreases by <color style='color:#f29e38;'> 6.0% </color>, stacking up to <color style='color:#f29e38;'> 6.0 </color> time(s).",
+            "For every Blessing of Remembrance the team has, enemies' chance to resist Frozen decreases by <color style='color:#f29e38;'> 8.0% </color>, stacking up to <color style='color:#f29e38;'> 9.0 </color> time(s)."
         ],
         "SimpleDesc": [
-            "「記憶」の祝福の数が多いほど、敵の凍結状態耐性がダウンする。",
-            "「記憶」の祝福の数が多いほど、敵の凍結状態耐性がダウンする。"
+            "The more Blessings of Remembrance the team has, the lower the enemy's Freeze RES become.",
+            "The more Blessings of Remembrance the team has, the lower the enemy's Freeze RES become."
         ],
         "Effects": []
     },
@@ -1682,14 +1682,14 @@ var _blessing = [
         "Path": 121,
         "Rarity": 1,
         "Icon": "/IconRogueMemory03.png",
-        "Name": "体験：疎遠の苦しみ",
+        "Name": "Experience: The Torment of Alienation",
         "Desc": [
-            "キャラの効果命中+<color style='color:#f29e38;'> 16.0% </color>。",
-            "キャラの効果命中+<color style='color:#f29e38;'> 24.0% </color>。"
+            "Characters' Effect Hit Rate increases by <color style='color:#f29e38;'> 16.0% </color>.",
+            "Characters' Effect Hit Rate increases by <color style='color:#f29e38;'> 24.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラ効果命中アップ。",
-            "キャラ効果命中アップ。"
+            "Increases Effect Hit Rate.",
+            "Increases Effect Hit Rate."
         ],
         "Effects": []
     },
@@ -1698,14 +1698,14 @@ var _blessing = [
         "Path": 121,
         "Rarity": 1,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "体験：失われた記憶",
+        "Name": "Experience: Lost Memory",
         "Desc": [
-            "キャラが攻撃を行った後、攻撃を受けた敵の残りHPが初めて<color style='color:#f29e38;'> 50.0% </color>を下回った場合、<color style='color:#f29e38;'> 70.0% </color>の基礎確率でその敵を凍結状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
-            "キャラが攻撃を行った後、攻撃を受けた敵の残りHPが初めて<color style='color:#f29e38;'> 50.0% </color>を下回った場合、<color style='color:#f29e38;'> 100.0% </color>の基礎確率でその敵を凍結状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
+            "When attacks reduce an enemy's HP to a point that is lower than <color style='color:#f29e38;'> 50.0% </color> for the first time in this battle, there's a <color style='color:#f29e38;'> 70.0% </color> base chance to Freeze the enemy for <color style='color:#f29e38;'> 1.0 </color> turn(s).",
+            "When attacks reduce an enemy's HP to a point that is lower than <color style='color:#f29e38;'> 50.0% </color> for the first time in this battle, there's a <color style='color:#f29e38;'> 100.0% </color> base chance to Freeze the enemy for <color style='color:#f29e38;'> 1.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "キャラの攻撃で敵の残りHP割合が一定値を下回った後、確率で敵を凍結状態にする。",
-            "キャラの攻撃で敵の残りHP割合が一定値を下回った後、高確率で敵を凍結状態にする。"
+            "Enemies have a chance of becoming Frozen when they fall to low health from characters' attacks.",
+            "Enemies have a high chance of becoming Frozen when they fall to low HP from allies' attacks."
         ],
         "Effects": []
     },
@@ -1714,14 +1714,14 @@ var _blessing = [
         "Path": 121,
         "Rarity": 1,
         "Icon": "/IconRogueMemory01.png",
-        "Name": "体験：凄烈な憎悪",
+        "Name": "Experience: Stone Cold Hatred",
         "Desc": [
-            "キャラが凍結状態の敵に戦闘スキル、または必殺技を発動した時、与ダメージ+<color style='color:#f29e38;'> 36.0% </color>。",
-            "キャラが凍結状態の敵に戦闘スキル、または必殺技を発動した時、与ダメージ+<color style='color:#f29e38;'> 54.0% </color>。"
+            "When a character uses their Skill or Ultimate to attack a Frozen enemy, DMG for this attack increases by <color style='color:#f29e38;'> 36.0% </color>.",
+            "When a character uses their Skill or Ultimate to attack a Frozen enemy, DMG for this attack increases by <color style='color:#f29e38;'> 54.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラが戦闘スキル、必殺技を発動した時、凍結状態の敵に対して与ダメージアップ。",
-            "キャラが戦闘スキル、必殺技を発動した時、凍結状態の敵に対して与ダメージアップ。"
+            "Characters' Skill and Ultimate deal increased DMG against Frozen enemies.",
+            "Characters' Skill and Ultimate deal increased DMG against Frozen enemies."
         ],
         "Effects": []
     },
@@ -1730,14 +1730,14 @@ var _blessing = [
         "Path": 121,
         "Rarity": 1,
         "Icon": "/IconRogueMemory01.png",
-        "Name": "体験：病の苛み",
+        "Name": "Experience: Pain & Suffering",
         "Desc": [
-            "敵が凍結状態になった後、その後に受ける攻撃の会心率+ 100% 、最大で<color style='color:#f29e38;'> 1.0 </color>回まで発動する。この効果は凍結状態が解除されると失効する。",
-            "敵が凍結状態になった後、その後に受ける攻撃の会心率+ 100% 、最大で<color style='color:#f29e38;'> 2.0 </color>回まで発動する。この効果は凍結状態が解除されると失効する。"
+            "Right after an enemy is Frozen, the next <color style='color:#f29e38;'> 1.0 </color> attack(s) launched against the said enemy will have  100%  increased CRIT Rate. This effect is dispelled when the Frozen state is removed.",
+            "Right after an enemy is Frozen, the next <color style='color:#f29e38;'> 2.0 </color> attack(s) launched against the said enemy will have  100%  increased CRIT Rate. This effect is dispelled when the Frozen state is removed."
         ],
         "SimpleDesc": [
-            "敵が凍結状態になった後、その後に受ける<color style='color:#f29e38;'> 1.0 </color>回の攻撃は必ず会心が発生する。",
-            "敵が凍結状態になった後、その後に受ける<color style='color:#f29e38;'> 2.0 </color>回の攻撃は必ず会心が発生する。"
+            "After an enemy is Frozen, the next <color style='color:#f29e38;'> 1.0 </color> attack(s) they receive are guaranteed to CRIT.",
+            "After an enemy is Frozen, the next <color style='color:#f29e38;'> 2.0 </color> attack(s) they receive are guaranteed to CRIT."
         ],
         "Effects": []
     },
@@ -1746,14 +1746,14 @@ var _blessing = [
         "Path": 121,
         "Rarity": 1,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "体験：原初の苦衷",
+        "Name": "Experience: Primordial Hardship",
         "Desc": [
-            "凍結状態の敵の被ダメージ+<color style='color:#f29e38;'> 16.0% </color>。",
-            "凍結状態の敵の被ダメージ+<color style='color:#f29e38;'> 24.0% </color>。"
+            "Increases the DMG taken by Frozen enemies by <color style='color:#f29e38;'> 16.0% </color>.",
+            "Increases the DMG taken by Frozen enemies by <color style='color:#f29e38;'> 24.0% </color>."
         ],
         "SimpleDesc": [
-            "凍結状態の敵の被ダメージアップ。",
-            "凍結状態の敵の被ダメージアップ。"
+            "DMG taken by Frozen enemies increases.",
+            "DMG taken by Frozen enemies increases."
         ],
         "Effects": []
     },
@@ -1762,14 +1762,14 @@ var _blessing = [
         "Path": 121,
         "Rarity": 1,
         "Icon": "/IconRogueMemory03.png",
-        "Name": "体験：上昇の刺激",
+        "Name": "Experience: Thrill of Escalation",
         "Desc": [
-            "キャラが敵に凍結状態を付与した後、自身のEPを<color style='color:#f29e38;'> 8.0 </color>回復する。この効果は1回の行動で1回まで発動できる。",
-            "キャラが敵に凍結状態を付与した後、自身のEPを<color style='color:#f29e38;'> 12.0 </color>回復する。この効果は1回の行動で1回まで発動できる。"
+            "When a character Freezes an enemy, regenerates <color style='color:#f29e38;'> 8.0 </color> Energy. This effect may only trigger once per action.",
+            "When a character Freezes an enemy, regenerates <color style='color:#f29e38;'> 12.0 </color> Energy. This effect may only trigger once per action."
         ],
         "SimpleDesc": [
-            "キャラが敵に凍結状態を付与した後、EPを回復する。",
-            "キャラが敵に凍結状態を付与した後、EPを回復する。"
+            "Characters regenerate Energy when they apply Freeze on enemies.",
+            "Characters regenerate Energy when they apply Freeze on enemies."
         ],
         "Effects": []
     },
@@ -1778,14 +1778,14 @@ var _blessing = [
         "Path": 121,
         "Rarity": 1,
         "Icon": "/IconRogueMemory02.png",
-        "Name": "体験：反響の興奮",
+        "Name": "Experience: Responsive Excitement",
         "Desc": [
-            "キャラが敵に凍結状態を付与した後、自身の最大HP<color style='color:#f29e38;'> 16.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 3.0 </color>ターン継続。",
-            "キャラが敵に凍結状態を付与した後、自身の最大HP<color style='color:#f29e38;'> 24.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 3.0 </color>ターン継続。"
+            "When a character applies Freeze to an enemy, the character gains a Shield that can absorb DMG equal to <color style='color:#f29e38;'> 16.0% </color> of their Max HP for <color style='color:#f29e38;'> 3.0 </color> turn(s).",
+            "When a character applies Freeze to an enemy, the character gains a Shield that can absorb DMG equal to <color style='color:#f29e38;'> 24.0% </color> of their Max HP for <color style='color:#f29e38;'> 3.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "キャラが敵に凍結状態を付与した後、バリアを獲得する。",
-            "キャラが敵に凍結状態を付与した後、バリアを獲得する。"
+            "Characters gain a Shield when they apply Freeze on enemies.",
+            "Characters gain a Shield when they apply Freeze on enemies."
         ],
         "Effects": []
     },
@@ -1794,14 +1794,14 @@ var _blessing = [
         "Path": 126,
         "Rarity": 3,
         "Icon": "/IconRogueJoy01.png",
-        "Name": "『自動ハーモニカ・茫々たる白夜』",
+        "Name": "<i>Auto-Harmonica: Whitest Night</i>",
         "Desc": [
-            "キャラが追加攻撃を行った後、攻撃を受けた敵に、自身の攻撃力<color style='color:#f29e38;'> 55.0% </color>分の「<u class='infou'>後味</u>」ダメージを<color style='color:#f29e38;'> 1.0 </color>～<color style='color:#f29e38;'> 3.0 </color>回与える。",
-            "キャラが追加攻撃を行った後、攻撃を受けた敵に、自身の攻撃力<color style='color:#f29e38;'> 60.0% </color>分の「<u class='infou'>後味</u>」ダメージを<color style='color:#f29e38;'> 1.0 </color>～<color style='color:#f29e38;'> 3.0 </color>回与える。「<u class='infou'>後味</u>」の与ダメージ+<color style='color:#f29e38;'> 35.0% </color>。"
+            "After a character launches a follow-up attack, they deal <u class='infou'>Aftertaste</u> DMG equal to <color style='color:#f29e38;'> 55.0% </color> of their ATK for <color style='color:#f29e38;'> 1.0 </color> to <color style='color:#f29e38;'> 3.0 </color> time(s).",
+            "After a character launches a follow-up attack, they deal <u class='infou'>Aftertaste</u> DMG equal to <color style='color:#f29e38;'> 60.0% </color> of their ATK for <color style='color:#f29e38;'> 1.0 </color> – <color style='color:#f29e38;'> 3.0 </color> time(s). And increases <u class='infou'>Aftertaste</u> DMG by <color style='color:#f29e38;'> 35.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラが追加攻撃を行った後、<color style='color:#f29e38;'> 1.0 </color>～<color style='color:#f29e38;'> 3.0 </color>回の「<u class='infou'>後味</u>」ダメージを与える。",
-            "キャラが追加攻撃を行った後、<color style='color:#f29e38;'> 1.0 </color>～<color style='color:#f29e38;'> 3.0 </color>回の「<u class='infou'>後味</u>」ダメージを与える。「<u class='infou'>後味</u>」の与ダメージアップ。"
+            "After characters launch follow-up attacks, deal <u class='infou'>Aftertaste</u> DMG <color style='color:#f29e38;'> 1.0 </color> — <color style='color:#f29e38;'> 3.0 </color> time(s).",
+            "After characters launch follow-up attacks, deal <u class='infou'>Aftertaste</u> DMG <color style='color:#f29e38;'> 1.0 </color> — <color style='color:#f29e38;'> 3.0 </color> time(s) and increase <u class='infou'>Aftertaste</u> DMG."
         ],
         "Effects": [
             60000003
@@ -1812,14 +1812,14 @@ var _blessing = [
         "Path": 126,
         "Rarity": 3,
         "Icon": "/IconRogueJoy01.png",
-        "Name": "『四番屠畜場・皆眠りて』",
+        "Name": "<i>Slaughterhouse No. 4: Rest in Peace</i>",
         "Desc": [
-            "キャラが追加攻撃を行った後、攻撃を受けた敵に、自身の攻撃力<color style='color:#f29e38;'> 80.0% </color>分の「<u class='infou'>後味</u>」ダメージを1回与える。敵が弱点撃破状態の場合、さらにダメージを<color style='color:#f29e38;'> 1.0 </color>回与える。",
-            "キャラが追加攻撃を行った後、攻撃を受けた敵に、自身の攻撃力<color style='color:#f29e38;'> 80.0% </color>分の「<u class='infou'>後味</u>」ダメージを1回与える。敵が弱点撃破状態の場合、さらにダメージを<color style='color:#f29e38;'> 2.0 </color>回与える。"
+            "When characters launch follow-up attacks to an enemy, deals <u class='infou'>Aftertaste</u> DMG equal to <color style='color:#f29e38;'> 80.0% </color> of their ATK to the enemy being hit. If the enemy also has their Weakness Broken, then deals DMG for <color style='color:#f29e38;'> 1.0 </color> extra time(s).",
+            "When characters launch follow-up attacks to an enemy, deals <u class='infou'>Aftertaste</u> DMG equal to <color style='color:#f29e38;'> 80.0% </color> of their ATK to the enemy being hit. If the enemy also has their Weakness Broken, then deals DMG for <color style='color:#f29e38;'> 2.0 </color> extra time(s)."
         ],
         "SimpleDesc": [
-            "キャラが追加攻撃を行った後、「<u class='infou'>後味</u>」ダメージを1回与える。敵が弱点撃破状態の場合、さらに<color style='color:#f29e38;'> 1.0 </color>回与える。",
-            "キャラが追加攻撃を行った後、「<u class='infou'>後味</u>」ダメージを1回与える。敵が弱点撃破状態の場合、さらに<color style='color:#f29e38;'> 2.0 </color>回与える。"
+            "After characters launch follow-up attacks, deals <u class='infou'>Aftertaste</u> DMG 1 time. If the enemy currently has their Weakness Broken, then deal this DMG <color style='color:#f29e38;'> 1.0 </color> extra time(s).",
+            "After characters launch follow-up attacks, deals <u class='infou'>Aftertaste</u> DMG 1 time. If the enemy currently has their Weakness Broken, then deal this DMG <color style='color:#f29e38;'> 2.0 </color> extra time(s)."
         ],
         "Effects": [
             60000003
@@ -1830,14 +1830,14 @@ var _blessing = [
         "Path": 126,
         "Rarity": 3,
         "Icon": "/IconRogueJoy01.png",
-        "Name": "『チャンピオンのディナー・猫のゆりかご』",
+        "Name": "<i>Champion's Dinner: Cat's Cradle</i>",
         "Desc": [
-            "キャラの必殺技が敵にダメージを与えた後、追加攻撃が発動したと見なされる。追加攻撃の与ダメージ+<color style='color:#f29e38;'> 15.0% </color>。",
-            "キャラの必殺技が敵にダメージを与えた後、追加攻撃が発動したと見なされる。追加攻撃の与ダメージ+<color style='color:#f29e38;'> 55.0% </color>。"
+            "When characters deal DMG to an enemy with their Ultimate, this attack is considered a follow-up attack. Increases the DMG of follow-up attacks by <color style='color:#f29e38;'> 15.0% </color>.",
+            "When characters deal DMG to an enemy with their Ultimate, this attack is considered a follow-up attack. Increases the DMG of follow-up attacks by <color style='color:#f29e38;'> 55.0% </color>."
         ],
         "SimpleDesc": [
-            "必殺技発動を、追加攻撃が発動したと見なされる。追加攻撃の与ダメージアップ。",
-            "必殺技発動を、追加攻撃が発動したと見なされる。追加攻撃の与ダメージアップ。"
+            "Characters' Ultimates are considered as a follow-up attack. Follow-up attacks deal increased DMG.",
+            "Characters' Ultimates are considered as a follow-up attack. Follow-up attacks deal increased DMG."
         ],
         "Effects": []
     },
@@ -1846,14 +1846,14 @@ var _blessing = [
         "Path": 126,
         "Rarity": 2,
         "Icon": "/IconRogueJoy01.png",
-        "Name": "『燃ゆる男の肖像』",
+        "Name": "<i>Portrait of A Man On Fire</i>",
         "Desc": [
-            "キャラが敵に「<u class='infou'>後味</u>」ダメージを与えた時、本来のダメージ<color style='color:#f29e38;'> 60.0% </color>分の、異なる属性の「<u class='infou'>後味</u>」ダメージを<color style='color:#f29e38;'> 1.0 </color>回与える。",
-            "キャラが敵に「<u class='infou'>後味</u>」ダメージを与えた時、本来のダメージ<color style='color:#f29e38;'> 90.0% </color>分の、異なる属性の「<u class='infou'>後味</u>」ダメージを<color style='color:#f29e38;'> 1.0 </color>回与える。"
+            "When causing <u class='infou'>Aftertaste</u> DMG to an enemy, characters deal additional <u class='infou'>Aftertaste</u> DMG of different Types for <color style='color:#f29e38;'> 1.0 </color> time(s), at DMG values equal to <color style='color:#f29e38;'> 60.0% </color> of the original DMG.",
+            "When causing <u class='infou'>Aftertaste</u> DMG to an enemy, characters deal extra <u class='infou'>Aftertaste</u> DMG of different Types for <color style='color:#f29e38;'> 1.0 </color> time(s), at DMG values equal to <color style='color:#f29e38;'> 90.0% </color> of the original DMG."
         ],
         "SimpleDesc": [
-            "敵が「<u class='infou'>後味</u>」ダメージを受ける時、さらに「<u class='infou'>後味</u>」ダメージを<color style='color:#f29e38;'> 1.0 </color>回受ける。",
-            "敵が「<u class='infou'>後味</u>」ダメージを受ける時、さらに「<u class='infou'>後味</u>」ダメージを<color style='color:#f29e38;'> 1.0 </color>回受ける。"
+            "Every time enemies receive <u class='infou'>Aftertaste</u> DMG, they also receive extra <u class='infou'>Aftertaste</u> DMG <color style='color:#f29e38;'> 1.0 </color> time(s).",
+            "Every time enemies receive <u class='infou'>Aftertaste</u> DMG, they also receive extra <u class='infou'>Aftertaste</u> DMG <color style='color:#f29e38;'> 1.0 </color> time(s)."
         ],
         "Effects": [
             60000003
@@ -1864,14 +1864,14 @@ var _blessing = [
         "Path": 126,
         "Rarity": 2,
         "Icon": "/IconRogueJoy04.png",
-        "Name": "『流れよ汝が涙』",
+        "Name": "<i>Just Keep on Crying!</i>",
         "Desc": [
-            "敵が異なる属性の「<u class='infou'>後味</u>」ダメージを受けるごとに、被ダメージ+<color style='color:#f29e38;'> 8.0% </color>、次の行動終了まで継続。",
-            "敵が異なる属性の「<u class='infou'>後味</u>」ダメージを受けるごとに、被ダメージ+<color style='color:#f29e38;'> 12.0% </color>、次の行動終了まで継続。"
+            "For every 1 Type of <u class='infou'>Aftertaste</u> DMG the enemy received, increases the DMG taken by them by <color style='color:#f29e38;'> 8.0% </color> until the end of their next action.",
+            "For every 1 Type of <u class='infou'>Aftertaste</u> DMG the enemy received, increases the DMG taken by them by <color style='color:#f29e38;'> 12.0% </color> until the end of their next action."
         ],
         "SimpleDesc": [
-            "敵が受ける「<u class='infou'>後味</u>」ダメージの属性の種類が多いほど、被ダメージアップ。",
-            "敵が受ける「<u class='infou'>後味</u>」ダメージの属性の種類が多いほど、被ダメージアップ。"
+            "The more DMG Types an enemy receives from <u class='infou'>Aftertaste</u>, the more DMG they receive.",
+            "The more DMG Types an enemy receives from <u class='infou'>Aftertaste</u>, the more DMG they receive."
         ],
         "Effects": [
             60000003
@@ -1882,14 +1882,14 @@ var _blessing = [
         "Path": 126,
         "Rarity": 2,
         "Icon": "/IconRogueJoy04.png",
-        "Name": "『砂時計の幼稚園』",
+        "Name": "<i>The Hourglass Kindergarten</i>",
         "Desc": [
-            "敵が異なる属性の「<u class='infou'>後味</u>」ダメージを受けるごとに、攻撃力-<color style='color:#f29e38;'> 4.0% </color>、次の行動終了まで継続。",
-            "敵が異なる属性の「<u class='infou'>後味</u>」ダメージを受けるごとに、攻撃力-<color style='color:#f29e38;'> 6.0% </color>、次の行動終了まで継続。"
+            "For every 1 Type of <u class='infou'>Aftertaste</u> DMG the enemy received, reduces their ATK by <color style='color:#f29e38;'> 4.0% </color> until the end of their next action.",
+            "For every 1 Type of <u class='infou'>Aftertaste</u> DMG the enemy received, reduces their ATK by <color style='color:#f29e38;'> 6.0% </color> until the end of their next action."
         ],
         "SimpleDesc": [
-            "敵が受ける「<u class='infou'>後味</u>」ダメージの属性の種類が多いほど、攻撃力ダウン。",
-            "敵が受ける「<u class='infou'>後味</u>」ダメージの属性の種類が多いほど、攻撃力ダウン。"
+            "The more DMG Types an enemy receives from <u class='infou'>Aftertaste</u>, the more their ATK is reduced.",
+            "The more DMG Types an enemy receives from <u class='infou'>Aftertaste</u>, the more their ATK is reduced."
         ],
         "Effects": [
             60000003
@@ -1900,14 +1900,14 @@ var _blessing = [
         "Path": 126,
         "Rarity": 2,
         "Icon": "/IconRogueJoy01.png",
-        "Name": "『汚されたアホウドリ』",
+        "Name": "<i>The Painted Albatross</i>",
         "Desc": [
-            "キャラが追加攻撃を行った後、1体の敵に攻撃が命中するにつき、攻撃が命中したすべての敵にキャラの攻撃力<color style='color:#f29e38;'> 24.0% </color>分の付加ダメージを1回与える。",
-            "キャラが追加攻撃を行った後、1体の敵に攻撃が命中するにつき、攻撃が命中したすべての敵にキャラの攻撃力<color style='color:#f29e38;'> 36.0% </color>分の付加ダメージを1回与える。"
+            "For each enemy hit by a character's follow-up attack, the character deals Additional DMG equal to <color style='color:#f29e38;'> 24.0% </color> of their ATK to all enemies hit.",
+            "For each enemy hit by a character's follow-up attack, the character deals Additional DMG equal to <color style='color:#f29e38;'> 36.0% </color> of their ATK to all enemies hit."
         ],
         "SimpleDesc": [
-            "追加攻撃が命中した敵の数に応じて、さらに付加ダメージを与える。",
-            "追加攻撃が命中した敵の数に応じて、さらに付加ダメージを与える。"
+            "Deals Additional DMG based on the number of enemies hit by follow-up attacks.",
+            "Deals Additional DMG based on the number of enemies hit by follow-up attacks."
         ],
         "Effects": []
     },
@@ -1916,14 +1916,14 @@ var _blessing = [
         "Path": 126,
         "Rarity": 2,
         "Icon": "/IconRogueJoy01.png",
-        "Name": "『十二のサルと怒れる男』",
+        "Name": " 12  Monkeys and Angry Men",
         "Desc": [
-            "キャラが敵に追加攻撃ダメージを与えた時、その回の攻撃の追加攻撃の与ダメージ+<color style='color:#f29e38;'> 4.0% </color>。",
-            "キャラが敵に追加攻撃ダメージを与えた時、その回の攻撃の追加攻撃の与ダメージ+<color style='color:#f29e38;'> 6.0% </color>。"
+            "When a character deals DMG to an enemy with a follow-up attack, DMG for this follow-up attack increases by <color style='color:#f29e38;'> 4.0% </color>.",
+            "When a character deals DMG to an enemy with a follow-up attack, DMG for this follow-up attack increases by <color style='color:#f29e38;'> 6.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラの1回の追加攻撃で、与ダメージが段々とアップする。",
-            "キャラの1回の追加攻撃で、与ダメージが段々とアップする。"
+            "The DMG dealt by characters within a single follow-up attack increases gradually.",
+            "The DMG dealt by characters within a single follow-up attack increases gradually."
         ],
         "Effects": []
     },
@@ -1932,14 +1932,14 @@ var _blessing = [
         "Path": 126,
         "Rarity": 2,
         "Icon": "/IconRogueJoy04.png",
-        "Name": "『リルタ重力の虹』",
+        "Name": "<i>Aiden Gravitational Rainbow</i>",
         "Desc": [
-            "キャラが敵に追加攻撃を行った後、敵の行動順を<color style='color:#f29e38;'> 12.0% </color>遅延させる。",
-            "キャラが敵に追加攻撃を行った後、敵の行動順を<color style='color:#f29e38;'> 12.0% </color>遅延させ、<color style='color:#f29e38;'> 10.0% </color>の基礎確率で敵を禁錮状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
+            "When a character launches follow-up attacks on enemies, the enemies' action is delayed by <color style='color:#f29e38;'> 12.0% </color>.",
+            "When characters launch follow-up attacks on enemies, the attacked enemies' actions are delayed by <color style='color:#f29e38;'> 12.0% </color>, and there is a <color style='color:#f29e38;'> 10.0% </color> base chance to cause Imprisonment on the enemies, lasting for <color style='color:#f29e38;'> 1.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "キャラが追加攻撃を行った後、敵の行動順を遅延させる。",
-            "キャラが追加攻撃を行った後、敵の行動順を遅延させ、低確率で禁錮状態にする。"
+            "After a character launches follow-up attacks, the enemy's action is delayed.",
+            "After characters launch follow-up attacks, the target enemy's action is delayed, and there is a low chance of applying Imprisonment on them."
         ],
         "Effects": []
     },
@@ -1948,14 +1948,14 @@ var _blessing = [
         "Path": 126,
         "Rarity": 2,
         "Icon": "/IconRogueJoy03.png",
-        "Name": "『キャッチ= 21 』",
+        "Name": "<i>Twenty-First Military Rule</i>",
         "Desc": [
-            "キャラが追加攻撃を行った後、<color style='color:#f29e38;'> 65.0% </color>の固定確率でSPを1回復する。",
-            "キャラが追加攻撃を行った後、<color style='color:#f29e38;'> 100.0% </color>の固定確率でSPを1回復する。"
+            "After a character launches follow-up attacks, there is a <color style='color:#f29e38;'> 65.0% </color> fixed chance to recover 1 Skill Point.",
+            "After a character launches follow-up attacks, there is a <color style='color:#f29e38;'> 100.0% </color> fixed chance to recover 1 Skill Point."
         ],
         "SimpleDesc": [
-            "キャラが追加攻撃を行った後、確率でSPを回復する。",
-            "キャラが追加攻撃を行った後、SPを回復する。"
+            "After a character launches follow-up attacks, there is a chance of recovering a Skill Point.",
+            "When a character launches a follow-up attack, Skill Point recovery is guaranteed."
         ],
         "Effects": []
     },
@@ -1964,14 +1964,14 @@ var _blessing = [
         "Path": 126,
         "Rarity": 1,
         "Icon": "/IconRogueJoy01.png",
-        "Name": "『素行満点』",
+        "Name": "<i>Exemplary Conduct</i>",
         "Desc": [
-            "所持する「愉悦」の祝福1個につき、キャラの追加攻撃の与ダメージ+<color style='color:#f29e38;'> 9.0% </color>、この効果は最大で<color style='color:#f29e38;'> 6.0 </color>層累積できる。",
-            "所持する「愉悦」の祝福1個につき、キャラの追加攻撃の与ダメージ+<color style='color:#f29e38;'> 12.0% </color>、この効果は最大で<color style='color:#f29e38;'> 9.0 </color>層累積できる。"
+            "Increases the DMG of follow-up attacks by <color style='color:#f29e38;'> 9.0% </color> for each Elation Blessing. This effect can stack up to a max of <color style='color:#f29e38;'> 6.0 </color> time(s).",
+            "Increases the DMG of follow-up attacks by <color style='color:#f29e38;'> 12.0% </color> for each Elation Blessing. This effect can stack up to a max of <color style='color:#f29e38;'> 9.0 </color> time(s)."
         ],
         "SimpleDesc": [
-            "「愉悦」の祝福の数が多いほど、追加攻撃の与ダメージアップ。",
-            "「愉悦」の祝福の数が多いほど、追加攻撃の与ダメージアップ。"
+            "The more Blessings of Elation the team has, the higher follow-up attack DMG becomes.",
+            "The more Blessings of Elation the team has, the higher follow-up attack DMG becomes."
         ],
         "Effects": []
     },
@@ -1980,14 +1980,14 @@ var _blessing = [
         "Path": 126,
         "Rarity": 1,
         "Icon": "/IconRogueJoy03.png",
-        "Name": "『ほとんど有害』",
+        "Name": "<i>Mostly Harmful</i>",
         "Desc": [
-            "キャラの追加攻撃がダメージを与えた時、弱点撃破効率+<color style='color:#f29e38;'> 35.0% </color>。",
-            "キャラの追加攻撃がダメージを与えた時、弱点撃破効率+<color style='color:#f29e38;'> 50.0% </color>。"
+            "Increases the Weakness Break efficiency of follow-up attacks by <color style='color:#f29e38;'> 35.0% </color>.",
+            "Increases the Weakness Break efficiency of follow-up attacks by <color style='color:#f29e38;'> 50.0% </color>."
         ],
         "SimpleDesc": [
-            "追加攻撃の弱点撃破効率アップ。",
-            "追加攻撃の弱点撃破効率アップ。"
+            "Follow-up attacks' Weakness Break efficiency increases.",
+            "Follow-up attacks' Weakness Break efficiency increases."
         ],
         "Effects": []
     },
@@ -1996,14 +1996,14 @@ var _blessing = [
         "Path": 126,
         "Rarity": 1,
         "Icon": "/IconRogueJoy01.png",
-        "Name": "『サスペンス』",
+        "Name": "<i>Suspiria</i>",
         "Desc": [
-            "キャラの追加攻撃の与ダメージ+<color style='color:#f29e38;'> 26.0% </color>。",
-            "キャラの追加攻撃の与ダメージ+<color style='color:#f29e38;'> 39.0% </color>。"
+            "Increases the DMG of follow-up attacks by <color style='color:#f29e38;'> 26.0% </color>.",
+            "Increases the DMG of follow-up attacks by <color style='color:#f29e38;'> 39.0% </color>."
         ],
         "SimpleDesc": [
-            "追加攻撃の与ダメージアップ。",
-            "追加攻撃の与ダメージアップ。"
+            "Follow-up attack DMG increases.",
+            "Follow-up attack DMG increases."
         ],
         "Effects": []
     },
@@ -2012,14 +2012,14 @@ var _blessing = [
         "Path": 126,
         "Rarity": 1,
         "Icon": "/IconRogueJoy01.png",
-        "Name": "『仄暗い炎』",
+        "Name": "<i>Pale Fire</i>",
         "Desc": [
-            "キャラの追加攻撃の会心率+<color style='color:#f29e38;'> 26.0% </color>。",
-            "キャラの追加攻撃の会心率+<color style='color:#f29e38;'> 39.0% </color>。"
+            "Increases the CRIT Rate of follow-up attacks by <color style='color:#f29e38;'> 26.0% </color>.",
+            "Increases the CRIT Rate of follow-up attacks by <color style='color:#f29e38;'> 39.0% </color>."
         ],
         "SimpleDesc": [
-            "追加攻撃の会心率アップ。",
-            "追加攻撃の会心率アップ。"
+            "Follow-up attack CRIT Rate increases.",
+            "Follow-up attack CRIT Rate increases."
         ],
         "Effects": []
     },
@@ -2028,14 +2028,14 @@ var _blessing = [
         "Path": 126,
         "Rarity": 1,
         "Icon": "/IconRogueJoy03.png",
-        "Name": "『灯台へ戻ろう』",
+        "Name": "<i>Back to the Lighthouse</i>",
         "Desc": [
-            "キャラの追加攻撃がダメージを与えた時、自身のEP回復効率+<color style='color:#f29e38;'> 24.0% </color>。",
-            "キャラの追加攻撃がダメージを与えた時、自身のEP回復効率+<color style='color:#f29e38;'> 36.0% </color>。"
+            "When a character deals DMG to an enemy with a follow-up attack, increases their Energy Regeneration Rate by <color style='color:#f29e38;'> 24.0% </color>.",
+            "When a character deals DMG to an enemy with a follow-up attack, increases their Energy Regeneration Rate by <color style='color:#f29e38;'> 36.0% </color>."
         ],
         "SimpleDesc": [
-            "追加攻撃を行った時、キャラのEP回復効率アップ。",
-            "追加攻撃を行った時、キャラのEP回復効率アップ。"
+            "When a character launches a follow-up attack, their Energy Regeneration Rate increases.",
+            "When a character launches a follow-up attack, their Energy Regeneration Rate increases."
         ],
         "Effects": []
     },
@@ -2044,14 +2044,14 @@ var _blessing = [
         "Path": 126,
         "Rarity": 1,
         "Icon": "/IconRogueJoy02.png",
-        "Name": "『医者の異常な愛情』",
+        "Name": "<i>Doctor of Love</i>",
         "Desc": [
-            "キャラが追加攻撃を行った後、HPを最大HP<color style='color:#f29e38;'> 10.0% </color>分回復する。",
-            "キャラが追加攻撃を行った後、HPを最大HP<color style='color:#f29e38;'> 15.0% </color>分回復する。"
+            "After a character launches a follow-up attack, restores their HP by <color style='color:#f29e38;'> 10.0% </color> of their Max HP.",
+            "After a character launches a follow-up attack, restores their HP by <color style='color:#f29e38;'> 15.0% </color> of their Max HP."
         ],
         "SimpleDesc": [
-            "キャラが追加攻撃を行った後、HPを回復する。",
-            "キャラが追加攻撃を行った後、HPを回復する。"
+            "When a character launches a follow-up attack, they restore HP.",
+            "When a character launches a follow-up attack, they restore HP."
         ],
         "Effects": []
     },
@@ -2060,14 +2060,14 @@ var _blessing = [
         "Path": 126,
         "Rarity": 1,
         "Icon": "/IconRogueJoy02.png",
-        "Name": "『白金時代』",
+        "Name": "<i>Platinum Age</i>",
         "Desc": [
-            "キャラが追加攻撃を行った後、防御力+<color style='color:#f29e38;'> 40.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
-            "キャラが追加攻撃を行った後、防御力+<color style='color:#f29e38;'> 40.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+            "After characters launch follow-up attacks, increase their DEF by <color style='color:#f29e38;'> 40.0% </color> for <color style='color:#f29e38;'> 1.0 </color> turn(s).",
+            "After characters launch follow-up attacks, increase their DEF by <color style='color:#f29e38;'> 40.0% </color> for <color style='color:#f29e38;'> 2.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "キャラが追加攻撃を行った後、防御力アップ。",
-            "キャラが追加攻撃を行った後、防御力アップ。"
+            "When a character launches a follow-up attack, their DEF increases.",
+            "When a character launches a follow-up attack, their DEF increases."
         ],
         "Effects": []
     },
@@ -2076,14 +2076,14 @@ var _blessing = [
         "Path": 126,
         "Rarity": 1,
         "Icon": "/IconRogueJoy03.png",
-        "Name": "『時計仕掛けのリンゴ』",
+        "Name": "<i>Clockwork Apple</i>",
         "Desc": [
-            "キャラが追加攻撃を行った後、速度+<color style='color:#f29e38;'> 16.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
-            "キャラが追加攻撃を行った後、速度+<color style='color:#f29e38;'> 16.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+            "After characters launch follow-up attacks, increases SPD by <color style='color:#f29e38;'> 16.0% </color> for <color style='color:#f29e38;'> 1.0 </color> turn(s).",
+            "After characters launch follow-up attacks, increases SPD by <color style='color:#f29e38;'> 16.0% </color> for <color style='color:#f29e38;'> 2.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "キャラが追加攻撃を行った後、速度アップ。",
-            "キャラが追加攻撃を行った後、速度アップ。"
+            "When a character launches a follow-up attack, their SPD increases.",
+            "When a character launches a follow-up attack, their SPD increases."
         ],
         "Effects": []
     },
@@ -2092,12 +2092,12 @@ var _blessing = [
         "Path": 120,
         "Rarity": 3,
         "Icon": "/BgPathsKnight.png",
-        "Name": "運命の反響：「存護」",
+        "Name": "Path Resonance: Preservation",
         "Desc": [
-            "RPを 100 消費してスキルを発動できる。「存護」の運命と共鳴し、味方全体の総バリア耐久値に応じて、敵全体に物理ダメージを与える。"
+            "Spend  100  points of Energy to use this ability and resonate with the Path of Preservation, dealing Physical DMG to all enemies based on the total Shield between all allies."
         ],
         "SimpleDesc": [
-            "運命の反響を発動すると、味方全体の総バリア耐久値に応じて、敵全体に物理ダメージを与える。"
+            "After using the Path Resonance, deals Physical DMG to all enemies based on the max DMG that can be absorbed by Shields on all allies."
         ],
         "Effects": []
     },
@@ -2106,12 +2106,12 @@ var _blessing = [
         "Path": 120,
         "Rarity": 3,
         "Icon": "/IconRogueKnight01.png",
-        "Name": "反響構音：析出硬化",
+        "Name": "Resonance Formation: Zero-Dimensional Reinforcement",
         "Desc": [
-            "運命の反響「存護」による攻撃は必ず会心が発生する。パーティ内のバリアを持つキャラ1名につき、会心ダメージ+<color style='color:#f29e38;'> 15.0% </color>。"
+            "The attacks of Path Resonance: Preservation become CRIT Hits. For every Shielded character on the team, the CRIT DMG increases by <color style='color:#f29e38;'> 15.0% </color>."
         ],
         "SimpleDesc": [
-            "運命の反響「存護」の攻撃は必ず会心が発生する。バリアを持つ味方キャラが多いほど、会心ダメージアップ。"
+            "The attacks of Path Resonance: Preservation are guaranteed to CRIT. The more characters there are with Shields, the higher the CRIT DMG."
         ],
         "Effects": []
     },
@@ -2120,12 +2120,12 @@ var _blessing = [
         "Path": 120,
         "Rarity": 3,
         "Icon": "/IconRogueKnight02.png",
-        "Name": "反響構音：共晶反応",
+        "Name": "Resonance Formation: Eutectic Reaction",
         "Desc": [
-            "運命の反響を発動した時、味方全体にそれぞれの最大HP<color style='color:#f29e38;'> 1.0% </color>分の耐久値を持つバリアを付与する、2ターン継続。同時に味方全体に「<u class='infou'>琥珀</u>」状態を付与する。"
+            "When Path Resonance is used, all allies gain a Shield that can absorb DMG equal to <color style='color:#f29e38;'> 1.0% </color> of their respective Max HP, for 2 turns, and <u class='infou'>Amber</u> is applied to all allies at the same time."
         ],
         "SimpleDesc": [
-            "運命の反響を発動した時、味方全体にバリアを付与し、「<u class='infou'>琥珀</u>」状態を付与する。"
+            "Applies a Shield and <u class='infou'>Amber</u> to all characters after using a Path Resonance."
         ],
         "Effects": [
             60000006
@@ -2136,12 +2136,12 @@ var _blessing = [
         "Path": 120,
         "Rarity": 3,
         "Icon": "/IconRogueKnight05.png",
-        "Name": "反響構音：全率固溶体",
+        "Name": "Resonance Formation: Isomorphous Reaction",
         "Desc": [
-            "戦闘に入る時、運命の反響のRPを<color style='color:#f29e38;'> 40.0% </color>回復する。味方がバリアを獲得した時、さらにRPを<color style='color:#f29e38;'> 3.0% </color>回復する。"
+            "When entering battle, Path Resonance regenerates <color style='color:#f29e38;'> 40.0% </color> Energy. When an ally gains a Shield, Path Resonance additionally regenerates <color style='color:#f29e38;'> 3.0% </color> Energy."
         ],
         "SimpleDesc": [
-            "戦闘に入る時、RPを回復する。味方キャラがバリアを獲得した時、RPを回復する。"
+            "When entering battle, Path Resonance regenerates Energy. When a character gains Shield, Path Resonance regenerates Energy."
         ],
         "Effects": []
     },
@@ -2150,12 +2150,12 @@ var _blessing = [
         "Path": 122,
         "Rarity": 3,
         "Icon": "/BgPathsWarlock.png",
-        "Name": "運命の反響：「虚無」",
+        "Name": "Path Resonance: Nihility",
         "Desc": [
-            "RPを 100 消費してスキルを発動できる。「虚無」の運命と共鳴し、<color style='color:#f29e38;'> 80.0% </color>の基礎確率で敵全体を燃焼、感電、裂創と2層の風化状態にする、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+            "Spend  100  points of Energy to use this ability and resonate with the Path of Nihility, with a <color style='color:#f29e38;'> 80.0% </color> base chance to apply Burn, Shock, Bleed, and 2 stacks of Wind Shear on all enemies for <color style='color:#f29e38;'> 2.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "運命の反響を発動すると、高確率で敵全体を燃焼、感電、裂創、風化状態にする。"
+            "After using a Path Resonance, there is a high chance of applying Burn, Shock, Bleed, and Wind Shear on all enemies."
         ],
         "Effects": []
     },
@@ -2164,12 +2164,12 @@ var _blessing = [
         "Path": 122,
         "Rarity": 3,
         "Icon": "/IconRogueWarlock05.png",
-        "Name": "反響構音：疑いの四つの根",
+        "Name": "Resonance Formation: The Doubtful Fourfold Root",
         "Desc": [
-            "運命の反響を発動した時、デバフを付与する基礎確率+ 100% 、継続時間+1ターン。累積できるデバフの付与層数+1。"
+            "When using Path Resonance, increases the base chance of applying statuses by  100%  and the duration of statuses by 1 turn, and adds 1 stack to all stackable statuses."
         ],
         "SimpleDesc": [
-            "運命の反響で状態を付与する基礎確率アップ、状態の継続時間アップ、累積上限アップ。"
+            "When using the Path Resonance, increases the base chance of inflicting status effects, extends the duration of these status effects, and adds to their stacks."
         ],
         "Effects": []
     },
@@ -2178,12 +2178,12 @@ var _blessing = [
         "Path": 122,
         "Rarity": 3,
         "Icon": "/IconRogueWarlock04.png",
-        "Name": "反響構音：苦難と陽光",
+        "Name": "Resonance Formation: Suffering and Sunshine",
         "Desc": [
-            "運命の反響「虚無」の攻撃は、 100% の基礎確率で敵全体に2層の「<u class='infou'>戸惑い</u>」効果と2層の「<u class='infou'>空虚</u>」効果を付与する。<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+            "The attacks of Path Resonance: Nihility have a  100%  base chance to inflict 2 stacks of <u class='infou'>Confusion</u> and 2 stacks of <u class='infou'>Devoid</u> on all enemies for <color style='color:#f29e38;'> 2.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "運命の反響「虚無」の攻撃は、高確率で「<u class='infou'>戸惑い</u>」と「<u class='infou'>空虚</u>」状態を付与する。"
+            "The attacks of Path Resonance: Nihility have a high chance to apply <u class='infou'>Confusion</u> and <u class='infou'>Devoid</u>."
         ],
         "Effects": [
             60000007,
@@ -2195,12 +2195,12 @@ var _blessing = [
         "Path": 122,
         "Rarity": 3,
         "Icon": "/IconRogueWarlock05.png",
-        "Name": "反響構音：異邦人",
+        "Name": "Resonance Formation: Outsider",
         "Desc": [
-            "戦闘に入る時、運命の反響のRPを<color style='color:#f29e38;'> 40.0% </color>回復する。敵が持続ダメージを受けた時、さらにRPを<color style='color:#f29e38;'> 2.0% </color>回復する。"
+            "When entering battle, Path Resonance regenerates <color style='color:#f29e38;'> 40.0% </color> Energy. When an enemy receives DoT, Path Resonance additionally regenerates <color style='color:#f29e38;'> 2.0% </color> Energy."
         ],
         "SimpleDesc": [
-            "戦闘に入る時、RPを回復する。敵が持続ダメージを受けた時、RPを回復する。"
+            "When entering battle, Path Resonance regenerates Energy. When an enemy receives DoT, Path Resonance regenerates Energy."
         ],
         "Effects": []
     },
@@ -2209,12 +2209,12 @@ var _blessing = [
         "Path": 123,
         "Rarity": 3,
         "Icon": "/BgPathsPirest.png",
-        "Name": "運命の反響：「豊穣」",
+        "Name": "Path Resonance: Abundance",
         "Desc": [
-            "RPを 100 消費してスキルを発動できる。「豊穣」の運命と共鳴し、味方全体のHPをそれぞれの最大HP<color style='color:#f29e38;'> 50.0% </color>分回復し、最大HP+<color style='color:#f29e38;'> 15.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+            "Spend  100  points of Energy to use this ability and resonate with the Path of Abundance, restore HP for all allies by <color style='color:#f29e38;'> 50.0% </color> of their respective Max HP, and increases their respective Max HP by <color style='color:#f29e38;'> 15.0% </color> for <color style='color:#f29e38;'> 2.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "運命の反響を発動した後、味方全体のHPを回復し、最大HPアップ。"
+            "After using Path Resonance, restores all allies' HP and increases their respective Max HP."
         ],
         "Effects": []
     },
@@ -2223,12 +2223,12 @@ var _blessing = [
         "Path": 123,
         "Rarity": 3,
         "Icon": "/IconRoguePirest02.png",
-        "Name": "反響構音：無余涅槃",
+        "Name": "Resonance Formation: Terminal Nirvana",
         "Desc": [
-            "味方がHPが0になる攻撃を受けた時、「豊穣」の反響によって戦闘不能状態になるのを防ぎ、すべてのRPを消費して自動的に運命の反響を発動する。この効果は一度の戦闘で<color style='color:#f29e38;'> 1.0 </color>回まで発動できる。"
+            "When any ally receives lethal DMG, the Resonance of Path of Abundance prevents them from being knocked down and automatically consumes all Energy to release Path Resonance. This effect can trigger up to <color style='color:#f29e38;'> 1.0 </color> time(s) per battle."
         ],
         "SimpleDesc": [
-            "味方はHPが0になる攻撃を受けても戦闘不能状態にならず、RPを消費して自動的に運命の反響を発動する、発動回数の制限あり。"
+            "When characters receive lethal DMG, they will not be knocked down and will automatically activate Path Resonance (consuming all Energy) instead. This effect can be triggered a limited amount of times per battle."
         ],
         "Effects": []
     },
@@ -2237,12 +2237,12 @@ var _blessing = [
         "Path": 123,
         "Rarity": 3,
         "Icon": "/IconRoguePirest05.png",
-        "Name": "反響構音：諸行無常",
+        "Name": "Resonance Formation: Anicca",
         "Desc": [
-            "運命の反響を発動した後、すべてのキャラのデバフを解除し、「<u class='infou'>諸厄調伏</u>」状態を<color style='color:#f29e38;'> 1.0 </color>層付与する、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
+            "After releasing a Path Resonance, removes all characters' debuffs and applies <color style='color:#f29e38;'> 1.0 </color> stack(s) of <u class='infou'>Subduing Evils</u> for <color style='color:#f29e38;'> 1.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "運命の反響を発動した後、全てのキャラのデバフを解除し、「<u class='infou'>諸厄調伏</u>」状態を付与する。"
+            "After using the Path Resonance, remove debuffs from all characters and apply <u class='infou'>Subduing Evils</u>."
         ],
         "Effects": [
             60000009
@@ -2253,12 +2253,12 @@ var _blessing = [
         "Path": 123,
         "Rarity": 3,
         "Icon": "/IconRoguePirest05.png",
-        "Name": "反響構音：諸法無我",
+        "Name": "Resonance Formation: Anatta",
         "Desc": [
-            "戦闘内で初めてRPを消費し、運命の反響を発動した後、アクションバーに「豊穣」の反響が現れる。その反響の治癒量-<color style='color:#f29e38;'> 30.0% </color>、ターンが回ってきた時に自動で運命の反響を1回発動し、味方を治癒する。"
+            "After Path Resonance Energy is consumed for the first time in battle for the use of Path Resonance, the Path Resonance for Abundance will appear on the action order. The Outgoing Healing provided by this Resonance decreases by <color style='color:#f29e38;'> 30.0% </color>. When this Resonance takes action, it will automatically release Path Resonance to heal allies."
         ],
         "SimpleDesc": [
-            "戦闘内で初めて運命の反響を発動した後、アクションバーに「豊穣」の反響が出現する。"
+            "After using Path Resonance for the first time in a battle, Path Resonance: Abundance will appear on the action order."
         ],
         "Effects": []
     },
@@ -2267,12 +2267,12 @@ var _blessing = [
         "Path": 124,
         "Rarity": 3,
         "Icon": "/BgPathsRogue.png",
-        "Name": "運命の反響：「巡狩」",
+        "Name": "Path Resonance: The Hunt",
         "Desc": [
-            "RPを 100 消費してスキルを発動できる。「巡狩」の運命と共鳴し、現在攻撃力が最も高い味方キャラの現在の攻撃力に応じて、敵全体に風属性ダメージを与える。"
+            "Spend  100  points of Energy to use this ability and resonate with the Path of The Hunt, dealing Wind DMG to all enemies based on the current ATK of the character currently with the highest ATK."
         ],
         "SimpleDesc": [
-            "運命の反響を発動すると、攻撃力が最も高い味方キャラの攻撃力に応じて、敵全体に風属性ダメージを与える。"
+            "After using the Path Resonance, deals Wind DMG to all enemy units based on the ATK of the character with the highest ATK on the team."
         ],
         "Effects": []
     },
@@ -2281,12 +2281,12 @@ var _blessing = [
         "Path": 124,
         "Rarity": 3,
         "Icon": "/IconRogueRogue03.png",
-        "Name": "反響構音：星を狩りて日を巡る",
+        "Name": "Resonance Formation: Star Hunter",
         "Desc": [
-            "運命の反響を発動した後、攻撃力が最も高い味方キャラを即座に行動させ、そのキャラに「<u class='infou'>光巡の天矢</u>」状態を付与する、効果は当該キャラが戦闘スキルを発動した後まで継続する。"
+            "When using Path Resonance, the ally with the highest ATK will be given a turn instantly and be granted <u class='infou'>Light-Hunting Celestial Arrow</u>, lasting until this ally uses any ability."
         ],
         "SimpleDesc": [
-            "運命の反響を発動すると、攻撃力が最も高い味方キャラが即座行動し、そのキャラに「<u class='infou'>光巡の天矢</u>」状態を付与する。"
+            "When using the Path Resonance, the character with the highest ATK will instantly act and become <u class='infou'>Light-Hunting Celestial Arrow</u>."
         ],
         "Effects": [
             60000010
@@ -2297,12 +2297,12 @@ var _blessing = [
         "Path": 124,
         "Rarity": 3,
         "Icon": "/IconRogueRogue01.png",
-        "Name": "反響構音：柘弓に疾矢",
+        "Name": "Resonance Formation: Bow and Arrow",
         "Desc": [
-            "運命の反響「巡狩」が攻撃を行う時、残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の敵に対して必ず会心が発生する、会心ダメージは<color style='color:#f29e38;'> 50.0% </color>。運命の反響「巡狩」で敵を倒した後、RPを<color style='color:#f29e38;'> 50.0% </color>回復する。"
+            "When <color style='color:#f29e38;'>Path Resonance: The Hunt</color> deals damage, enemies whose HP is lower than <color style='color:#f29e38;'> 50.0% </color> are guaranteed to receive CRIT Hits, with the CRIT DMG at <color style='color:#f29e38;'> 50.0% </color>. When the enemy is defeated, regenerates <color style='color:#f29e38;'> 50.0% </color> Energy."
         ],
         "SimpleDesc": [
-            "運命の反響「巡狩」が攻撃を行う時、残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の敵に対して必ず会心が発生する。敵を倒すとRPを回復する。"
+            "Attacks from Path Resonance: The Hunt are guaranteed to CRIT against enemies with HP lower than <color style='color:#f29e38;'> 50.0% </color>. Path Resonance: The Hunt regenerates energy if it defeats an enemy."
         ],
         "Effects": []
     },
@@ -2311,12 +2311,12 @@ var _blessing = [
         "Path": 124,
         "Rarity": 3,
         "Icon": "/IconRogueRogue05.png",
-        "Name": "反響構音：射は皮を主とせず",
+        "Name": "Resonance Formation: Perfect Aim",
         "Desc": [
-            "最大RPが 100 から 200 に増加する。味方キャラのターンが回ってきた時、さらにRPを<color style='color:#f29e38;'> 3.0% </color>回復する。"
+            "Increase the Energy limit of Path Resonance from  100  to  200  points. When an ally's turn starts, additionally regenerates <color style='color:#f29e38;'> 3.0% </color> Energy for Path Resonance."
         ],
         "SimpleDesc": [
-            "運命の反響の最大RPが倍になる。キャラのターンが回ってきた時、RPを回復する。"
+            "Doubles the Energy limit of Path Resonance. Path Resonance regenerates Energy at the start of every character's turn."
         ],
         "Effects": []
     },
@@ -2325,12 +2325,12 @@ var _blessing = [
         "Path": 125,
         "Rarity": 3,
         "Icon": "/BgPathsWarrior.png",
-        "Name": "運命の反響：「壊滅」",
+        "Name": "Path Resonance: Destruction",
         "Desc": [
-            "RPを 100 消費してスキルを発動できる。「壊滅」の運命と共鳴し、味方全体の失ったHPの総量に応じて、敵全体に炎属性ダメージを与える。"
+            "Spend  100  points of Energy to use this ability and resonate with the Path of Destruction, dealing Fire DMG to all enemies based on the current HP difference between Max HP and current HP for all allies combined."
         ],
         "SimpleDesc": [
-            "運命の反響を発動すると、味方全体の失ったHPに応じて、敵全体に炎属性ダメージを与える。"
+            "After using the Path Resonance, deals Fire DMG to all enemies based on the HP difference between all allies' Max HP and their current HP."
         ],
         "Effects": []
     },
@@ -2339,12 +2339,12 @@ var _blessing = [
         "Path": 125,
         "Rarity": 3,
         "Icon": "/IconRogueWarrior01.png",
-        "Name": "反響構音：激変星",
+        "Name": "Resonance Formation: Cataclysmic Variable",
         "Desc": [
-            "運命の反響を発動すると、味方全体のHPをそれぞれの最大HPの<color style='color:#f29e38;'> 40.0% </color>まで消費し、運命の反響「壊滅」の与ダメージ+<color style='color:#f29e38;'> 20.0% </color>。消費したHPは同等の耐久値を持つバリアに転換される、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+            "Using a Path Resonance will consume HP from all allies up to <color style='color:#f29e38;'> 40.0% </color> of their respective Max HP, increasing the DMG of Path Resonance: Destruction by <color style='color:#f29e38;'> 20.0% </color>. The amount of HP consumed will be converted into a Shield lasting for <color style='color:#f29e38;'> 2.0 </color> turn(s), with the same Shield value as the HP lost."
         ],
         "SimpleDesc": [
-            "運命の反響を発動すると、味方キャラのHPを消費してバリアに転換する。運命の反響「壊滅」の与ダメージアップ。"
+            "After using the Path Resonance, consume characters' HP and turn the value into Shields. The DMG of Path Resonance: Destruction increases."
         ],
         "Effects": []
     },
@@ -2353,12 +2353,12 @@ var _blessing = [
         "Path": 125,
         "Rarity": 3,
         "Icon": "/IconRogueWarrior04.png",
-        "Name": "反響構音：ヘリウムフラッシュ",
+        "Name": "Resonance Formation: Extreme Helium Flash",
         "Desc": [
-            "運命の反響「壊滅」の攻撃は、 150% の基礎確率で敵を「<u class='infou'>破滅の笞罪</u>」状態にする、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+            "The attacks of Path Resonance: Destruction have a  150%  base chance to inflict <u class='infou'>Entropic Retribution</u> on the enemy target for <color style='color:#f29e38;'> 2.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "運命の反響「壊滅」の攻撃は、高確率で敵に「<u class='infou'>破滅の笞罪</u>」状態にする。"
+            "The attacks of Path Resonance: Destruction have a high chance to apply <u class='infou'>Entropic Retribution</u> on enemies."
         ],
         "Effects": [
             60000011
@@ -2369,12 +2369,12 @@ var _blessing = [
         "Path": 125,
         "Rarity": 3,
         "Icon": "/IconRogueWarrior05.png",
-        "Name": "反響構音：事象の地平線",
+        "Name": "Resonance Formation: Event Horizon",
         "Desc": [
-            "味方キャラが攻撃を受けた後、残りHPが<color style='color:#f29e38;'> 35.0% </color>未満の場合、RPを消費せず、自動で運命の反響を1回発動する。この効果は一度の戦闘で<color style='color:#f29e38;'> 2.0 </color>回まで発動できる、そして1回の攻撃では複数回発動できない。"
+            "When an ally whose current HP is below <color style='color:#f29e38;'> 35.0% </color> gets attacked, automatically releases 1 Path Resonance without consuming Energy. This effect can be triggered up to a max of <color style='color:#f29e38;'> 2.0 </color> time(s) in a single battle and cannot be triggered multiple times by the same attack."
         ],
         "SimpleDesc": [
-            "キャラが攻撃を受けた後、残りHPが<color style='color:#f29e38;'> 35.0% </color>未満の場合、自動で運命の反響を1回発動する、RPは消費しない。"
+            "When a character is hit and their HP is lower than <color style='color:#f29e38;'> 35.0% </color> of their Max HP, Path Resonance will be used 1 time at no cost."
         ],
         "Effects": []
     },
@@ -2383,12 +2383,12 @@ var _blessing = [
         "Path": 121,
         "Rarity": 3,
         "Icon": "/BgPathsMemory.png",
-        "Name": "運命の反響：「記憶」",
+        "Name": "Path Resonance: Remembrance",
         "Desc": [
-            "RPを 100 消費してスキルを発動できる。「記憶」の運命と共鳴し、敵全体に氷属性ダメージを与え、<color style='color:#f29e38;'> 120.0% </color>の基礎確率で敵全体を凍結状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
+            "Spend  100  points of Energy to use this ability and resonate with the Path of Remembrance, dealing Ice DMG to all enemies with a <color style='color:#f29e38;'> 120.0% </color> base chance to Freeze all enemies for <color style='color:#f29e38;'> 1.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "運命の反響を発動した後、敵全体に氷属性ダメージを与え、高確率で凍結状態にする。"
+            "After using Path Resonance, deals Ice DMG to all enemies with a high chance of Freezing them."
         ],
         "Effects": []
     },
@@ -2397,12 +2397,12 @@ var _blessing = [
         "Path": 121,
         "Rarity": 3,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "反響構音：全面追憶",
+        "Name": "Resonance Formation: Total Recall",
         "Desc": [
-            "運命の反響を発動した時、 150% の基礎確率で敵が凍結状態に抵抗する確率 -100% 、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
+            "When Path Resonance is used, there is a  150%  base chance to decrease enemies' chance to resist Frozen by  100%  for <color style='color:#f29e38;'> 1.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "運命の反響を発動すると、高確率で敵全体の凍結状態耐性ダウン。"
+            "When using Path Resonance, there is a high chance of reducing all enemies' Freeze RES."
         ],
         "Effects": []
     },
@@ -2411,12 +2411,12 @@ var _blessing = [
         "Path": 121,
         "Rarity": 3,
         "Icon": "/IconRogueMemory04.png",
-        "Name": "反響構音：体験の富豪",
+        "Name": "Resonance Formation: Rich Experience",
         "Desc": [
-            "運命の反響を発動した時、 150% の基礎確率で敵全体を「<u class='infou'>永久の河</u>」状態にする、1ターン継続。"
+            "When using Path Resonance, there is a  150%  base chance to apply <u class='infou'>Eonian River</u> to all enemies for 1 turn."
         ],
         "SimpleDesc": [
-            "運命の反響を発動した後、高確率で敵全体を「<u class='infou'>永久の河</u>」状態にする。"
+            "After using Path Resonance, there is a high chance to apply <u class='infou'>Eonian River</u> to all enemies."
         ],
         "Effects": [
             60000015
@@ -2427,12 +2427,12 @@ var _blessing = [
         "Path": 121,
         "Rarity": 3,
         "Icon": "/IconRogueMemory05.png",
-        "Name": "反響構音：二度目の初恋",
+        "Name": "Resonance Formation: First Love Once More",
         "Desc": [
-            "戦闘に入る時、運命の反響のRPを<color style='color:#f29e38;'> 40.0% </color>回復する。敵が凍結状態になった時、さらにRPを<color style='color:#f29e38;'> 5.0% </color>回復する。"
+            "Upon battle entrance, Path Resonance regenerates <color style='color:#f29e38;'> 40.0% </color> Energy. When an enemy becomes Frozen, Path Resonance additionally regenerates <color style='color:#f29e38;'> 5.0% </color> Energy."
         ],
         "SimpleDesc": [
-            "戦闘開始時、RPを回復する。敵が凍結状態になると、RPを回復する。"
+            "When entering battle, Path Resonance regenerates Energy. When an enemy becomes Frozen, Path Resonance regenerates Energy."
         ],
         "Effects": []
     },
@@ -2441,12 +2441,12 @@ var _blessing = [
         "Path": 126,
         "Rarity": 3,
         "Icon": "/BgPathsJoy.png",
-        "Name": "運命の反響：「愉悦」",
+        "Name": "Path Resonance: Elation",
         "Desc": [
-            "RPを 100 消費してスキルを発動できる。「愉悦」の運命と共鳴し、敵全体に<color style='color:#f29e38;'> 3.0 </color>～<color style='color:#f29e38;'> 5.0 </color>回、ランダムな属性の追加攻撃ダメージを与える。"
+            "Spend  100  points of Energy to use this ability and resonate with the Path of Elation, dealing follow-up attacks of a random Type to all enemies for <color style='color:#f29e38;'> 3.0 </color> – <color style='color:#f29e38;'> 5.0 </color> time(s)."
         ],
         "SimpleDesc": [
-            "運命の反響を発動すると、敵全体にランダムな属性の追加攻撃ダメージを数回与える。"
+            "After using Path Resonance, deals a random number of follow-up attacks of random Types to all enemies."
         ],
         "Effects": []
     },
@@ -2455,12 +2455,12 @@ var _blessing = [
         "Path": 126,
         "Rarity": 3,
         "Icon": "/IconRogueJoy04.png",
-        "Name": "反響構音：終末の狂宴",
+        "Name": "Resonance Formation: Doomsday Carnival",
         "Desc": [
-            "運命の反響「愉悦」がダメージを与えた時、 150% の基礎確率で敵を「<u class='infou'>感覚追猟</u>」状態にする、1ターン継続。"
+            "When Path Resonance: Elation deals DMG, there is a  150%  base chance to apply <u class='infou'>Sensory Pursuit</u> to enemies for 1 turn."
         ],
         "SimpleDesc": [
-            "運命の反響がダメージを与えるたびに、高確率で敵を「<u class='infou'>感覚追猟</u>」状態にする。"
+            "Every time Path Resonance deals DMG, there is a high chance to apply <u class='infou'>Sensory Pursuit</u> to the target enemy."
         ],
         "Effects": [
             60000014
@@ -2471,12 +2471,12 @@ var _blessing = [
         "Path": 126,
         "Rarity": 3,
         "Icon": "/IconRogueJoy01.png",
-        "Name": "反響構音：苗木が育つ踊り",
+        "Name": "Resonance Formation: Dance of Growth",
         "Desc": [
-            "最大RPが 100 から 200 に増加する。スキルを発動して運命と共鳴した時、RPを全部消費する。本来の最大RP<color style='color:#f29e38;'> 20.0% </color>分のRPを追加で消費するごとに、攻撃のヒット数+1。"
+            "Increase the Energy limit of Path Resonance from  100  to  200  points. Using abilities to resonate with a Path will consume all Energy. For every <color style='color:#f29e38;'> 20.0% </color> Energy consumed that exceeds the original limit, attacks will deal DMG for 1 extra time."
         ],
         "SimpleDesc": [
-            "運命の反響の最大RPが倍になる。運命の反響を発動すると、RPを全部消費してヒット数アップ。"
+            "Doubles the Energy limit of Path Resonance. When using Path Resonance, consume all Energy to increase the number of damaging hits from the Resonance."
         ],
         "Effects": []
     },
@@ -2485,12 +2485,12 @@ var _blessing = [
         "Path": 126,
         "Rarity": 3,
         "Icon": "/IconRogueJoy05.png",
-        "Name": "反響構音：もう1本",
+        "Name": "Resonance Formation: Instant Win",
         "Desc": [
-            "戦闘に入る時、運命の反響のRPを<color style='color:#f29e38;'> 40.0% </color>回復する。キャラが追加攻撃を行った後、さらにRPを<color style='color:#f29e38;'> 5.0% </color>回復する。"
+            "When entering battle, Path Resonance regenerates <color style='color:#f29e38;'> 40.0% </color> Energy. When a character launches a follow-up attack, Path Resonance additionally regenerates <color style='color:#f29e38;'> 5.0% </color> Energy."
         ],
         "SimpleDesc": [
-            "戦闘開始時、RPを回復する。キャラが追加攻撃を行うと、RPを回復する。"
+            "When entering battle, Path Resonances regenerates energy. When characters launch follow-up attacks, Path Resonances regenerates energy."
         ],
         "Effects": []
     },
@@ -2499,12 +2499,12 @@ var _blessing = [
         "Path": 127,
         "Rarity": 3,
         "Icon": "/BgPathsPropagation.png",
-        "Name": "運命の反響：「繁殖」",
+        "Name": "Path Resonance: Propagation",
         "Desc": [
-            "RPを 100 消費してスキルを発動できる。「繁殖」の運命と共鳴し、指定した味方単体を即座に行動させ、SPを<color style='color:#f29e38;'> 2.0 </color>回復し、「<u class='infou'>変成</u>」効果を獲得する。「<u class='infou'>変成</u>」効果は1ターン継続し、最後のターゲットにのみ効果を発揮する。"
+            "Consumes  100  Energy to resonate with the Path of Propagation and allows a target ally to immediately take action, recover <color style='color:#f29e38;'> 2.0 </color> Skill Point(s) and become affected by <u class='infou'>Metamorphosis</u>. <u class='infou'>Metamorphosis</u> lasts for 1 turn and only takes effect on the latest target."
         ],
         "SimpleDesc": [
-            "運命の反響を発動した後、指定した味方を即座に行動させ、SPを<color style='color:#f29e38;'> 2.0 </color>回復して「<u class='infou'>変成</u>」効果を付与する。"
+            "After using a Path Resonance, a target ally immediately takes action, recovering <color style='color:#f29e38;'> 2.0 </color> Skill Point(s) and activating <u class='infou'>Metamorphosis</u>."
         ],
         "Effects": [
             60000016
@@ -2515,12 +2515,12 @@ var _blessing = [
         "Path": 127,
         "Rarity": 3,
         "Icon": "/IconRoguePropagation05.png",
-        "Name": "反響構音：吸収口器",
+        "Name": "Resonance Formation: Proboscis",
         "Desc": [
-            "「<u class='infou'>変成</u>」効果の継続時間+1ターン。「<u class='infou'>変成</u>」効果を持つキャラが敵を倒した後、運命の反響のRPを<color style='color:#f29e38;'> 20.0% </color>回復する。"
+            "Extends the duration of <u class='infou'>Metamorphosis</u> for 1 turn. After a character with <u class='infou'>Metamorphosis</u> defeats an enemy, Path Resonance regenerates <color style='color:#f29e38;'> 20.0% </color> Energy."
         ],
         "SimpleDesc": [
-            "「<u class='infou'>変成</u>」効果の継続時間+1ターン。「<u class='infou'>変成</u>」効果を持つキャラが敵を倒した後、RPを回復する。"
+            "The duration of <u class='infou'>Metamorphosis</u> is extended for 1 turn. After a character with <u class='infou'>Metamorphosis</u> defeats an enemy, Path Resonance regenerates Energy."
         ],
         "Effects": [
             60000016
@@ -2531,12 +2531,12 @@ var _blessing = [
         "Path": 127,
         "Rarity": 3,
         "Icon": "/IconRoguePropagation05.png",
-        "Name": "反響構音：フェノール類",
+        "Name": "Resonance Formation: Phenol Compounds",
         "Desc": [
-            "最大RPが 100 から 200 に増加する。キャラがSPを消耗または回復した後、さらに運命の反響のRPを<color style='color:#f29e38;'> 1.0% </color>回復する。"
+            "Increase the Energy limit of Path Resonance from  100  to  200  points. After a character consumes or recovers Skill Points, additionally regenerates <color style='color:#f29e38;'> 1.0% </color> Energy for Path Resonance."
         ],
         "SimpleDesc": [
-            "運命の反響の最大RPが倍になる。キャラがSPを消費または回復した後、RPを回復する。"
+            "Path Resonance's Energy limit is doubled. After a character consumes or recovers Skill Points, Path Resonance regenerates energy."
         ],
         "Effects": []
     },
@@ -2545,12 +2545,12 @@ var _blessing = [
         "Path": 127,
         "Rarity": 3,
         "Icon": "/IconRoguePropagation01.png",
-        "Name": "反響構音：結晶毒針",
+        "Name": "Resonance Formation: Crystal Pincers",
         "Desc": [
-            "「<u class='infou'>変成</u>」効果はさらにキャラの与ダメージを<color style='color:#f29e38;'> 40.0% </color>アップする。キャラが「<u class='infou'>変成</u>」効果を持つ時のみ、「<u class='infou'>胞子</u>」を破裂させることができる。キャラが「<u class='infou'>胞子</u>」を1つ破裂させるたびに、さらにキャラの攻撃力<color style='color:#f29e38;'> 80.0% </color>分の通常攻撃ダメージを与える。この効果は同じターゲットに最大で<color style='color:#f29e38;'> 3.0 </color>回発動できる。"
+            "<u class='infou'>Metamorphosis</u> additionally increases DMG dealt by a character by <color style='color:#f29e38;'> 40.0% </color>. Only when a character is under the <u class='infou'>Metamorphosis</u> effect can they cause <u class='infou'>Spores</u> to burst. Every time a character causes a <u class='infou'>Spore</u> to burst, additionally deal Basic ATK DMG equal to <color style='color:#f29e38;'> 80.0% </color> of the character's ATK. This effect can trigger up to <color style='color:#f29e38;'> 3.0 </color> time(s) on the same target."
         ],
         "SimpleDesc": [
-            "「<u class='infou'>変成</u>」効果を持つキャラの与ダメージがアップする。「<u class='infou'>変成</u>」を持つキャラのみが「<u class='infou'>胞子</u>」を破裂させられ、破裂後にさらにダメージを与える。"
+            "Increases DMG dealt by characters with <u class='infou'>Metamorphosis</u>. Only this type of character can cause <u class='infou'>Spores</u> to burst, dealing additional DMG after bursting."
         ],
         "Effects": [
             60000016,
@@ -2562,14 +2562,14 @@ var _blessing = [
         "Path": 127,
         "Rarity": 3,
         "Icon": "/IconRoguePropagation05.png",
-        "Name": "子嚢放出",
+        "Name": "Spore Discharge",
         "Desc": [
-            "キャラがSPを1消費するたびに、敵全体が「<u class='infou'>胞子</u>」を<color style='color:#f29e38;'> 1.0 </color>個獲得する。",
-            "キャラがSPを1消費するたびに、敵全体が「<u class='infou'>胞子</u>」を<color style='color:#f29e38;'> 1.0 </color>個獲得する。SPを0まで消費した場合、最後にSPを消費したキャラの速度+<color style='color:#f29e38;'> 20.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+            "For each Skill Point a character consumes, all enemies will gain <color style='color:#f29e38;'> 1.0 </color> <u class='infou'>Spore(s)</u>.",
+            "For each Skill Point a character consumes, all enemies will gain <color style='color:#f29e38;'> 1.0 </color> <u class='infou'>Spores</u>. When all Skill Points are consumed, the SPD of the character who consumed the last Skill Point increases by <color style='color:#f29e38;'> 20.0% </color> for <color style='color:#f29e38;'> 2.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "キャラがSPを消費した時、敵全体に「<u class='infou'>胞子</u>」を付与する。",
-            "キャラがSPを消費した時、敵全体に「<u class='infou'>胞子</u>」を付与する。SPを0まで消費した場合、そのキャラの速度をアップする。"
+            "When a character consumes Skill Points, causes all enemies to receive <u class='infou'>Spores</u>.",
+            "When a character consumes Skill Points, causes all enemies to receive <u class='infou'>Spores</u>. If Skill Points are consumed to 0, increases the character's SPD."
         ],
         "Effects": [
             60000017
@@ -2580,14 +2580,14 @@ var _blessing = [
         "Path": 127,
         "Rarity": 3,
         "Icon": "/IconRoguePropagation05.png",
-        "Name": "膿菌",
+        "Name": "Fungal Pustule",
         "Desc": [
-            "キャラがSPを1回復するたびに、ランダムな敵<color style='color:#f29e38;'> 2.0 </color>体が「<u class='infou'>胞子</u>」を1つ獲得する。",
-            "キャラがSPを1回復するたびに、ランダムな敵<color style='color:#f29e38;'> 2.0 </color>体が「<u class='infou'>胞子</u>」を1個獲得する。「<u class='infou'>胞子</u>」の最大所持数が<color style='color:#f29e38;'> 9.0 </color>個になる。"
+            "For each Skill Point recovered, apply 1 <u class='infou'>Spore</u> to <color style='color:#f29e38;'> 2.0 </color> random enemy target(s).",
+            "For each Skill Point recovered, apply 1 <u class='infou'>Spore</u> to <color style='color:#f29e38;'> 2.0 </color> random enemy target(s). The max number of <u class='infou'>Spores</u> that can be possessed increases to <color style='color:#f29e38;'> 9.0 </color>."
         ],
         "SimpleDesc": [
-            "キャラがSPを回復した時、ランダムな敵に「<u class='infou'>胞子</u>」を付与する。",
-            "キャラがSPを回復した時、ランダムな敵に「<u class='infou'>胞子</u>」を付与する。「<u class='infou'>胞子</u>」の所持上限がアップする。"
+            "When a character recovers Skill Points, causes a random enemy to receive <u class='infou'>Spores</u>.",
+            "When a character recovers Skill Points, causes a random enemy to receive <u class='infou'>Spores</u>. Increases the number of <u class='infou'>Spores</u> they can bear."
         ],
         "Effects": [
             60000017
@@ -2598,14 +2598,14 @@ var _blessing = [
         "Path": 127,
         "Rarity": 3,
         "Icon": "/IconRoguePropagation01.png",
-        "Name": "鎌状付属肢",
+        "Name": "Scythe Limbs",
         "Desc": [
-            "キャラが必殺技を発動した後、次にSPを消費する時に、追加でSPを1消費したと見なされる。SPを1消費するたびに、キャラの会心ダメージ+<color style='color:#f29e38;'> 40.0% </color>、この効果は最大で<color style='color:#f29e38;'> 2.0 </color>層累積でき、そのキャラが攻撃を行った後まで継続する。",
-            "キャラが必殺技を発動した後、次にSPを消費または回復する時に、追加でSPを消費または回復したと見なされる。SPを1消費または回復するたびに、キャラの会心ダメージ+<color style='color:#f29e38;'> 45.0% </color>、この効果は最大で<color style='color:#f29e38;'> 2.0 </color>層累積でき、そのキャラが攻撃を行った後まで継続する。"
+            "After a character uses their Ultimate, the next time they consume Skill Points, it will be considered as 1 additional Skill Point being consumed. For each Skill Point consumed, the character's CRIT DMG increases by <color style='color:#f29e38;'> 40.0% </color>. This effect can stack up to <color style='color:#f29e38;'> 2.0 </color> time(s), lasting until the character uses an attack.",
+            "After a character uses their Ultimate, the next time they consume or recover Skill Points, it will be considered as 1 additional Skill Point being consumed or recovered. For each Skill Point consumed or recovered, the character's CRIT DMG increases by <color style='color:#f29e38;'> 45.0% </color>. This effect can stack up to <color style='color:#f29e38;'> 2.0 </color> time(s), lasting until after the character uses an attack."
         ],
         "SimpleDesc": [
-            "キャラが必殺技を発動した後、SPを消費する時に追加でSPを1消費したと見なされる。キャラが消費したSPが多いほど、会心ダメージがアップする。",
-            "キャラが必殺技を発動した後、SPを消費/回復する時に追加でSPを1消費/回復したと見なされる。キャラが消費/回復したSPが多いほど、会心ダメージがアップする。"
+            "After a character uses an Ultimate, when a Skill Point is consumed, it is considered as additionally consuming 1 Skill Point. The more Skill Points a character consumes, the higher their CRIT DMG.",
+            "After a character uses the Ultimate, consuming or recovering Skill Points will be considered as additionally consuming or recovering 1 Skill Point. The more Skill Points a character consumes or recovers, the higher their CRIT DMG."
         ],
         "Effects": []
     },
@@ -2614,14 +2614,14 @@ var _blessing = [
         "Path": 127,
         "Rarity": 2,
         "Icon": "/IconRoguePropagation05.png",
-        "Name": "腐植腫",
+        "Name": "Putrefaction Ulcer",
         "Desc": [
-            "「<u class='infou'>胞子</u>」が破裂した後の伝播回数が<color style='color:#f29e38;'> 2.0 </color>回になり、「<u class='infou'>胞子</u>」を持つ敵にも伝播できるようになる。",
-            "「<u class='infou'>胞子</u>」が破裂した後の伝播回数が<color style='color:#f29e38;'> 3.0 </color>回になり、「<u class='infou'>胞子</u>」を持つ敵にも伝播できるようになる。"
+            "Changes the number of times <u class='infou'>Spores</u> can spread after bursting to <color style='color:#f29e38;'> 2.0 </color> times. Can also spread to the original bearer of <u class='infou'>Spores</u>.",
+            "Changes the number of times <u class='infou'>Spores</u> can spread after bursting to <color style='color:#f29e38;'> 3.0 </color> times. Can also spread to the original bearer of <u class='infou'>Spores</u>."
         ],
         "SimpleDesc": [
-            "「<u class='infou'>胞子</u>」が破裂した後の伝播回数がアップし、自身にも伝播できるようになる。",
-            "「<u class='infou'>胞子</u>」が破裂した後の伝播回数がアップし、自身にも伝播できるようになる。"
+            "The number of times <u class='infou'>Spores</u> can spread after bursting increases. Can also spread to the original bearer.",
+            "The number of times <u class='infou'>Spores</u> can spread after bursting increases. Can also spread to the original bearer."
         ],
         "Effects": [
             60000017
@@ -2632,14 +2632,14 @@ var _blessing = [
         "Path": 127,
         "Rarity": 2,
         "Icon": "/IconRoguePropagation01.png",
-        "Name": "分解酵素",
+        "Name": "Lytic Enzyme",
         "Desc": [
-            "「<u class='infou'>胞子</u>」の破裂による与ダメージが、本来のダメージ<color style='color:#f29e38;'> 35.0% </color>分アップする。敵が倒された後、攻撃を受ける前に持っていた「<u class='infou'>胞子</u>」を隣接する敵に伝播する。",
-            "「<u class='infou'>胞子</u>」の破裂による与ダメージが、本来のダメージ<color style='color:#f29e38;'> 50.0% </color>分アップする。敵が倒された後、攻撃を受ける前に持っていた「<u class='infou'>胞子</u>」を他の敵に伝播する。"
+            "Increases the DMG caused by <u class='infou'>Spores</u> bursting. The DMG increased is equal to <color style='color:#f29e38;'> 35.0% </color> of the original DMG. After the target enemy was defeated, the <u class='infou'>Spores</u> they were carrying will spread to targets adjacent to them.",
+            "Increases the DMG caused by <u class='infou'>Spores</u> bursting. The DMG increased is equal to <color style='color:#f29e38;'> 50.0% </color> of the original DMG. After the target enemy was defeated, the <u class='infou'>Spores</u> they were carrying will spread to other enemy targets."
         ],
         "SimpleDesc": [
-            "「<u class='infou'>胞子</u>」の与ダメージがアップする。敵が倒された後、「<u class='infou'>胞子</u>」が隣接する敵に伝播する。",
-            "「<u class='infou'>胞子</u>」の与ダメージがアップする。敵が倒された後、「<u class='infou'>胞子</u>」が他の敵に伝播する。"
+            "Increases DMG dealt by <u class='infou'>Spores</u>. After an enemy is defeated, enemies adjacent to it will receive its <u class='infou'>Spores</u>.",
+            "Increases DMG dealt by <u class='infou'>Spores</u>. After an enemy is defeated, other enemies will receive its <u class='infou'>Spores</u>."
         ],
         "Effects": [
             60000017
@@ -2650,14 +2650,14 @@ var _blessing = [
         "Path": 127,
         "Rarity": 2,
         "Icon": "/IconRoguePropagation05.png",
-        "Name": "代謝腔",
+        "Name": "Metabolic Cavity",
         "Desc": [
-            "「<u class='infou'>胞子</u>」が1つ破裂するたびに、残りHP割合が最も低いキャラが自身の最大HP<color style='color:#f29e38;'> 10.0% </color>分のHPを回復する。",
-            "敵全体にある「<u class='infou'>胞子</u>」1つにつき、味方キャラの被ダメージ-<color style='color:#f29e38;'> 0.8% </color>。「<u class='infou'>胞子</u>」が破裂した後、残りHP割合が最も低いキャラが自身の最大HP<color style='color:#f29e38;'> 12.0% </color>分のHPを回復する。"
+            "For each <u class='infou'>Spore</u> that bursts, heals the character with the lowest HP by <color style='color:#f29e38;'> 10.0% </color> of their Max HP.",
+            "For each <u class='infou'>Spore</u> possessed by all enemies, reduces the DMG received by all allies by <color style='color:#f29e38;'> 0.8% </color>, After the <u class='infou'>Spores</u> burst, heals the ally with the lowest HP by <color style='color:#f29e38;'> 12.0% </color> of their Max HP."
         ],
         "SimpleDesc": [
-            "「<u class='infou'>胞子</u>」が破裂した後、残りHP割合が最も低いキャラのHPを回復する。",
-            "敵全体の「<u class='infou'>胞子</u>」総数に応じて、キャラの被ダメージをダウンする。「<u class='infou'>胞子</u>」が破裂した後、残りHP割合が最も低いキャラのHPを回復する。"
+            "After <u class='infou'>Spores</u> burst, restores the HP of the character with the lowest HP percentage.",
+            "Based on the total number of <u class='infou'>Spores</u> on enemies, lowers DMG received by a character. After <u class='infou'>Spores</u> burst, restores the HP of the character with the lowest HP percentage."
         ],
         "Effects": [
             60000017
@@ -2668,14 +2668,14 @@ var _blessing = [
         "Path": 127,
         "Rarity": 2,
         "Icon": "/IconRoguePropagation05.png",
-        "Name": "興奮腺",
+        "Name": "Excitatory Gland",
         "Desc": [
-            "通常攻撃を行った時、SPが0の場合、追加でSPを1回復する。",
-            "通常攻撃を行った時、SPが0の場合、追加でSPを1回復し、<color style='color:#f29e38;'> 50.0% </color>の固定確率でさらに1回復する。"
+            "If the team has 0 Skill Point when an ally uses their Basic ATK, additionally recovers 1 Skill Point.",
+            "If the Skill Point is 0 when using Basic ATK, additionally recovers 1 Skill Point and has a <color style='color:#f29e38;'> 50.0% </color> fixed chance of further recovering 1 Skill Point."
         ],
         "SimpleDesc": [
-            "通常攻撃を行った時、SPが0の場合、追加でSPを1回復する。",
-            "通常攻撃を行った時、SPが0の場合、追加でSPを1回復する。確率でさらにSPを1回復できる。"
+            "If the team has 0 Skill Point when an ally uses their Basic ATK, additionally recovers 1 Skill Point.",
+            "Upon using a Basic ATK, should your Skill Points be 0, you will additionally recover 1 Skill Point and have a random chance to recover another 1 thereafter."
         ],
         "Effects": []
     },
@@ -2684,14 +2684,14 @@ var _blessing = [
         "Path": 127,
         "Rarity": 2,
         "Icon": "/IconRoguePropagation05.png",
-        "Name": "裸脳質",
+        "Name": "Exposed Brain Matter",
         "Desc": [
-            "通常攻撃のダメージが隣接するランダムな敵単体に、本来のダメージ<color style='color:#f29e38;'> 30.0% </color>分のダメージを与える。",
-            "通常攻撃のダメージが隣接する敵に、本来のダメージ<color style='color:#f29e38;'> 35.0% </color>分のダメージを与える。"
+            "The DMG dealt by Basic ATK will deal DMG equal to <color style='color:#f29e38;'> 30.0% </color> of the original DMG to a random adjacent target.",
+            "The DMG dealt by Basic ATK will deal DMG equal to <color style='color:#f29e38;'> 35.0% </color> of the original DMG to adjacent targets."
         ],
         "SimpleDesc": [
-            "通常攻撃のダメージが隣接するランダムな敵単体に拡散する。",
-            "通常攻撃ダメージが隣接する敵に拡散する。"
+            "Basic ATKs will Blast a single random adjacent enemy.",
+            "Basic ATKs will Blast adjacent targets."
         ],
         "Effects": []
     },
@@ -2700,14 +2700,14 @@ var _blessing = [
         "Path": 127,
         "Rarity": 2,
         "Icon": "/IconRoguePropagation02.png",
-        "Name": "節関膜",
+        "Name": "Intersegmental Membrane",
         "Desc": [
-            "キャラがSPを1消費するごとに、被ダメージ-<color style='color:#f29e38;'> 8.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン持続。この効果は最大で<color style='color:#f29e38;'> 2.0 </color>層累積できる。",
-            "キャラがSPを1消費するごとに、被ダメージ-<color style='color:#f29e38;'> 8.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン持続。この効果は最大で<color style='color:#f29e38;'> 3.0 </color>層累積できる。"
+            "For each Skill Point a character consumes, the DMG received by them reduces by <color style='color:#f29e38;'> 8.0% </color> for <color style='color:#f29e38;'> 1.0 </color> turn(s). This effect can be stacked up to <color style='color:#f29e38;'> 2.0 </color> time(s).",
+            "For each Skill Point a character consumes, the DMG received by them reduces by <color style='color:#f29e38;'> 8.0% </color> for <color style='color:#f29e38;'> 1.0 </color> turn(s). This effect can be stacked up to <color style='color:#f29e38;'> 3.0 </color> time(s)."
         ],
         "SimpleDesc": [
-            "キャラが消費したSPが多いほど、被ダメージがダウンする。",
-            "キャラが消費したSPが多いほど、被ダメージがダウンする。"
+            "The more Skill Points a character consumes, the lower the DMG they receive.",
+            "The more Skill Points a character consumes, the lower the DMG they receive."
         ],
         "Effects": []
     },
@@ -2716,14 +2716,14 @@ var _blessing = [
         "Path": 127,
         "Rarity": 2,
         "Icon": "/IconRoguePropagation01.png",
-        "Name": "触媒",
+        "Name": "Catalyst",
         "Desc": [
-            "キャラが戦闘スキルを発動した後、その戦闘スキルで攻撃を行わなかった場合、味方全体の与ダメージ+<color style='color:#f29e38;'> 20.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。この効果は最大で<color style='color:#f29e38;'> 3.0 </color>回累積できる。",
-            "キャラが戦闘スキルを発動した後、その戦闘スキルで攻撃を行わなかった場合、味方全体の与ダメージ+<color style='color:#f29e38;'> 30.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。この効果は最大で<color style='color:#f29e38;'> 3.0 </color>回累積できる。"
+            "After a character uses their Skill and if the Skill did not unleash an attack, all allies' DMG dealt increases by <color style='color:#f29e38;'> 20.0% </color> for <color style='color:#f29e38;'> 1.0 </color> turn(s). This effect can be stacked up to <color style='color:#f29e38;'> 3.0 </color> time(s).",
+            "After a character uses their Skill and if the Skill did not unleash an attack, all allies' DMG dealt increases by <color style='color:#f29e38;'> 30.0% </color> for <color style='color:#f29e38;'> 1.0 </color> turn(s). This effect can be stacked up to <color style='color:#f29e38;'> 3.0 </color> time(s)."
         ],
         "SimpleDesc": [
-            "キャラが戦闘スキルを発動した後、その戦闘スキルで攻撃を行わなかった場合、味方全体の与ダメージをアップする。",
-            "キャラが戦闘スキルを発動した後、その戦闘スキルで攻撃を行わなかった場合、味方全体の与ダメージをアップする。"
+            "If, after a character uses their Skill, the Skill does not initiate an attack, increases the DMG of all allies.",
+            "If, after a character uses their Skill, the Skill does not initiate an attack, increases the DMG of all allies."
         ],
         "Effects": []
     },
@@ -2732,14 +2732,14 @@ var _blessing = [
         "Path": 127,
         "Rarity": 1,
         "Icon": "/IconRoguePropagation01.png",
-        "Name": "骨刃",
+        "Name": "Osseus Blade",
         "Desc": [
-            "所持する「繁殖」の祝福1個につき、キャラの通常攻撃の与ダメージ+<color style='color:#f29e38;'> 9.0% </color>、この効果は最大で<color style='color:#f29e38;'> 6.0 </color>層累積できる。",
-            "所持する「繁殖」の祝福1個につき、キャラの通常攻撃の与ダメージ+<color style='color:#f29e38;'> 12.0% </color>、この効果は最大で<color style='color:#f29e38;'> 9.0 </color>層累積できる。"
+            "For each Blessing of Propagation in possession, increases all characters' Basic ATK DMG by <color style='color:#f29e38;'> 9.0% </color>. This effect can stacked up to <color style='color:#f29e38;'> 6.0 </color> time(s).",
+            "For each Blessing of Propagation in possession, increases all characters' Basic ATK DMG by <color style='color:#f29e38;'> 12.0% </color>. This effect can stacked up to <color style='color:#f29e38;'> 9.0 </color> time(s)."
         ],
         "SimpleDesc": [
-            "「繁殖」の祝福の数が多いほど、通常攻撃の与ダメージアップ。",
-            "「繁殖」の祝福の数が多いほど、通常攻撃の与ダメージアップ。"
+            "The more Blessings of Propagation the team has, the higher Basic ATK DMG becomes.",
+            "The more Blessings of Propagation the team has, the higher Basic ATK DMG becomes."
         ],
         "Effects": []
     },
@@ -2748,14 +2748,14 @@ var _blessing = [
         "Path": 127,
         "Rarity": 1,
         "Icon": "/IconRoguePropagation01.png",
-        "Name": "脊刺",
+        "Name": "Spinal Spur",
         "Desc": [
-            "キャラの通常攻撃の会心率+<color style='color:#f29e38;'> 24.0% </color>。",
-            "キャラの通常攻撃の会心率+<color style='color:#f29e38;'> 36.0% </color>。"
+            "Characters' Basic ATK CRIT Rate increases by <color style='color:#f29e38;'> 24.0% </color>.",
+            "Characters' Basic ATK CRIT Rate increases by <color style='color:#f29e38;'> 36.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラの通常攻撃の会心率アップ。",
-            "キャラの通常攻撃の会心率アップ。"
+            "Increases the CRIT Rate of Characters' Basic ATK.",
+            "Increases the CRIT Rate of Characters' Basic ATK."
         ],
         "Effects": []
     },
@@ -2764,14 +2764,14 @@ var _blessing = [
         "Path": 127,
         "Rarity": 1,
         "Icon": "/IconRoguePropagation01.png",
-        "Name": "口針",
+        "Name": "Channeled Needle",
         "Desc": [
-            "キャラの通常攻撃の会心ダメージ+<color style='color:#f29e38;'> 40.0% </color>。",
-            "キャラの通常攻撃の会心ダメージ+<color style='color:#f29e38;'> 60.0% </color>。"
+            "Characters' Basic ATK CRIT DMG increases by <color style='color:#f29e38;'> 40.0% </color>.",
+            "Characters' Basic ATK CRIT DMG increases by <color style='color:#f29e38;'> 60.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラの通常攻撃の会心ダメージアップ。",
-            "キャラの通常攻撃の会心ダメージアップ。"
+            "Increases the CRIT DMG of Characters' Basic ATK",
+            "Increases the CRIT DMG of Characters' Basic ATK"
         ],
         "Effects": []
     },
@@ -2780,14 +2780,14 @@ var _blessing = [
         "Path": 127,
         "Rarity": 1,
         "Icon": "/IconRoguePropagation02.png",
-        "Name": "結膜",
+        "Name": "Conjunctiva",
         "Desc": [
-            "キャラが通常攻撃を行った後、防御力+<color style='color:#f29e38;'> 40.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
-            "キャラが通常攻撃を行った後、防御力+<color style='color:#f29e38;'> 40.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+            "After characters use Basic ATKs, their DEF increases by <color style='color:#f29e38;'> 40.0% </color> for <color style='color:#f29e38;'> 1.0 </color> turn(s).",
+            "After characters use Basic ATKs, their DEF increases by <color style='color:#f29e38;'> 40.0% </color> for <color style='color:#f29e38;'> 2.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "キャラが通常攻撃を行った後、防御力がアップする。",
-            "キャラが通常攻撃を行った後、防御力がアップする。"
+            "When a character uses a Basic ATK, their DEF increases.",
+            "When a character uses a Basic ATK, their DEF increases."
         ],
         "Effects": []
     },
@@ -2796,14 +2796,14 @@ var _blessing = [
         "Path": 127,
         "Rarity": 1,
         "Icon": "/IconRoguePropagation03.png",
-        "Name": "鱗翅",
+        "Name": "Scaled Wing",
         "Desc": [
-            "キャラが通常攻撃を行った後、速度+<color style='color:#f29e38;'> 16.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。",
-            "キャラが通常攻撃を行った後、速度+<color style='color:#f29e38;'> 16.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+            "After characters use Basic ATKs, their SPD increases by <color style='color:#f29e38;'> 16.0% </color> for <color style='color:#f29e38;'> 1.0 </color> turn(s).",
+            "After characters use Basic ATKs, their SPD increases by <color style='color:#f29e38;'> 16.0% </color> for <color style='color:#f29e38;'> 2.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "キャラが通常攻撃を行った後、速度がアップする。",
-            "キャラが通常攻撃を行った後、速度がアップする。"
+            "When a character launches a Basic ATK, their SPD increases.",
+            "When a character launches a Basic ATK, their SPD increases."
         ],
         "Effects": []
     },
@@ -2812,14 +2812,14 @@ var _blessing = [
         "Path": 127,
         "Rarity": 1,
         "Icon": "/IconRoguePropagation05.png",
-        "Name": "複眼",
+        "Name": "Compound Eye",
         "Desc": [
-            "戦闘に入った後、味方単体が行動した後にSPを1回復する。この効果は味方全体で<color style='color:#f29e38;'> 3.0 </color>回まで発動できる。",
-            "戦闘に入った後、味方単体が行動した後にSPを1回復する。この効果は味方全体で<color style='color:#f29e38;'> 5.0 </color>回まで発動できる。"
+            "After entering battle, recovers 1 Skill Point after each ally's turn. This effect can be triggered up to <color style='color:#f29e38;'> 3.0 </color> time(s) across all allies.",
+            "After entering battle, recovers 1 Skill Point after each ally's turn. This effect can be triggered up to <color style='color:#f29e38;'> 5.0 </color> time(s) across all allies."
         ],
         "SimpleDesc": [
-            "戦闘に入った後、味方の<color style='color:#f29e38;'> 3.0 </color>回目までの行動の後にSPを回復する。",
-            "戦闘に入った後、味方の<color style='color:#f29e38;'> 5.0 </color>回目までの行動の後にSPを回復する。"
+            "After entering battle, allies will recover Skill Points during the first <color style='color:#f29e38;'> 3.0 </color> actions.",
+            "After entering battle, allies will recover Skill Points during the first <color style='color:#f29e38;'> 5.0 </color> actions."
         ],
         "Effects": []
     },
@@ -2828,14 +2828,14 @@ var _blessing = [
         "Path": 127,
         "Rarity": 1,
         "Icon": "/IconRoguePropagation05.png",
-        "Name": "胞子嚢",
+        "Name": "Sporangium",
         "Desc": [
-            "キャラがSPを1消費するたびに、さらにEPを<color style='color:#f29e38;'> 3.0 </color>回復する。",
-            "キャラがSPを1消費するたびに、さらにEPを<color style='color:#f29e38;'> 4.0 </color>回復する。"
+            "For each Skill Point a character consumes, the character regenerates <color style='color:#f29e38;'> 3.0 </color> extra Energy.",
+            "For each Skill Point a character consumes, the character regenerates <color style='color:#f29e38;'> 4.0 </color> extra Energy."
         ],
         "SimpleDesc": [
-            "キャラがSPを消費した時、EPを回復する。",
-            "キャラがSPを消費した時、EPを回復する。"
+            "Characters regenerate Energy when consuming Skill Points.",
+            "Characters regenerate Energy when consuming Skill Points."
         ],
         "Effects": []
     },
@@ -2844,14 +2844,14 @@ var _blessing = [
         "Path": 127,
         "Rarity": 1,
         "Icon": "/IconRoguePropagation05.png",
-        "Name": "液嚢",
+        "Name": "Vesicle",
         "Desc": [
-            "キャラがSPを1消費するたびに、最大HP<color style='color:#f29e38;'> 10.0% </color>分のHPを回復する。",
-            "キャラがSPを1消費するたびに、最大HP<color style='color:#f29e38;'> 15.0% </color>分のHPを回復する。"
+            "For each Skill Point a character consumes, the character restores HP equal to <color style='color:#f29e38;'> 10.0% </color> of their Max HP.",
+            "For each Skill Point a character consumes, the character restores HP equal to <color style='color:#f29e38;'> 15.0% </color> of their Max HP."
         ],
         "SimpleDesc": [
-            "キャラがSPを消費した時、HPを回復する。",
-            "キャラがSPを消費した時、HPを回復する。"
+            "Characters restore HP when consuming Skill Points",
+            "Characters restore HP when consuming Skill Points"
         ],
         "Effects": []
     },
@@ -2860,12 +2860,12 @@ var _blessing = [
         "Path": 120,
         "Rarity": 3,
         "Icon": "/IconRogueKnight06.png",
-        "Name": "反響交錯：トリミング加工",
+        "Name": "Resonance Interplay: Spiked Armor",
         "Desc": [
-            "運命の反響「存護」は 150% の基礎確率でターゲットを裂創状態にする、<color style='color:#f29e38;'> 2.0 </color>ターン継続。裂創状態の敵はターンが回ってくるたびに、自身の最大HP<color style='color:#f29e38;'> 12.0% </color>分の物理持続ダメージを受ける。この持続ダメージは味方全体の総バリア耐久値の<color style='color:#f29e38;'> 250.0% </color>を超えない。"
+            "There is a  150%  base chance for Path Resonance: Preservation to inflict Bleed on the attacked target for <color style='color:#f29e38;'> 2.0 </color> turn(s). Bleeding enemies will take Physical DoT equal to <color style='color:#f29e38;'> 12.0% </color> of their Max HP at the start of each turn. This DMG cannot exceed <color style='color:#f29e38;'> 250.0% </color> of the total amount of Shield effect currently active on all allies."
         ],
         "SimpleDesc": [
-            "運命の反響を発動した後、高確率で敵を裂創状態にする。裂創ダメージは味方全体の総バリア耐久値の一定割合を超えない。"
+            "After using a Path Resonance, there is a high chance of applying Bleed to the enemy. DMG dealt is based on the total Shield on all allies."
         ],
         "Effects": []
     },
@@ -2874,12 +2874,12 @@ var _blessing = [
         "Path": 120,
         "Rarity": 3,
         "Icon": "/IconRogueKnight07.png",
-        "Name": "反響交錯：低温脆性",
+        "Name": "Resonance Interplay: Cold Snap",
         "Desc": [
-            "運命の反響「存護」が凍結状態の敵を攻撃した時、与ダメージ+<color style='color:#f29e38;'> 80.0% </color>。さらに敵の凍結状態を解除する。「<u class='infou'>離神</u>」状態は解除されない。"
+            "When attacking Frozen enemy targets with Path Resonance: Preservation, the DMG dealt increases by <color style='color:#f29e38;'> 80.0% </color> and the Freeze status on the enemy targets is removed. <u class='infou'>Dissociation</u> will not be removed by this effect."
         ],
         "SimpleDesc": [
-            "凍結状態の敵に対する運命の反響「存護」の与ダメージがアップし、その凍結状態を解除する。"
+            "Increases DMG dealt by Path Resonance: Preservation to Frozen enemies and dispels their Freeze status."
         ],
         "Effects": [
             60000002
@@ -2890,12 +2890,12 @@ var _blessing = [
         "Path": 121,
         "Rarity": 3,
         "Icon": "/IconRogueMemory07.png",
-        "Name": "反響交錯：顔、村",
+        "Name": "Resonance Interplay: Faces Places",
         "Desc": [
-            "運命の反響による凍結状態が敵に解除または抵抗された時、 150% の基礎確率でターゲットの全耐性-<color style='color:#f29e38;'> 15.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。味方それぞれがHPを1%を失うごとに、さらにターゲットの全耐性-<color style='color:#f29e38;'> 0.0% </color>。"
+            "When the Freeze effect caused by Path Resonance is dispelled or resisted by enemy targets, there is a  150%  base chance of lowering the target's All-Type RES by <color style='color:#f29e38;'> 15.0% </color> for <color style='color:#f29e38;'> 2.0 </color> turn(s). For every 1% HP that each ally has lost, the target's All-Type RES is additionally lowered by <color style='color:#f29e38;'> 0.0% </color>."
         ],
         "SimpleDesc": [
-            "運命の反響の凍結状態が解除、または抵抗された時、味方全体の失ったHPに応じて敵の全耐性をダウンする。"
+            "When the Freeze effect of a Path Resonance is dispelled or resisted, reduces the enemy target(s)' All-Type RES based on the total lost HP of all team members."
         ],
         "Effects": []
     },
@@ -2904,12 +2904,12 @@ var _blessing = [
         "Path": 121,
         "Rarity": 3,
         "Icon": "/IconRogueMemory06.png",
-        "Name": "反響交錯：霧の中の風景",
+        "Name": "Resonance Interplay: Landscape in the Mist",
         "Desc": [
-            "運命の反響による凍結状態が敵に解除または抵抗された時、 150% の基礎確率でターゲットの速度-<color style='color:#f29e38;'> 15.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+            "When the Freeze effect caused by Path Resonance is dispelled or resisted by enemy targets, there is a  150%  base chance of decreasing the target's SPD by <color style='color:#f29e38;'> 15.0% </color> for <color style='color:#f29e38;'> 2.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "運命の反響の凍結状態が解除、または抵抗された時、高確率で敵の速度をダウンする。"
+            "When the Freeze effect of a Path Resonance is dispelled or resisted, there is a high chance of reducing the enemy's SPD."
         ],
         "Effects": []
     },
@@ -2918,12 +2918,12 @@ var _blessing = [
         "Path": 122,
         "Rarity": 3,
         "Icon": "/IconRogueWarlock06.png",
-        "Name": "反響交錯：森の中の道",
+        "Name": "Resonance Interplay: Off the Beaten Track",
         "Desc": [
-            "運命の反響を発動した後、敵にある燃焼/感電/裂創/風化状態の内1種につき、味方全体の行動順が<color style='color:#f29e38;'> 4.0% </color>早まる。"
+            "After using a Path Resonance, for every type of debuff (out of Burn, Shock, Bleed, and Wind Shear) the enemy target is currently inflicted with, Advance Forward all allies' actions by <color style='color:#f29e38;'> 4.0% </color>."
         ],
         "SimpleDesc": [
-            "運命の反響を発動した後、敵にある燃焼/感電/裂創/風化状態の内1種につき、味方全体の行動順を早める。"
+            "After using a Path Resonance, for every type of debuff (out of Burn, Shock, Bleed, and Wind Shear) the enemy target is currently inflicted with, Advance Forward all allies' actions."
         ],
         "Effects": []
     },
@@ -2932,12 +2932,12 @@ var _blessing = [
         "Path": 122,
         "Rarity": 3,
         "Icon": "/IconRogueWarlock07.png",
-        "Name": "反響交錯：白夜",
+        "Name": "Resonance Interplay: White Nights",
         "Desc": [
-            "キャラが通常攻撃を行った後、攻撃した敵が現在受けている、運命の反響「虚無」が付与したすべての持続ダメージ系デバフが、本来のダメージ<color style='color:#f29e38;'> 40.0% </color>分のダメージを発生する。"
+            "A character's Basic ATK can cause all DoTs currently applied on the target via Path Resonance: Nihility to immediately deal DMG equivalent to <color style='color:#f29e38;'> 40.0% </color> of these statuses' original DMG."
         ],
         "SimpleDesc": [
-            "通常攻撃によって、運命の反響「虚無」が付与した持続ダメージ系デバフがダメージを発生する。"
+            "Basic ATK can additionally trigger the DoT of Path Resonance: Nihility."
         ],
         "Effects": []
     },
@@ -2946,12 +2946,12 @@ var _blessing = [
         "Path": 123,
         "Rarity": 3,
         "Icon": "/IconRoguePirest07.png",
-        "Name": "反響交錯：先に山を照らす",
+        "Name": "Resonance Interplay: Mountain High",
         "Desc": [
-            "キャラが運命の反響による治癒を受けた後、治癒量が超過した場合、SPを1回復する。この効果は運命の反響を発動するたびに1回まで発動できる。効果を発動した後、味方全体の与ダメージ+<color style='color:#f29e38;'> 30.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。この効果は最大で<color style='color:#f29e38;'> 2.0 </color>回累積できる。"
+            "After a character has their HP restored via Path Resonance and if the healing amount exceeds the maximum HP, recover 1 Skill Point. This effect can only trigger 1 time per Path Resonance use. After triggering this effect, all DMG dealt by all allies is increased by <color style='color:#f29e38;'> 30.0% </color> for <color style='color:#f29e38;'> 2.0 </color> turns. This effect can stack up to <color style='color:#f29e38;'> 2.0 </color> time(s)."
         ],
         "SimpleDesc": [
-            "運命の反響の治癒量が超過した場合、SPを1回復し、味方全体の与ダメージをアップする。"
+            "When a Path Resonance overheals, recovers 1 Skill Point and increases all allies' DMG."
         ],
         "Effects": []
     },
@@ -2960,12 +2960,12 @@ var _blessing = [
         "Path": 123,
         "Rarity": 3,
         "Icon": "/IconRoguePirest06.png",
-        "Name": "反響交錯：センダンの薪尽きる",
+        "Name": "Resonance Interplay: Nullifying Ardor",
         "Desc": [
-            "運命の反響を発動した後、味方全体の弱点撃破効率+<color style='color:#f29e38;'> 15.0% </color>、撃破特効+<color style='color:#f29e38;'> 50.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。この効果は最大で<color style='color:#f29e38;'> 2.0 </color>回累積できる。"
+            "After using Path Resonance, all allies' Weakness Break Efficiency increases by <color style='color:#f29e38;'> 15.0% </color> and Break Effect increases by <color style='color:#f29e38;'> 50.0% </color>. This effect lasts for <color style='color:#f29e38;'> 2.0 </color> turn(s) and stacks up to <color style='color:#f29e38;'> 2.0 </color> time(s)."
         ],
         "SimpleDesc": [
-            "運命の反響を発動した後、味方全体の弱点撃破効率と撃破特効をアップする。"
+            "After using a Path Resonance, increases all allies' Weakness Break efficiency and Break Effect."
         ],
         "Effects": []
     },
@@ -2974,12 +2974,12 @@ var _blessing = [
         "Path": 124,
         "Rarity": 3,
         "Icon": "/IconRogueRogue07.png",
-        "Name": "反響交錯：足元の突風",
+        "Name": "Resonance Interplay: Startling Breeze",
         "Desc": [
-            "運命の反響を発動した後、味方全体の速度+<color style='color:#f29e38;'> 25.0 </color>、この効果はキャラが召喚したターゲットにも有効、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+            "After using Path Resonance, all allies' SPD increases by <color style='color:#f29e38;'> 25.0 </color> for <color style='color:#f29e38;'> 2.0 </color> turn(s). This effect also applies to units summoned by allies."
         ],
         "SimpleDesc": [
-            "運命の反響を発動した後、味方全体の速度をアップする。この効果はキャラが召喚したターゲットにも有効。"
+            "After using a Path Resonance, increases all allies' SPD. This effect also applies to units summoned by allies."
         ],
         "Effects": []
     },
@@ -2988,12 +2988,12 @@ var _blessing = [
         "Path": 124,
         "Rarity": 3,
         "Icon": "/IconRogueRogue06.png",
-        "Name": "反響交錯：恒星ストリーム",
+        "Name": "Resonance Interplay: Shooting Starfire",
         "Desc": [
-            "運命の反響が敵を倒した後、味方全体のHPをそれぞれの最大HP<color style='color:#f29e38;'> 50.0% </color>分回復する。"
+            "After enemy target(s) are defeated by a Path Resonance, restores all allies' HP equal to <color style='color:#f29e38;'> 50.0% </color> of their respective Max HP."
         ],
         "SimpleDesc": [
-            "運命の反響で敵を倒した後、味方全体のHPを回復する。"
+            "After a Path Resonance defeats an enemy, restores all allies' HP."
         ],
         "Effects": []
     },
@@ -3002,12 +3002,12 @@ var _blessing = [
         "Path": 125,
         "Rarity": 3,
         "Icon": "/IconRogueWarrior07.png",
-        "Name": "反響交錯：準惑星帯",
+        "Name": "Resonance Interplay: Substellar Belt",
         "Desc": [
-            "運命の反響を発動すると、残りHPが<color style='color:#f29e38;'> 50.0% </color>未満のキャラに対して、そのキャラの最大HP<color style='color:#f29e38;'> 40.0% </color>分の耐久値を持つバリアを付与する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+            "Using Path Resonance will cause any character with current HP percentage lower than <color style='color:#f29e38;'> 50.0% </color> to gain a Shield equal to <color style='color:#f29e38;'> 40.0% </color> of their Max HP, lasting for <color style='color:#f29e38;'> 2.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "運命の反響を発動した後、残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の味方にバリアを付与する。"
+            "After using a Path Resonance, grants a Shield to a character with current HP percentage lower than <color style='color:#f29e38;'> 50.0% </color>."
         ],
         "Effects": []
     },
@@ -3016,12 +3016,12 @@ var _blessing = [
         "Path": 125,
         "Rarity": 3,
         "Icon": "/IconRogueWarrior06.png",
-        "Name": "反響交錯：零歳主系列",
+        "Name": "Resonance Interplay: Zero Age Main Sequence",
         "Desc": [
-            "キャラが追加攻撃を行った後、運命の残響のRPを<color style='color:#f29e38;'> 5.0% </color>回復する。キャラの残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の場合、さらに運命の反響のRPを<color style='color:#f29e38;'> 5.0% </color>回復する。"
+            "When a character launches a follow-up attack, regenerates <color style='color:#f29e38;'> 5.0% </color> Energy for Path Resonance. If the character's current HP percentage is lower than <color style='color:#f29e38;'> 50.0% </color>, additionally regenerates <color style='color:#f29e38;'> 5.0% </color> Energy for Path Resonance."
         ],
         "SimpleDesc": [
-            "キャラが追加攻撃を行った時、RPを回復する。そのキャラの残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の場合、RP回復量がアップする。"
+            "When a character launches a follow-up attack, Path Resonance regenerates Energy. If the character's HP is lower than <color style='color:#f29e38;'> 50.0% </color>, increases the amount of Energy regenerated."
         ],
         "Effects": []
     },
@@ -3030,12 +3030,12 @@ var _blessing = [
         "Path": 126,
         "Rarity": 3,
         "Icon": "/IconRogueJoy07.png",
-        "Name": "反響交錯：アンコウの味",
+        "Name": "Resonance Interplay: The Taste of Anglerfish",
         "Desc": [
-            "運命の反響「愉悦」がダメージを与えた時、ランダムな味方1名のデバフを1つ解除する。"
+            "When Path Resonance: Elation deals DMG, randomly dispels 1 debuff on 1 ally."
         ],
         "SimpleDesc": [
-            "運命の反響「愉悦」がダメージを与えた時、ランダムキャラのデバフを解除する。"
+            "When Path Resonance: Elation deals DMG, randomly dispels the debuffs on a character."
         ],
         "Effects": []
     },
@@ -3044,12 +3044,12 @@ var _blessing = [
         "Path": 126,
         "Rarity": 3,
         "Icon": "/IconRogueJoy06.png",
-        "Name": "反響交錯：氷の棺とモルモット",
+        "Name": "Resonance Interplay: Guinea Pig in Ice Coffin",
         "Desc": [
-            "運命の反響「愉悦」が氷属性ダメージを与えた時、 150% の基礎確率で敵を凍結状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
+            "When Path Resonance: Elation deals Ice DMG, there is a  150%  base chance to Freeze the enemy target for <color style='color:#f29e38;'> 1.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "運命の反響「愉悦」が氷属性ダメージを与えた時、高確率で敵を凍結状態にする。"
+            "When Path Resonance: Elation deals Ice DMG, there is a high chance to Freeze the enemy."
         ],
         "Effects": []
     },
@@ -3058,12 +3058,12 @@ var _blessing = [
         "Path": 127,
         "Rarity": 3,
         "Icon": "/IconRoguePropagation07.png",
-        "Name": "反響交錯：重複像眼",
+        "Name": "Resonance Interplay: Superposition Eye",
         "Desc": [
-            "運命の反響を発動した後、指定した味方単体は持続ダメージ以外のすべてのダメージを防ぐ。この効果は攻撃を受けた後に解除される。その味方の残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の場合、運命の反響と共鳴した時に追加でSPを<color style='color:#f29e38;'> 1.0 </color>回復する。"
+            "After using Path Resonance, nullifies all DMG received by a single target ally except DoT. This status is dispelled after being attacked. If the target ally's current HP percentage is lower than <color style='color:#f29e38;'> 50.0% </color> when Path Resonance is used, it will additionally recover <color style='color:#f29e38;'> 1.0 </color> Skill Point(s)."
         ],
         "SimpleDesc": [
-            "運命の反響を発動した後、指定した味方単体が攻撃を1回防げるようになる。その味方の残りHPが<color style='color:#f29e38;'> 50.0% </color>未満の場合、SPを<color style='color:#f29e38;'> 1.0 </color>回復する。"
+            "After using a Path Resonance, make a target ally able to Block 1 attack. If that ally's HP is lower than <color style='color:#f29e38;'> 50.0% </color>, recover <color style='color:#f29e38;'> 1.0 </color> Skill Point(s)."
         ],
         "Effects": []
     },
@@ -3072,12 +3072,12 @@ var _blessing = [
         "Path": 127,
         "Rarity": 3,
         "Icon": "/IconRoguePropagation06.png",
-        "Name": "反響交錯：菌膜付着",
+        "Name": "Resonance Interplay: Adherent Microbial Mat",
         "Desc": [
-            "運命の反響を発動した時、指定した味方単体が自身の最大HP<color style='color:#f29e38;'> 60.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 3.0 </color>ターン継続。"
+            "When using Path Resonance, a single target ally gain a Shield equal to <color style='color:#f29e38;'> 60.0% </color> of Max HP, lasting for <color style='color:#f29e38;'> 3.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "運命の反響を発動した時、指定した味方単体にバリアを付与する。"
+            "When using a Path Resonance, grants Shield to a target ally."
         ],
         "Effects": []
     },
@@ -3086,12 +3086,12 @@ var _blessing = [
         "Path": 128,
         "Rarity": 3,
         "Icon": "/BgPathsnMage.png",
-        "Name": "運命の反響：「知恵」",
+        "Name": "Path Resonance: \"Erudition\"",
         "Desc": [
-            "RPを 100 消費してスキルを発動できる。「知恵」の運命と共鳴し、最大HPが最も高い敵を他の敵と接続し、敵全体を「<u class='infou'>シナプス共鳴</u>」状態にする。敵全体に虚数属性ダメージを与える。"
+            "Consume  100  Energy to resonate with the Path of Erudition. Path Resonance links the enemy with the highest Max HP with other enemies, inflicting <u class='infou'>Synapse Resonance</u> on all enemies and dealing Imaginary DMG to them."
         ],
         "SimpleDesc": [
-            "運命の反響を発動した後、敵全体を「<u class='infou'>シナプス共鳴</u>」状態にし、敵全体に虚数属性ダメージを与える。"
+            "Path Resonance inflicts <u class='infou'>Synapse Resonance</u> on all enemies and deal Imaginary DMG to them."
         ],
         "Effects": [
             61000043
@@ -3102,12 +3102,12 @@ var _blessing = [
         "Path": 128,
         "Rarity": 3,
         "Icon": "/IconRogueMage01.png",
-        "Name": "反響構音：メルトダウン",
+        "Name": "Resonance Formation: Melt Core",
         "Desc": [
-            "「<u class='infou'>シナプス共鳴</u>」状態の敵が必殺技を受けた後、最大HPが最も高い敵に対するダメージ基礎値が、キャラの攻撃力<color style='color:#f29e38;'> 50.0% </color>分アップする。"
+            "When an enemy target with <u class='infou'>Synapse Resonance</u> is attacked by Ultimate, the enemy target with the highest Max HP takes increased DMG equal to <color style='color:#f29e38;'> 50.0% </color> of the attacking character's ATK."
         ],
         "SimpleDesc": [
-            "「<u class='infou'>シナプス共鳴</u>」が必殺技によって触発された時、最大HPが最も高い敵に対するダメージ基礎値がアップする。"
+            "When <u class='infou'>Synapse Resonance</u> is triggered by an Ultimate, it will deal more DMG to the enemy with the highest Max HP."
         ],
         "Effects": [
             61000043
@@ -3118,12 +3118,12 @@ var _blessing = [
         "Path": 128,
         "Rarity": 3,
         "Icon": "/IconRogueMage01.png",
-        "Name": "反響構音：連帯伝染",
+        "Name": "Resonance Formation: Chain Contagion",
         "Desc": [
-            "「<u class='infou'>シナプス共鳴</u>」状態の敵が倒された後、さらに効果を<color style='color:#f29e38;'> 2.0 </color>回発動する。"
+            "When characters defeat an enemy with <u class='infou'>Synapse Resonance</u>, the effect is additionally triggered for <color style='color:#f29e38;'> 2.0 </color> time(s)."
         ],
         "SimpleDesc": [
-            "「<u class='infou'>シナプス共鳴</u>」状態の敵が倒された後、さらに効果を<color style='color:#f29e38;'> 2.0 </color>回発動する。"
+            "When characters defeat an enemy with <u class='infou'>Synapse Resonance</u>, the effect is additionally triggered for <color style='color:#f29e38;'> 2.0 </color> time(s)."
         ],
         "Effects": [
             61000043
@@ -3134,12 +3134,12 @@ var _blessing = [
         "Path": 128,
         "Rarity": 3,
         "Icon": "/IconRogueMage03.png",
-        "Name": "反響構音：ミーム遡及",
+        "Name": "Resonance Formation: Memetic Inversion",
         "Desc": [
-            "敵が出現した時、運命の反響のRPを、各キャラの最大EPの合計<color style='color:#f29e38;'> 5.0% </color>分回復する。"
+            "When an enemy target appears, regenerates Path Resonance Energy equal to <color style='color:#f29e38;'> 5.0% </color> of the combined Max Energy of all characters."
         ],
         "SimpleDesc": [
-            "敵が出現した時、運命の反響のRPを回復する。"
+            "Regenerates Path Resonance Energy upon encountering enemies."
         ],
         "Effects": []
     },
@@ -3148,14 +3148,14 @@ var _blessing = [
         "Path": 128,
         "Rarity": 3,
         "Icon": "/IconRogueMage03.png",
-        "Name": "BCI -34 型灰白質",
+        "Name": "BCI -34  Gray Matter",
         "Desc": [
-            "戦闘に入る時、「<u class='infou'>缶詰の脳</u>」を<color style='color:#f29e38;'> 65.0% </color>チャージする。キャラが敵を弱点撃破した後、「<u class='infou'>缶詰の脳</u>」を<color style='color:#f29e38;'> 35.0% </color>チャージする。",
-            "戦闘に入る時、「<u class='infou'>缶詰の脳</u>」を<color style='color:#f29e38;'> 100.0% </color>チャージする。キャラが敵を弱点撃破した時、「<u class='infou'>缶詰の脳</u>」を<color style='color:#f29e38;'> 40.0% </color>チャージする。キャラが弱点撃破状態の敵に攻撃を行う時、「<u class='infou'>缶詰の脳</u>」を<color style='color:#f29e38;'> 5.0% </color>チャージする。この効果は1回の攻撃で、敵それぞれにつき1回まで発動できる。"
+            "When entering battle, charges the <u class='infou'>Brain in a Vat</u> by <color style='color:#f29e38;'> 65.0% </color>. Breaking an enemy's Weakness charges the <u class='infou'>Brain in a Vat</u> by <color style='color:#f29e38;'> 35.0% </color>.",
+            "When entering battle, charges <u class='infou'>Brain in a Vat</u> by <color style='color:#f29e38;'> 100.0% </color>. Breaking an enemy's Weakness or attacking Weakness Broken enemies will charge <u class='infou'>Brain in a Vat</u> by <color style='color:#f29e38;'> 40.0% </color> or <color style='color:#f29e38;'> 5.0% </color> respectively. This effect can only be triggered once by each enemy during each attack."
         ],
         "SimpleDesc": [
-            "戦闘に入る時、「<u class='infou'>缶詰の脳</u>」をチャージする。キャラが敵を弱点撃破した後、「<u class='infou'>缶詰の脳</u>」をチャージする。",
-            "戦闘に入る時、「<u class='infou'>缶詰の脳</u>」をチャージする。キャラが敵を弱点撃破、または弱点撃破状態の敵に攻撃を行う時、「<u class='infou'>缶詰の脳</u>」をチャージする。"
+            "When entering battle, charges the <u class='infou'>Brain in a Vat</u>. Breaking an enemy's Weakness charges the <u class='infou'>Brain in a Vat</u>.",
+            "When entering battle, charges the <u class='infou'>Brain in a Vat</u>. Breaking an enemy's Weakness or attacking Weakness Broken enemies charges the <u class='infou'>Brain in a Vat</u>."
         ],
         "Effects": [
             61000044
@@ -3166,14 +3166,14 @@ var _blessing = [
         "Path": 128,
         "Rarity": 3,
         "Icon": "/IconRogueMage03.png",
-        "Name": "SMR-2型扁桃体",
+        "Name": "SMR-2 Amygdala",
         "Desc": [
-            "キャラが敵にHPが0になる攻撃を与えた時、「<u class='infou'>缶詰の脳</u>」を<color style='color:#f29e38;'> 50.0% </color>チャージする。",
-            "キャラが敵にHPが0になる攻撃を与えた時、「<u class='infou'>缶詰の脳</u>」を<color style='color:#f29e38;'> 50.0% </color>チャージする。「<u class='infou'>缶詰の脳</u>」のチャージが満タンになるたびに、キャラの速度+<color style='color:#f29e38;'> 20.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+            "Dealing fatal DMG to enemies will charge the <u class='infou'>Brain in a Vat</u> by <color style='color:#f29e38;'> 50.0% </color>.",
+            "Dealing fatal DMG to enemies charges the <u class='infou'>Brain in a Vat</u> by <color style='color:#f29e38;'> 50.0% </color>. When the <u class='infou'>Brain in a Vat</u> is fully charged, characters' SPD increases by <color style='color:#f29e38;'> 20.0% </color> for <color style='color:#f29e38;'> 2.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "キャラが敵にHPが0になる攻撃を与えた時、「<u class='infou'>缶詰の脳</u>」をチャージする。",
-            "キャラが敵にHPが0になる攻撃を与えた時、「<u class='infou'>缶詰の脳</u>」をチャージする。「<u class='infou'>缶詰の脳</u>」のチャージが満タンになるたびに、速度がアップする。"
+            "Dealing fatal DMG to enemies charges the <u class='infou'>Brain in a Vat</u>.",
+            "Dealing fatal DMG to enemies charges the <u class='infou'>Brain in a Vat</u>. Every time the <u class='infou'>Brain in a Vat</u> is fully charged, gains a SPD bonus."
         ],
         "Effects": [
             61000044
@@ -3184,14 +3184,14 @@ var _blessing = [
         "Path": 128,
         "Rarity": 3,
         "Icon": "/IconRogueMage01.png",
-        "Name": "VEP -18 型後頭葉",
+        "Name": "VEP -18  Occipital Lobe",
         "Desc": [
-            "キャラの必殺技のダメージの全耐性貫通+<color style='color:#f29e38;'> 20.0% </color>。必殺技を発動する時、攻撃を受ける敵1体につき、さらに必殺技のダメージの全耐性貫通+<color style='color:#f29e38;'> 3.0% </color>、次の必殺技を発動した後まで継続。",
-            "キャラの必殺技の全耐性貫通+<color style='color:#f29e38;'> 25.0% </color>。今回の戦闘で、1回の必殺技で攻撃した敵の数の最大数に応じて、1体につき、さらに必殺技の全耐性貫通+<color style='color:#f29e38;'> 3.0% </color>。"
+            "The All-Type RES PEN for characters' Ultimate DMG increases by <color style='color:#f29e38;'> 20.0% </color>. When an Ultimate is used, for every enemy target that is hit by this Ultimate, the All-Type RES PEN for the Ultimate DMG dealt will additionally increase by <color style='color:#f29e38;'> 3.0% </color>. This effect lasts until the next time an Ultimate is used.",
+            "The All-Type RES PEN for characters' Ultimate DMG increases by <color style='color:#f29e38;'> 25.0% </color>. For each enemy target hit by the Ultimate that achieves the highest number of enemy hits in a single attack in this battle, the All-Type RES PEN for Ultimate DMG dealt additionally increases by <color style='color:#f29e38;'> 3.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラの必殺技のダメージの全耐性貫通がアップする。かつ必殺技で攻撃する敵の数が多いほど、必殺技のダメージの全耐性貫通がアップする。次の必殺技を発動した後まで継続。",
-            "キャラの必殺技のダメージの全耐性貫通がアップする。今回の戦闘で、1回の必殺技で攻撃した敵の数が多いほど、必殺技のダメージの全耐性貫通がアップする。"
+            "Increases the All-Type RES PEN for characters' Ultimate DMG, and the more enemy targets the Ultimate attacks, the greater the increase in the All-Type RES PEN for the Ultimate DMG, lasting until the next time the Ultimate is used.",
+            "Increases the All-Type RES PEN for characters' Ultimate DMG. In this battle, the bigger the maximum number of enemy targets the Ultimate hits in a single attack, the greater the increase in the All-Type RES PEN for the Ultimate DMG."
         ],
         "Effects": []
     },
@@ -3200,14 +3200,14 @@ var _blessing = [
         "Path": 128,
         "Rarity": 2,
         "Icon": "/IconRogueMage01.png",
-        "Name": "付加：前庭器官",
+        "Name": "Attachment: Vestibular System",
         "Desc": [
-            "キャラが「<u class='infou'>缶詰の脳</u>」を使って必殺技を発動する時、会心ダメージ+<color style='color:#f29e38;'> 80.0% </color>。この効果は今回の攻撃が終わるまで継続。",
-            "キャラが「<u class='infou'>缶詰の脳</u>」を使って必殺技を発動する時、会心ダメージ+<color style='color:#f29e38;'> 90.0% </color>。この効果は次の攻撃が終わるまで継続。"
+            "When characters use Ultimates via <u class='infou'>Brain in a Vat</u>, their CRIT DMG increases by <color style='color:#f29e38;'> 80.0% </color>, lasting until this ability ends.",
+            "When characters use Ultimates via <u class='infou'>Brain in a Vat</u>, their CRIT DMG increases by <color style='color:#f29e38;'> 90.0% </color>. This CRIT DMG increase lasts until the next attack ends."
         ],
         "SimpleDesc": [
-            "キャラが「<u class='infou'>缶詰の脳</u>」を使って必殺技を発動する時、会心ダメージがアップする。",
-            "キャラが「<u class='infou'>缶詰の脳</u>」を使って必殺技を発動する時、会心ダメージがアップする。この効果は次の攻撃が終わるまで継続。"
+            "Ultimate cast with the <u class='infou'>Brain in a Vat</u> deals more CRIT DMG.",
+            "Ultimates cast with the <u class='infou'>Brain in a Vat</u> deals more CRIT DMG. This CRIT DMG bonus lasts until the end of the next ATK."
         ],
         "Effects": [
             61000044
@@ -3218,14 +3218,14 @@ var _blessing = [
         "Path": 128,
         "Rarity": 2,
         "Icon": "/IconRogueMage03.png",
-        "Name": "模倣：神経伝達物質合成",
+        "Name": "Imitation: Transmitter Synthesis",
         "Desc": [
-            "キャラのEPが上限を超えた時、1超過するにつき、「<u class='infou'>缶詰の脳</u>」を<color style='color:#f29e38;'> 0.8% </color>チャージする。",
-            "キャラのEPが上限を超えた時、1超過するにつき、「<u class='infou'>缶詰の脳</u>」を<color style='color:#f29e38;'> 1.2% </color>チャージする。"
+            "For every 1 Energy that exceeds the characters' Max Energy, charges <u class='infou'>Brain in a Vat</u> by <color style='color:#f29e38;'> 0.8% </color>.",
+            "For every 1 Energy that exceeds the characters' Max Energy, charges <u class='infou'>Brain in a Vat</u> by <color style='color:#f29e38;'> 1.2% </color>."
         ],
         "SimpleDesc": [
-            "キャラのEPが上限を超えた時、「<u class='infou'>缶詰の脳</u>」をチャージする。",
-            "キャラのEPが上限を超えた時、「<u class='infou'>缶詰の脳</u>」をチャージする。"
+            "When the character's Energy exceeds the limit, the exceeded Energy charges the <u class='infou'>Brain in a Vat</u>.",
+            "When the character's Energy exceeds the limit, the exceeded Energy charges the <u class='infou'>Brain in a Vat</u>."
         ],
         "Effects": [
             61000044
@@ -3236,14 +3236,14 @@ var _blessing = [
         "Path": 128,
         "Rarity": 2,
         "Icon": "/IconRogueMage02.png",
-        "Name": "インプラント：顕在的記憶",
+        "Name": "Implant: Explicit Memory",
         "Desc": [
-            "キャラが「<u class='infou'>缶詰の脳</u>」を使って必殺技を発動した後、自身の最大HP<color style='color:#f29e38;'> 36.0% </color>分のバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。",
-            "キャラが「<u class='infou'>缶詰の脳</u>」を使って必殺技を発動した後、自身の最大HP<color style='color:#f29e38;'> 45.0% </color>分のバリアを獲得する、<color style='color:#f29e38;'> 3.0 </color>ターン継続。"
+            "After characters use their Ultimate via <u class='infou'>Brain in a Vat</u>, they gain a Shield equal in strength to <color style='color:#f29e38;'> 36.0% </color> of their Max HP, lasting for <color style='color:#f29e38;'> 2.0 </color> turns.",
+            "After characters use their Ultimate via <u class='infou'>Brain in a Vat</u>, they gain a Shield equal in strength to <color style='color:#f29e38;'> 45.0% </color> of their Max HP, lasting for <color style='color:#f29e38;'> 3.0 </color> turns."
         ],
         "SimpleDesc": [
-            "キャラが「<u class='infou'>缶詰の脳</u>」を使って必殺技を発動した後、バリアを獲得する。",
-            "キャラが「<u class='infou'>缶詰の脳</u>」を使って必殺技を発動した後、バリアを獲得する。"
+            "Gains Shield when using an Ultimate via the <u class='infou'>Brain in a Vat</u>.",
+            "Gains Shield when using an Ultimate via the <u class='infou'>Brain in a Vat</u>."
         ],
         "Effects": [
             61000044
@@ -3254,14 +3254,14 @@ var _blessing = [
         "Path": 128,
         "Rarity": 2,
         "Icon": "/IconRogueMage01.png",
-        "Name": "擬態：神経路",
+        "Name": "Mimesis: Tactile Pathway",
         "Desc": [
-            "キャラが攻撃を行った後、攻撃を受けた敵に付加ダメージを与える。攻撃した敵1体につき、付加ダメージが、キャラの攻撃力<color style='color:#f29e38;'> 15.0% </color>分アップする。",
-            "キャラが攻撃を行った後、攻撃を受けた敵に付加ダメージを与える。攻撃した敵1体につき、付加ダメージが、キャラの攻撃力<color style='color:#f29e38;'> 20.0% </color>分アップする。今回の戦闘で倒した敵も攻撃を受けたと見なされる、最大で5体までカウントされる。"
+            "After characters use an attack, they deal Additional DMG to the attacked enemy target(s). For every enemy target that was attacked, increase Additional DMG by <color style='color:#f29e38;'> 15.0% </color> of the character's ATK.",
+            "After characters use an attack, they deal Additional DMG to the attacked enemy target(s). For every enemy target that was attacked, increase Additional DMG by <color style='color:#f29e38;'> 20.0% </color> of the character's ATK. Up to 5 enemies that have been defeated in the current battle will also be regarded as having been attacked."
         ],
         "SimpleDesc": [
-            "キャラが攻撃を行った後、攻撃した敵の数に応じて付加ダメージを与える。",
-            "キャラが攻撃を行った後、攻撃した敵の数と今回の戦闘で倒した敵の数に応じて付加ダメージを与える。"
+            "After characters use an attack, deal additional DMG based on the number of enemies attacked.",
+            "After characters use an attack, deal additional DMG based on the number of enemies attacked and the number of enemies defeated during the entire battle."
         ],
         "Effects": []
     },
@@ -3270,14 +3270,14 @@ var _blessing = [
         "Path": 128,
         "Rarity": 2,
         "Icon": "/IconRogueMage01.png",
-        "Name": "分析：サブリミナル効果",
+        "Name": "Analysis: Subliminal Sensation",
         "Desc": [
-            "キャラの必殺技の与ダメージ+<color style='color:#f29e38;'> 50.0% </color>、初めて必殺技を発動した後まで継続。戦闘に入った後、最大EP<color style='color:#f29e38;'> 60.0% </color>分のEPを回復する。",
-            "キャラの必殺技の与ダメージ+<color style='color:#f29e38;'> 50.0% </color>。戦闘に入った後、最大EP<color style='color:#f29e38;'> 100.0% </color>分のEPを回復する。"
+            "Characters' Ultimate DMG increases by <color style='color:#f29e38;'> 50.0% </color>, lasting until the end of the first Ultimate they use in battle. After entering battle, characters regenerate energy equal to <color style='color:#f29e38;'> 60.0% </color> of their respective Max Energy.",
+            "Characters' Ultimate DMG increases by <color style='color:#f29e38;'> 50.0% </color>. After entering battle, regenerates energy equal to <color style='color:#f29e38;'> 100.0% </color> of the character's Max Energy."
         ],
         "SimpleDesc": [
-            "キャラの初回の必殺技の与ダメージがアップする。戦闘に入った後、EPを回復する。",
-            "キャラの必殺技の与ダメージがアップする。戦闘に入った後、EPを回復する。"
+            "The first Ultimate used by a character deals more DMG. Regenerates Energy upon entering battle.",
+            "Ultimates deal more DMG. Regenerates Energy upon entering battle."
         ],
         "Effects": []
     },
@@ -3286,14 +3286,14 @@ var _blessing = [
         "Path": 128,
         "Rarity": 2,
         "Icon": "/IconRogueMage01.png",
-        "Name": "積載：有線皮質",
+        "Name": "Load: Striated Cortex",
         "Desc": [
-            "キャラの<u class='infou'>全体攻撃</u>スキルが1体の敵しか攻撃しなかった場合、攻撃を受けた敵に追加で本来のダメージ<color style='color:#f29e38;'> 40.0% </color>分の固定ダメージを与える。",
-            "キャラの<u class='infou'>全体攻撃</u>スキルが1体の敵しか攻撃しなかった場合、攻撃を受けた敵に追加で本来のダメージ<color style='color:#f29e38;'> 60.0% </color>分の固定ダメージを与える。"
+            "If characters' <u class='infou'>AoE ATK</u> ability only attacks 1 enemy, this ATK will deal an additional set amount of DMG equal to <color style='color:#f29e38;'> 40.0% </color> of the original DMG to the attacked enemy target.",
+            "If characters' <u class='infou'>AoE ATK</u> ability only attacks 1 enemy, this ATK will deal an additional set amount of DMG equal to <color style='color:#f29e38;'> 60.0% </color> of the original DMG to the attacked enemy target."
         ],
         "SimpleDesc": [
-            "キャラの<u class='infou'>全体攻撃</u>スキルが1体の敵しか攻撃しなかった場合、さらに本来のダメージに応じた固定ダメージを与える。",
-            "キャラの<u class='infou'>全体攻撃</u>スキルが1体の敵しか攻撃しなかった場合、さらに本来のダメージに応じた固定ダメージを与える。"
+            "If characters' <u class='infou'>AoE</u> ability only attacks one enemy, the ability deals a set amount of extra DMG based on the original ability DMG.",
+            "If characters' <u class='infou'>AoE</u> ability only attacks one enemy, the ability deals a set amount of extra DMG based on the original ability DMG."
         ],
         "Effects": [
             61000045
@@ -3304,14 +3304,14 @@ var _blessing = [
         "Path": 128,
         "Rarity": 2,
         "Icon": "/IconRogueMage04.png",
-        "Name": "刺激：跳躍伝導",
+        "Name": "Stimulation: Saltatory Conduction",
         "Desc": [
-            "キャラが必殺技で弱点撃破状態の敵を攻撃した後、その敵の行動順を<color style='color:#f29e38;'> 16.0% </color>遅らせる。この効果は敵が弱点撃破状態に陥るたびに<color style='color:#f29e38;'> 3.0 </color>回まで発動できる。",
-            "キャラが必殺技で弱点撃破状態の敵を攻撃した後、その敵の行動順を<color style='color:#f29e38;'> 24.0% </color>遅らせる。この効果は敵が弱点撃破状態に陥るたびに<color style='color:#f29e38;'> 3.0 </color>回まで発動できる。"
+            "When characters use their Ultimate to attack enemies that are Weakness Broken, delay the enemy's action by <color style='color:#f29e38;'> 16.0% </color>. Every time the enemy target becomes Weakness Broken, this effect can be triggered up to <color style='color:#f29e38;'> 3.0 </color> times.",
+            "When characters use their Ultimate to attack enemies that are Weakness Broken, delay the enemy's action by <color style='color:#f29e38;'> 24.0% </color>. Every time the enemy target becomes Weakness Broken, this effect can be triggered up to <color style='color:#f29e38;'> 3.0 </color> times."
         ],
         "SimpleDesc": [
-            "キャラの必殺技が、弱点撃破状態の敵の行動順を遅らせる。",
-            "キャラの必殺技が、弱点撃破状態の敵の行動順を遅らせる。"
+            "Ultimate attacks delay all Weakness Broken enemies' actions.",
+            "Ultimate attacks delay all Weakness Broken enemies' actions."
         ],
         "Effects": []
     },
@@ -3320,14 +3320,14 @@ var _blessing = [
         "Path": 128,
         "Rarity": 1,
         "Icon": "/IconRogueMage01.png",
-        "Name": "歯車が組合う王座",
+        "Name": "Throne of Engaged Gears",
         "Desc": [
-            "「知恵」の祝福を1つ所持するごとに、キャラの必殺技の与ダメージ+<color style='color:#f29e38;'> 7.0% </color>、最大で<color style='color:#f29e38;'> 6.0 </color>回累積可能。",
-            "「知恵」の祝福を1つ所持するごとに、キャラの必殺技の与ダメージ+<color style='color:#f29e38;'> 10.0% </color>、最大で<color style='color:#f29e38;'> 9.0 </color>回累積可能。"
+            "For every Blessing of Erudition currently in possession, characters' Ultimate DMG increases by <color style='color:#f29e38;'> 7.0% </color>, stacking up to <color style='color:#f29e38;'> 6.0 </color> times.",
+            "For every Blessing of Erudition currently in possession, characters' Ultimate DMG increases by <color style='color:#f29e38;'> 10.0% </color>, stacking up to <color style='color:#f29e38;'> 9.0 </color> times."
         ],
         "SimpleDesc": [
-            "「知恵」の祝福の数が多いほど、キャラの必殺技の与ダメージがアップする。",
-            "「知恵」の祝福の数が多いほど、キャラの必殺技の与ダメージがアップする。"
+            "Ultimate deals more DMG based on the number of Blessings of Erudition.",
+            "Ultimate deals more DMG based on the number of Blessings of Erudition."
         ],
         "Effects": []
     },
@@ -3336,14 +3336,14 @@ var _blessing = [
         "Path": 128,
         "Rarity": 1,
         "Icon": "/IconRogueMage01.png",
-        "Name": "導線が取り巻く指輪",
+        "Name": "Ring of Bent Wires",
         "Desc": [
-            "キャラの必殺技の会心率+<color style='color:#f29e38;'> 18.0% </color>。",
-            "キャラの必殺技の会心率+<color style='color:#f29e38;'> 27.0% </color>。"
+            "Characters' Ultimate CRIT Rate increases by <color style='color:#f29e38;'> 18.0% </color>.",
+            "Characters' Ultimate CRIT Rate increases by <color style='color:#f29e38;'> 27.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラの必殺技の会心率アップ。",
-            "キャラの必殺技の会心率アップ。"
+            "Increases Ultimate CRIT Rate.",
+            "Increases Ultimate CRIT Rate."
         ],
         "Effects": []
     },
@@ -3352,14 +3352,14 @@ var _blessing = [
         "Path": 128,
         "Rarity": 1,
         "Icon": "/IconRogueMage01.png",
-        "Name": "エネルギー渦巻く王笏",
+        "Name": "Scepter of Energy Torque",
         "Desc": [
-            "キャラの必殺技の会心ダメージ+<color style='color:#f29e38;'> 30.0% </color>。",
-            "キャラの必殺技の会心ダメージ+<color style='color:#f29e38;'> 45.0% </color>。"
+            "Characters' Ultimate CRIT DMG increases by <color style='color:#f29e38;'> 30.0% </color>.",
+            "Characters' Ultimate CRIT DMG increases by <color style='color:#f29e38;'> 45.0% </color>."
         ],
         "SimpleDesc": [
-            "キャラの必殺技の会心ダメージアップ。",
-            "キャラの必殺技の会心ダメージアップ。"
+            "Increases Ultimate CRIT DMG.",
+            "Increases Ultimate CRIT DMG."
         ],
         "Effects": []
     },
@@ -3368,14 +3368,14 @@ var _blessing = [
         "Path": 128,
         "Rarity": 1,
         "Icon": "/IconRogueMage01.png",
-        "Name": "アンチラグの炬火",
+        "Name": "Torch of Anti-Lag Ignition",
         "Desc": [
-            "キャラが必殺技を発動した後、次の攻撃の与ダメージ+<color style='color:#f29e38;'> 50.0% </color>。",
-            "キャラが必殺技を発動した後、次の攻撃の与ダメージ+<color style='color:#f29e38;'> 75.0% </color>。"
+            "After characters use their Ultimate, their next attack will deal <color style='color:#f29e38;'> 50.0% </color> more DMG.",
+            "After characters use their Ultimate, their next attack will deal <color style='color:#f29e38;'> 75.0% </color> more DMG."
         ],
         "SimpleDesc": [
-            "キャラが必殺技を発動した後、次の攻撃の与ダメージがアップする。",
-            "キャラが必殺技を発動した後、次の攻撃の与ダメージがアップする。"
+            "Increases the DMG of the characters' next attack following their Ultimate.",
+            "Increases the DMG of the characters' next attack following their Ultimate."
         ],
         "Effects": []
     },
@@ -3384,14 +3384,14 @@ var _blessing = [
         "Path": 128,
         "Rarity": 1,
         "Icon": "/IconRogueMage01.png",
-        "Name": "遅延回折の燭光",
+        "Name": "Candle of Delayed Diffraction",
         "Desc": [
-            "キャラが<u class='infou'>全体攻撃</u>スキルを発動した後、攻撃力+<color style='color:#f29e38;'> 30.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。",
-            "キャラが<u class='infou'>全体攻撃</u>スキルを発動した後、攻撃力+<color style='color:#f29e38;'> 40.0% </color>、<color style='color:#f29e38;'> 3.0 </color>ターン継続。"
+            "After characters use an <u class='infou'>AoE ATK</u> ability, their ATK increases by <color style='color:#f29e38;'> 30.0% </color>, lasting for <color style='color:#f29e38;'> 2.0 </color> turn(s).",
+            "After characters use an <u class='infou'>AoE ATK</u> ability, their ATK increases by <color style='color:#f29e38;'> 40.0% </color>, lasting for <color style='color:#f29e38;'> 3.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "キャラが<u class='infou'>全体攻撃</u>を発動した後、攻撃力がアップする。",
-            "キャラが<u class='infou'>全体攻撃</u>を発動した後、攻撃力がアップする。"
+            "Characters' ATK increases after using an <u class='infou'>AoE ATK</u> ability.",
+            "Characters' ATK increases after using an <u class='infou'>AoE ATK</u> ability."
         ],
         "Effects": [
             61000045
@@ -3402,14 +3402,14 @@ var _blessing = [
         "Path": 128,
         "Rarity": 1,
         "Icon": "/IconRogueMage02.png",
-        "Name": "古びた金属の華蓋",
+        "Name": "Canopy of Mottled Metal",
         "Desc": [
-            "キャラが<u class='infou'>全体攻撃</u>スキルを発動した後、防御力+<color style='color:#f29e38;'> 30.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。",
-            "キャラが<u class='infou'>全体攻撃</u>スキルを発動した後、防御力+<color style='color:#f29e38;'> 40.0% </color>、<color style='color:#f29e38;'> 3.0 </color>ターン継続。"
+            "After characters use an <u class='infou'>AoE ATK</u> ability, their DEF increases by <color style='color:#f29e38;'> 30.0% </color>, lasting for <color style='color:#f29e38;'> 2.0 </color> turn(s).",
+            "After characters use an <u class='infou'>AoE ATK</u> ability, their DEF increases by <color style='color:#f29e38;'> 40.0% </color>, lasting for <color style='color:#f29e38;'> 3.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "キャラが<u class='infou'>全体攻撃</u>を発動した後、防御力がアップする。",
-            "キャラが<u class='infou'>全体攻撃</u>を発動した後、防御力がアップする。"
+            "Characters' DEF increases after using an <u class='infou'>AoE ATK</u> ability.",
+            "Characters' DEF increases after using an <u class='infou'>AoE ATK</u> ability."
         ],
         "Effects": [
             61000045
@@ -3420,14 +3420,14 @@ var _blessing = [
         "Path": 128,
         "Rarity": 1,
         "Icon": "/IconRogueMage02.png",
-        "Name": "コイルが織りなす装束",
+        "Name": "Garment of Coiled Wires",
         "Desc": [
-            "キャラが必殺技を発動した後、自身の最大HP<color style='color:#f29e38;'> 16.0% </color>分のHPを回復する。",
-            "キャラが必殺技を発動した後、自身の最大HP<color style='color:#f29e38;'> 24.0% </color>分のHPを回復する。"
+            "After characters use their Ultimate, they restore HP equal to <color style='color:#f29e38;'> 16.0% </color> of their Max HP.",
+            "After characters use their Ultimate, they restore HP equal to <color style='color:#f29e38;'> 24.0% </color> of their Max HP."
         ],
         "SimpleDesc": [
-            "キャラが必殺技を発動した後、HPを回復する。",
-            "キャラが必殺技を発動した後、HPを回復する。"
+            "Characters restore HP after using their Ultimate.",
+            "Characters restore HP after using their Ultimate."
         ],
         "Effects": []
     },
@@ -3436,14 +3436,14 @@ var _blessing = [
         "Path": 128,
         "Rarity": 1,
         "Icon": "/IconRogueMage02.png",
-        "Name": "交錯するパイプの冠",
+        "Name": "Wreath of Interlaced Pipes",
         "Desc": [
-            "キャラはHPが0になる攻撃を受けても戦闘不能状態にならず、自身の残りEPをすべて消費して、消費した残りEP割合<color style='color:#f29e38;'> 50.0% </color>分のHPを回復する。この効果は一度の戦闘で1回まで発動できる。",
-            "キャラはHPが0になる攻撃を受けても戦闘不能状態にならず、自身の残りEPをすべて消費して、消費した残りEP割合<color style='color:#f29e38;'> 100.0% </color>分のHPを回復する。この効果は一度の戦闘で1回まで発動できる。"
+            "When struck with a killing blow, characters will not be knocked down and will instead consume all their Energy, then restore HP equal to <color style='color:#f29e38;'> 50.0% </color> of the consumed Energy. This effect can only be triggered once per battle for the whole team.",
+            "When struck with a killing blow, characters will not be knocked down and will instead consume all their Energy, then restore HP equal to <color style='color:#f29e38;'> 100.0% </color> of the consumed Energy. This effect can only be triggered once per battle for the whole team."
         ],
         "SimpleDesc": [
-            "キャラは戦闘不能状態を防ぎ、EPを消費してHPを回復できる。この効果の発動回数は味方全体で共有される。",
-            "キャラは戦闘不能状態を防ぎ、EPを消費してHPを回復できる。この効果の発動回数は味方全体で共有される。"
+            "Characters can resist fatal DMG and can consume Energy to restore their own HP. This can take effect a limited number of times among all allies.",
+            "Characters can resist fatal DMG and can consume Energy to restore their own HP. This can take effect a limited number of times among all allies."
         ],
         "Effects": []
     },
@@ -3452,12 +3452,12 @@ var _blessing = [
         "Path": 120,
         "Rarity": 3,
         "Icon": "/IconRogueKnight08.png",
-        "Name": "反響交錯：再焼入れ",
+        "Name": "Resonance Interplay: Reverse Quenching",
         "Desc": [
-            "運命の反響を発動する時、残りHPが<color style='color:#f29e38;'> 50.0% </color>未満のキャラのバリアの継続時間+<color style='color:#f29e38;'> 2.0 </color>ターン。キャラ1名に効果を発動するごとに、その回の運命の反響の与ダメージ+<color style='color:#f29e38;'> 20.0% </color>。"
+            "When using Path Resonance, extends Shield duration by <color style='color:#f29e38;'> 2.0 </color> turn(s) on characters whose HP is below <color style='color:#f29e38;'> 50.0% </color> of their Max HP. For every character on which this takes effect, this current Path Resonance deals <color style='color:#f29e38;'> 20.0% </color> more DMG."
         ],
         "SimpleDesc": [
-            "運命の反響を発動する時、残りHPが<color style='color:#f29e38;'> 50.0% </color>未満のキャラのバリア継続時間を延長し、運命の反響の与ダメージをアップする。"
+            "Casting the Path Resonance extends Shield duration for allies whose HP is below <color style='color:#f29e38;'> 50.0% </color> and enables the next Path Resonance to deal more DMG."
         ],
         "Effects": []
     },
@@ -3466,12 +3466,12 @@ var _blessing = [
         "Path": 120,
         "Rarity": 3,
         "Icon": "/IconRogueKnight09.png",
-        "Name": "反響交錯：転位上昇",
+        "Name": "Resonance Interplay: Displaced Ascent",
         "Desc": [
-            "キャラが必殺技を発動した後、次の運命の反響の攻撃の物理耐性貫通+<color style='color:#f29e38;'> 8.0% </color>、最大で<color style='color:#f29e38;'> 8.0 </color>回累積できる。"
+            "Using the Ultimate increases the next Path Resonance's Physical RES PEN by <color style='color:#f29e38;'> 8.0% </color>, stacking up to <color style='color:#f29e38;'> 8.0 </color> time(s)."
         ],
         "SimpleDesc": [
-            "キャラが必殺技を発動した後、次の運命の反響の攻撃の物理耐性貫通がアップする。"
+            "Using an Ultimate increases the next Path Resonance's Physical PEN."
         ],
         "Effects": []
     },
@@ -3480,12 +3480,12 @@ var _blessing = [
         "Path": 121,
         "Rarity": 3,
         "Icon": "/IconRogueMemory08.png",
-        "Name": "反響交錯：叫びとささやき",
+        "Name": "Resonance Interplay: Roar and Rustle",
         "Desc": [
-            "運命の反響による凍結状態が解除または抵抗された時、キャラが自身の最大HP<color style='color:#f29e38;'> 40.0% </color>分の耐久値を持つバリアを獲得する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。この効果は運命の反響を発動するたびに、1回まで発動できる。"
+            "When the Freeze effect from the Path Resonance is dispelled or resisted, characters gain a Shield equal in strength to <color style='color:#f29e38;'> 40.0% </color> of their Max HP for <color style='color:#f29e38;'> 2.0 </color> turn(s). This effect can only be triggered once by each use of the Path Resonance."
         ],
         "SimpleDesc": [
-            "運命の反響が付与した凍結状態が解除または抵抗された時、キャラにバリアを付与する。"
+            "Gains a Shield when the Freeze effect from the Path Resonance is dispelled or resisted."
         ],
         "Effects": []
     },
@@ -3494,12 +3494,12 @@ var _blessing = [
         "Path": 121,
         "Rarity": 3,
         "Icon": "/IconRogueMemory09.png",
-        "Name": "反響交錯：鏡の中にある如く",
+        "Name": "Resonance Interplay: Seemingly Mirrored",
         "Desc": [
-            "キャラが通常攻撃を行った後、ターゲットが運命の反響による凍結状態の場合、<color style='color:#f29e38;'> 100.0% </color>の基礎確率でターゲットに「<u class='infou'>離神</u>」状態を付与する、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
+            "Basic ATKs against enemies Frozen by the Path Resonance have a <color style='color:#f29e38;'> 100.0% </color> base chance to inflict <u class='infou'>Dissociation</u> on them for <color style='color:#f29e38;'> 1.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "キャラが通常攻撃を行った後、ターゲットが運命の反響による凍結状態の場合、高確率でターゲットに「<u class='infou'>離神</u>」状態を付与する。"
+            "Basic ATKs against enemies Frozen by the Path Resonance have a high chance to inflict <u class='infou'>Dissociation</u> on them."
         ],
         "Effects": [
             60000002
@@ -3510,12 +3510,12 @@ var _blessing = [
         "Path": 122,
         "Rarity": 3,
         "Icon": "/IconRogueWarlock08.png",
-        "Name": "反響交錯：カギの統治",
+        "Name": "Resonance Interplay: Reign of Keys",
         "Desc": [
-            "凍結状態の敵に対する運命の反響の与ダメージ+<color style='color:#f29e38;'> 30.0% </color>。敵が凍結状態になった時、運命の反響による持続ダメージ系デバフの継続時間+<color style='color:#f29e38;'> 1.0 </color>ターン。"
+            "Path Resonance deals <color style='color:#f29e38;'> 30.0% </color> more DMG to Frozen enemies. When enemy targets become Frozen, DoTs applied by the Path Resonance extend their duration by <color style='color:#f29e38;'> 1.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "運命の反響が付与する持続ダメージ系デバフは、凍結状態の敵に対して与ダメージがアップし、敵に凍結状態を付与することで継続時間が延長される。"
+            "The DoT effects from the Path Resonance deal more DMG to Frozen enemies and have their duration extended."
         ],
         "Effects": []
     },
@@ -3524,12 +3524,12 @@ var _blessing = [
         "Path": 122,
         "Rarity": 3,
         "Icon": "/IconRogueWarlock09.png",
-        "Name": "反響交錯：恐怖と戦慄",
+        "Name": "Resonance Interplay: Terror and Tremble",
         "Desc": [
-            "敵が持続ダメージ以外の属性ダメージを受ける時、属性1つにつき、その敵に対する運命の反響の与ダメージ+<color style='color:#f29e38;'> 6.0% </color>、ターン終了まで継続。"
+            "For each unique Type of non-DoT DMG the enemy target has taken, Path Resonance deals <color style='color:#f29e38;'> 6.0% </color> more DMG to it, lasting until the end of the turn."
         ],
         "SimpleDesc": [
-            "敵が持続ダメージ以外のダメージを受ける時、ダメージの属性が多いほど、運命の反響の与ダメージがアップする。"
+            "Path Resonance deals more DMG for each unique type of non-DoT DMG the target has taken."
         ],
         "Effects": []
     },
@@ -3538,12 +3538,12 @@ var _blessing = [
         "Path": 123,
         "Rarity": 3,
         "Icon": "/IconRoguePirest08.png",
-        "Name": "反響交錯：般舟三昧",
+        "Name": "Resonance Interplay: Fleeting Samadhi",
         "Desc": [
-            "運命の反響の治癒量がキャラの最大HPを超えた時、1%超過するにつき、キャラの必殺技の与ダメージ+<color style='color:#f29e38;'> 1.0% </color>。この効果は累積でき、最大で必殺技の与ダメージ+<color style='color:#f29e38;'> 100.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+            "For every 1% of healing from Path Resonance that exceeds a character's Max HP, the character's Ultimate deals <color style='color:#f29e38;'> 1.0% </color> more DMG. This effect is stackable, up to a maximum of <color style='color:#f29e38;'> 100.0% </color>, lasting for <color style='color:#f29e38;'> 2.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "運命の反響による最大HPを超過した治癒量は、キャラの必殺技の与ダメージをアップする。"
+            "Exceeded healing from Path Resonance increases characters' Ultimate DMG."
         ],
         "Effects": []
     },
@@ -3552,12 +3552,12 @@ var _blessing = [
         "Path": 123,
         "Rarity": 3,
         "Icon": "/IconRoguePirest09.png",
-        "Name": "反響交錯：生即無生",
+        "Name": "Resonance Interplay: Destined Death",
         "Desc": [
-            "運命の反響の、キャラの最大HPを超えた分の治癒量は蓄えられ、キャラの残りHPが<color style='color:#f29e38;'> 35.0% </color>未満になった時に自動で回復に使われる。最大で、運命の反響を発動した時のキャラの最大HP<color style='color:#f29e38;'> 50.0% </color>分のHPを蓄えられる。"
+            "Healing from Path Resonance that exceeds a character's Max HP is stored and will be released as automatic healing when the character's HP falls below <color style='color:#f29e38;'> 35.0% </color> of their Max HP. Up to <color style='color:#f29e38;'> 50.0% </color> of the character's Max HP (when the Path Resonance is used) can be stored."
         ],
         "SimpleDesc": [
-            "運命の反響による最大HPを超過した治癒量は蓄えられ、キャラの残りHPが<color style='color:#f29e38;'> 35.0% </color>未満になった時に自動で回復に使われる。"
+            "Exceeded healing from the Path Resonance is stored and will be released when the character's HP falls below <color style='color:#f29e38;'> 35.0% </color>."
         ],
         "Effects": []
     },
@@ -3566,12 +3566,12 @@ var _blessing = [
         "Path": 124,
         "Rarity": 3,
         "Icon": "/IconRogueRogue08.png",
-        "Name": "反響交錯：粛々たる羅網",
+        "Name": "Resonance Interplay: Solemn Snare",
         "Desc": [
-            "キャラがSPを1獲得するたびに、次の運命の反響の与ダメージ+<color style='color:#f29e38;'> 20.0% </color>、最大で<color style='color:#f29e38;'> 8.0 </color>層累積できる。"
+            "For every Skill Point recovered by allies, the next Path Resonance deals <color style='color:#f29e38;'> 20.0% </color> more DMG, stacking up to <color style='color:#f29e38;'> 8.0 </color> time(s)."
         ],
         "SimpleDesc": [
-            "キャラがSPを獲得した後、運命の反響の次の攻撃の与ダメージがアップする。"
+            "Gaining Skill Points increases the DMG for Path Resonance's attack."
         ],
         "Effects": []
     },
@@ -3580,12 +3580,12 @@ var _blessing = [
         "Path": 124,
         "Rarity": 3,
         "Icon": "/IconRogueRogue09.png",
-        "Name": "反響交錯：弓張り時を待つ",
+        "Name": "Resonance Interplay: Waiting with Drawn Bow",
         "Desc": [
-            "運命の反響を発動する時、キャラのバリアの継続時間+<color style='color:#f29e38;'> 5.0 </color>ターン。"
+            "When using Path Resonance, allies' Shield duration extends by <color style='color:#f29e38;'> 5.0 </color> turn(s)."
         ],
         "SimpleDesc": [
-            "運命の反響を発動する時、キャラのバリアの継続時間を延長する。"
+            "When using Path Resonance, extends characters' Shield duration."
         ],
         "Effects": []
     },
@@ -3594,12 +3594,12 @@ var _blessing = [
         "Path": 125,
         "Rarity": 3,
         "Icon": "/IconRogueWarrior08.png",
-        "Name": "反響交錯：コア崩壊",
+        "Name": "Resonance Interplay: Nuclear Implosion",
         "Desc": [
-            "運命の反響が攻撃を行う時、残りHPが<color style='color:#f29e38;'> 20.0% </color>未満の敵に、さらにその敵の残りHPが1になる固定ダメージを与える。"
+            "When using Path Resonance to attack, additionally deals a set amount of DMG to all enemy targets whose HP is below <color style='color:#f29e38;'> 20.0% </color> of their Max HP, reducing these targets' HP to 1."
         ],
         "SimpleDesc": [
-            "運命の反響が攻撃を行う時、残りHPが<color style='color:#f29e38;'> 20.0% </color>未満の敵のHPを1にする。"
+            "When using Path Resonance to attack, if an enemy's HP is lower than <color style='color:#f29e38;'> 20.0% </color> of their Max HP, their remaining HP is reduced to 1."
         ],
         "Effects": []
     },
@@ -3608,12 +3608,12 @@ var _blessing = [
         "Path": 125,
         "Rarity": 3,
         "Icon": "/IconRogueWarrior09.png",
-        "Name": "反響交錯：恒星胚胎",
+        "Name": "Resonance Interplay: Protostar",
         "Desc": [
-            "キャラが味方または運命の反響によってHPを消費させられた後、継続回復効果を獲得し、ターンが回ってくるたびに、消費したHP<color style='color:#f29e38;'> 30.0% </color>分のHPを回復する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
+            "After losing HP due to allies or Path Resonance effects, the characters gain Healing Over Time that lasts <color style='color:#f29e38;'> 2.0 </color> turn(s). At the start of every turn, restore HP equal to <color style='color:#f29e38;'> 30.0% </color> of the consumed HP."
         ],
         "SimpleDesc": [
-            "キャラが味方または運命の反響によってHPを消費させられた後、継続回復効果を獲得する。"
+            "When characters lose HP due to allies or Path Resonance effects, they restore HP over time."
         ],
         "Effects": []
     },
@@ -3622,12 +3622,12 @@ var _blessing = [
         "Path": 126,
         "Rarity": 3,
         "Icon": "/IconRogueJoy08.png",
-        "Name": "反響交錯：すべて真夜中",
+        "Name": "Resonance Interplay: Unending Night",
         "Desc": [
-            "運命の反響が炎/風/物理/雷属性ダメージを与えた時、<color style='color:#f29e38;'> 50.0% </color>の基礎確率で敵に対応する属性の持続ダメージ系デバフを付与する、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
+            "When Path Resonance deals Fire/Wind/Physical/Lightning DMG, there is a <color style='color:#f29e38;'> 50.0% </color> base chance to apply a DoT of the same Type, lasting for <color style='color:#f29e38;'> 1.0 </color> turns."
         ],
         "SimpleDesc": [
-            "運命の反響が炎/風/物理/雷属性ダメージを与えた時、確率で対応する属性の持続ダメージ系デバフを付与する。"
+            "When the Path Resonance deals Fire, Wind, Physical or Lightning DMG, there is a chance inflict the DoT effect of the same type."
         ],
         "Effects": []
     },
@@ -3636,12 +3636,12 @@ var _blessing = [
         "Path": 126,
         "Rarity": 3,
         "Icon": "/IconRogueJoy09.png",
-        "Name": "反響交錯：落とし穴と振り子",
+        "Name": "Resonance Interplay: Pit and Pendulum",
         "Desc": [
-            "運命の反響を発動する時、消費するRP<color style='color:#f29e38;'> 20.0 </color>につき、現在の攻撃力が最も高いキャラと、すべてのキャラが召喚したユニットの行動順を<color style='color:#f29e38;'> 10.0% </color>早める。"
+            "When using the Path Resonance, for every <color style='color:#f29e38;'> 20.0 </color> Energy consumed, the ally with the highest ATK and all units summoned by allies will have their action Advanced Forward by <color style='color:#f29e38;'> 10.0% </color>."
         ],
         "SimpleDesc": [
-            "運命の反響は消費したRPに応じて、攻撃力が最も高いキャラと、すべてのキャラが召喚したユニットの行動順を早める。"
+            "Based on the amount of Energy used, Path Resonance advances the actions of the ally with the highest ATK and all units summoned by allies."
         ],
         "Effects": []
     },
@@ -3650,12 +3650,12 @@ var _blessing = [
         "Path": 127,
         "Rarity": 3,
         "Icon": "/IconRoguePropagation08.png",
-        "Name": "反響交錯：増大胞子",
+        "Name": "Resonance Interplay: Compounded Macrospore",
         "Desc": [
-            "運命の反響を発動する時、指定した味方単体のHPを最大HPの<color style='color:#f29e38;'> 50.0% </color>分回復する。最大HPを超えた治癒量の<color style='color:#f29e38;'> 200.0% </color>分で他のキャラを均等に治癒する。"
+            "When using Path Resonance, heals the target ally for <color style='color:#f29e38;'> 50.0% </color> of their Max HP. <color style='color:#f29e38;'> 200.0% </color> of the healing that exceeds Max HP will be evenly distributed among other characters."
         ],
         "SimpleDesc": [
-            "運命の反響を発動する時、指定した味方単体のHPを回復する。最大HPを超えた部分の治癒量は他のキャラを治癒する。"
+            "When using Path Resonance, heals a target ally. Any exceeded Healing will be distributed to heal other allies."
         ],
         "Effects": []
     },
@@ -3664,12 +3664,12 @@ var _blessing = [
         "Path": 127,
         "Rarity": 3,
         "Icon": "/IconRoguePropagation09.png",
-        "Name": "反響交錯：凝縮腔体",
+        "Name": "Resonance Interplay: Condensation Cavity",
         "Desc": [
-            "凍結状態の敵に対する、「<u class='infou'>変成</u>」状態のキャラの与ダメージ+<color style='color:#f29e38;'> 20.0% </color>。「<u class='infou'>変成</u>」状態のキャラの攻撃が敵に命中した後、<color style='color:#f29e38;'> 10.0% </color>の基礎確率でその敵を凍結状態にする、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
+            "Characters in the <u class='infou'>Metamorphosis</u> status deal <color style='color:#f29e38;'> 20.0% </color> more DMG to Frozen enemies. In addition, their attacks have a <color style='color:#f29e38;'> 10.0% </color> base chance to Freeze hit targets for <color style='color:#f29e38;'> 1.0 </color> turns."
         ],
         "SimpleDesc": [
-            "凍結状態の敵に対する、「<u class='infou'>変成</u>」状態のキャラの与ダメージがアップする。「<u class='infou'>変成</u>」状態のキャラの攻撃が敵に命中した後、低確率でその敵を凍結状態にする。"
+            "Characters in the <u class='infou'>Metamorphosis</u> state deal more DMG to Frozen enemies. In addition, their attacks have a low chance of Freezing the target."
         ],
         "Effects": [
             60000016
@@ -3680,12 +3680,12 @@ var _blessing = [
         "Path": 128,
         "Rarity": 3,
         "Icon": "/IconRogueMage06.png",
-        "Name": "反響交錯：フルスキャン",
+        "Name": "Resonance Interplay: Full Scan",
         "Desc": [
-            "「<u class='infou'>シナプス共鳴</u>」状態の敵が追加攻撃を受ける時、さらに効果を1回発動する。この効果発動は「<u class='infou'>シナプス共鳴</u>」の回数を消費しない。"
+            "When enemies with <u class='infou'>Synapse Resonance</u> are attacked by follow-up attacks, the effect is additionally triggered 1 time and the available <u class='infou'>Synapse Resonance</u> count is not reduced."
         ],
         "SimpleDesc": [
-            "「<u class='infou'>シナプス共鳴</u>」状態の敵が追加攻撃を受ける時、さらに効果を1回発動する。この効果発動は回数を消費しない。"
+            "When enemies with <u class='infou'>Synapse Resonance</u> are attacked by follow-up attacks, the effect is additionally triggered once and its available count is not reduced."
         ],
         "Effects": [
             61000043
@@ -3696,12 +3696,12 @@ var _blessing = [
         "Path": 128,
         "Rarity": 3,
         "Icon": "/IconRogueMage07.png",
-        "Name": "反響交錯：セキュリティ強化",
+        "Name": "Resonance Interplay: Data Reinforcement",
         "Desc": [
-            "弱点撃破状態の敵は、攻撃を受けた後に「<u class='infou'>シナプス共鳴</u>」の回数を消費しない。"
+            "Attacks against Weakness Broken enemies do not reduce the available <u class='infou'>Synapse Resonance</u> count."
         ],
         "SimpleDesc": [
-            "弱点撃破状態の敵は、攻撃を受けた後に「<u class='infou'>シナプス共鳴</u>」の回数を消費しない。"
+            "Attacks against Weakness Broken enemies do not reduce the available <u class='infou'>Synapse Resonance</u> count."
         ],
         "Effects": [
             61000043
@@ -3712,143 +3712,143 @@ var _blessing = [
 var _blessingtypes = [
     {
         "_id": 120,
-        "Name": "「存護」",
+        "Name": "Preservation",
         "Icon": "/IconProfessionKnightMiddle.png"
     },
     {
         "_id": 121,
-        "Name": "「記憶」",
+        "Name": "Remembrance",
         "Icon": "/IconProfessionMemoryMiddle.png"
     },
     {
         "_id": 122,
-        "Name": "「虚無」",
+        "Name": "Nihility",
         "Icon": "/IconProfessionWarlockMiddle.png"
     },
     {
         "_id": 123,
-        "Name": "「豊穣」",
+        "Name": "Abundance",
         "Icon": "/IconProfessionPirestMiddle.png"
     },
     {
         "_id": 124,
-        "Name": "「巡狩」",
+        "Name": "The Hunt",
         "Icon": "/IconProfessionRogueMiddle.png"
     },
     {
         "_id": 125,
-        "Name": "「壊滅」",
+        "Name": "Destruction",
         "Icon": "/IconProfessionWarriorMiddle.png"
     },
     {
         "_id": 126,
-        "Name": "「愉悦」",
+        "Name": "Elation",
         "Icon": "/IconProfessionJoyMiddle.png"
     },
     {
         "_id": 127,
-        "Name": "「繁殖」",
+        "Name": "Propagation",
         "Icon": "/IconProfessionPropagationMiddle.png"
     },
     {
         "_id": 128,
-        "Name": "「知恵」",
+        "Name": "Erudition",
         "Icon": "/IconProfessionMageMiddle.png"
     }
 ]
 
 var _blessingextra = {
     "10000000": {
-        "Name": "追加ターン",
-        "Desc": "ターン数を消費しない追加ターンを1回獲得する。このターンでは、必殺技を発動できない。"
+        "Name": "Extra Turn",
+        "Desc": "Gain 1 extra turn that won't expend your remaining turns when taking action. During this extra turn, no Ultimate can be used."
     },
     "10000001": {
-        "Name": "行動前倒し",
-        "Desc": "対象の次の行動までの間隔が短くなる。"
+        "Name": "Action advanced",
+        "Desc": "Reduces the target's waiting interval before the next action."
     },
     "10000002": {
-        "Name": "行動遅延",
-        "Desc": "対象の次の行動までの間隔が長くなる。"
+        "Name": "Action delayed",
+        "Desc": "Increases the target's waiting interval before the next action."
     },
     "10000003": {
-        "Name": "カウンター",
-        "Desc": "対象が攻撃を受けた後に自動で効果を発動する。攻撃者に対し、さらに攻撃を1回行う。<br>カウンターも追加攻撃と見なされる。"
+        "Name": "Counter",
+        "Desc": "An effect that automatically triggers when the target is attacked, which unleashes an extra attack on the attacker.<br>Counter is also considered a follow-up attack."
     },
     "10000004": {
-        "Name": "追加攻撃",
-        "Desc": "条件を満たした時に自動で発動し、さらにターゲットに攻撃を1回行う。"
+        "Name": "Follow-Up Attack",
+        "Desc": "Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met."
     },
     "10000005": {
-        "Name": "付加ダメージ",
-        "Desc": "攻撃を受けたターゲットがさらにダメージを1回受ける。このダメージは攻撃とは見なされない。"
+        "Name": "Additional DMG",
+        "Desc": "Causes the target being hit to take extra DMG, which is not considered an attack."
     },
     "10000006": {
-        "Name": "弱点撃破状態",
-        "Desc": "敵の靭性が0まで削られた時に入る特殊状態。この状態になった敵は行動順が遅延される。"
+        "Name": "Weakness Break State",
+        "Desc": "When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions."
     },
     "10000007": {
-        "Name": "戦闘不能状態",
-        "Desc": "味方の残りHPが0になるとこの特殊状態に入る。この状態のキャラは戦闘を続けることができない。"
+        "Name": "Downed State",
+        "Desc": "An ally will be incapacitated once their HP is reduced to 0."
     },
     "10000008": {
-        "Name": "弱点撃破効率",
-        "Desc": "弱点撃破効率が高いほど、靭性に対するダメージが上がる。"
+        "Name": "Weakness Break Efficiency",
+        "Desc": "The higher the Weakness Break efficiency is, the more the DMG will be dealt to Toughness."
     },
     "10000009": {
-        "Name": "バフ",
-        "Desc": "戦闘に有益な効果をもたらす持続状態。特殊な説明がない限り解除可能。"
+        "Name": "Buff",
+        "Desc": "Can buff combat ability for a period of time, which can be dispelled unless otherwise specified."
     },
     "10000010": {
-        "Name": "デバフ",
-        "Desc": "戦闘に不利な効果をもたらす持続状態。特殊な説明がない限り解除可能。"
+        "Name": "Debuff",
+        "Desc": "Debuffs are negative status effects that render units weaker. Unless otherwise specified, debuffs can be dispelled."
     },
     "10000012": {
-        "Name": "持続ダメージ系デバフ",
-        "Desc": "裂創、燃焼、関電、風化。"
+        "Name": "DoT Debuff",
+        "Desc": "Bleed, Burn, Shock, Wind Shear."
     },
     "10000013": {
-        "Name": "分担",
-        "Desc": "ダメージが発生する前に、一部のダメージを他の1名、または複数名のターゲットに分け与え、攻撃を受けたターゲットが残りの部分を引き受ける。他のターゲットに分担したダメージを再度分担することはできない。"
+        "Name": "Distribute",
+        "Desc": "Before DMG is calculated, distribute a part of the attacking unit's DMG to another target (or multiple other targets), with the target hit by the attack taking the rest of the DMG. DMG distributed to other targets cannot be distributed again."
     },
     "10013071": {
-        "Name": "アルカナ",
-        "Desc": "「アルカナ」は一種の持続ダメージ系デバフ。このデバフは解除されない。<br>「アルカナ」状態の敵は風化状態にあると見なされる。「アルカナ」状態の敵はターンが回ってくるたびに風属性持続ダメージを受ける。<br>「アルカナ」を付与する時、ターゲットの風化抵抗、裂創抵抗、燃焼抵抗、感電抵抗を無視する。"
+        "Name": "Arcana",
+        "Desc": "Arcana is a debuff that deals DMG over time. This debuff cannot be dispelled.<br>While in the Arcana state, the unit is also considered to be in the Wind Shear state and takes Wind DoT at the start of each turn.<br>The infliction of Arcana ignores the target's Wind Shear RES, Bleed RES, Burn RES, and Shock RES."
     },
     "30000001": {
-        "Name": "基礎確率",
-        "Desc": "攻撃を受けたターゲットにデバフを付与できる基礎確率。<br>最終的な確率は攻撃者の効果命中と敵の効果抵抗に影響される。"
+        "Name": "Base Chance",
+        "Desc": "The base chance of applying debuffs to targets hit. <br>The final probability is affected by the attacker's Effect Hit Rate and enemy targets' Effect RES."
     },
     "30000002": {
-        "Name": "固定確率",
-        "Desc": "どのような要因にも左右されない、固定された確率。"
+        "Name": "Fixed Chance",
+        "Desc": "Fixed chance will not be affected by any factor."
     },
     "30000003": {
-        "Name": "効果抵抗",
-        "Desc": "効果抵抗は、攻撃者が付与するデバフに抵抗できる。<br>この数値が高いほど、デバフに抵抗する確率が高くなる。"
+        "Name": "Effect RES",
+        "Desc": "Effect RES increases resistance against incoming debuffs from attackers. <br>A higher Effect RES will result in higher chances of successfully resisting a debuff."
     },
     "30000004": {
-        "Name": "効果命中",
-        "Desc": "効果命中は、敵にデバフを付与できる確率を高めることができる。<br>この数値が高いほど、デバフを付与する確率が高くなる。"
+        "Name": "Effect Hit Rate",
+        "Desc": "Effect Hit Rate increases the chance of applying debuffs to enemy targets. <br>A higher Effect Hit Rate will result in higher chances of successfully applying a debuff."
     },
     "30000005": {
-        "Name": "耐性貫通",
-        "Desc": "ダメージを与える時、敵の対応属性の耐性値を一部無視できる。"
+        "Name": "RES PEN",
+        "Desc": "When dealing DMG, ignore a part of the enemy target's resistance to the corresponding damage type."
     },
     "30000006": {
-        "Name": "撃破特効",
-        "Desc": "撃破特効は、弱点撃破した時に発生する様々な効果をアップする。<br>弱点撃破時のダメージ、持続ダメージの威力、行動遅延の程度を含む。"
+        "Name": "Break Effect",
+        "Desc": "Break Effect enhances the various Weakness Break effects. <br>Such as the amount of DMG dealt upon Weakness Break, the amount of DMG dealt by DoTs per turn, and how far enemy actions are delayed."
     },
     "30000007": {
-        "Name": "EP回復効率",
-        "Desc": "EP回復率はキャラクターのスキル発動、敵の殲滅、攻撃を受けた時に獲得するEPをアップさせることができる。<br>この数値が高いほど、キャラクターのEP回復がはやくなる。<br>一部の味方のEP回復効果によって回復したEPはEP回復率の影響を受けない。"
+        "Name": "Energy Regeneration Rate",
+        "Desc": "Energy Regeneration Rate can boost the amount of Energy a character gains when performing actions such as using abilities, defeating enemies, or taking DMG.<br>A higher rate means faster Energy regeneration.<br>However, certain Energy-Regenerating effects won't be impacted by this rate."
     },
     "30000008": {
-        "Name": "速度",
-        "Desc": "速度は、ユニットの2回の行動の間隔に影響する。速度値が高いほど、間隔は短くなる。<br>速度は、戦闘に入る時の行動順にも影響する。"
+        "Name": "SPD",
+        "Desc": "SPD affects the interval between the target's actions. The faster the SPD, the shorter the interval.<br>At the same time, SPD will also affect the Action Order when entering combat."
     },
     "30000009": {
-        "Name": "EP上限",
-        "Desc": "キャラが必殺技を1回発動するのに必要なEP。"
+        "Name": "Max Energy",
+        "Desc": "Energy required for a character to unleash Ultimate."
     },
     "30001010": {
         "Name": "",
@@ -3911,339 +3911,431 @@ var _blessingextra = {
         "Desc": ""
     },
     "60000001": {
-        "Name": "反震",
-        "Desc": "特定の「存護」の運命の祝福が与える付加ダメージ。"
+        "Name": "Quake",
+        "Desc": "Additional DMG dealt by specific Blessings of Preservation."
     },
     "60000002": {
-        "Name": "離神",
-        "Desc": "特定の「記憶」の運命の祝福が付与するデバフ。<br>凍結状態と見なされ、数ターンの間、行動できなくなる。この状態が解除された時、敵の最大HP 30.0% 分の氷属性付加ダメージを与える。"
+        "Name": "Dissociation",
+        "Desc": "Debuff caused by specific Blessings of Remembrance.<br>The enemy is considered Frozen and will be unable to act for a designated number of turns. After Freeze is removed, deals Additional Ice DMG equal to  30.0%  of the enemy's Max HP."
     },
     "60000003": {
-        "Name": "後味",
-        "Desc": "特定の「愉悦」の運命の祝福が与えるランダム属性の追加攻撃ダメージ。"
+        "Name": "Aftertaste",
+        "Desc": "Follow-up attack of random DMG Types dealt by specific Blessings of Elation."
     },
     "60000004": {
-        "Name": "会心",
-        "Desc": "特定の「巡狩」の運命の祝福が付与するバフ。<br>1層につき、会心率+ 6.0% 、会心ダメージ+ 12.0% 、この効果は最大で 8.0 層累積できる。次にターンが回ってくる味方に引き継げる。任意の味方が攻撃を受けた後、層数がクリアされる。"
+        "Name": "Critical Boost",
+        "Desc": "Buff brought by certain Hunt Blessings.<br>For each stack, increases CRIT Rate by  6.0%  and CRIT DMG by  12.0% . Stacks up to  8.0  times. This buff can be transferred to allies when the next turn starts. Stacks reset when any ally is attacked."
     },
     "60000005": {
-        "Name": "戦意",
-        "Desc": "特定の「壊滅」の運命の祝福が付与するバフ。<br>1層につき、攻撃力+ 3.0% 、防御力+ 3.0% 、この効果は最大で 35.0 層累積できる。"
+        "Name": "Grit",
+        "Desc": "Buff brought by certain Destruction Blessings.<br>For each stack, increases ATK by  3.0%  and DEF by  3.0% . Stacks up to  35.0  times."
     },
     "60000006": {
-        "Name": "琥珀",
-        "Desc": "バリアを持つキャラが、バリア耐久値が0になる攻撃を受けた時、耐久値を超えたダメージが無効になる。効果発揮後に消える。"
+        "Name": "Amber",
+        "Desc": "When a character with a Shield receives DMG that exceeds the max DMG that can be absorbed by the Shield, the excess DMG becomes invalid. This effect is removed after 1 activation."
     },
     "60000007": {
-        "Name": "戸惑い",
-        "Desc": "弱点撃破状態になった時、「戸惑い」1層につき、付与された全持続ダメージ系デバフが、本来のダメージ 30.0% 分のダメージを発生する。その後、この状態が1層消費される。最大で5層累積できる。"
+        "Name": "Confusion",
+        "Desc": "When enemies are Weakness Broken, every stack of Confusion will cause all DoTs currently on the enemy to immediately deal DMG equal to  30.0%  of their original DoT. Consumes 1 stack of Confusion. Confusion can stack up to 5 times."
     },
     "60000008": {
-        "Name": "空虚",
-        "Desc": "1層につき、靭性の回復量- 10.0% 。最大で5層累積できる。"
+        "Name": "Devoid",
+        "Desc": "Each stack reduces Toughness regeneration by  10.0% , stacking up to 5 times."
     },
     "60000009": {
-        "Name": "諸厄調伏",
-        "Desc": "1層消費してデバフを1回抵抗できる。抵抗した後にHPを最大HP 10.0% 分回復。最大で 5.0 層累積できる。"
+        "Name": "Subduing Evils",
+        "Desc": "Can consume 1 stack of this state to resist a debuff once, and then restore HP equal to  10.0%  of the character's Max HP. This state can stack up to  5.0  time(s)."
     },
     "60000010": {
-        "Name": "光巡の天矢",
-        "Desc": "会心ダメージが、会心率 80.0% 分アップする。さらに、敵を倒した後に追加ターンを獲得する、この効果は重複して発動できない。"
+        "Name": "Light-Hunting Celestial Arrow",
+        "Desc": "CRIT DMG increases by an amount equal to  80.0%  of CRIT Rate. Gains one extra turn after defeating the enemy. This effect cannot trigger repeatedly."
     },
     "60000011": {
-        "Name": "破滅の笞罪",
-        "Desc": "防御力- 20.0% 、ターンが回ってくるたびに、味方全体の失ったHP 125.0% 分の炎属性付加ダメージを受ける。"
+        "Name": "Entropic Retribution",
+        "Desc": "DEF decreases by  20.0% . At the beginning of each turn, the unit receives Additional Fire DMG equal to  125.0%  of the HP difference between all allied characters' Max HP and their current HP."
     },
     "60000012": {
-        "Name": "懐疑",
-        "Desc": "特定の「虚無」の運命の祝福が付与するデバフ。<br>1層につき、持続被ダメージ+ 1.0% 、この効果は最大で 99.0 層累積できる。ターン終了時に層数- 2.0 。"
+        "Name": "Suspicion",
+        "Desc": "Debuff brought by certain Nihility Blessings.<br>Increases DoT taken by  1.0% . Stacks up to  99.0  times, but loses  2.0  stacks at the end of the turn."
     },
     "60000013": {
-        "Name": "珠露",
-        "Desc": "特定の「豊穣」の運命の祝福が作り出すチャージ効果。<br>チャージ値はキャラの最大HPの 500.0% を超えない。攻撃を行った後に破裂し、チャージ値に応じて、攻撃した敵に付加ダメージを与える。"
+        "Name": "Dewdrop",
+        "Desc": "An effect that can be charged up, formed by specific Blessings of Abundance.<br>The Charge cannot exceed  500.0%  of the character's Max HP. Dewdrop ruptures after the character attacks, dealing Additional DMG to the attacked enemy based on Charge value."
     },
     "60000014": {
-        "Name": "感覚追猟",
-        "Desc": "1層につき、追加攻撃に対する被ダメージ+ 8.0% 。"
+        "Name": "Sensory Pursuit",
+        "Desc": "Each stack increases the received follow-up attack DMG by  8.0% ."
     },
     "60000015": {
-        "Name": "永久の河",
-        "Desc": "デバフを付与された時、そのデバフの継続時間が倍になる。"
+        "Name": "Eonian River",
+        "Desc": "When debuffed, the duration of this debuff doubles."
     },
     "60000016": {
-        "Name": "変成",
-        "Desc": "攻撃時、SPを1消費または回復するたびに、その攻撃は敵の全耐性を 10.0% 無視する。最大 2.0 層まで累積できる。"
+        "Name": "Metamorphosis",
+        "Desc": "During an attack, for every skill point consumed or recovered, the attack can ignore  10.0%  of the target enemy's all-Type RES. This effect can stack up to  2.0  times."
     },
     "60000017": {
-        "Name": "胞子",
-        "Desc": "所持数が 3.0 個以上の時、キャラクターの攻撃を受けた際に破裂し、所持ターゲットにバフの影響を受けない風属性付加ダメージを与える。破裂後は隣接するランダムなターゲットに伝播し、二次伝播はしない。最大で 6.0 個所持できる。"
+        "Name": "Spores",
+        "Desc": "When the spore count is equal to or greater than  3.0 , it will burst upon being attacked by a character, causing Additional Wind DMG (unaffected by bonuses) to the target with the Spores. After the explosion, it will spread to a random adjacent target and cannot spread again. Each enemy target can hold a maximum of  6.0  spores."
     },
     "61000001": {
-        "Name": "追猟",
-        "Desc": "この効果があるエリアは隣接するエリアと位置が入れ替わることはない（突発イベントは除く）"
+        "Name": "Hounding Pursuit",
+        "Desc": "Domains with this effect will not swap positions with adjacent domains (Aside from Emergencies)"
     },
     "61000002": {
-        "Name": "礎",
-        "Desc": "この効果があるエリアでは崩落は発生しない"
+        "Name": "Cornerstone",
+        "Desc": "Domains with this effect will not collapse"
     },
     "61000003": {
-        "Name": "慈愛",
-        "Desc": "この効果があるエリアに入る時、カウントダウンが減少せず、1増加する。<br>（この効果は「次元界不安定！」が発動した後、発動できなくなる）"
+        "Name": "Mercy",
+        "Desc": "When entering domains with this effect applied, the countdown is not consumed and increases by 1 point.<br>(This effect will expire after triggering Planar Disarray.)"
     },
     "61000004": {
-        "Name": "追憶",
-        "Desc": "この効果があるエリアに入ると、味方全体の効果命中がアップする"
+        "Name": "Recollection",
+        "Desc": "Increases the Effect Hit Rate of all allies when entering any domains with this effect."
     },
     "61000005": {
-        "Name": "強化",
-        "Desc": "強化ビーコン。このビーコンがあるエリアは、敵が強化される。戦闘に勝利して祝福を選択する時、すべての祝福は強化される。"
+        "Name": "Enhance",
+        "Desc": "Enhance beacon. Enemies in domains with this beacon are enhanced. When selecting a Blessing after winning a battle, enhance all Blessings."
     },
     "61000006": {
-        "Name": "異化",
-        "Desc": "異化ビーコン。このビーコンがあるエリアの敵は、「バグ」の敵になる。戦闘に勝利すると追加の宇宙の欠片を獲得できる。"
+        "Name": "Mutation",
+        "Desc": "Mutation beacon. Enemies in the domains with this beacon will become \"Bugs.\" After winning a battle, receive additional Cosmic Fragments."
     },
     "61000007": {
-        "Name": "祝福プーマン",
-        "Desc": "祝福プーマンのビーコン。このビーコンがあるエリア内での戦闘では、プーマンが出現する。プーマンを倒すと追加の祝福を獲得できる。"
+        "Name": "Blessing Trotter",
+        "Desc": "Blessing Trotter beacon. There will be a Trotter in domains with this beacon. Defeat it to obtain additional Blessings."
     },
     "61000008": {
-        "Name": "奇物プーマン",
-        "Desc": "奇物プーマンのビーコン。このビーコンがあるエリアにはプーマンが出現する。プーマンを倒すと追加の奇物を獲得できる。"
+        "Name": "Curio Trotter",
+        "Desc": "Curio Trotter beacon. There will be a Trotter in domains with this beacon. Defeat it to obtain additional Curios."
     },
     "61000009": {
-        "Name": "空白",
-        "Desc": "空白エリア。このエリアでは何も起こらない。"
+        "Name": "Blank",
+        "Desc": "Blank Domain. Nothing will happen in this domain."
     },
     "61000010": {
-        "Name": "調整",
-        "Desc": "休憩エリア。このエリアでは祝福の強化、キャラクターのダウンロードとリセットが行える。"
+        "Name": "Respite",
+        "Desc": "Respite Domain. You can enhance Blessings, download characters, and reset characters in this domain."
     },
     "61000011": {
-        "Name": "戦闘",
-        "Desc": "戦闘エリア。このエリアで敵を倒すと祝福を獲得できる。"
+        "Name": "Combat",
+        "Desc": "Combat Domain. Defeat enemies in this domain to receive Blessings."
     },
     "61000012": {
-        "Name": "戦闘・スウォーム",
-        "Desc": "特殊な戦闘エリア。このエリアでスウォームを倒すと「繁殖」の祝福を獲得できる。"
+        "Name": "Combat: Swarm",
+        "Desc": "Special Combat Domain. Defeat Swarm enemies in this domain to receive Blessings of Propagation."
     },
     "61000013": {
-        "Name": "精鋭",
-        "Desc": "精鋭エネミーエリア。このエリアで精鋭エネミーを倒すと、★1～3の祝福を1個獲得できる。"
+        "Name": "Elite",
+        "Desc": "Elite Domain. Defeat Elite Enemies in this domain for a chance to receive a 1–3 star Blessing."
     },
     "61000014": {
-        "Name": "挑戦",
-        "Desc": "挑戦エリア。このエリアで様々な挑戦をクリアするとボーナスを獲得できる。"
+        "Name": "Adventure",
+        "Desc": "Adventure Domain. Complete the various challenges in this domain to obtain rewards."
     },
     "61000015": {
-        "Name": "ボーナス",
-        "Desc": "ボーナスエリア。このエリアでは、選択することで様々なボーナスを獲得できる。"
+        "Name": "Reward",
+        "Desc": "Reward Domain. Select from different rewards in this domain."
     },
     "61000016": {
-        "Name": "イベント",
-        "Desc": "イベントエリア。このエリアでは、選択することで異なる結果が発生する。"
+        "Name": "Occurrence",
+        "Desc": "Occurrence Domain. Different outcomes can be achieved in this domain based on your choices."
     },
     "61000017": {
-        "Name": "イベント・スウォーム",
-        "Desc": "特殊イベントエリア。このエリアでの選択はスウォームの警戒値を上げる。スウォームの警戒値が高いほど、このエリアでのイベントが危険なものになる。"
+        "Name": "Occurrence: Swarm",
+        "Desc": "Special Occurrence Domain. The Swarm's alertness can be affected by the choices you make in this domain. The higher the Swarm's alertness, the more dangerous the Special Occurrence in the domain becomes."
     },
     "61000018": {
-        "Name": "ボス",
-        "Desc": "ボスエリア。このエリアでボスエネミーを倒すと次元界をクリアし、祝福と奇物を獲得できる。"
+        "Name": "Boss",
+        "Desc": "Boss Domain. Defeat the Boss in this domain to pass this plane and receive Blessings and Curios."
     },
     "61000019": {
-        "Name": "ボス・スウォーム",
-        "Desc": "特殊なボスエリア。このエリアでスウォーム・真蟄虫（スペック）を倒すと、模擬宇宙をクリアできる。"
+        "Name": "Boss: Swarm",
+        "Desc": "Special Boss Domain. Defeating Swarm: True Sting (Complete) in this domain can clear this run of Simulated Universe."
     },
     "61000020": {
-        "Name": "取引",
-        "Desc": "取引エリア。このエリア内では宇宙の欠片を消費して祝福や奇物を購入できる。"
+        "Name": "Transaction",
+        "Desc": "Transaction Domain. Consume Cosmic Fragments in this domain to purchase Blessings and Curios."
     },
     "61000021": {
-        "Name": "知識",
-        "Desc": "サイコロの能力によってマークされたエリアは、選んだパッシブ能力の違いによって、異なる効果を発揮する。"
+        "Name": "Knowledge",
+        "Desc": "Domains marked by the dice's power will manifest different effects based on the different Passive Abilities chosen."
     },
     "61000022": {
-        "Name": "運命強化",
-        "Desc": "サイコロのパッシブ効果の要求を満たした時、選んだ運命に応じて異なる効果のバフを提供する。"
+        "Name": "Path Boost",
+        "Desc": "After fulfilling the dice's passive effect requirements, different effect bonuses will be provided based on the chosen Path."
     },
     "61000023": {
-        "Name": "自己認識",
-        "Desc": "特殊イベントエリア。このエリアでは自己認識の数値を調整し、異なる分岐に向かうことができる。"
+        "Name": "Intra-Cognition",
+        "Desc": "Special Occurrence Domain. You can adjust your Intra-Cognition value in this domain and go to varied branches."
     },
     "61000024": {
-        "Name": "イベント・異常",
-        "Desc": "特殊イベントエリア。このエリアでは比較的にリスクが大きいイベントに遭遇しやすくなる。"
+        "Name": "Occurrence: Abnormal",
+        "Desc": "Special Occurrence Domain. You are more likely to encounter Occurrences with higher risks in this domain."
     },
     "61000025": {
-        "Name": "2倍",
-        "Desc": "2倍ビーコン。このビーコンがある精鋭エリアでは、精鋭エネミーの数が倍になる。このビーコンがあるイベント、ボーナス、異常エリアのイベント数が2倍になる。"
+        "Name": "Double",
+        "Desc": "Double Beacon. In Elite Domains with this beacon, the number of Elite Enemies are doubled. Occurrence, Reward, and Abnormal Domains with this beacon will also have the number of events in the domains doubled."
     },
     "61000026": {
-        "Name": "選択",
-        "Desc": "選択ビーコン。このビーコンがあるエリアでは、イベントの数が3つになる。どれか1つのイベントを選ぶと、他の2つのイベントは消える。"
+        "Name": "Select",
+        "Desc": "Select Beacon. Domains with this beacon will have 3 Occurrences within them. After starting any of the Occurrences, the other 2 will disappear."
     },
     "61000031": {
-        "Name": "反響推演「巡狩」",
-        "Desc": "反響推演「巡狩」が行動する時、ボスエネミーの属性に応じて、味方全体に風属性ダメージを与える。任意のユニットが行動をする時、反響推演の行動順が早まる。"
+        "Name": "Resonance Extrapolation: \"The Hunt\"",
+        "Desc": "When Resonance Extrapolation: \"The Hunt\" takes action, it deals Wind DMG to all allies based on the boss' Type . All units' actions Advance Forward the Resonance's action."
     },
     "61000032": {
-        "Name": "構音推演：柘弓に疾矢",
-        "Desc": "反響推演が残りHPが 50.0% 未満の味方にダメージを与える時、会心率+ 100% 、会心ダメージが 40.0% にアップする。"
+        "Name": "Formation Extrapolation: Bow and Arrow",
+        "Desc": "When Resonance Extrapolation deals DMG to allies with HP below  50.0%  of their Max HP, its CRIT Rate increases by  100%  and CRIT DMG increases to  40.0% ."
     },
     "61000033": {
-        "Name": "構音推演：星を狩りて日を巡る",
-        "Desc": "反響推演が攻撃を行った後、ボスエネミーを即座に行動させる。"
+        "Name": "Formation Extrapolation: Star Hunter",
+        "Desc": "The boss immediately acts after the Resonance Extrapolation's attack."
     },
     "61000034": {
-        "Name": "反響推演「壊滅」",
-        "Desc": "反響推演「壊滅」が行動する時、味方全体に炎属性ダメージを与える。任意のユニットが行動をする時、反響推演の行動順が早まる。"
+        "Name": "Resonance Extrapolation: \"Destruction\"",
+        "Desc": "When Resonance Extrapolation: \"Destruction\" takes action, it deals Fire DMG to all allies. All units' actions Advance Forward the Resonance's action."
     },
     "61000035": {
-        "Name": "構音推演：ヘリウムフラッシュ",
-        "Desc": "反響推演が攻撃を行った後、キャラクターの防御力を 30.0% ダウンさせる。 2.0 ターン継続。"
+        "Name": "Formation Extrapolation: Extreme Helium Flash",
+        "Desc": "The Resonance Extrapolation's attacks reduce the target's DEF by  30.0%  for  2.0  turn(s)."
     },
     "61000036": {
-        "Name": "構音推演：零歳主系列",
-        "Desc": "敵が倒された後、反響推演の行動が 50.0% 早まる。"
+        "Name": "Formation Extrapolation: Zero Age Main Sequence",
+        "Desc": "After a target is defeated, Resonance Extrapolation's action will Advanced Forward by  50.0% ."
     },
     "61000037": {
-        "Name": "反響推演「虚無」",
-        "Desc": "反響推演「虚無」が行動する時、確率で味方に持続ダメージ系デバフを付与する。任意のユニットが行動をする時、反響推演の行動順が早まる。"
+        "Name": "Resonance Extrapolation: \"Nihility\"",
+        "Desc": "When Resonance Extrapolation: \"Nihility\" takes action, it has a chance to inflict DoT effects on the characters. All units' actions Advance Forward the Resonance's action."
     },
     "61000038": {
-        "Name": "構音推演：疑いの四つの根",
-        "Desc": "反響推演が持続ダメージ系デバフを付与する確率がアップし、持続ダメージ系デバフの継続時間+ 1.0 ターン。"
+        "Name": "Formation Extrapolation: The Doubtful Fourfold Root",
+        "Desc": "The Resonance Extrapolation has a higher chance of inflicting DoT effects for the next  1.0  turn(s)."
     },
     "61000039": {
-        "Name": "構音推演：異邦人",
-        "Desc": "味方が持続ダメージを受けるたび、反響推演の行動順が早まる。"
+        "Name": "Formation Extrapolation: Outsider",
+        "Desc": "When allies receive DMG from a DoT effect, the Resonance Extrapolation's action is Advanced Forward."
     },
     "61000040": {
-        "Name": "反響推演「豊穣」",
-        "Desc": "反響推演「豊穣」が行動する時、敵全体のHPを回復する。任意のユニットが行動をする時、反響推演の行動順が早まる。"
+        "Name": "Resonance Extrapolation: \"Abundance\"",
+        "Desc": "When Resonance Extrapolation: \"Abundance\" takes action, it restores HP for all enemies. All units' actions Advance Forward the Resonance's action."
     },
     "61000041": {
-        "Name": "構音推演：諸行無常",
-        "Desc": "反響推演が行動する時、敵全体にあるデバフをそれぞれ 4.0 つ解除する。"
+        "Name": "Formation Extrapolation: Anicca",
+        "Desc": "When the Resonance Extrapolation acts, it removes  4.0  debuff(s) from each enemy."
     },
     "61000042": {
-        "Name": "構音推演：先に山を照らす",
-        "Desc": "反響推演が行動する時、敵全体の攻撃力+ 30.0% 、 1.0 ターン継続。"
+        "Name": "Formation Extrapolation: Mountain High",
+        "Desc": "When the Resonance Extrapolation acts, it increases all enemies' ATK by  30.0%  for  1.0  turn(s)."
     },
     "61000043": {
-        "Name": "シナプス共鳴",
-        "Desc": "キャラクターの攻撃を受けた後、自身および最大HPが最も高い敵に、攻撃者の攻撃力 70.0% 分の必殺技ダメージを1回与え、発動可能回数-1。この効果は敵全体で 15.0 回発動した後解除される。"
+        "Name": "Synapse Resonance",
+        "Desc": "After receiving an attack from a character, this unit and the enemy target with the highest Max HP take Ultimate DMG equal to  70.0%  of the attacker's ATK one time. Then, 1 trigger count is consumed. This effect expires after being triggered  15.0  time(s) in total."
     },
     "61000044": {
-        "Name": "缶詰の脳",
-        "Desc": "「缶詰の脳」の啓発チャージが 100% に達した後、キャラクターが「缶詰の脳」以外の方法で必殺技を発動すると、再度必殺技を発動できる。この方法で必殺技を発動すると啓発チャージを 100% 消費する。"
+        "Name": "Brain in a Vat",
+        "Desc": "If the Enlightenment Charge of \"Brain in a Vat\" reaches  100% , when a character uses their Ultimate through a method other than \"Brain in a Vat,\" the Ultimate will be activated again, consuming  100%  of the Enlightenment Charge."
     },
     "61000045": {
-        "Name": "全体攻撃",
-        "Desc": "スキルタグの一種。全体攻撃系のスキルは全部このタグが付く。"
+        "Name": "AoE ATK",
+        "Desc": "A kind of ability tag. Ability effects that are primarily AoE attacks will have this tag."
     },
     "70000001": {
-        "Name": "連続蹴り",
-        "Desc": "数ターンの間、ターンが回ってくるたびに風属性ダメージを受ける。この状態は累積できる。"
+        "Name": "Continuous Hook Kick",
+        "Desc": "Takes Wind DMG at the start of each turn for a certain number of turns. This status can be stacked."
     },
     "70000002": {
-        "Name": "雷霆ビンタ",
-        "Desc": "雷属性の必殺技を受けた後、さらに雷属性付加ダメージを受ける。"
+        "Name": "Thunderous Slap",
+        "Desc": "Receive Additional Lightning DMG after being attacked by Lightning-Type Ultimates."
     },
     "70000003": {
-        "Name": "旋回裏拳",
-        "Desc": "同時に燃焼状態と弱点撃破状態にある敵は、攻撃を受けた後にさらに炎属性付加ダメージを受ける。"
+        "Name": "Spinning Back Fist",
+        "Desc": "Units that are both Weakness Broken and Burned will receive Additional Fire DMG when they are attacked."
     },
     "70000004": {
-        "Name": "下顎粉砕",
-        "Desc": "凍結状態の時、味方の攻撃を受けた後、さらにその味方の攻撃力に応じた氷属性付加ダメージを受ける。"
+        "Name": "Jawbreaker",
+        "Desc": "When Frozen enemies are attacked by allies, receive Additional Ice DMG based on the enemy's ATK."
     },
     "70000101": {
-        "Name": "暗火",
-        "Desc": "数ターンの間、ターンが回ってくるたびにキャラの攻撃力に応じた炎属性ダメージを受ける。"
+        "Name": "Gloomfire",
+        "Desc": "For a certain number of turns, takes Fire DMG that is based on character ATK at the start of each turn."
     },
     "70000102": {
-        "Name": "反震",
-        "Desc": "ステージバフが与える付加ダメージ。攻撃を受けた時に発動した場合、敵はこのダメージでは倒されない。"
+        "Name": "Quake",
+        "Desc": "Additional DMG caused by Stage Buff. If triggered during an attack, cannot defeat the enemy target."
     },
     "220020301": {
-        "Name": "震とう",
-        "Desc": "攻撃を受けた後、「強烈震とう」状態になり、「震とう」状態を解除する。"
+        "Name": "Reverberation",
+        "Desc": "After receiving an attack, become afflicted with Strong Reverberation, then dispels Reverberation."
     },
     "70000201": {
-        "Name": "超過ダメージ",
-        "Desc": "敵を倒した時、その回の攻撃のダメージ量が敵の残りHPを超えた部分。"
+        "Name": "Overflow DMG",
+        "Desc": "The DMG that this attack deals will exceed the target's current HP when they are defeated."
     },
     "70000202": {
-        "Name": "爆弾",
-        "Desc": "所持者は攻撃を受けるたびに、さらに「爆弾」層数に応じた固定ダメージを受ける。「爆弾」層数が高いほど、その固定ダメージがアップする。所持者が行動する時に「爆弾」層数がリセットされる。"
+        "Name": "Detonate",
+        "Desc": "Every unit afflicted by this effect will additionally take a fixed amount of DMG on account of the Detonate stacks. The DMG will increase with the number of Detonate stacks. The effect is dispelled when the affected unit takes action."
     },
     "70000203": {
-        "Name": "風怒",
-        "Desc": "キャラクターが「風怒」を持つ時、ターン終了時に「風怒」を1層消費し、行動順を 100% 早める。"
+        "Name": "Galefury",
+        "Desc": "Characters with Galefury will consume one of its stacks at the end of their turn and have their Action Advanced forward by  100% ."
     },
     "70000204": {
-        "Name": "戦慄",
-        "Desc": "プーマンがさらにダメージを受ける。"
+        "Name": "Shudder",
+        "Desc": "The Trotter additionally takes DMG."
     },
     "70000205": {
-        "Name": "風化",
-        "Desc": "一定ターンの間、ターンが回ってくるたびに風属性ダメージを受ける。この状態は累積できる。"
+        "Name": "Wind Shear",
+        "Desc": "Takes Wind DMG at the start of each turn for a certain number of turns. This status can be stacked."
     },
     "70000206": {
-        "Name": "疲労",
-        "Desc": "「疲労」1層につき、敵の被ダメージがアップする。"
+        "Name": "Fatigued",
+        "Desc": "Each stack of Fatigue causes enemies to receive more DMG."
     },
     "70000207": {
-        "Name": "叫び",
-        "Desc": "「叫び」1層につき、所持者の与ダメージがアップする。"
+        "Name": "Bellow",
+        "Desc": "Each stack of Bellow causes the unit with the effect to deal more DMG."
     },
     "70000208": {
-        "Name": "血狂い",
-        "Desc": "「血狂い」1層につき、所持者の会心率と会心ダメージがアップする。"
+        "Name": "Blood Rage",
+        "Desc": "Each stack of Blood Rage increases the CRIT Rate and CRIT DMG of the affected unit."
     },
     "70000210": {
-        "Name": "召喚",
-        "Desc": "このタイプの武器はアクションバーに出現し、行動する時に対応する効果を発動する。"
+        "Name": "Summon",
+        "Desc": "Weapons of this type will be added to the action bar, and the corresponding effects will be triggered when they take action."
     },
     "70000211": {
-        "Name": "範囲",
-        "Desc": "このタイプの武器は隣接する複数の敵に範囲攻撃を行う。"
+        "Name": "AoE",
+        "Desc": "Weapons of this type will conduct AoE DMG to multiple adjacent targets."
     },
     "70000212": {
-        "Name": "集中",
-        "Desc": "このタイプの武器は精鋭、ボスエネミーにさらにダメージを与える。"
+        "Name": "Focus",
+        "Desc": "Weapons of this type will deal extra DMG against Elite and Boss targets."
     },
     "70000213": {
-        "Name": "発射",
-        "Desc": "このタイプの武器は敵に複数回の攻撃を行い、対応する効果を付与する。"
+        "Name": "Launch",
+        "Desc": "Weapons of this type will launch multiple attacks and apply corresponding effects on enemy targets"
     },
     "10000014": {
-        "Name": "弱点撃破ダメージ",
-        "Desc": "撃破特効、ターゲットの最大靭性、キャラクターレベルが高いほど、与える弱点撃破ダメージがアップする。<br>弱点撃破ダメージは会心が発生せず、ダメージアップ系効果の影響を受けない。"
+        "Name": "Break DMG",
+        "Desc": "Break DMG increases with higher Break Effect, higher target max Toughness, and higher character levels.<br>Break DMG cannot CRIT Hit and is not affected by DMG Boost effects."
     },
     "23025011": {
-        "Name": "異夢",
-        "Desc": "一定ターン行動不能になる。また、ターンが回って来るたび少量のHPを回復する。攻撃を受けると被ダメージが大幅にアップし、その後「異夢」状態が解除される。"
+        "Name": "Alien Dream",
+        "Desc": "Cannot take action within a certain number of turns and regenerates minor amounts of HP at the start of every turn. When this unit is attacked, greatly increase the DMG it takes. Getting attacked dispels the Alien Dream state."
     },
     "10000011": {
-        "Name": "行動制限系デバフ",
-        "Desc": "凍結、もつれ、禁錮、支配、怒噪、強烈震とう、異夢。"
+        "Name": "Crowd Control debuff",
+        "Desc": "Freeze, Entanglement, Imprisonment, Dominated, Outrage, Strong Reverberation, and Alien Dream."
+    },
+    "61000200": {
+        "Name": "Quake — Trait",
+        "Desc": "After a character is attacked, deals Quake DMG to the attacker, equal to  100.0% > of the character's Shield effect immediately after the attack. This DMG cannot defeat the enemy."
+    },
+    "61000201": {
+        "Name": "Dissociation — Trait",
+        "Desc": "After characters Freeze enemy targets that are not currently Frozen, there is a  30.0%  base chance to inflict Dissociation to it, lasting for  1.0  turn(s)."
+    },
+    "61000202": {
+        "Name": "Suspicion — Trait",
+        "Desc": "Every time an enemy is afflicted with a DoT, apply  3.0  stack(s) of Suspicion. Every time the DoT refreshes, apply  1.0  stack(s) of Suspicion."
+    },
+    "61000203": {
+        "Name": "Dewdrop — Trait",
+        "Desc": "Charges Dewdrop when a character's HP is restored. The Charge value is equal to  50.0%  of the amount of excess healing received."
+    },
+    "61000204": {
+        "Name": "Critical Boost — Trait",
+        "Desc": "When a character inflicts Weakness Break on a target, the character gains  1.0  stack(s) of Critical Boost."
+    },
+    "61000205": {
+        "Name": "Fighting Spirit — Trait",
+        "Desc": "Every time a character loses  30.0%  of HP in total, they gain  1.0  stack(s) of Fighting Spirit."
+    },
+    "61000206": {
+        "Name": "Aftertaste — Trait",
+        "Desc": "When a character launches a follow-up attack, they deal Aftertaste DMG equal to  25.0% # of their ATK to the attacked enemy target for 1 time."
+    },
+    "61000207": {
+        "Name": "Spores — Trait",
+        "Desc": "For each Skill Point consumed by characters, apply  1.0  Spore(s) to  1.0  random enemy target(s)."
+    },
+    "61000208": {
+        "Name": "Brain in a Vat — Trait",
+        "Desc": "Every time characters unleash an Ultimate in a method other than via Brain in a Vat, charge Brain in a Vat by  20.0% ."
+    },
+    "61000300": {
+        "Name": "Amber",
+        "Desc": "When a character with a Shield receives DMG that exceeds the max DMG that can be absorbed by the Shield, the excess DMG becomes invalid. 1 stack of this effect is consumed after each activation."
+    },
+    "61000301": {
+        "Name": "Purgatorial Eradication",
+        "Desc": "Increases Max HP by  150.0%  and DMG dealt by  200.0% . Become immune to debuffs."
+    },
+    "61000302": {
+        "Name": "Levitation",
+        "Desc": "When attacking, Basic ATKs and Skills ignore  50.0%  of the target's All-Type RES, and deal Additional DMG equal to  500.0%  of the character's ATK to the attacked target. This effect only works on the latest target."
+    },
+    "61000303": {
+        "Name": "Central Link",
+        "Desc": "After being attacked by an ally, the attacked enemy and the enemy with the highest Max HP take Ultimate DMG equal to  200.0%  of the attacker's ATK for once. This effect will be removed after it has been triggered  50.0  times across all enemies."
     },
     "23003051": {
-        "Name": "宴荒らしの罪",
-        "Desc": "一定ターンの間、ターンが回ってくるたびに風属性ダメージを受ける。この効果は累積できる。"
+        "Name": "Carousal of Wantonness",
+        "Desc": "Takes Wind DMG at the start of each turn for a certain number of turns. This effect can be stacked."
     },
     "23003052": {
-        "Name": "宴の罪",
-        "Desc": "一定ターンの間、ターンが回ってくるたびに雷属性ダメージを受ける。この効果は累積できる。"
+        "Name": "Carousal of Revelry",
+        "Desc": "Takes Lightning DMG at the start of each turn for a certain number of turns. This effect can be stacked."
+    },
+    "61000401": {
+        "Name": "Embrittlement",
+        "Desc": "SPD decreases by  10.0% . When  10.0  stack(s) of Embrittlement is present, remove Embrittlement and become Frozen, lasting for  1.0  turn(s)."
+    },
+    "61000402": {
+        "Name": "Chord",
+        "Desc": "Removed after using a Basic Attack and deal DMG to the attacked target based on the number of stacks."
+    },
+    "70000301": {
+        "Name": "Freeze",
+        "Desc": "Cannot take action for a certain number of turns and takes Additional Ice DMG at the beginning of each turn."
+    },
+    "70000302": {
+        "Name": "Follow-Up Usage",
+        "Desc": "After using a single-target ability, the unit will re-select the target and use the ability again."
+    },
+    "70000303": {
+        "Name": "Combat Demeanor",
+        "Desc": "The Silver Knight of Virtuous Gallantry will change their status throughout the fight:<br>Chivalric Wrath: Summons Speartip statues and takes less DMG from all sources. When 4 statues are on the field, the knight enters the Toughness Protection state.<br>Golden Harvest: Summons Shield statues and increases the knights DMG dealt from all sources.<br>Medal of Elegance: Summons The Honored statues. When statues exist on the field, the knight cannot be selected as a target."
+    },
+    "70000304": {
+        "Name": "Transfer",
+        "Desc": "Transfers Weakness Type to the target. The Weakness Type is returned after the target is defeated, additionally reducing Toughness."
+    },
+    "70000305": {
+        "Name": "Toughness Protection",
+        "Desc": "Toughness cannot be reduced."
     },
     "23025014": {
-        "Name": "光の中を歩んで",
-        "Desc": "味方全体の受けたダメージを防ぐバリア。バリアの耐久値が0になるまたは消える前に敵の攻撃は味方のHPを削ることはできない。"
+        "Name": "Walk in the Light",
+        "Desc": "A Shield that absorbs DMG taken by all allies. Before the Shield is depleted or its effect expires, enemy targets' attacks won't reduce the Shielded allies' HP."
     },
     "10000015": {
-        "Name": "超撃破ダメージ",
-        "Desc": "撃破特効、その回の攻撃の削靭ダメージ、キャラクターレベルが高いほど、与える超撃破ダメージがアップする。<br>超撃破ダメージは会心が発生せず、ダメージアップ系効果の影響を受けない。"
+        "Name": "Super Break DMG",
+        "Desc": "Super Break DMG increases with higher Break Effect, higher Toughness Reduction of the attack, and higher character levels.<br>Super Break DMG cannot CRIT Hit and is not affected by DMG Boost effects."
+    },
+    "280340111": {
+        "Name": "Winds of Fortune",
+        "Desc": "When this unit is attacked by a target that has entered the Gamble, it is guaranteed to receive the number 6 and use Defeat Penalty when the Gamble ends."
+    },
+    "280340112": {
+        "Name": "Fenge's Gift",
+        "Desc": "Each stack increases DMG received."
+    },
+    "280340113": {
+        "Name": "Fenge's Curse",
+        "Desc": "Each stack increases DMG received."
     }
 }

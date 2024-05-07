@@ -6194,6 +6194,7 @@ var _monsterskill = {
         "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
+        "Threat": true,
         "Status": [
             280030405
         ],
@@ -6243,7 +6244,6 @@ var _monsterskill = {
         "P": "",
         "SP": 5.0,
         "Elem": "Imaginary",
-        "Threat": true,
         "S": [
             4.0,
             1.5
@@ -9895,7 +9895,7 @@ var _monsterskill = {
         ],
         "S": [
             0.7,
-            200.0,
+            300.0,
             1.0,
             0.0
         ]
@@ -10470,7 +10470,7 @@ var _monsterskill = {
     "802501005": {
         "Key": "Skill04",
         "Name": "Carapace of Begotten Spawn",
-        "Desc": "Enter the Multiply state until the next action. During this time, DMG received is greatly reduced, and each attack taken will cause a Gnaw Sting to be summoned. If this unit is Weakness Broken while in the Multiply state, it will deal Toughness-Reducing DMG equal to this unit's Max Toughness to all friendly units and increase the DMG taken by all other friendly units besides the target themselves.",
+        "Desc": "Enters the Multiply state until the next action. During this time, DMG taken is greatly reduced, and each attack taken summons a Gnaw Sting. If this unit is Weakness Broken while in the Multiply state, it will reduce all friendly units' Toughness by an amount equal to this unit's Max Toughness and increase the DMG taken by all other friendly units besides the target themselves.",
         "P": "1",
         "SP": 0,
         "S": [
@@ -10497,7 +10497,7 @@ var _monsterskill = {
     "802501007": {
         "Key": "Skill05",
         "Name": "Carapace of Nurtured Disaster",
-        "Desc": "Charges and enters the Multiply state until the next action, whereupon Ovum of Collapsed Star will be used on all targets. During the Multiply state, DMG received is greatly reduced, and each attack taken will cause a Gnaw Sting and/or Lesser Sting to be summoned. If this unit is Weakness Broken while in the Multiply state, it will deal Toughness-Reducing DMG equal to this unit's Max Toughness to all friendly units and increase the DMG taken by all other friendly units besides the target themselves.",
+        "Desc": "Charges and enters the Multiply state until the next action, whereupon Ovum of Collapsed Star will be used on all targets. During the Multiply state, DMG received is greatly reduced, and each attack taken will cause a Gnaw Sting and/or Lesser Sting to be summoned. If this unit is Weakness Broken while in the Multiply state, it will reduce all friendly units' Toughness by an amount equal to this unit's Max Toughness and increase the DMG taken by all other friendly units besides the target themselves.",
         "P": "2",
         "SP": 0,
         "S": [
@@ -12200,7 +12200,7 @@ var _monsterskill = {
     "100402403": {
         "Key": "Skill03",
         "Name": "Garrison Aura Field",
-        "Desc": "Unleashes Shield for All and absorbs DMG taken by all friendly units, as well as preventing all friendly units from receiving damage to their Toughness.",
+        "Desc": "Unleashes the Collective Shield and absorbs DMG taken by all friendly units, as well as preventing all friendly units from receiving damage to their Toughness.",
         "P": "1",
         "SP": 0,
         "S": [
@@ -12793,7 +12793,7 @@ var _monsterskill = {
     "202401312": {
         "Key": "Skill12",
         "Name": "Glorious Blooms",
-        "Desc": "Summons an Ambrosial Arbor Branch: Twig of Glorious Blooms (Illusion). Twig of Glorious Blooms (Illusion) prevents friendly units' Toughness from being depleted. This effect is removed when Ambrosial Arbor Branch: Twig of Glorious Blooms (Illusion) is defeated.",
+        "Desc": "Summons an Ambrosial Arbor Branch: Twig of Glorious Blooms (Illusion). Twig of Glorious Blooms (Illusion) prevents friendly units' Toughness from being reduced. This effect is removed when Ambrosial Arbor Branch: Twig of Glorious Blooms (Illusion) is defeated.",
         "P": "",
         "SP": 0,
         "S": [
@@ -12830,7 +12830,7 @@ var _monsterskill = {
     },
     "302501001": {
         "Key": "Skill01",
-        "Name": "Ability 1",
+        "Name": "Grazioso",
         "Desc": "Deals <1> Imaginary DMG to a single target.",
         "P": "1 2",
         "SP": 10.0,
@@ -12844,7 +12844,7 @@ var _monsterskill = {
     },
     "302501002": {
         "Key": "Skill02",
-        "Name": "Ability 2",
+        "Name": "Maestoso",
         "Desc": "Deals <1> Imaginary DMG to all targets.",
         "P": "1 2",
         "SP": 10.0,
@@ -12858,7 +12858,7 @@ var _monsterskill = {
     },
     "302501003": {
         "Key": "Skill03",
-        "Name": "Ability 3",
+        "Name": "Vaneggiando",
         "Desc": "Applies @Alien Dream# to a single target with @200%# Base Chance, lasting @2# turns.<br><br>``@Alien Dream#`<br>Cannot take action. Heal @5%# HP at the start of every turn. When attacked, increase DMG taken by @50%# and dispels this effect.",
         "P": "1 2",
         "SP": 0,
@@ -12876,21 +12876,21 @@ var _monsterskill = {
     },
     "302501004": {
         "Key": "Skill04",
-        "Name": "Ability 4",
-        "Desc": "Enters the Charge state. Uses \"Ability 5\" in the next turn.",
+        "Name": "Accelerando",
+        "Desc": "Enters the Charge state. Uses \"Volteggiando\" in the next turn.",
         "P": "1",
         "SP": 0
     },
     "302501005": {
         "Key": "Skill042",
-        "Name": "Ability 8",
-        "Desc": "Enters the Charge state. Uses \"Ability 6\" in the next turn.",
+        "Name": "Accrescendo",
+        "Desc": "Enters the Charge state. Uses \"Tempestoso\" in the next turn.",
         "P": "2",
         "SP": 0
     },
     "302501006": {
         "Key": "Skill05",
-        "Name": "Ability 5",
+        "Name": "Volteggiando",
         "Desc": "Makes all summons that can take action deal <1> Imaginary DMG to a single target. Then, restores Toughness for summons.",
         "P": "1",
         "SP": 0,
@@ -12904,14 +12904,14 @@ var _monsterskill = {
     },
     "302501007": {
         "Key": "Skill052",
-        "Name": "Ability 5",
-        "Desc": "Makes all summons that can take action deal Imaginary DMG to a single target. After using an ability, restores Toughness for summons.",
+        "Name": "Volteggiando",
+        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. If there are no Echoes of Faded Dreams that can take action, then this ability will fail to launch. After using this ability, restore Toughness for Echoes of Faded Dreams.",
         "P": "",
         "SP": 0
     },
     "302501008": {
         "Key": "Skill06",
-        "Name": "Ability 6",
+        "Name": "Tempestoso",
         "Desc": "Deals <1> Imaginary DMG to all targets, and makes all summons that can take action deal <2> Imaginary DMG to all targets. After using an ability, restores Toughness for summons.",
         "P": "2",
         "SP": 15.0,
@@ -12929,7 +12929,7 @@ var _monsterskill = {
     },
     "302501009": {
         "Key": "Skill07",
-        "Name": "Ability 7",
+        "Name": "Allargando",
         "Desc": "Enters the Buff State, gains a Shield based on @12.5%# of Max HP, increases DMG dealt by @75%#, decreases the DMG taken by @30%#, and makes Toughness immune to reduction.",
         "P": "2",
         "SP": 0,
@@ -12951,14 +12951,14 @@ var _monsterskill = {
     },
     "302501011": {
         "Key": "Skill09",
-        "Name": "Ability 9",
+        "Name": "Im Anfang war das Wort",
         "Desc": "Enters the Charge state. After 7 turns taken by characters, uses \"Ability 10\".",
         "P": "3",
         "SP": 0
     },
     "302501012": {
         "Key": "Skill10",
-        "Name": "Ability 10",
+        "Name": "Im Anfang war die Tat",
         "Desc": "Deals <1> Imaginary DMG to all targets. This DMG application ignores @100%# of the targets' DEF.",
         "P": "3",
         "SP": 15.0,
@@ -12975,7 +12975,7 @@ var _monsterskill = {
     "302501013": {
         "Key": "SkillP01",
         "Name": "Work of Creation",
-        "Desc": "While \"Embryo of Philosophy\" Sunday is in the Im Anfang war die Kraft state, it will immediately take action after every action taken by targets and becomes immune to action delay effects caused by targets. When it becomes Weakness Broken, its action is additionally delayed. Moreover, after one stack of its Toughness is Broken, it applies <u>If We Walk in the Light</u> to targets.",
+        "Desc": "\"Embryo of Philosophy\" Sunday has weaknesses of all Types. While \"Embryo of Philosophy\" Sunday is in the \"Im Anfang war die Kraft\" state, it will immediately take action after every action taken by targets and becomes immune to action delay effects caused by targets. When it becomes Weakness Broken, its action is additionally delayed. Moreover, after one stack of its Toughness is Broken, it applies <u>Walk in the Light</u> to targets.",
         "P": "3",
         "SP": 0,
         "EE": [
@@ -12990,7 +12990,7 @@ var _monsterskill = {
     },
     "302501014": {
         "Key": "SkillP02",
-        "Name": "Talent 1",
+        "Name": "Come Un Sogno",
         "Desc": "The DMG dealt to all summons is taken by Penacony Boss instead.<br>In Phases 1 and 2, has 4 summons and has @3# layers of @6# Toughness.<br>In Phase 3, has no summons and has @9# layers of @3.6# Toughness.<br>When each layer of Toughness is broken, triggers Break DMG and stacks <1> Shield to all characters ``(shared by all)`.<br>When all layers of Toughness is broken, enters the Broken state, and action is delayed by @75%#. (@200%# in Phase 3)<br>When summons are Weakness Broken, action is delayed by @100%#.",
         "P": "1 2",
         "SP": 0,
@@ -13011,7 +13011,7 @@ var _monsterskill = {
     },
     "302501101": {
         "Key": "Skill01",
-        "Name": "Ability 1",
+        "Name": "Grazioso",
         "Desc": "Deals minor Imaginary DMG to a single target.",
         "P": "1",
         "SP": 10.0,
@@ -13022,7 +13022,7 @@ var _monsterskill = {
     },
     "302501102": {
         "Key": "Skill02",
-        "Name": "Ability 2",
+        "Name": "Maestoso",
         "Desc": "Deals Imaginary DMG to all targets.",
         "P": "1",
         "SP": 10.0,
@@ -13033,8 +13033,8 @@ var _monsterskill = {
     },
     "302501103": {
         "Key": "Skill03",
-        "Name": "Ability 3",
-        "Desc": "Makes a single target have a high chance of entering Alien Dream.",
+        "Name": "Vaneggiando",
+        "Desc": "Makes a single target have a high chance of entering <u>Alien Dream</u>.",
         "P": "1",
         "SP": 0,
         "EE": [
@@ -13064,7 +13064,7 @@ var _monsterskill = {
     },
     "302201001": {
         "Key": "Skill01",
-        "Name": "Ability 1",
+        "Name": "Afflitto",
         "Desc": "Deals minor Imaginary DMG to a single target and delays their action slightly.",
         "P": "1",
         "SP": 10.0,
@@ -13076,8 +13076,8 @@ var _monsterskill = {
     },
     "302201002": {
         "Key": "SkillP01",
-        "Name": "Talent 1",
-        "Desc": "All DMG dealt to this unit is taken by the Penacony Boss instead.",
+        "Name": "Come In Incubo",
+        "Desc": "All DMG dealt to this unit is taken by the Harmonious Choir instead.",
         "P": "1",
         "SP": 0
     },
@@ -13589,7 +13589,7 @@ var _monsterskill = {
     "202401316": {
         "Key": "Skill16",
         "Name": "Surrounded Protection",
-        "Desc": "When there are 4 Ambrosial Arbor branches on the field, the Toughness of the Abundant Ebon Deer cannot be depleted. The effect expires when any Ambrosial Arbor branch is defeated.",
+        "Desc": "When there are 4 Ambrosial Arbor branches on the field, the Toughness of the Abundant Ebon Deer cannot be reduced. The effect expires when any Ambrosial Arbor branch is defeated.",
         "P": "1 2",
         "SP": 0
     },
@@ -13602,7 +13602,7 @@ var _monsterskill = {
         "Elem": "Phys",
         "S": [
             3.6,
-            0.3
+            0.0
         ]
     },
     "300303002": {
@@ -13614,13 +13614,13 @@ var _monsterskill = {
         "Elem": "Phys",
         "S": [
             3.0,
-            0.3
+            0.0
         ]
     },
     "300303003": {
         "Key": "Skill04",
         "Name": "Shackle-Bearing Messenger",
-        "Desc": "Locks onto one target and enters the Charge state. In the next action, use Desmios Evangelion. During the Charge state, if this unit is attacked by another target, it will also lock onto the attacking target. Delays the unit's action when they are Weakness Broken during the Charge state.",
+        "Desc": "Locks onto one target and enters the Charge state. In the next action, uses \"Desmios Evangelion\". During the Charge state, if this unit is attacked by another target, it will also lock onto the attacking target. Delays the unit's action when they are Weakness Broken during the Charge state.",
         "P": "1",
         "SP": 0,
         "Elem": "Phys"
@@ -13660,7 +13660,7 @@ var _monsterskill = {
         "Elem": "Phys",
         "Threat": true,
         "S": [
-            3.0
+            2.8
         ]
     },
     "300304001": {
@@ -13698,13 +13698,13 @@ var _monsterskill = {
         "SP": 15.0,
         "Elem": "Imaginary",
         "S": [
-            4.2
+            4.0
         ]
     },
     "300304004": {
         "Key": "Skill04",
         "Name": "Holy Night",
-        "Desc": "Enters the Charge state. Uses Sleep In Heavenly Peace for the next action.",
+        "Desc": "Enters the Charge state. Uses \"Sleep In Heavenly Peace\" for the next action.",
         "P": "1",
         "SP": 10.0
     },
@@ -13797,7 +13797,7 @@ var _monsterskill = {
     "300305004": {
         "Key": "Skill04",
         "Name": "A Cup Runneth Over For You",
-        "Desc": "Enters the Charge state, with a high chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets. In the next Action, use Wash Away All Sins For You.",
+        "Desc": "Enters the Charge state, with a high chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets. In the next Action, uses \"Wash Away All Sins For You\".",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -13814,7 +13814,7 @@ var _monsterskill = {
     "300305005": {
         "Key": "Skill05",
         "Name": "Wash Away All Sins For You",
-        "Desc": "Immediately cause all DoT effects currently active on all targets to deal damage 1 time and dispel all DoT effects on all targets.",
+        "Desc": "Immediately causes all DoT effects currently active on all targets to deal damage 1 time and dispels all DoT effects on all targets.",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -13840,7 +13840,7 @@ var _monsterskill = {
         "Elem": "Wind",
         "Threat": true,
         "S": [
-            1.2,
+            1.0,
             2.0,
             1.2
         ]
@@ -13891,7 +13891,7 @@ var _monsterskill = {
     },
     "300202005": {
         "Key": "Skill03",
-        "Name": "Here's the Gold!",
+        "Name": "Jackpot!",
         "Desc": "After suffering a killing blow from an Ultimate, regains $2$ Energy and $1$ Skill Points for all characters.",
         "P": "1",
         "SP": 0,
@@ -13935,7 +13935,7 @@ var _monsterskill = {
     "301204001": {
         "Key": "Skill01",
         "Name": "Crowned in Mortal Name",
-        "Desc": "Possesses a single enemy target and applies the Deception's Crown state, dispels the target's control effect and restoring their Toughness.",
+        "Desc": "Possesses a single friendly target and applies the Deception's Crown state, dispels the target's control effect and restoring their Toughness.",
         "P": "1",
         "SP": 0
     },
@@ -13949,7 +13949,7 @@ var _monsterskill = {
     "301204003": {
         "Key": "SkillP01",
         "Name": "The Authentic Plunges",
-        "Desc": "Enemies in the Deception's Crown state restore HP after being attacked but additionally gain Physical and Fire-Type Weaknesses, and take increased Break DMG. When this target is defeated or Weakness Broken, dispels the Deception's Crown state and defeats Insatiable Vanity.",
+        "Desc": "Friendly units in the Deception's Crown state restore HP after being attacked but additionally gain Physical and Fire-Type Weaknesses, and take increased Break DMG. When this unit is defeated or Weakness Broken, dispels the Deception's Crown state and defeats Insatiable Vanity.",
         "P": "1",
         "SP": 0,
         "S": [
@@ -14365,7 +14365,7 @@ var _monsterskill = {
         ],
         "S": [
             0.7,
-            200.0,
+            300.0,
             1.0,
             0.0
         ]
@@ -14537,7 +14537,7 @@ var _monsterskill = {
     "300303103": {
         "Key": "Skill04",
         "Name": "Shackle-Bearing Messenger",
-        "Desc": "Locks onto one target and enters the Charge state. In the next action, use Desmios Evangelion. During the Charge state, if this unit is attacked by another target, it will also lock onto the attacking target. Delays the unit's action when they are Weakness Broken during the Charge state.",
+        "Desc": "Locks onto one target and enters the Charge state. In the next action, uses \"Desmios Evangelion\". During the Charge state, if this unit is attacked by another target, it will also lock onto the attacking target. Delays the unit's action when they are Weakness Broken during the Charge state.",
         "P": "1",
         "SP": 0,
         "Elem": "Phys"
@@ -14621,7 +14621,7 @@ var _monsterskill = {
     "300304104": {
         "Key": "Skill04",
         "Name": "Holy Night",
-        "Desc": "Enters the Charge state. Uses Sleep In Heavenly Peace for the next action.",
+        "Desc": "Enters the Charge state. Uses \"Sleep In Heavenly Peace\" for the next action.",
         "P": "1",
         "SP": 10.0
     },
@@ -14714,7 +14714,7 @@ var _monsterskill = {
     "300305104": {
         "Key": "Skill04",
         "Name": "A Cup Runneth Over For You",
-        "Desc": "Enters the Charge state, with a high chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets. In the next Action, use Wash Away All Sins For You.",
+        "Desc": "Enters the Charge state, with a high chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets. In the next Action, uses \"Wash Away All Sins For You\".",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -14731,7 +14731,7 @@ var _monsterskill = {
     "300305105": {
         "Key": "Skill05",
         "Name": "Wash Away All Sins For You",
-        "Desc": "Immediately cause all DoT effects currently active on all targets to deal damage 1 time and dispel all DoT effects on all targets.",
+        "Desc": "Immediately causes all DoT effects currently active on all targets to deal damage 1 time and dispels all DoT effects on all targets.",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -14757,22 +14757,97 @@ var _monsterskill = {
         "Elem": "Wind",
         "Threat": true,
         "S": [
-            1.2,
+            1.0,
             2.0,
             0.9
         ]
     },
+    "300303201": {
+        "Key": "Skill01",
+        "Name": "Cleansing Flagellation",
+        "Desc": "Deals Physical DMG to a single target.",
+        "P": "1",
+        "SP": 10.0,
+        "Elem": "Phys",
+        "S": [
+            3.6,
+            0.3
+        ]
+    },
+    "300303202": {
+        "Key": "Skill03",
+        "Name": "Admonishment of the Masses",
+        "Desc": "Deals minor Physical DMG to a single target and units adjacent to the target.",
+        "P": "1",
+        "SP": 10.0,
+        "Elem": "Phys",
+        "S": [
+            3.0,
+            0.3
+        ]
+    },
+    "300303203": {
+        "Key": "Skill04",
+        "Name": "Shackle-Bearing Messenger",
+        "Desc": "Locks onto one target and enters the Charge state, then receives a certain number of stacks of ATK Boost. In the next action, use Desmios Evangelion. During the Charge state, if this unit is attacked by another target, it will reduce the number of ATK Boost stacks and lock onto the attacking single target.",
+        "P": "1",
+        "SP": 0,
+        "S": [
+            7.0,
+            0.3
+        ]
+    },
+    "300303204": {
+        "Key": "Skill05",
+        "Name": "Desmios Evangelion",
+        "Desc": "Deals massive Physical DMG that is equally distributed across all locked targets.",
+        "P": "1",
+        "SP": 15.0,
+        "Elem": "Phys",
+        "Threat": true,
+        "S": [
+            11.0,
+            1.0,
+            2.0
+        ]
+    },
+    "300303205": {
+        "Key": "PassiveSkillInitiate",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 0
+    },
+    "300303206": {
+        "Key": "Skill06",
+        "Name": "Lamentation Like the Jackals",
+        "Desc": "Summons 2 Bubble Hounds.",
+        "P": "1",
+        "SP": 0
+    },
+    "300303207": {
+        "Key": "Skill07",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 15.0,
+        "Elem": "Phys",
+        "Threat": true,
+        "S": [
+            3.0
+        ]
+    },
     "302501104": {
         "Key": "Skill04",
-        "Name": "Ability 4",
+        "Name": "Accelerando",
         "Desc": "Enters the Charge state. Uses \"Volteggiando\" in the next turn.",
         "P": "1",
         "SP": 0
     },
     "302501105": {
         "Key": "Skill05",
-        "Name": "Ability 5",
-        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. If there are no Echoes of Faded Dreams that can take action, then this ability would fail to launch. After using this ability, restores Toughness for Echoes of Faded Dreams.",
+        "Name": "Volteggiando",
+        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. If there are no Echoes of Faded Dreams that can take action, then this ability will fail to launch. After using this ability, restore Toughness for Echoes of Faded Dreams.",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -14782,15 +14857,15 @@ var _monsterskill = {
     },
     "302501106": {
         "Key": "Skill052",
-        "Name": "Ability 5",
-        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. If there are no Echoes of Faded Dreams that can take action, then this ability would fail to launch. After using this ability, restores Toughness for Echoes of Faded Dreams.",
+        "Name": "Volteggiando",
+        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. If there are no Echoes of Faded Dreams that can take action, then this ability will fail to launch. After using this ability, restore Toughness for Echoes of Faded Dreams.",
         "P": "",
         "SP": 0
     },
     "302501107": {
         "Key": "SkillP02",
-        "Name": "Talent 1",
-        "Desc": "The DMG dealt to the Echoes of Faded Dreams is completely redistributed to \"Harmonious Choir\" The Great Septimus instead. When this unit and Echoes of Faded Dreams become Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, apply the <u>If We Walk in the Light</u> state to targets.",
+        "Name": "Come Un Sogno",
+        "Desc": "\"Harmonious Choir\" The Great Septimus summons 4 \"Echoes of Faded Dreams.\" The DMG dealt to the Echoes of Faded Dreams is completely redistributed to \"Harmonious Choir\" The Great Septimus instead. When this unit and Echoes of Faded Dreams become Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, apply the <u>Walk in the Light</u> state to targets.",
         "P": "1",
         "SP": 0,
         "EE": [
@@ -14879,6 +14954,100 @@ var _monsterskill = {
             0.0095
         ]
     },
+    "302401301": {
+        "Key": "Skill01",
+        "Name": "Piety",
+        "Desc": "Deals Physical DMG to a single target.",
+        "P": "1 2",
+        "SP": 15.0,
+        "Elem": "Phys",
+        "S": [
+            3.6
+        ]
+    },
+    "302401302": {
+        "Key": "Skill02",
+        "Name": "Imbue Devotion",
+        "Desc": "Deals Physical DMG to a single target and units adjacent to the target.",
+        "P": "1 2",
+        "SP": 10.0,
+        "Elem": "Phys",
+        "S": [
+            3.5,
+            2.5
+        ]
+    },
+    "302401303": {
+        "Key": "Skill03",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 0,
+        "S": [
+            1.0,
+            0.5,
+            0.5
+        ]
+    },
+    "302401304": {
+        "Key": "Skill04",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 0,
+        "S": [
+            3.0
+        ]
+    },
+    "302401305": {
+        "Key": "Skill05",
+        "Name": "Hymn of Gorgeous Courage",
+        "Desc": "Deals Physical DMG to all targets.",
+        "P": "1 2",
+        "SP": 10.0,
+        "Elem": "Phys",
+        "Threat": true,
+        "S": [
+            4.5
+        ]
+    },
+    "302401306": {
+        "Key": "Skill06",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 0,
+        "S": [
+            3.0
+        ]
+    },
+    "302401307": {
+        "Key": "Skill07",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 0
+    },
+    "302401308": {
+        "Key": "Skill08",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 0,
+        "S": [
+            1.5
+        ]
+    },
+    "302401310": {
+        "Key": "SkillP01",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 0,
+        "S": [
+            0.12
+        ]
+    },
     "803401009": {
         "Key": "PassiveSkillInitiate",
         "Name": "",
@@ -14945,7 +15114,7 @@ var _monsterskill = {
         "Threat": true,
         "S": [
             0.7,
-            200.0,
+            300.0,
             1.0,
             0.0
         ]
@@ -15134,6 +15303,80 @@ var _monsterskill = {
             1.0
         ]
     },
+    "302102201": {
+        "Key": "Skill01",
+        "Name": "Honors of the Red Queen",
+        "Desc": "Apply 1 stack of Wreath to Silver Knight of Virtuous Gallantry and greatly increase the DMG from the next use of Undeniable Fate.",
+        "P": "1",
+        "SP": 0,
+        "S": [
+            0.06,
+            1.0,
+            2.0,
+            3.0
+        ]
+    },
+    "302102202": {
+        "Key": "SkillP01",
+        "Name": "Stone of Plummeting Foundation",
+        "Desc": "When receiving a killing blow, targets will additionally gain one stack of Soul Enhancement.",
+        "P": "",
+        "SP": 0,
+        "S": [
+            0.25,
+            1.0,
+            2.0,
+            3.0
+        ]
+    },
+    "302103201": {
+        "Key": "Skill01",
+        "Name": "So Cometh Beauty's Knight",
+        "Desc": "Deals Physical DMG to all targets. Increases DMG dealt while in the Soulfreed state.",
+        "P": "1",
+        "SP": 10.0,
+        "Elem": "Phys",
+        "S": [
+            1.2,
+            2.5
+        ]
+    },
+    "302103202": {
+        "Key": "SkillP01",
+        "Name": "Amor of Destined Death",
+        "Desc": "When receiving a killing blow, deals Physical DMG to all friendly units.",
+        "P": "",
+        "SP": 0,
+        "Elem": "Phys",
+        "S": [
+            0.2,
+            30.0,
+            0.4,
+            60.0
+        ]
+    },
+    "302104201": {
+        "Key": "Skill01",
+        "Name": "Diadem of the Stale",
+        "Desc": "Applies a Shield to this unit. The Shield effect increases when under the Soulfreed state.",
+        "P": "1",
+        "SP": 0,
+        "S": [
+            0.15,
+            0.25,
+            0.5
+        ]
+    },
+    "302104202": {
+        "Key": "SkillP01",
+        "Name": "Imitation of Alacritous Desire",
+        "Desc": "When receiving a killing blow, provide all targets with a stackable Shield.",
+        "P": "",
+        "SP": 0,
+        "S": [
+            0.01
+        ]
+    },
     "301301101": {
         "Key": "Skill01",
         "Name": "Grudging Courtesy",
@@ -15211,7 +15454,7 @@ var _monsterskill = {
     },
     "302501201": {
         "Key": "Skill01",
-        "Name": "Ability 1",
+        "Name": "Grazioso",
         "Desc": "Deals <1> Imaginary DMG to a single target.",
         "P": "1 2",
         "SP": 10.0,
@@ -15225,7 +15468,7 @@ var _monsterskill = {
     },
     "302501202": {
         "Key": "Skill02",
-        "Name": "Ability 2",
+        "Name": "Maestoso",
         "Desc": "Deals <1> Imaginary DMG to all targets.",
         "P": "1 2",
         "SP": 10.0,
@@ -15239,7 +15482,7 @@ var _monsterskill = {
     },
     "302501203": {
         "Key": "Skill03",
-        "Name": "Ability 3",
+        "Name": "Vaneggiando",
         "Desc": "Applies @Alien Dream# to a single target with @200%# Base Chance, lasting @2# turns.<br><br>``@Alien Dream#`<br>Cannot take action. Heal @5%# HP at the start of every turn. When attacked, increase DMG taken by @50%# and dispels this effect.",
         "P": "1 2",
         "SP": 0,
@@ -15257,21 +15500,21 @@ var _monsterskill = {
     },
     "302501204": {
         "Key": "Skill04",
-        "Name": "Ability 4",
-        "Desc": "Enters the Charge state. Uses \"Ability 5\" in the next turn.",
+        "Name": "Accelerando",
+        "Desc": "Enters the Charge state. Uses \"Volteggiando\" in the next turn.",
         "P": "1",
         "SP": 0
     },
     "302501205": {
         "Key": "Skill042",
-        "Name": "Ability 8",
-        "Desc": "Enters the Charge state. Uses \"Ability 6\" in the next turn.",
+        "Name": "Accrescendo",
+        "Desc": "Enters the Charge state. Uses \"Tempestoso\" in the next turn.",
         "P": "2",
         "SP": 0
     },
     "302501206": {
         "Key": "Skill05",
-        "Name": "Ability 5",
+        "Name": "Volteggiando",
         "Desc": "Makes all summons that can take action deal <1> Imaginary DMG to a single target. Then, restores Toughness for summons.",
         "P": "1",
         "SP": 0,
@@ -15285,14 +15528,14 @@ var _monsterskill = {
     },
     "302501207": {
         "Key": "Skill052",
-        "Name": "Ability 5",
-        "Desc": "Makes all summons that can take action deal Imaginary DMG to a single target. If there are no summons that can take action, then this ability would fail to launch. After using an ability, restores Toughness for summons.",
+        "Name": "Volteggiando",
+        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. If there are no Echoes of Faded Dreams that can take action, then this ability will fail to launch. After using this ability, restore Toughness for Echoes of Faded Dreams.",
         "P": "",
         "SP": 0
     },
     "302501208": {
         "Key": "Skill06",
-        "Name": "Ability 6",
+        "Name": "Tempestoso",
         "Desc": "Deals <1> Imaginary DMG to all targets, and makes all summons that can take action deal <2> Imaginary DMG to all targets. After using an ability, restores Toughness for summons.",
         "P": "2",
         "SP": 15.0,
@@ -15310,7 +15553,7 @@ var _monsterskill = {
     },
     "302501209": {
         "Key": "Skill07",
-        "Name": "Ability 7",
+        "Name": "Allargando",
         "Desc": "Enters the Buff State, gains a Shield based on @12.5%# of Max HP, increases DMG dealt by @75%#, decreases the DMG taken by @30%#, and makes Toughness immune to reduction.",
         "P": "2",
         "SP": 0,
@@ -15332,14 +15575,14 @@ var _monsterskill = {
     },
     "302501211": {
         "Key": "Skill09",
-        "Name": "Ability 9",
+        "Name": "Im Anfang war das Wort",
         "Desc": "Enters the Charge state. After 7 turns taken by characters, uses \"Ability 10\".",
         "P": "3",
         "SP": 0
     },
     "302501212": {
         "Key": "Skill10",
-        "Name": "Ability 10",
+        "Name": "Im Anfang war die Tat",
         "Desc": "Deals <1> Imaginary DMG to all targets. This DMG application ignores @100%# of the targets' DEF.",
         "P": "3",
         "SP": 15.0,
@@ -15355,8 +15598,8 @@ var _monsterskill = {
     },
     "302501213": {
         "Key": "SkillP01",
-        "Name": "Talent 2",
-        "Desc": "While the Penacony Boss is in the Charged state, it will immediately take action after every action taken by targets and becomes immune to action delay effects caused by targets. When it becomes Weakness Broken, its action is additionally delayed. Moreover, after one stack of its Toughness is Broken, it applies the Shield state to targets.",
+        "Name": "Work of Creation",
+        "Desc": "\"Embryo of Philosophy\" Sunday has weaknesses of all Types. While \"Embryo of Philosophy\" Sunday is in the \"Im Anfang war die Kraft\" state, it will immediately take action after every action taken by targets and becomes immune to action delay effects caused by targets. When it becomes Weakness Broken, its action is additionally delayed. Moreover, after one stack of its Toughness is Broken, it applies <u>Walk in the Light</u> to targets.",
         "P": "3",
         "SP": 0,
         "EE": [
@@ -15371,7 +15614,7 @@ var _monsterskill = {
     },
     "302501214": {
         "Key": "SkillP02",
-        "Name": "Talent 1",
+        "Name": "Come Un Sogno",
         "Desc": "The DMG dealt to all summons is taken by Penacony Boss instead.<br>In Phases 1 and 2, has 4 summons and has @3# layers of @6# Toughness.<br>In Phase 3, has no summons and has @9# layers of @3.6# Toughness.<br>When each layer of Toughness is broken, triggers Break DMG and stacks <1> Shield to all characters ``(shared by all)`.<br>When all layers of Toughness is broken, enters the Broken state, and action is delayed by @75%#. (@200%# in Phase 3)<br>When summons are Weakness Broken, action is delayed by @100%#.",
         "P": "1 2",
         "SP": 0,
@@ -15387,6 +15630,297 @@ var _monsterskill = {
             0.5,
             1.0,
             4.0,
+            2.0
+        ]
+    },
+    "302401311": {
+        "Key": "Skill11",
+        "Name": "Lance's Summon",
+        "Desc": "Summons 4 statues of Speartips. If no spots are available on the field, use Sweeping Lance.",
+        "P": "1 2",
+        "SP": 15.0,
+        "Elem": "Phys",
+        "S": [
+            0.25,
+            0.5,
+            0.7,
+            0.75
+        ]
+    },
+    "302401312": {
+        "Key": "Skill12",
+        "Name": "Shield's Summon",
+        "Desc": "Summons 4 statues of The Shield.",
+        "P": "1 2",
+        "SP": 10.0,
+        "Elem": "Phys",
+        "S": [
+            0.5,
+            0.7,
+            0.75,
+            1.0
+        ]
+    },
+    "302401313": {
+        "Key": "Skill13",
+        "Name": "Honored Multitudes",
+        "Desc": "Summon 4 statues of The Honored.",
+        "P": "2",
+        "SP": 0,
+        "S": [
+            0.75,
+            1.0,
+            1.25,
+            1.25
+        ]
+    },
+    "302401314": {
+        "Key": "Skill14",
+        "Name": "Sweeping Lance",
+        "Desc": "Release the power in the Speartip statue and deal Physical DMG to all targets.",
+        "P": "1 2",
+        "SP": 0,
+        "Threat": true,
+        "S": [
+            10.0
+        ]
+    },
+    "302401315": {
+        "Key": "Skill15",
+        "Name": "Shield's Retribution",
+        "Desc": "Release the power in The Shield statue. Commands The Shield statue to Taunt the character directly facing the statue, and adjust the statue's Weakness Type according to the character facing it.",
+        "P": "1 2",
+        "SP": 10.0,
+        "Elem": "Phys",
+        "Threat": true,
+        "S": [
+            1.0
+        ]
+    },
+    "302401316": {
+        "Key": "Skill09",
+        "Name": "Strength of Honor",
+        "Desc": "Enters an untargetable state. In the next turn, use Undeniable Fate.",
+        "P": "1 2",
+        "SP": 0,
+        "Threat": true
+    },
+    "302401317": {
+        "Key": "Skill16",
+        "Name": "Soul Regained",
+        "Desc": "Regains Soulfreed from all statues and Enhances this unit based on the number of Soulfreed, lasting for 1 turn.",
+        "P": "1 2",
+        "SP": 0,
+        "S": [
+            0.08
+        ]
+    },
+    "302401318": {
+        "Key": "Skill17",
+        "Name": "Soulfreed",
+        "Desc": "Silver Knight of Virtuous Gallantry will apply Soulfreed to the summoned statues. When the unit with Soulfreed is defeated, apply Soul Enhancement to all targets and increase all DMG dealt. If Silver Knight of Virtuous Gallantry regains Soulfreed, it will instead increase the DMG dealt by Silver Knight of Virtuous Gallantry in the next turn.",
+        "P": "",
+        "SP": 0,
+        "S": [
+            0.05,
+            0.1
+        ]
+    },
+    "302401319": {
+        "Key": "Skill10",
+        "Name": "Undeniable Fate",
+        "Desc": "Deals massive amounts of Physical DMG to all targets. Additionally, apply Physical DMG 1 time for every stack of Wreath.",
+        "P": "2",
+        "SP": 0,
+        "Elem": "Phys",
+        "S": [
+            3.2,
+            1.0
+        ]
+    },
+    "302401320": {
+        "Key": "SkillP02",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 0,
+        "S": [
+            0.5
+        ]
+    },
+    "300305201": {
+        "Key": "Skill01",
+        "Name": "Precious Blood Shed For You",
+        "Desc": "High chance of reducing a single target's DEF, and inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to it.",
+        "P": "1",
+        "SP": 5.0,
+        "EE": [
+            23003051,
+            23003052
+        ],
+        "S": [
+            1.2,
+            2.0,
+            1.2,
+            3.0,
+            3.0,
+            0.3
+        ]
+    },
+    "300305202": {
+        "Key": "Skill02",
+        "Name": "Feast That Is Set For You",
+        "Desc": "High chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets.",
+        "P": "1",
+        "SP": 10.0,
+        "EE": [
+            23003051,
+            23003052
+        ],
+        "S": [
+            1.0,
+            2.0,
+            1.2
+        ]
+    },
+    "300305203": {
+        "Key": "Skill03",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 0,
+        "S": [
+            1.0,
+            2.0,
+            1.2
+        ]
+    },
+    "300305204": {
+        "Key": "Skill04",
+        "Name": "A Cup Runneth Over For You",
+        "Desc": "Enters the Charge state, with a high chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets. In the next Action, uses \"Wash Away All Sins For You\".",
+        "P": "1",
+        "SP": 10.0,
+        "EE": [
+            23003051,
+            23003052
+        ],
+        "S": [
+            1.0,
+            2.0,
+            1.2
+        ]
+    },
+    "300305205": {
+        "Key": "Skill05",
+        "Name": "Wash Away All Sins For You",
+        "Desc": "Immediately causes all DoT effects currently active on all targets to deal damage 1 time.",
+        "P": "1",
+        "SP": 15.0,
+        "Threat": true,
+        "S": [
+            1.25
+        ]
+    },
+    "300305206": {
+        "Key": "PassiveSkillInitiate",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 0
+    },
+    "300305207": {
+        "Key": "Skill07",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 15.0,
+        "Threat": true,
+        "S": [
+            1.2,
+            2.0,
+            1.2
+        ]
+    },
+    "300304201": {
+        "Key": "Skill01",
+        "Name": "All Is Bright",
+        "Desc": "Deals Imaginary DMG to a single target.",
+        "P": "1",
+        "SP": 5.0,
+        "Elem": "Imaginary",
+        "S": [
+            3.0
+        ]
+    },
+    "300304202": {
+        "Key": "Skill02",
+        "Name": "All Is Calm",
+        "Desc": "High chance of inflicting <u>Alien Dream</u> to a single target.",
+        "P": "1",
+        "SP": 10.0,
+        "EE": [
+            23025011
+        ],
+        "S": [
+            1.2,
+            2.0,
+            0.5,
+            0.35
+        ]
+    },
+    "300304203": {
+        "Key": "Skill03",
+        "Name": "Redeeming Grace",
+        "Desc": "Deals Imaginary DMG to a single target.",
+        "P": "1",
+        "SP": 15.0,
+        "Elem": "Imaginary",
+        "S": [
+            4.5
+        ]
+    },
+    "300304204": {
+        "Key": "Skill04",
+        "Name": "Holy Night",
+        "Desc": "Enters the Charge state. Uses \"Sleep In Heavenly Peace\" for the next action.",
+        "P": "1",
+        "SP": 10.0
+    },
+    "300304205": {
+        "Key": "Skill05",
+        "Name": "Sleep In Heavenly Peace",
+        "Desc": "High chance of inflicting <u>Alien Dream</u> to all targets.",
+        "P": "1",
+        "SP": 15.0,
+        "Threat": true,
+        "EE": [
+            23025011
+        ],
+        "S": [
+            0.5,
+            0.6,
+            2.0
+        ]
+    },
+    "300304206": {
+        "Key": "PassiveSkillInitiate",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 0,
+        "Elem": "Imaginary"
+    },
+    "300304207": {
+        "Key": "Skill07",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 15.0,
+        "Elem": "Imaginary",
+        "Threat": true,
+        "S": [
+            0.6,
             2.0
         ]
     },
@@ -15425,8 +15959,902 @@ var _monsterskill = {
     "300401001": {
         "Key": "Skill04",
         "Name": "Hearing, Together As One",
-        "Desc": "In this battle, The Past, Present, and Eternal Show shares HP with all Puppets of the Order",
+        "Desc": "In this battle, \"The Past, Present, and Eternal Show\" shares HP with all \"Puppets of the Order\"",
         "P": "1 2",
+        "SP": 0
+    },
+    "300304208": {
+        "Key": "PassiveSkill02",
+        "Name": "Silent Night",
+        "Desc": "When \"Future\" attacks a target afflicted by <u>Alien Dream</u>, it will not cause the target to awaken. Every target on the field afflicted by <u>Alien Dream</u> will increase the ATK of \"Future\".",
+        "P": "1",
+        "SP": 0,
+        "Elem": "Imaginary",
+        "EE": [
+            23025011
+        ],
+        "S": [
+            0.3,
+            0.1,
+            10.0
+        ]
+    },
+    "300401101": {
+        "Key": "Skill04",
+        "Name": "Hearing, Together As One",
+        "Desc": "In this battle, \"The Past, Present, and Eternal Show\" shares HP with all \"Puppets of the Order.\"",
+        "P": "1 2 3",
+        "SP": 0
+    },
+    "300401102": {
+        "Key": "Skill01",
+        "Name": "Appeal, Singular Grace",
+        "Desc": "When entering battle, choose a friendly unit to become Impresario, granting them an extra action each turn and a small increase to their SPD. When that friendly unit's Weakness is Broken, causes their action to be delayed and re-selects another Puppet of the Order to become Impresario. If all Puppets of the Order are Weakness Broken at this time, this unit will receive DMG and delay all Puppets of the Order's actions while also increasing the DMG they receive. When any Puppet of the Order recovers from being Weakness Broken, they will be designated as the new Impresario.",
+        "P": "1",
+        "SP": 0,
+        "S": [
+            1.2,
+            0.1,
+            0.1,
+            0.8,
+            0.5
+        ]
+    },
+    "300401103": {
+        "Key": "Skill03",
+        "Name": "Decree, Unified with Divine",
+        "Desc": "Causes all Puppets of the Order to become Impresario and enter the Safeguard state, granting them an extra action each turn and a small increase to their SPD. When the target's Weakness is Broken, causes their action to be delayed. If all Puppets of the Order are Weakness Broken at this time, this unit will receive DMG and delay all Puppets of the Order's actions while also increasing the DMG they receive. When a Puppet of the Order recovers from being Weakness Broken, they will be designated as the new Impresario.",
+        "P": "2 3",
+        "SP": 0,
+        "S": [
+            0.2,
+            0.2
+        ]
+    },
+    "300401104": {
+        "Key": "Skill02",
+        "Name": "Enact, Heed Thy Command",
+        "Desc": "Adds Commandment to the Action Order. Every time Commandment acts, dispels all Crowd Control debuffs and Weakness Broken states afflicting the Puppets of the Order on the field and unleashes \"Dance for Synchrony\". Whenever a Puppet of the Order is Weakness Broken, Commandment will suffer a slight action delay.",
+        "P": "2 3",
+        "SP": 0,
+        "Threat": true,
+        "S": [
+            90.0,
+            0.25
+        ]
+    },
+    "803203101": {
+        "Key": "Skill01",
+        "Name": "Fickle Fortune",
+        "Desc": "HP cannot be reduced to lower than 1. When this unit is attacked by a target that has entered the Gamble, the target will receive a random number between 1 and 6. When HP is reduced to 1, gains Winds of Fortune. While in possession of Winds of Fortune, this unit is guaranteed to receive the number 6 and use Defeat Penalty when the Gamble ends.",
+        "P": "1",
+        "SP": 0,
+        "EE": [
+            280340111
+        ],
+        "S": [
+            0.5,
+            15.0
+        ]
+    },
+    "803401101": {
+        "Key": "Skill01",
+        "Name": "Heavy Stakes",
+        "Desc": "Deals Imaginary DMG to a single target.",
+        "P": "1 2 3",
+        "SP": 10.0,
+        "Elem": "Imaginary",
+        "S": [
+            3.0
+        ]
+    },
+    "803401102": {
+        "Key": "Skill02",
+        "Name": "Distributed Investment",
+        "Desc": "Deals successive minor Imaginary DMG to random targets.",
+        "P": "1 2 3",
+        "SP": 5.0,
+        "Elem": "Imaginary",
+        "S": [
+            1.1,
+            5.0,
+            8.0
+        ]
+    },
+    "803401103": {
+        "Key": "Skill03",
+        "Name": "Points Fountain",
+        "Desc": "Deals minor Imaginary DMG to all targets and reduce all targets' Energy.",
+        "P": "1 2 3",
+        "SP": 0,
+        "Elem": "Imaginary",
+        "S": [
+            2.0,
+            20.0
+        ]
+    },
+    "803401104": {
+        "Key": "Skill04",
+        "Name": "Time For A Bet",
+        "Desc": "Summons \"All or Nothing\" and makes a single target enter the Gamble. Every time an \"All or Nothing\" is attacked, the target that launched the attack will receive a random number between 1 and 6. When HP is reduced to 1, gains Winds of Fortune. Each time the first \"All or Nothing\" is attacked, doubles the odds of the Gamble. After a target that is in the Gamble has finished their turn, targets with numbers lower than \"Aventurine of Stratagems\" are considered to have lost the Gamble and will be attacked, while those with a number higher than \"Aventurine of Stratagems\" are considered to have won the Gamble and will have their Ultimate activated. At the same time, targets that have not entered the Gamble are afflicted with the \"Look, Don't Speak\" status, which is dispelled when the Gamble ends.",
+        "P": "1",
+        "SP": 0,
+        "Threat": true,
+        "EE": [
+            280340111
+        ],
+        "S": [
+            1.5,
+            0.0
+        ]
+    },
+    "803401105": {
+        "Key": "Skill05",
+        "Name": "Big Spenders' Mad Party",
+        "Desc": "Summons \"All or Nothing\" and makes all targets enter the gamble. Every time an \"All or Nothing\" is attacked, the target that launched the attack will receive a random number between 1 and 6. When HP is reduced to 1, gains Winds of Fortune. Each time the first \"All or Nothing\" is attacked, doubles the odds of the Gamble. The next time \"Aventurine of Stratagems\" takes a turn, targets with numbers lower than \"Aventurine of Stratagems\" are considered to have lost the bet and will be attacked, while targets with numbers higher than \"Aventurine of Stratagems\" are considered to have won the bet and will have their Ultimates activated.",
+        "P": "2",
+        "SP": 0,
+        "Threat": true,
+        "EE": [
+            280340111
+        ],
+        "S": [
+            0.15,
+            0.05,
+            1.0,
+            1.0,
+            2.0
+        ]
+    },
+    "803401106": {
+        "Key": "Skill08",
+        "Name": "The Mad Abyss",
+        "Desc": "Summons \"All or Nothing\", multiplies the numbers received, and makes all targets enter the gamble. Every time an \"All or Nothing\" is attacked, the target that launched the attack will receive a random number between 1 and 6. When HP is reduced to 1, gains Winds of Fortune. Each time the first \"All or Nothing\" is attacked, doubles the odds of the Gamble. The next time \"Aventurine of Stratagems\" takes a turn, if the sum of all targets' numbers is lower than that of \"Aventurine of Stratagems\", they are considered to have lost the bet and will be attacked. If the sum of all targets' numbers is higher than that of \"Aventurine of Stratagems\", they are considered to have won the bet and will have their Ultimates activated.",
+        "P": "3",
+        "SP": 0,
+        "Threat": true,
+        "EE": [
+            280340111
+        ]
+    },
+    "803401107": {
+        "Key": "Skill06",
+        "Name": "The Loser's Time Is Over",
+        "Desc": "Deals Imaginary DMG to a target that lost the Gamble, with a high chance of inflicting Imprisonment on the attacked target.",
+        "P": "1",
+        "SP": 20.0,
+        "Elem": "Imaginary",
+        "S": [
+            5.0,
+            1.5,
+            0.5
+        ]
+    },
+    "803401108": {
+        "Key": "Skill07",
+        "Name": "The Winner Takes It All",
+        "Desc": "Deals Imaginary DMG to all targets that lost the Gamble, with a high chance of inflicting Imprisonment on the attacked targets.",
+        "P": "2 3",
+        "SP": 20.0,
+        "Elem": "Imaginary",
+        "S": [
+            5.0,
+            1.5,
+            0.5
+        ]
+    },
+    "803401109": {
+        "Key": "PassiveSkill02",
+        "Name": "Eyes Once Closed For Lies",
+        "Desc": "The initial odds for the gamble is 1, up to a maximum of 4. Every time an ally wins the gamble, they receive a number of the Fenge's Gift effect stacks equal to the odds. Every time an ally loses the gamble, they receive a number of the Fenge's Curse effect stacks equal to the odds.",
+        "P": "1",
+        "SP": 0,
+        "EE": [
+            280340112,
+            280340113
+        ]
+    },
+    "302401321": {
+        "Key": "SkillP03",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 0
+    },
+    "803203102": {
+        "Key": "PassiveSkill01",
+        "Name": "Defeat Penalty",
+        "Desc": "Self-destructs, dealing Imaginary DMG to Aventurine of Stratagems.",
+        "P": "1",
+        "SP": 0
+    },
+    "300303301": {
+        "Key": "Skill01",
+        "Name": "Cleansing Flagellation",
+        "Desc": "Deals Physical DMG to a single target.",
+        "P": "1 2 3",
+        "SP": 10.0,
+        "Elem": "Phys",
+        "S": [
+            3.0,
+            0.0
+        ]
+    },
+    "300303302": {
+        "Key": "Skill03",
+        "Name": "Admonishment of the Masses",
+        "Desc": "Deals minor Physical DMG to a single target and units adjacent to the target.",
+        "P": "1 2 3",
+        "SP": 10.0,
+        "Elem": "Phys",
+        "S": [
+            2.0,
+            0.0
+        ]
+    },
+    "300303303": {
+        "Key": "Skill04",
+        "Name": "Shackle-Bearing Messenger",
+        "Desc": "Locks onto one target and enters the Charge state, then receives a certain number of stacks of ATK Boost. In the next action, use Desmios Evangelion. During the Charge state, if this unit is attacked by another target, it will reduce the number of ATK Boost stacks and lock onto the attacking single target.",
+        "P": "1 2 3",
+        "SP": 0,
+        "S": [
+            7.0,
+            0.15
+        ]
+    },
+    "300303304": {
+        "Key": "Skill05",
+        "Name": "Desmios Evangelion",
+        "Desc": "Deals massive Physical DMG that is equally distributed across all locked targets.",
+        "P": "1 2 3",
+        "SP": 15.0,
+        "Elem": "Phys",
+        "Threat": true,
+        "S": [
+            10.0,
+            1.0,
+            2.0
+        ]
+    },
+    "300303305": {
+        "Key": "PassiveSkillInitiate",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 0
+    },
+    "300303306": {
+        "Key": "Skill06",
+        "Name": "Lamentation Like the Jackals",
+        "Desc": "Summons 2 Bubble Hounds.",
+        "P": "",
+        "SP": 0
+    },
+    "300303307": {
+        "Key": "Skill07",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 15.0,
+        "Elem": "Phys",
+        "Threat": true,
+        "S": [
+            3.0
+        ]
+    },
+    "300304301": {
+        "Key": "Skill01",
+        "Name": "All Is Bright",
+        "Desc": "Deals Imaginary DMG to a single target.",
+        "P": "1 2 3",
+        "SP": 5.0,
+        "Elem": "Imaginary",
+        "S": [
+            2.0
+        ]
+    },
+    "300304302": {
+        "Key": "Skill02",
+        "Name": "All Is Calm",
+        "Desc": "High chance of inflicting <u>Alien Dream</u> to a single target.",
+        "P": "1 2 3",
+        "SP": 10.0,
+        "EE": [
+            23025011
+        ],
+        "S": [
+            1.5,
+            2.0,
+            0.2,
+            0.05
+        ]
+    },
+    "300304303": {
+        "Key": "Skill03",
+        "Name": "Redeeming Grace",
+        "Desc": "Deals Imaginary DMG to a single target.",
+        "P": "1 2 3",
+        "SP": 15.0,
+        "Elem": "Imaginary",
+        "S": [
+            3.0
+        ]
+    },
+    "300304304": {
+        "Key": "Skill04",
+        "Name": "Holy Night",
+        "Desc": "Enters the Charge state. Uses \"Sleep In Heavenly Peace\" for the next action.",
+        "P": "1 2 3",
+        "SP": 10.0
+    },
+    "300304305": {
+        "Key": "Skill05",
+        "Name": "Sleep In Heavenly Peace",
+        "Desc": "High chance of inflicting <u>Alien Dream</u> to all targets.",
+        "P": "1 2 3",
+        "SP": 15.0,
+        "Threat": true,
+        "EE": [
+            23025011
+        ],
+        "S": [
+            0.5,
+            0.75,
+            2.0
+        ]
+    },
+    "300304306": {
+        "Key": "PassiveSkillInitiate",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 0,
+        "Elem": "Imaginary"
+    },
+    "300304307": {
+        "Key": "Skill07",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 15.0,
+        "Elem": "Imaginary",
+        "Threat": true,
+        "S": [
+            0.75,
+            2.0
+        ]
+    },
+    "300304308": {
+        "Key": "PassiveSkill02",
+        "Name": "Silent Night",
+        "Desc": "Every target on the field afflicted by <u>Alien Dream</u> will increase the ATK of \"Future\".",
+        "P": "1 2 3",
+        "SP": 0,
+        "Elem": "Imaginary",
+        "EE": [
+            23025011
+        ],
+        "S": [
+            0.15,
+            0.1,
+            10.0
+        ]
+    },
+    "300305301": {
+        "Key": "Skill01",
+        "Name": "Precious Blood Shed For You",
+        "Desc": "High chance of reducing a single target's DEF, and inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to it.",
+        "P": "1 2 3",
+        "SP": 5.0,
+        "EE": [
+            23003051,
+            23003052
+        ],
+        "S": [
+            1.5,
+            2.0,
+            1.5,
+            1.0,
+            1.0,
+            0.3
+        ]
+    },
+    "300305302": {
+        "Key": "Skill02",
+        "Name": "Feast That Is Set For You",
+        "Desc": "High chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets.",
+        "P": "1 2 3",
+        "SP": 10.0,
+        "EE": [
+            23003051,
+            23003052
+        ],
+        "S": [
+            1.0,
+            2.0,
+            1.5
+        ]
+    },
+    "300305303": {
+        "Key": "Skill03",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 0,
+        "S": [
+            1.0,
+            2.0,
+            1.0
+        ]
+    },
+    "300305304": {
+        "Key": "Skill04",
+        "Name": "A Cup Runneth Over For You",
+        "Desc": "Enters the Charge state, with a high chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets. In the next Action, uses \"Wash Away All Sins For You\".",
+        "P": "1 2 3",
+        "SP": 10.0,
+        "EE": [
+            23003051,
+            23003052
+        ],
+        "S": [
+            1.0,
+            2.0,
+            1.0
+        ]
+    },
+    "300305305": {
+        "Key": "Skill05",
+        "Name": "Wash Away All Sins For You",
+        "Desc": "Immediately causes all DoT effects currently active on all targets to deal damage 1 time.",
+        "P": "1 2 3",
+        "SP": 15.0,
+        "Threat": true,
+        "S": [
+            1.0
+        ]
+    },
+    "300305306": {
+        "Key": "PassiveSkillInitiate",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 0
+    },
+    "300305307": {
+        "Key": "Skill07",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 15.0,
+        "Threat": true,
+        "S": [
+            1.5,
+            2.0,
+            1.5
+        ]
+    },
+    "102302201": {
+        "Key": "Skill01",
+        "Name": "",
+        "Desc": "",
+        "P": "1",
+        "SP": 10.0,
+        "Elem": "Ice",
+        "S": [
+            0.5
+        ]
+    },
+    "300401105": {
+        "Key": "Skill05",
+        "Name": "Verdict, Eternal Life",
+        "Desc": "Adds Commandment to the Action Order once.",
+        "P": "3",
+        "SP": 0,
+        "Threat": true,
+        "S": [
+            100.0,
+            0.1,
+            0.5,
+            1.0,
+            1.5
+        ]
+    },
+    "300205201": {
+        "Key": "Skill01",
+        "Name": "The Can's Trials",
+        "Desc": "Deals Physical DMG to a single target.",
+        "P": "1",
+        "SP": 0,
+        "Elem": "Phys",
+        "S": [
+            3.0
+        ]
+    },
+    "300205202": {
+        "Key": "Skill02",
+        "Name": "The Can's Tribulations",
+        "Desc": "Increases this unit's ATK. This effect is stackable and unremoveable.",
+        "P": "1",
+        "SP": 0,
+        "S": [
+            0.2
+        ]
+    },
+    "300205203": {
+        "Key": "SkillP01",
+        "Name": "The Can's Creed",
+        "Desc": "When this unit is Weakness Broken, it will leave the battle. When attacked, Weaknesses corresponding to the attack's Type will be implanted, up to 2 Weaknesses.",
+        "P": "1",
+        "SP": 0
+    },
+    "100401401": {
+        "Key": "Skill01",
+        "Name": "Chill of Bone-Piercing Coagulation",
+        "Desc": "Deals Ice DMG to a single target.",
+        "P": "1 2",
+        "SP": 10.0,
+        "Elem": "Ice",
+        "S": [
+            3.0
+        ]
+    },
+    "100401402": {
+        "Key": "Skill02",
+        "Name": "Omen of Everlasting Freeze",
+        "Desc": "Summons Ice Edges.",
+        "P": "1 2",
+        "SP": 0
+    },
+    "100401403": {
+        "Key": "Skill03",
+        "Name": "Punishment of Endless Winter",
+        "Desc": "Deals massive Ice DMG to all targets.",
+        "P": "1 2",
+        "SP": 20.0,
+        "Elem": "Ice",
+        "Threat": true,
+        "S": [
+            3.8
+        ]
+    },
+    "100401404": {
+        "Key": "Skill04",
+        "Name": "Hoarfrost of Eternal Isolation",
+        "Desc": "Deals Ice DMG to a single target, with a high chance to Freeze the target.",
+        "P": "1 2",
+        "SP": 10.0,
+        "Elem": "Ice",
+        "Threat": true,
+        "S": [
+            1.8,
+            0.5,
+            1.0,
+            2.0
+        ]
+    },
+    "100401405": {
+        "Key": "Skill05",
+        "Name": "Wrath of Winterland Saints",
+        "Desc": "Enters the Charge state. The next action uses \"Punishment of Endless Winter\" on all targets.",
+        "P": "1 2",
+        "SP": 0,
+        "S": [
+            0.3
+        ]
+    },
+    "100401406": {
+        "Key": "Skill07",
+        "Name": "Reverberating Ice",
+        "Desc": "Deals Ice DMG to Frozen targets and their adjacent units. This also removes the main target's Frozen state. If the adjacent units are frozen, then this ability is used again on the main target.",
+        "P": "1 2",
+        "SP": 10.0,
+        "Elem": "Ice",
+        "S": [
+            2.0,
+            1.0
+        ]
+    },
+    "100401407": {
+        "Key": "PassiveSkill01",
+        "Name": "Intensifying Cold",
+        "Desc": "The caster and all summoned objects gain increased DMG for each Frozen unit on their enemies' team.",
+        "P": "",
+        "SP": 0,
+        "S": [
+            1.5,
+            10.0,
+            1.125,
+            0.0,
+            1.66,
+            0.5
+        ]
+    },
+    "100401409": {
+        "Key": "SkillP02",
+        "Name": "Shield of the Winterlands",
+        "Desc": "Gepard joins the battle.",
+        "P": "",
+        "SP": 0
+    },
+    "100501401": {
+        "Key": "Skill01",
+        "Name": "Bone-Shattering Cold",
+        "Desc": "Deals Ice DMG to a single target.",
+        "P": "",
+        "SP": 10.0,
+        "Elem": "Ice",
+        "S": [
+            3.2
+        ]
+    },
+    "100501402": {
+        "Key": "Skill10",
+        "Name": "Harbinger of Annihilation",
+        "Desc": "Locks Onto a single target. The next action uses \"Soulrend Coldstream.\"",
+        "P": "1 2",
+        "SP": 0
+    },
+    "100501403": {
+        "Key": "Skill06",
+        "Name": "Soulrend Coldstream",
+        "Desc": "Deals massive Ice DMG to a single target, with a high chance to Freeze the attacked target.",
+        "P": "1 2",
+        "SP": 15.0,
+        "Elem": "Ice",
+        "Threat": true,
+        "S": [
+            3.5
+        ]
+    },
+    "100501404": {
+        "Key": "Skill04",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 10.0,
+        "Elem": "Ice",
+        "S": [
+            3.5
+        ]
+    },
+    "100501405": {
+        "Key": "Skill02",
+        "Name": "Heartless Annihilator Call",
+        "Desc": "Summons Lances of the Eternal Freeze.",
+        "P": "1 2",
+        "SP": 0,
+        "S": [
+            0.3,
+            0.8
+        ]
+    },
+    "100501406": {
+        "Key": "Skill11",
+        "Name": "Creator's Resolve",
+        "Desc": "Converts to Imaginary-Type, increase SPD and DMG dealt, and removes the Toughness Protection state.",
+        "P": "",
+        "SP": 0,
+        "Elem": "Imaginary",
+        "S": [
+            0.1,
+            0.2,
+            0.25
+        ]
+    },
+    "100501407": {
+        "Key": "Skill07",
+        "Name": "Genesis Chord",
+        "Desc": "Deals Imaginary DMG to a single target, with a high chance of causing Imprisonment.",
+        "P": "1 2",
+        "SP": 10.0,
+        "Elem": "Imaginary",
+        "Threat": true,
+        "S": [
+            2.0,
+            1.0,
+            0.3
+        ]
+    },
+    "100501408": {
+        "Key": "Skill08",
+        "Name": "The Creation's Prelude",
+        "Desc": "Enters the Charge state. The next action uses \"Last Choir of Genesis\" on all targets.",
+        "P": "1 2",
+        "SP": 0
+    },
+    "100501409": {
+        "Key": "Skill09",
+        "Name": "Last Choir of Genesis",
+        "Desc": "Deals massive Imaginary DMG to all targets.",
+        "P": "1 2",
+        "SP": 20.0,
+        "Elem": "Imaginary",
+        "Threat": true,
+        "S": [
+            5.0
+        ]
+    },
+    "100501410": {
+        "Key": "SkillP02",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 0,
+        "Elem": "Ice",
+        "S": [
+            0.5,
+            2.0,
+            1.0
+        ]
+    },
+    "100501411": {
+        "Key": "SkillP01",
+        "Name": "Blizzardous Crisis",
+        "Desc": "This unit and all its summoned objects gain increased DMG for each Frozen or Imprisoned target on the opposing team.",
+        "P": "1 2",
+        "SP": 0,
+        "S": [
+            0.0,
+            0.888,
+            40.0
+        ]
+    },
+    "100401410": {
+        "Key": "SkillEX01",
+        "Name": "Unstoppable Momentum",
+        "Desc": "Damage received by Annihilator of Desolation Mistral is greatly reduced. However, after being Weakness Broken, its action is additionally delayed and it receives more DMG, as well as recovering allies' Skill Points and activating all allies' Ultimates.",
+        "P": "",
+        "SP": 0,
+        "S": [
+            0.5,
+            1.0,
+            1.5
+        ]
+    },
+    "100401411": {
+        "Key": "SkillEX02",
+        "Name": "Desolation Mistral",
+        "Desc": "The Annihilator of Desolation Mistral will <u>transfer</u> their own Weakness-Type to Ice Edge. When Ice Edge is defeated, Annihilator of Desolation Mistral will take additional Toughness Reduction.",
+        "P": "",
+        "SP": 0,
+        "EE": [
+            70000304
+        ],
+        "S": [
+            2.2,
+            1.0,
+            60.0
+        ]
+    },
+    "100401412": {
+        "Key": "SkillEX03",
+        "Name": "Nowhere to Escape",
+        "Desc": "When Annihilator of Desolation Mistral uses Chill of Bone-Piercing Coagulation or Hoarfrost of Eternal Isolation, these abilities will be <u>unleashed additional times</u> against targets locked on by Ice Edge.",
+        "P": "",
+        "SP": 0,
+        "EE": [
+            70000302
+        ]
+    },
+    "100401413": {
+        "Key": "SkillEX04",
+        "Name": "Tenacious Resolve",
+        "Desc": "Reduces DMG received by all enemies, but every Weakness-Type they have increases DMG received.",
+        "P": "",
+        "SP": 0,
+        "S": [
+            0.2,
+            0.05
+        ]
+    },
+    "100501413": {
+        "Key": "SkillEX01",
+        "Name": "Unstoppable Momentum",
+        "Desc": "Damage received by Annihilator of Desolation Mistral: Mother of Deception is greatly reduced. However, after being Weakness Broken, its action is additionally delayed, and it receives more DMG, as well as recovering allies' Skill Points and activating all allies' Ultimates.",
+        "P": "",
+        "SP": 0,
+        "S": [
+            0.5,
+            1.0,
+            1.5
+        ]
+    },
+    "100501414": {
+        "Key": "SkillEX02",
+        "Name": "Desolation Mistral",
+        "Desc": "The Annihilator of Desolation Mistral: Mother of Deception's will <u>transfer</u> their Weakness Type to Lance of the Eternal Freeze.",
+        "P": "",
+        "SP": 0,
+        "EE": [
+            70000304
+        ],
+        "S": [
+            2.4,
+            1.8,
+            30.0
+        ]
+    },
+    "100501415": {
+        "Key": "SkillEX03",
+        "Name": "Nowhere to Escape",
+        "Desc": "When Annihilator of Desolation Mistral: Mother of Deception uses Soulrend Coldstream or Genesis Chord, these abilities will be <u>unleashed additional times</u> against targets locked on by Lance of the Eternal Freeze.",
+        "P": "",
+        "SP": 0,
+        "EE": [
+            70000302
+        ],
+        "S": [
+            0.25,
+            0.25,
+            0.5,
+            0.5
+        ]
+    },
+    "100501416": {
+        "Key": "SkillEX04",
+        "Name": "Tenacious Resolve",
+        "Desc": "Reduces DMG received by all enemies, but every Weakness-Type they have increases DMG received.",
+        "P": "",
+        "SP": 0,
+        "S": [
+            0.2,
+            0.05
+        ]
+    },
+    "100402601": {
+        "Key": "Skill01",
+        "Name": "Fist of Conviction",
+        "Desc": "Deals minor Ice DMG to a single target.",
+        "P": "1",
+        "SP": 10.0,
+        "Elem": "Ice",
+        "S": [
+            3.0
+        ]
+    },
+    "100402602": {
+        "Key": "Skill02",
+        "Name": "Smite of Frost",
+        "Desc": "Deals Ice DMG to a single target.",
+        "P": "1",
+        "SP": 15.0,
+        "Elem": "Ice",
+        "S": [
+            3.6
+        ]
+    },
+    "100402603": {
+        "Key": "Skill03",
+        "Name": "Garrison Aura Field",
+        "Desc": "Unleashes the Collective Shield and absorbs DMG taken by all friendly units, as well as preventing all friendly units (except this unit) from receiving Reduction to their Toughness.",
+        "P": "1",
+        "SP": 0,
+        "S": [
+            1.0,
+            0.48,
+            0.3,
+            0.5,
+            1.1
+        ]
+    },
+    "100402607": {
+        "Key": "Skill07",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 10.0,
+        "Elem": "Ice",
+        "S": [
+            4.2
+        ]
+    },
+    "100402608": {
+        "Key": "Skill08",
+        "Name": "Tit for Tat",
+        "Desc": "Goes into the Counter state for 1 turn. If attacked by a target while in this state, immediately use \"Smite of Frost\" on the attacker.",
+        "P": "1",
         "SP": 0
     },
     "302402201": {
@@ -15533,106 +16961,49 @@ var _monsterskill = {
             23003051
         ]
     },
-    "200402401": {
-        "Key": "Skill01",
-        "Name": "Rapturous Wind",
-        "Desc": "Deals Ice DMG to a single target. Yanqing and all Flying Swords gain 1 stack of Chilling Light and slightly increase DMG dealt.",
-        "P": "1 2",
-        "SP": 10.0,
-        "Elem": "Ice",
+    "302401322": {
+        "Key": "SkillEX01",
+        "Name": "Unstoppable Momentum",
+        "Desc": "Damage received by Silver Knight of Virtuous Gallantry is greatly reduced. However, after being Weakness Broken, its action is additionally delayed and it receives more DMG, as well as recovering allies' Skill Points and activating all allies' Ultimates.",
+        "P": "",
+        "SP": 0,
         "S": [
-            2.0,
+            0.5,
+            1.0,
+            1.5
+        ]
+    },
+    "302401323": {
+        "Key": "SkillEX02",
+        "Name": "Reversal of Fortune",
+        "Desc": "The Silver Knight of Virtuous Gallantry can switch their own <u>combat stance</u> in battle and summon different statues to fight. When allies defeat statues in the Soulfreed state, DMG dealt by all allies in this battle will be increased.",
+        "P": "",
+        "SP": 0,
+        "EE": [
+            70000303
+        ],
+        "S": [
+            0.05,
+            0.1,
             0.1
         ]
     },
-    "200402402": {
-        "Key": "Skill02",
-        "Name": "Swallow Return",
-        "Desc": "Summons 4 Flying Swords and gains the Sword Formation effect to increase this unit's SPD, and applies Formation Core to the Flying Swords. During this unit's third phase, additionally grant Ordeal to a certain number of Flying Swords.",
-        "P": "2",
-        "SP": 10.0,
-        "S": [
-            60.0,
-            0.2
-        ]
-    },
-    "200402403": {
-        "Key": "Skill03",
-        "Name": "Ironthorn",
-        "Desc": "Deals Ice DMG to a single target, with a high chance to Freeze the target.",
-        "P": "1 2",
-        "SP": 15.0,
-        "Elem": "Ice",
-        "S": [
-            3.5,
-            1.0,
-            1.0,
-            1.2
-        ]
-    },
-    "200402404": {
-        "Key": "Skill04",
-        "Name": "Ballad of Formation Breaker",
-        "Desc": "Deals Ice DMG to a single target and units adjacent to the target.",
-        "P": "1 2",
-        "SP": 10.0,
-        "Elem": "Ice",
-        "S": [
-            3.0,
-            2.0
-        ]
-    },
-    "200402405": {
-        "Key": "Skill05",
-        "Name": "Qi Advance",
-        "Desc": "Enters the Charge state. Cast Cascading Laceration on all targets in the next action.",
-        "P": "1 2",
-        "SP": 10.0
-    },
-    "200402406": {
-        "Key": "Skill06",
-        "Name": "Cascading Laceration",
-        "Desc": "Deals massive Ice DMG to all targets.",
-        "P": "1 2",
-        "SP": 10.0,
-        "Elem": "Ice",
-        "Threat": true,
-        "S": [
-            4.0
-        ]
-    },
-    "200402407": {
-        "Key": "Skill07",
-        "Name": "Qi Converge",
-        "Desc": "Locks on to a single target. After 2 turns, use Aethereal Dreamflux on the target.",
+    "302401324": {
+        "Key": "SkillEX03",
+        "Name": "Turn Back the Tide",
+        "Desc": "When the Silver Knight of Virtuous Gallantry uses Soulfreed in their second phase, they will target all the statues.",
         "P": "",
         "SP": 0
     },
-    "200402408": {
-        "Key": "Skill08",
-        "Name": "Aethereal Dreamflux",
-        "Desc": "Continuously deals Ice DMG to a target. After using this ability, additionally deals DMG for a number of times equal to the number of Flying Swords on the field. After using this ability, remove all Flying Swords on the field.",
+    "302401325": {
+        "Key": "SkillEX04",
+        "Name": "Stellar Protector",
+        "Desc": "For every unit on the enemy's side of the field aside from the Silver Knight of Virtuous Gallantry, all enemies receive less DMG and deal more DMG.",
         "P": "",
-        "SP": 15.0,
-        "Elem": "Ice",
-        "Threat": true,
+        "SP": 0,
         "S": [
-            3.0
-        ]
-    },
-    "200402409": {
-        "Key": "SkillP01",
-        "Name": "",
-        "Desc": "",
-        "P": "",
-        "SP": 15.0,
-        "S": [
-            1.0,
-            1.0,
-            1.0,
-            1.5,
-            50.0,
-            0.0
+            0.05,
+            0.03
         ]
     },
     "100402701": {
@@ -15660,7 +17031,7 @@ var _monsterskill = {
     "100402703": {
         "Key": "Skill03",
         "Name": "Garrison Aura Field",
-        "Desc": "Unleashes Shield for All and absorbs DMG taken by all friendly units, as well as preventing all friendly units from receiving damage to their Toughness.",
+        "Desc": "Unleashes the Collective Shield and absorbs DMG taken by all friendly units, as well as preventing all friendly units from receiving damage to their Toughness.",
         "P": "2",
         "SP": 0,
         "S": [
@@ -15735,10 +17106,264 @@ var _monsterskill = {
         "P": "",
         "SP": 0
     },
+    "200402401": {
+        "Key": "Skill01",
+        "Name": "Rapturous Wind",
+        "Desc": "Deals Ice DMG to a single target. Yanqing and all Flying Swords gain 1 stack of Chilling Light and slightly increase DMG dealt.",
+        "P": "1 2",
+        "SP": 10.0,
+        "Elem": "Ice",
+        "S": [
+            2.0,
+            0.1
+        ]
+    },
+    "200402402": {
+        "Key": "Skill02",
+        "Name": "Swallow Return",
+        "Desc": "Summons 4 Flying Swords and gains the Sword Formation effect to increase this unit's SPD, and applies Formation Core to the Flying Swords. During this unit's third phase, additionally grant Ordeal to a certain number of Flying Swords.",
+        "P": "2",
+        "SP": 10.0,
+        "S": [
+            60.0,
+            0.2
+        ]
+    },
+    "200402403": {
+        "Key": "Skill03",
+        "Name": "Ironthorn",
+        "Desc": "Deals Ice DMG to a single target, with a high chance to Freeze the target.",
+        "P": "1 2",
+        "SP": 15.0,
+        "Elem": "Ice",
+        "S": [
+            3.5,
+            1.0,
+            1.0,
+            1.2
+        ]
+    },
+    "200402404": {
+        "Key": "Skill04",
+        "Name": "Ballad of Formation Breaker",
+        "Desc": "Deals Ice DMG to a single target and units adjacent to the target.",
+        "P": "1 2",
+        "SP": 10.0,
+        "Elem": "Ice",
+        "S": [
+            3.0,
+            2.0
+        ]
+    },
+    "200402405": {
+        "Key": "Skill05",
+        "Name": "Qi Advance",
+        "Desc": "Enters the Charge state. Casts Cascading Laceration on all targets in the next action.",
+        "P": "1 2",
+        "SP": 10.0
+    },
+    "200402406": {
+        "Key": "Skill06",
+        "Name": "Cascading Laceration",
+        "Desc": "Deals massive Ice DMG to all targets.",
+        "P": "1 2",
+        "SP": 10.0,
+        "Elem": "Ice",
+        "Threat": true,
+        "S": [
+            4.0
+        ]
+    },
+    "200402407": {
+        "Key": "Skill07",
+        "Name": "Qi Converge",
+        "Desc": "Locks on to a single target. After 2 turns, uses Aethereal Dreamflux on the target.",
+        "P": "",
+        "SP": 0
+    },
+    "200402408": {
+        "Key": "Skill08",
+        "Name": "Aethereal Dreamflux",
+        "Desc": "Continuously deals Ice DMG to a target. After using this ability, additionally deals DMG for a number of times equal to the number of Flying Swords on the field. After using this ability, remove all Flying Swords on the field.",
+        "P": "",
+        "SP": 15.0,
+        "Elem": "Ice",
+        "Threat": true,
+        "S": [
+            3.0
+        ]
+    },
+    "200402409": {
+        "Key": "SkillP01",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 15.0,
+        "S": [
+            1.0,
+            1.0,
+            1.0,
+            1.5,
+            50.0,
+            0.0
+        ]
+    },
+    "300401106": {
+        "Key": "Skill06",
+        "Name": "Dance for Synchrony",
+        "Desc": "There is a high chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> on the selected target. There is a high chance of inflicting the <u>Alien Dream</u> state on all targets, dealing massive Physical DMG.",
+        "P": "2 3",
+        "SP": 0,
+        "Threat": true,
+        "EE": [
+            23003051,
+            23003052,
+            23025011
+        ],
+        "S": [
+            0.2
+        ]
+    },
+    "803401110": {
+        "Key": "PassiveSkill03",
+        "Name": "Eyes Twice Closed For Trickery",
+        "Desc": "The initial odds for the gamble is 1, up to a maximum of 8. Every time an ally wins the gamble, they receive a number of the Fenge's Gift effect stacks equal to the odds. Every time an ally loses the gamble, they receive a number of the Fenge's Curse effect stacks equal to the odds.",
+        "P": "2",
+        "SP": 0,
+        "EE": [
+            280340112,
+            280340113
+        ]
+    },
+    "302402301": {
+        "Key": "Skill01",
+        "Name": "BHF: Fiery Advance",
+        "Desc": "Deals minor Fire DMG to a single target.",
+        "P": "1 2 3",
+        "SP": 10.0,
+        "Elem": "Fire",
+        "S": [
+            2.0
+        ]
+    },
+    "302402302": {
+        "Key": "Skill02",
+        "Name": "BHF: Heavenly Fire",
+        "Desc": "Deals minor Fire DMG to a single target and any adjacent targets.",
+        "P": "1 2 3",
+        "SP": 10.0,
+        "Elem": "Fire",
+        "S": [
+            2.2,
+            1.6,
+            2.4,
+            1.6
+        ]
+    },
+    "302402303": {
+        "Key": "Skill03",
+        "Name": "BBHF: Scorched Earth",
+        "Desc": "Deals minor Fire DMG to all targets.",
+        "P": "1 2 3",
+        "SP": 15.0,
+        "Elem": "Fire",
+        "S": [
+            1.8
+        ]
+    },
+    "302402304": {
+        "Key": "Skill04",
+        "Name": "DHGDR: Secondary Combustion",
+        "Desc": "Consumes HP to enter the Secondary Combustion state and dispels the Weakness Protected effect. Becomes significantly more powerful in this state, but all attacks consume HP.",
+        "P": "1 2 3",
+        "SP": 0,
+        "Threat": true,
+        "S": [
+            0.5,
+            0.03,
+            180.0,
+            0.28,
+            0.5,
+            5.0
+        ]
+    },
+    "302402305": {
+        "Key": "Skill05",
+        "Name": "DHGDR: Supernova Overload",
+        "Desc": "Deals Fire DMG to all targets, with a high chance to Burn them.",
+        "P": "1 2 3",
+        "SP": 20.0,
+        "Elem": "Fire",
+        "Threat": true,
+        "S": [
+            2.7,
+            1.2,
+            3.0,
+            0.8
+        ]
+    },
+    "302402306": {
+        "Key": "PassiveSkill01",
+        "Name": "SGE: Molten Core",
+        "Desc": "After entering Secondary Combustion, Combusts both the area and targets' Skill Points. When consuming Combusted Skill Points, targets lose HP and additionally deal a set amount of Fire DMG equal to a certain percentage of the original DMG. When they receive healing from other characters, the amount of HP restored is massively reduced.",
+        "P": "1 2 3",
+        "SP": 0,
+        "S": [
+            0.01,
+            1.5,
+            0.3,
+            1.6,
+            0.9
+        ]
+    },
+    "302402307": {
+        "Key": "Skill06",
+        "Name": "SGE: Molten Engine",
+        "Desc": "While in Secondary Combustion, Sam possesses Molten Energy. When Sam is attacked and the attack consumes Skill Points, a corresponding amount of Molten Energy is reduced. When Molten Energy is depleted or when the Weakness is Broken, dispels Secondary Combustion. When Secondary Combustion is dispelled, Sam receives increased DMG, and recovers all Skill Points for the targets.",
+        "P": "1 2 3",
+        "SP": 0,
+        "S": [
+            1.0,
+            1.3
+        ]
+    },
+    "302402308": {
+        "Key": "Skill07",
+        "Name": "DHGDR: Fire and Cinders",
+        "Desc": "Deals Fire DMG to a single target. When using the ability, the more Molten Energy stacks there are, the higher the damage dealt.",
+        "P": "2 3",
+        "SP": 0,
+        "Threat": true,
+        "S": [
+            4.0,
+            0.4
+        ]
+    },
+    "302402309": {
+        "Key": "PassiveSkill02",
+        "Name": "SEG: Heat Trap Upgrade",
+        "Desc": "Whenever Sam loses HP due to the \"Secondary Combustion\" effect while attacking, increases the DMG they deal.",
+        "P": "1 2 3",
+        "SP": 0,
+        "S": [
+            0.03
+        ]
+    },
+    "302402310": {
+        "Key": "PassiveSkill03",
+        "Name": "SEG: Thermobaric Field",
+        "Desc": "When a friendly unit uses Combusted Skill Points or receives Burn DMG, inflicts Immolation on the friendly unit. When Sam dispels the Secondary Combustion, the Immolation effect is removed.",
+        "P": "3",
+        "SP": 0,
+        "S": [
+            0.05,
+            0.5
+        ]
+    },
     "300202002": {
         "Key": "PassiveSkill02",
         "Name": "Dreamjolt Prizepool",
-        "Desc": "When receiving a killing blow from the designated attack type, triggers different effects based on the attack type. When simultaneously receiving attacks of multiple types, the effects will be triggered in the following order of priority: Lost the 50/50!, Hit the Guarantee!, and Here's the Gold!",
+        "Desc": "When receiving a killing blow from the designated attack type, triggers different effects based on the attack type. When simultaneously receiving attacks of multiple types, the effects will be triggered in the following order of priority: Lost the 50/50!, Hit the Guarantee!, and Jackpot!",
         "P": "1",
         "SP": 0
     },
@@ -15875,6 +17500,422 @@ var _monsterskill = {
         "P": "2",
         "SP": 0
     },
+    "803401112": {
+        "Key": "PassiveSkill01",
+        "Name": "Deep in Debt",
+        "Desc": "Aventurine of Stratagems' DMG increases every time the gamble is initiated.",
+        "P": "1 2 3",
+        "SP": 0,
+        "S": [
+            0.2,
+            1.0,
+            1.5
+        ]
+    },
+    "803401111": {
+        "Key": "PassiveSkill04",
+        "Name": "Eyes Thrice Closed for Schemes",
+        "Desc": "The initial odds for the gamble is 1, up to a maximum of 16. Every time an ally wins the gamble, all allies receive a number of the Fenge's Gift effect stacks equal to the odds. Every time an ally loses the gamble, all allies receive a number of the Fenge's Curse effect stacks equal to the odds.",
+        "P": "3",
+        "SP": 0,
+        "EE": [
+            280340112,
+            280340113
+        ]
+    },
+    "301402401": {
+        "Key": "Skill01",
+        "Name": "Funereal Kiss",
+        "Desc": "Deals Physical DMG to a single target.",
+        "P": "1 2",
+        "SP": 15.0,
+        "Elem": "Phys",
+        "S": [
+            4.0
+        ]
+    },
+    "301402402": {
+        "Key": "Skill02",
+        "Name": "Sunken Rain",
+        "Desc": "Deals Physical DMG to all targets.",
+        "P": "1 2",
+        "SP": 10.0,
+        "Elem": "Phys",
+        "S": [
+            2.5
+        ]
+    },
+    "301402403": {
+        "Key": "Skill03",
+        "Name": "Biting Obituary",
+        "Desc": "Greatly increases DMG dealt for 1 turn. This effect is removed when this unit becomes Weakness Broken.",
+        "P": "1 2",
+        "SP": 0,
+        "S": [
+            1.0,
+            1.0
+        ]
+    },
+    "301402404": {
+        "Key": "Skill04",
+        "Name": "Fading Radiance",
+        "Desc": "Enters the Sunset state. Gains 1 stack each time a character uses Basic ATK, Skill, or Ultimate. When Sunset reaches 3 stacks, immediately use Losing Eventide Light on the last-acting target. This effect is removed after using Losing Eventide Light once or after becoming Weakness Broken.",
+        "P": "1",
+        "SP": 0,
+        "Threat": true
+    },
+    "301402405": {
+        "Key": "Skill05",
+        "Name": "Losing Eventide Light",
+        "Desc": "Immediately launches a killing blow on the last-acting target who used Basic ATK, Skill, or Ultimate, and inflicts Morbid Dream on them.",
+        "P": "1",
+        "SP": 0,
+        "Threat": true,
+        "S": [
+            0.7,
+            300.0,
+            1.0,
+            0.0
+        ]
+    },
+    "301402406": {
+        "Key": "Skill06",
+        "Name": "Go Into That Good Night",
+        "Desc": "Enters the Nightfall state, regenerates energy for all targets, and locks onto the 2 targets who are due to act next. Uses Watery Dissolution in the next action.",
+        "P": "2",
+        "SP": 0,
+        "Threat": true
+    },
+    "301402407": {
+        "Key": "Skill07",
+        "Name": "Watery Dissolution",
+        "Desc": "Immediately launches a killing blow on all locked-on targets and inflicts Morbid Dream on them. If there are no locked-on targets, launches a killing blow on 2 random targets and inflicts Morbid Dream on them.",
+        "P": "2",
+        "SP": 0,
+        "Threat": true
+    },
+    "301402408": {
+        "Key": "Skill08",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 0,
+        "S": [
+            1.0
+        ]
+    },
+    "301402409": {
+        "Key": "PassiveSkill02",
+        "Name": "Sad True Lover Never Find My Grave",
+        "Desc": "Whenever a character gets inflicted with Morbid Dream, summons a corresponding Sombrous Sepulcher. When all characters get inflicted with Morbid Dream or are knocked down, this battle will be considered a defeat.",
+        "P": "1 2",
+        "SP": 0,
+        "S": [
+            3.0
+        ]
+    },
+    "202402101": {
+        "Key": "SkillP01",
+        "Name": "Soulsplit",
+        "Desc": "Cannot be selected or attacked directly. Loses some HP when other enemies on the field are eliminated.",
+        "P": "1",
+        "SP": 0,
+        "S": [
+            0.1
+        ]
+    },
+    "202402102": {
+        "Key": "Skill01",
+        "Name": "Rapid Gambit",
+        "Desc": "Causes all friendly units to immediately take action and become Enhanced.",
+        "P": "1",
+        "SP": 0,
+        "S": [
+            0.15,
+            0.15
+        ]
+    },
+    "202402103": {
+        "Key": "Skill02",
+        "Name": "Hesitation",
+        "Desc": "Tries to use an ability, but nothing happens.",
+        "P": "1",
+        "SP": 0
+    },
+    "803203201": {
+        "Key": "Skill01",
+        "Name": "Fickle Fortune",
+        "Desc": "HP cannot be reduced to lower than 1. When this unit is attacked by a target that has entered the Gamble, the target will receive a random number between 1 and 6. When HP is reduced to 1, gains Winds of Fortune. While in possession of Winds of Fortune, this unit is guaranteed to receive the number 6 and use Defeat Penalty when the Gamble ends.",
+        "P": "1",
+        "SP": 0,
+        "EE": [
+            280340111
+        ],
+        "S": [
+            0.5,
+            15.0
+        ]
+    },
+    "803203103": {
+        "Key": "Skill05",
+        "Name": "Eternal Secret",
+        "Desc": "When attacked by a target that has entered the Gamble, doubles the odds of the Gamble.",
+        "P": "1",
+        "SP": 0,
+        "S": [
+            0.25,
+            4.0,
+            8.0,
+            16.0
+        ]
+    },
+    "803203202": {
+        "Key": "PassiveSkill01",
+        "Name": "Defeat Penalty",
+        "Desc": "Self-destructs, dealing Imaginary DMG to Aventurine of Stratagems.",
+        "P": "1",
+        "SP": 0
+    },
+    "100206001": {
+        "Key": "Skill01",
+        "Name": "Everwinter Reverberance",
+        "Desc": "Deals minor Ice DMG to all targets.",
+        "P": "1",
+        "SP": 10.0,
+        "Elem": "Ice",
+        "S": [
+            2.5
+        ]
+    },
+    "100206101": {
+        "Key": "Skill01",
+        "Name": "Everwinter Reverberance",
+        "Desc": "Deals minor Ice DMG to all targets.",
+        "P": "1",
+        "SP": 10.0,
+        "Elem": "Ice",
+        "S": [
+            2.5
+        ]
+    },
+    "100206201": {
+        "Key": "Skill01",
+        "Name": "Everwinter Reverberance",
+        "Desc": "Deals minor Ice DMG to all targets.",
+        "P": "1",
+        "SP": 10.0,
+        "Elem": "Ice",
+        "S": [
+            2.5
+        ]
+    },
+    "100206301": {
+        "Key": "Skill01",
+        "Name": "Everwinter Reverberance",
+        "Desc": "Deals minor Ice DMG to all targets.",
+        "P": "1",
+        "SP": 10.0,
+        "Elem": "Ice",
+        "S": [
+            2.5
+        ]
+    },
+    "202401501": {
+        "Key": "Skill01",
+        "Name": "Pedicel: Wintry Wind",
+        "Desc": "Summons Ambrosial Arbor branch \"Twig of Wintry Wind.\"",
+        "P": "",
+        "SP": 0,
+        "S": [
+            0.5
+        ]
+    },
+    "202401502": {
+        "Key": "Skill02",
+        "Name": "Pedicel: Marple Leaf",
+        "Desc": "Summons Ambrosial Arbor branch \"Twig of Marple Leaf.\"",
+        "P": "",
+        "SP": 0,
+        "S": [
+            0.0
+        ]
+    },
+    "202401503": {
+        "Key": "Skill03",
+        "Name": "Pedicel: Glorious Blooms",
+        "Desc": "Summons Ambrosial Arbor branch \"Twig of Glorious Blooms.\"",
+        "P": "",
+        "SP": 0,
+        "S": [
+            1.0
+        ]
+    },
+    "202401504": {
+        "Key": "Skill04",
+        "Name": "Pedicel: Lavish Fruits",
+        "Desc": "Summons Ambrosial Arbor branch \"Twig of Lavish Fruits.\"",
+        "P": "",
+        "SP": 0,
+        "S": [
+            0.5
+        ]
+    },
+    "202401505": {
+        "Key": "Skill05",
+        "Name": "Wavering Bleat",
+        "Desc": "Deals Lightning DMG to a single target.",
+        "P": "1 2 3",
+        "SP": 20.0,
+        "Elem": "Elec",
+        "S": [
+            3.5
+        ]
+    },
+    "202401506": {
+        "Key": "Skill06",
+        "Name": "Caress of Wind",
+        "Desc": "Deals Wind DMG to all targets.",
+        "P": "1 2 3",
+        "SP": 15.0,
+        "Elem": "Wind",
+        "S": [
+            2.8
+        ]
+    },
+    "202401507": {
+        "Key": "Skill07",
+        "Name": "Hardy Leaf Sheath",
+        "Desc": "Increases DEF. Toughness cannot be reduced.",
+        "P": "3",
+        "SP": 0,
+        "S": [
+            2.0,
+            1.0
+        ]
+    },
+    "202401508": {
+        "Key": "Skill08",
+        "Name": "Flamboyant Gore",
+        "Desc": "Uses this ability immediately when there are 2 Lavish Fruits on the field. Deals massive Lightning DMG to all targets. Deals more damage for every Ambrosial Arbor Branch on the field. After the ability is used, removes all Twigs of Lavish Fruits on the field.",
+        "P": "3",
+        "SP": 20.0,
+        "Elem": "Elec",
+        "Threat": true,
+        "S": [
+            2.7,
+            0.5
+        ]
+    },
+    "202401509": {
+        "Key": "Skill09",
+        "Name": "Everlife",
+        "Desc": "Immediately restores HP and gains 1 stack of Synwood Renewal.",
+        "P": "",
+        "SP": 0,
+        "S": [
+            0.1,
+            0.04
+        ]
+    },
+    "202401510": {
+        "Key": "Skill10",
+        "Name": "Pedicel: Ivy Allure",
+        "Desc": "Summons 2 Ambrosial Arbor Branch \"Twig of Wintry Wind.\"",
+        "P": "1",
+        "SP": 0,
+        "S": [
+            0.0,
+            1.0
+        ]
+    },
+    "202401511": {
+        "Key": "Skill11",
+        "Name": "Pedicel: Willow Sprig",
+        "Desc": "Summons 2 Ambrosial Arbor Branch \"Twig of Marple Leaf.\"",
+        "P": "1",
+        "SP": 0,
+        "S": [
+            0.0,
+            0.5
+        ]
+    },
+    "202401512": {
+        "Key": "Skill12",
+        "Name": "Pedicel: Hazel Lush",
+        "Desc": "Summons 2 Ambrosial Arbor Branch \"Twig of Marple Leaf,\" 1 Ambrosial Arbor Branch \"Twig of Wintry Wind,\" and 1 Ambrosial Arbor Branch \"Twig of Glorious Blooms.\"",
+        "P": "2",
+        "SP": 0,
+        "S": [
+            1.0,
+            0.5,
+            0.0,
+            0.5
+        ]
+    },
+    "202401513": {
+        "Key": "Skill13",
+        "Name": "Pedicel: Entwined Vines",
+        "Desc": "Summons 2 Ambrosial Arbor Branch \"Twig of Lavish Fruits,\" 1 Ambrosial Arbor Branch \"Twig of Marple Leaf,\" and 1 Ambrosial Arbor Branch \"Twig of Wintry Wind.\"",
+        "P": "3",
+        "SP": 0,
+        "S": [
+            0.5,
+            1.0,
+            0.0,
+            0.5
+        ]
+    },
+    "202401514": {
+        "Key": "Skill14",
+        "Name": "Vigor Overflow",
+        "Desc": "For every buff the Abundant Ebon Deer gains, the DMG dealt by the Abundant Ebon Deer and all Ambrosial Arbor Branches increases slightly.",
+        "P": "1 2 3",
+        "SP": 0,
+        "S": [
+            0.15,
+            0.0,
+            1.0
+        ]
+    },
+    "100401414": {
+        "Key": "SkillEX05",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 0,
+        "S": [
+            40.0,
+            20.0,
+            4.0,
+            0.1
+        ]
+    },
+    "100501417": {
+        "Key": "SkillEX05",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 0,
+        "S": [
+            40.0,
+            20.0,
+            4.0,
+            0.1
+        ]
+    },
+    "302401326": {
+        "Key": "SkillEX05",
+        "Name": "",
+        "Desc": "",
+        "P": "",
+        "SP": 0,
+        "S": [
+            40.0,
+            20.0,
+            4.0,
+            0.1
+        ]
+    },
     "104201": {
         "Name": "Yunlai Swordsmanship",
         "Desc": "Deals <1> Thunder DMG to a single target.",
@@ -15979,20 +18020,44 @@ var _monsterskill = {
 }
 
 var _ee = {
-    "23025011": {
-        "N": "Alien Dream",
-        "D": "Cannot take action within a certain number of turns and regenerates minor amounts of HP at the start of every turn. When this unit is attacked, greatly increase the DMG it takes. Getting attacked dispels the Alien Dream state."
+    "23003051": {
+        "N": "Carousal of Wantonness",
+        "D": "Takes Wind DMG at the start of each turn for a certain number of turns. This effect can be stacked."
     },
     "23003052": {
         "N": "Carousal of Revelry",
         "D": "Takes Lightning DMG at the start of each turn for a certain number of turns. This effect can be stacked."
     },
-    "23003051": {
-        "N": "Carousal of Wantonness",
-        "D": "Takes Wind DMG at the start of each turn for a certain number of turns. This effect can be stacked."
+    "70000302": {
+        "N": "Follow-Up Usage",
+        "D": "After using a single-target ability, the unit will re-select the target and use the ability again."
+    },
+    "280340111": {
+        "N": "Winds of Fortune",
+        "D": "When this unit is attacked by a target that has entered the Gamble, it is guaranteed to receive the number 6 and use Defeat Penalty when the Gamble ends."
+    },
+    "280340112": {
+        "N": "Fenge's Gift",
+        "D": "Each stack increases DMG received."
+    },
+    "280340113": {
+        "N": "Fenge's Curse",
+        "D": "Each stack increases DMG received."
+    },
+    "70000304": {
+        "N": "Transfer",
+        "D": "Transfers Weakness Type to the target. The Weakness Type is returned after the target is defeated, additionally reducing Toughness."
+    },
+    "23025011": {
+        "N": "Alien Dream",
+        "D": "Cannot take action within a certain number of turns and regenerates minor amounts of HP at the start of every turn. When this unit is attacked, greatly increase the DMG it takes. Getting attacked dispels the Alien Dream state."
+    },
+    "70000303": {
+        "N": "Combat Demeanor",
+        "D": "The Silver Knight of Virtuous Gallantry will change their status throughout the fight:<br>Chivalric Wrath: Summons Speartip statues and takes less DMG from all sources. When 4 statues are on the field, the knight enters the Toughness Protection state.<br>Golden Harvest: Summons Shield statues and increases the knights DMG dealt from all sources.<br>Medal of Elegance: Summons The Honored statues. When statues exist on the field, the knight cannot be selected as a target."
     },
     "23025014": {
-        "N": "If We Walk in the Light",
+        "N": "Walk in the Light",
         "D": "A Shield that absorbs DMG taken by all allies. Before the Shield is depleted or its effect expires, enemy targets' attacks won't reduce the Shielded allies' HP."
     }
 }

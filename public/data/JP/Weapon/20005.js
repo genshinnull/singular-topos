@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "20005": "凝縮された時間から得られる希薄な力。一瞬にも満たない刹那が、壮絶な運命を織りなす。<br><br><i>「指を合わせて拳と為し、志を連ねて城を成す。私は自身を捧げ、より高尚なものを得る——それは私たちである」</i>"
+    "20005": "A drop of strength condensed from time itself. All the seemingly insignificant moments come together to form the magnificent choir of fate.<br><br><i>\"Fingers clutch to make a fist, strength is built via numbers. I give myself for something higher — the concept of us.\"</i>"
 }
 
 var _weaponskill_ = {
     "20005": {
         "Live": {
-            "Name": "協力",
+            "Name": "Concerted",
             "Desc": [
-                "戦闘に入った後、味方全体の攻撃力+ <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> 。同系統のスキルは重ね掛け不可。"
+                "After entering battle, increases the ATK of all allies by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> . Effects of the same type cannot stack."
             ]
         }
     }
