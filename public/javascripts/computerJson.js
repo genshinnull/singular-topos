@@ -617,6 +617,11 @@ var computer_ = {
                 "RU": "Poise DMG"
             },
             {
+                "CH": "攻击类型",
+                "EN": "Attack Type",
+                "RU": "Attack Type"
+            },
+            {
                 "CH": "始基力",
                 "EN": "Arkhe",
                 "RU": "Архэ"
@@ -646,11 +651,6 @@ var computer_ = {
                 "EN": "Strike Type",
                 "RU": "Strike Type"
             },
-            {
-                "CH": "攻击类型",
-                "EN": "Attack Type",
-                "RU": "Attack Type"
-            }
         ],
         "Live_Name": {
             "CH": "正式",

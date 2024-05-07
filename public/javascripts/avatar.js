@@ -2452,6 +2452,10 @@ $(function () {
                                                                 class: 'attack_center'
                                                             },
                                                             {
+                                                                td: `[[AttackType]]`,
+                                                                class: 'attack_center'
+                                                            },
+                                                            {
                                                                 td: function (p) {
                                                                     if (p.data.Arkhe) {
                                                                         return p.data.Arkhe.toString()
@@ -2498,10 +2502,6 @@ $(function () {
                                                             },
                                                             {
                                                                 td: `[[StrikeType]]`,
-                                                                class: 'attack_center'
-                                                            },
-                                                            {
-                                                                td: `[[AttackType]]`,
                                                                 class: 'attack_center'
                                                             },
                                                         ]
