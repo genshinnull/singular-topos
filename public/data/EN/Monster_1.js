@@ -3,7 +3,7 @@
 var _kingdoms = [
     {
         "_id": 9999,
-        "Name": "<b>New in 2.2</b>"
+        "Name": "<b>New in 2.3</b>"
     },
     {
         "_id": 1000,
@@ -741,7 +741,7 @@ var _monster = {
         "_id": 1003013,
         "Key": "Monster_W1_Soldier03_00_Config_RL",
         "Name": "Silvermane Lieutenant (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is the leader of a squad of Belobog's Silvermane Guards.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is the leader of a squad of Belobog's Silvermane Guards.",
         "Stats": {
             "HP": 4.5,
             "ATK": 19.99998,
@@ -826,7 +826,7 @@ var _monster = {
         "_id": 1004011,
         "Key": "Monster_W1_CocoliaP1_00_Config_RL",
         "Name": "Cocolia (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is the Guardian of Belobog, the indisputable ruler of the Towering Citadel of Belobog.<br>As the Guardian, Cocolia (Complete) has inherited divine powers, giving her absolute command over the power of ice to freeze her enemies in battle.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is the Guardian of Belobog, the indisputable ruler of the Towering Citadel of Belobog.<br>As the Guardian, Cocolia (Complete) has inherited divine powers, giving her absolute command over the power of ice to freeze her enemies in battle.",
         "Stats": {
             "HP": 8.0,
             "ATK": 18.0,
@@ -875,7 +875,7 @@ var _monster = {
         "_id": 1004012,
         "Key": "Monster_W1_CocoliaP1_00_Config_RL",
         "Name": "Cocolia (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is the Guardian of Belobog, the indisputable ruler of the Towering Citadel of Belobog.<br>As the Guardian, Cocolia (Complete) has inherited divine powers, giving her absolute command over the power of ice to freeze her enemies in battle.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is the Guardian of Belobog, the indisputable ruler of the Towering Citadel of Belobog.<br>As the Guardian, Cocolia (Complete) has inherited divine powers, giving her absolute command over the power of ice to freeze her enemies in battle.",
         "Stats": {
             "HP": 8.0,
             "ATK": 18.0,
@@ -1058,7 +1058,7 @@ var _monster = {
         "_id": 1004022,
         "Key": "Monster_W1_Gepard_00_Config_RL",
         "Name": "Gepard (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is the leader of the Silvermane Guards.<br>Gepard (Complete) can command his soldiers to focus their attacks and offer soldiers a shield to block attacks.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is the leader of the Silvermane Guards.<br>Gepard (Complete) can command his soldiers to focus their attacks and offer soldiers a shield to block attacks.",
         "Stats": {
             "HP": 6.5,
             "ATK": 14.99994,
@@ -1113,7 +1113,7 @@ var _monster = {
         "_id": 1004023,
         "Key": "Monster_W1_Gepard_00_Config_SPRL",
         "Name": "Gepard (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is the leader of the Silvermane Guards.<br>Gepard (Complete) can command his soldiers to focus their attacks and offer soldiers a shield to block attacks.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is the leader of the Silvermane Guards.<br>Gepard (Complete) can command his soldiers to focus their attacks and offer soldiers a shield to block attacks.",
         "Stats": {
             "HP": 6.5,
             "ATK": 14.99994,
@@ -1265,6 +1265,45 @@ var _monster = {
         "Icon": "mostericon/Monster_1003020.png",
         "Figure": "monsterfigure/Monster_1004020.png",
         "IsIllusion": 1
+    },
+    "1004026": {
+        "_id": 1004026,
+        "Key": "Monster_W1_Gepard_00_IF_04_Config",
+        "Name": "Gepard",
+        "Desc": "Captain of the Silvermane Guards.<br>Gepard will provide soldiers with a shield that can block DMG taken.",
+        "Stats": {
+            "HP": 30.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 125.0,
+            "Stance": 20.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "Skills": [
+            100402601,
+            100402602,
+            100402603,
+            100402608,
+            100402607
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1003020.png",
+        "Figure": "monsterfigure/Monster_1004020.png"
     },
     "1004027": {
         "_id": 1004027,
@@ -2087,7 +2126,7 @@ var _monster = {
         "_id": 1013013,
         "Key": "Monster_W1_Mecha03_00_Config_RL_A",
         "Name": "Automaton Grizzly (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is an automaton pieced together with Old World technology. It's been reinforced with durable armor so that it could charge into battle and offer protection for the Silvermane Guards.<br>In combat, Automaton Grizzly (Complete) will send out a signal to summon Automaton Spiders, and at the same time unleash powerful charged attacks.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is an automaton pieced together with Old World technology. It's been reinforced with durable armor so that it could charge into battle and offer protection for the Silvermane Guards.<br>In combat, Automaton Grizzly (Complete) will send out a signal to summon Automaton Spiders, and at the same time unleash powerful charged attacks.",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -2138,7 +2177,7 @@ var _monster = {
         "_id": 1013014,
         "Key": "Monster_W1_Mecha03_00_Config_RL",
         "Name": "Automaton Grizzly (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is an automaton pieced together with Old World technology. It's been reinforced with durable armor so that it could charge into battle and offer protection for the Silvermane Guards.<br>In combat, Automaton Grizzly (Complete) will send out a signal to summon Automaton Spiders, and at the same time unleash powerful charged attacks.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is an automaton pieced together with Old World technology. It's been reinforced with durable armor so that it could charge into battle and offer protection for the Silvermane Guards.<br>In combat, Automaton Grizzly (Complete) will send out a signal to summon Automaton Spiders, and at the same time unleash powerful charged attacks.",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -2264,7 +2303,7 @@ var _monster = {
         "_id": 1013022,
         "Key": "Monster_W1_Mecha04_00_Config_RL",
         "Name": "Automaton Direwolf (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is an automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolf (Complete) will use its chainsaw to Bleed enemies, dealing DoT.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is an automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolf (Complete) will use its chainsaw to Bleed enemies, dealing DoT.",
         "Stats": {
             "HP": 4.75,
             "ATK": 18.0,
@@ -2316,7 +2355,7 @@ var _monster = {
         "_id": 1013023,
         "Key": "Monster_W1_Mecha04_00_Config_RL_A",
         "Name": "Automaton Direwolf (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is an automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolf (Complete) will use its chainsaw to Bleed enemies, dealing DoT.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is an automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolf (Complete) will use its chainsaw to Bleed enemies, dealing DoT.",
         "Stats": {
             "HP": 6.0,
             "ATK": 18.0,
@@ -2368,7 +2407,7 @@ var _monster = {
         "_id": 1013024,
         "Key": "Monster_W1_Mecha04_00_Config_RL",
         "Name": "Automaton Direwolf (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is an automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolf (Complete) will use its chainsaw to Bleed enemies, dealing DoT.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is an automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolf (Complete) will use its chainsaw to Bleed enemies, dealing DoT.",
         "Stats": {
             "HP": 5.0,
             "ATK": 18.0,
@@ -2413,7 +2452,7 @@ var _monster = {
         "_id": 1014010,
         "Key": "Monster_W1_Svarog_00_Config",
         "Name": "Svarog",
-        "Desc": "This ancient relic from the Old World was an automated control unit left behind during the times of the Geomarrow Development Group. Unlike other mindless machines that could only receive instructions, Svarog is capable of complex thoughts.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
         "Stats": {
             "HP": 16.0,
             "ATK": 18.0,
@@ -2464,7 +2503,7 @@ var _monster = {
         "_id": 1014011,
         "Key": "Monster_W1_Svarog_00_Config_RL",
         "Name": "Svarog (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is an ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog (Complete) can summon various machines as well as a robot arm unit to grab and control enemies while unleashing devastating strikes.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is an ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog (Complete) can summon various machines as well as a robot arm unit to grab and control enemies while unleashing devastating strikes.",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -2521,7 +2560,7 @@ var _monster = {
         "_id": 1014012,
         "Key": "Monster_W1_Svarog_00_Config_RL",
         "Name": "Svarog (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is an ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog (Complete) can summon various machines as well as a robot arm unit to grab and control enemies while unleashing devastating strikes.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is an ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog (Complete) can summon various machines as well as a robot arm unit to grab and control enemies while unleashing devastating strikes.",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -2578,7 +2617,7 @@ var _monster = {
         "_id": 1014013,
         "Key": "Monster_W1_Svarog_00_Config_Fever",
         "Name": "Svarog",
-        "Desc": "This ancient relic from the Old World was an automated control unit left behind during the times of the Geomarrow Development Group. Unlike other mindless machines that could only receive instructions, Svarog is capable of complex thoughts.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -3117,7 +3156,7 @@ var _monster = {
         "_id": 2004011,
         "Key": "Monster_W2_Kafka_00_Config_RL",
         "Name": "Stellaron Hunter: Kafka (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is one of the Stellaron Hunters. A beautiful assassin wearing an enigmatic smile, she excels in manipulation and weaponry of various kinds. It was by her design that the Astral Express was led where it is now, all of which was simply part of a certain unknown plan...",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is one of the Stellaron Hunters. A beautiful assassin wearing an enigmatic smile, she excels in manipulation and weaponry of various kinds. It was by her design that the Astral Express was led where it is now, all of which was simply part of a certain unknown plan...",
         "Stats": {
             "HP": 9.0,
             "ATK": 18.0,
@@ -3168,7 +3207,7 @@ var _monster = {
         "_id": 2004012,
         "Key": "Monster_W2_Kafka_00_Config_RL",
         "Name": "Stellaron Hunter: Kafka (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is one of the Stellaron Hunters. A beautiful assassin wearing an enigmatic smile, she excels in manipulation and weaponry of various kinds. It was by her design that the Astral Express was led where it is now, all of which was simply part of a certain unknown plan...",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is one of the Stellaron Hunters. A beautiful assassin wearing an enigmatic smile, she excels in manipulation and weaponry of various kinds. It was by her design that the Astral Express was led where it is now, all of which was simply part of a certain unknown plan...",
         "Stats": {
             "HP": 9.0,
             "ATK": 18.0,
@@ -3369,7 +3408,7 @@ var _monster = {
         "_id": 2004022,
         "Key": "Monster_W2_Yanqing_00_Config_RL",
         "Name": "Cloud Knight Lieutenant: Yanqing (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is General Jing Yuan's retainer, a gifted swordsman who hasn't even come of age.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is General Jing Yuan's retainer, a gifted swordsman who hasn't even come of age.",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -4672,7 +4711,7 @@ var _monster = {
         "_id": 2024011,
         "Key": "Monster_W2_Xuanlu_10_Config_RL",
         "Name": "Abundant Ebon Deer (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is an auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is an auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -4729,7 +4768,7 @@ var _monster = {
         "_id": 2024012,
         "Key": "Monster_W2_Xuanlu_10_Config_RL",
         "Name": "Abundant Ebon Deer (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is an auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is an auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -4841,7 +4880,7 @@ var _monster = {
         "Name": "Abundant Ebon Deer",
         "Desc": "An auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
         "Stats": {
-            "HP": 27.5,
+            "HP": 32.5,
             "ATK": 18.0,
             "DEF": 1.0,
             "SPD": 115.0,
@@ -4879,6 +4918,57 @@ var _monster = {
         "Icon": "mostericon/Monster_2024010.png",
         "Figure": "monsterfigure/Monster_2024010.png"
     },
+    "2024015": {
+        "_id": 2024015,
+        "Key": "Monster_W2_Xuanlu_10_Config_RL",
+        "Name": "Abundant Ebon Deer (Complete)",
+        "Desc": "A complete projection produced by compromised codes. The referenced entity is an auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Stats": {
+            "HP": 7.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 14.0
+        },
+        "Weak": [
+            "Fire",
+            "Ice",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "Frozen": 0.5,
+            "Confine": 0.5
+        },
+        "HPCount": 3,
+        "Skills": [
+            202401505,
+            202401506,
+            202401507,
+            202401508,
+            202401510,
+            202401511,
+            202401512,
+            202401513,
+            202401514,
+            202401501,
+            202401502,
+            202401503,
+            202401504,
+            202401509
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 2,
+        "Icon": "mostericon/Monster_2024010.png",
+        "Figure": "monsterfigure/Monster_2024010.png",
+        "IsComplete": 1
+    },
     "2024020": {
         "_id": 2024020,
         "Key": "Monster_W2_Fuyan_00_Config",
@@ -4907,6 +4997,35 @@ var _monster = {
         "Icon": "mostericon/Monster_2024020.png",
         "Figure": "monsterfigure/Monster_2024020.png",
         "Csxylic": "SCTheXianzhouLuofu/2024020"
+    },
+    "2024021": {
+        "_id": 2024021,
+        "Key": "Monster_W2_Fuyan_00_Config_RLBoss",
+        "Name": "Cirrus (Complete)",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is a fragment of the great heliobus, Ignamar. Gather the numerous fragments of the heliobus to recreate Ignamar's spirit.",
+        "Stats": {
+            "HP": 15.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 0.0
+        },
+        "Weak": [],
+        "RESBase": {},
+        "StatusRESBase": 1.0,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "Skills": [
+            202402101,
+            202402102,
+            202402103
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_2024020.png",
+        "Figure": "monsterfigure/Monster_2024020.png",
+        "IsComplete": 1
     },
     "3001010": {
         "_id": 3001010,
@@ -5178,6 +5297,34 @@ var _monster = {
         "Camp": 0,
         "Icon": "mostericon/Monster_3002050.png",
         "Figure": "monsterfigure/Monster_3002050.png"
+    },
+    "3002052": {
+        "_id": 3002052,
+        "Key": "Monster_W3_Junk_00_Config",
+        "Name": "Lordly Trashcan",
+        "Desc": "A peculiar entity born within the realm of fiction, its story documented in the nameless chronicles: a lone and valiant trashcan bearing the mission of the Garbage King to seek formidable warriors to eliminate all waste that threatens the world.",
+        "Stats": {
+            "HP": 150.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 12.0
+        },
+        "StatsExtra": {
+            "SPD": -24.0,
+            "Stance": 28.0
+        },
+        "Weak": [],
+        "RESBase": {},
+        "StatusRESBase": 0.1,
+        "Skills": [
+            300205201,
+            300205202,
+            300205203
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3002052.png"
     },
     "3002089": {
         "_id": 3002089,
@@ -5455,7 +5602,7 @@ var _monster = {
         "_id": 3003030,
         "Key": "Monster_W3_Figure_02_Config",
         "Name": "\"Past Confined and Caged\"",
-        "Desc": "An artist playing the role of the prisoner in the Sweet Dreams Troupe. It should be performing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Past.\" The bygone days form endless chains that light calm flames within the cage, using the candlelight to attract the powerful ones who control the prison.",
+        "Desc": "An artist playing the role of the prisoner in the Sweet Dreams Troupe. It should be performing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Past.\" The past is an immortal chain, its tranquil flame igniting within a cage, beckoning the jailer's authority with mere candlelight.",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -5494,7 +5641,7 @@ var _monster = {
         "_id": 3003031,
         "Key": "Monster_W3_Figure_02_Config",
         "Name": "\"Past Confined and Caged\"",
-        "Desc": "An artist playing the role of the prisoner in the Sweet Dreams Troupe. It should be performing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Past.\" The bygone days form endless chains that light calm flames within the cage, using the candlelight to attract the powerful ones who control the prison.",
+        "Desc": "An artist playing the role of the prisoner in the Sweet Dreams Troupe. It should be performing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Past.\" The past is an immortal chain, its tranquil flame igniting within a cage, beckoning the jailer's authority with mere candlelight.",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -5532,11 +5679,93 @@ var _monster = {
             0
         ]
     },
+    "3003032": {
+        "_id": 3003032,
+        "Key": "Monster_W3_Figure_02_Config_RLElite",
+        "Name": "\"Past Confined and Caged\" (Bug)",
+        "Desc": "A false projection produced by compromised codes. The referenced entity is an artist playing the role of the prisoner in the Sweet Dreams Troupe. It should be performing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Past.\" The past is an immortal chain, its tranquil flame igniting within a cage, beckoning the jailer's authority with mere candlelight.",
+        "Stats": {
+            "HP": 22.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            300303201,
+            300303202,
+            300303203,
+            300303204,
+            300303206,
+            300303205,
+            300303207
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3003030.png",
+        "Figure": "monsterfigure/Monster_3003030.png",
+        "IsBug": 1
+    },
+    "3003033": {
+        "_id": 3003033,
+        "Key": "Monster_W3_Figure_02_Config_RLElite",
+        "Name": "\"Past Confined and Caged\" (Bug)",
+        "Desc": "A false projection produced by compromised codes. The referenced entity is an artist playing the role of the prisoner in the Sweet Dreams Troupe. It should be performing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Past.\" The past is an immortal chain, its tranquil flame igniting within a cage, beckoning the jailer's authority with mere candlelight.",
+        "Stats": {
+            "HP": 9.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 12.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.5
+        },
+        "HPCount": 3,
+        "Skills": [
+            300303301,
+            300303302,
+            300303303,
+            300303304,
+            300303305,
+            300303306,
+            300303307
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3003030.png",
+        "Figure": "monsterfigure/Monster_3003030.png",
+        "IsBug": 1
+    },
     "3003040": {
         "_id": 3003040,
         "Key": "Monster_W3_Figure_00_Config",
         "Name": "\"Tomorrow in Harmonious Chords\"",
-        "Desc": "A musician responsible for playing the harmonious tune in the Sweet Dreams Troupe. It should be playing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Future.\" Posterity is an eternal song where hope for happiness forms on the string and uses the instrument's music to call for the sovereign who composed the song.",
+        "Desc": "A musician responsible for playing the harmonious tune in the Sweet Dreams Troupe. It should be playing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Future.\" The future is an eternal ballad, a vision of happiness strung together, calling to the composing sovereign with the melody of a harp.",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -5575,7 +5804,7 @@ var _monster = {
         "_id": 3003041,
         "Key": "Monster_W3_Figure_00_Config",
         "Name": "\"Tomorrow in Harmonious Chords\"",
-        "Desc": "A musician responsible for playing the harmonious tune in the Sweet Dreams Troupe. It should be playing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Future.\" Posterity is an eternal song where hope for happiness forms on the string and uses the instrument's music to call for the sovereign who composed the song.",
+        "Desc": "A musician responsible for playing the harmonious tune in the Sweet Dreams Troupe. It should be playing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Future.\" The future is an eternal ballad, a vision of happiness strung together, calling to the composing sovereign with the melody of a harp.",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -5613,11 +5842,95 @@ var _monster = {
             0
         ]
     },
+    "3003042": {
+        "_id": 3003042,
+        "Key": "Monster_W3_Figure_00_Config_RLElite",
+        "Name": "\"Tomorrow in Harmonious Chords\" (Bug)",
+        "Desc": "A false projection produced by compromised codes. The referenced entity is a musician responsible for playing the harmonious tune in the Sweet Dreams Troupe. It should be playing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Future.\" The future is an eternal ballad, a vision of happiness strung together, calling to the composing sovereign with the melody of a harp.",
+        "Stats": {
+            "HP": 16.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            300304201,
+            300304202,
+            300304203,
+            300304204,
+            300304205,
+            300304208,
+            300304206,
+            300304207
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3003040.png",
+        "Figure": "monsterfigure/Monster_3003040.png",
+        "IsBug": 1
+    },
+    "3003043": {
+        "_id": 3003043,
+        "Key": "Monster_W3_Figure_00_Config_RLElite",
+        "Name": "\"Tomorrow in Harmonious Chords\" (Bug)",
+        "Desc": "A false projection produced by compromised codes. The referenced entity is a musician responsible for playing the harmonious tune in the Sweet Dreams Troupe. It should be playing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Future.\" The future is an eternal ballad, a vision of happiness strung together, calling to the composing sovereign with the melody of a harp.",
+        "Stats": {
+            "HP": 9.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 12.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Elec"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.75
+        },
+        "HPCount": 3,
+        "Skills": [
+            300304301,
+            300304302,
+            300304303,
+            300304304,
+            300304305,
+            300304308,
+            300304306,
+            300304307
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3003040.png",
+        "Figure": "monsterfigure/Monster_3003040.png",
+        "IsBug": 1
+    },
     "3003050": {
         "_id": 3003050,
         "Key": "Monster_W3_Figure_01_Config",
         "Name": "\"Present Inebriated in Revelry\"",
-        "Desc": "A waiter responsible for entertaining the guests in the Sweet Dreams Troupe. It should be serving in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Present.\" The contemporaneous is an all-night revelry where longing for joy swirls in goblets and the finest wine is offered to the master who set up the feast.",
+        "Desc": "A waiter responsible for entertaining the guests in the Sweet Dreams Troupe. It should be serving in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Present.\" The present is a feast lasting through the night, desire for joy rippling in each cup, offering fine brews to the host who sets the banquet.",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -5656,7 +5969,7 @@ var _monster = {
         "_id": 3003051,
         "Key": "Monster_W3_Figure_01_Config",
         "Name": "\"Present Inebriated in Revelry\"",
-        "Desc": "A waiter responsible for entertaining the guests in the Sweet Dreams Troupe. It should be serving in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Present.\" The contemporaneous is an all-night revelry where longing for joy swirls in goblets and the finest wine is offered to the master who set up the feast.",
+        "Desc": "A waiter responsible for entertaining the guests in the Sweet Dreams Troupe. It should be serving in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Present.\" The present is a feast lasting through the night, desire for joy rippling in each cup, offering fine brews to the host who sets the banquet.",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -5694,6 +6007,88 @@ var _monster = {
             0
         ]
     },
+    "3003052": {
+        "_id": 3003052,
+        "Key": "Monster_W3_Figure_01_Config_RLElite",
+        "Name": "\"Present Inebriated in Revelry\" (Bug)",
+        "Desc": "A false projection produced by compromised codes. The referenced entity is a waiter responsible for entertaining the guests in the Sweet Dreams Troupe. It should be serving in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Present.\" The present is a feast lasting through the night, desire for joy rippling in each cup, offering fine brews to the host who sets the banquet.",
+        "Stats": {
+            "HP": 16.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 10.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "Skills": [
+            300305201,
+            300305202,
+            300305204,
+            300305205,
+            300305203,
+            300305206,
+            300305207
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3003050.png",
+        "Figure": "monsterfigure/Monster_3003050.png",
+        "IsBug": 1
+    },
+    "3003053": {
+        "_id": 3003053,
+        "Key": "Monster_W3_Figure_01_Config_RLElite",
+        "Name": "\"Present Inebriated in Revelry\" (Bug)",
+        "Desc": "A false projection produced by compromised codes. The referenced entity is a waiter responsible for entertaining the guests in the Sweet Dreams Troupe. It should be serving in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Present.\" The present is a feast lasting through the night, desire for joy rippling in each cup, offering fine brews to the host who sets the banquet.",
+        "Stats": {
+            "HP": 9.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 12.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.5
+        },
+        "HPCount": 3,
+        "Skills": [
+            300305301,
+            300305302,
+            300305304,
+            300305305,
+            300305303,
+            300305306,
+            300305307
+        ],
+        "Rank": "Elite",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3003050.png",
+        "Figure": "monsterfigure/Monster_3003050.png",
+        "IsBug": 1
+    },
     "3004010": {
         "_id": 3004010,
         "Key": "Monster_W3_FigureBoss_00_Config",
@@ -5726,6 +6121,36 @@ var _monster = {
             11
         ],
         "New": true
+    },
+    "3004011": {
+        "_id": 3004011,
+        "Key": "Monster_W3_FigureBoss_00_Config_RLBOSS",
+        "Name": "The Past, Present, and Eternal Show (Complete)",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is the actors of the Sweet Dreams Troupe have accepted the grace of the Order and become puppets that declare the law. They dance under the supreme commandments, beginning a show that will welcome the coming of paradise.",
+        "Stats": {
+            "HP": 24.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 0.0,
+            "Stance": 0.0
+        },
+        "Weak": [],
+        "RESBase": {},
+        "StatusRESBase": 0.2,
+        "HPCount": 3,
+        "Skills": [
+            300401101,
+            300401102,
+            300401103,
+            300401104,
+            300401105,
+            300401106
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/BattleEvent_Marionette.png",
+        "Figure": "monsterfigure/Monster_Marionette.png",
+        "IsComplete": 1
     },
     "3011010": {
         "_id": 3011010,
@@ -5912,7 +6337,7 @@ var _monster = {
         "_id": 3012040,
         "Key": "Monster_W3_Ghost_00_Config",
         "Name": "Memory Zone Meme \"Insatiable Vanity\"",
-        "Desc": "A physical entity containing a specific cognition. A conglomerate made of the compiled cognition fragments in the Memory Zone.<br>The boasting of bystanders, the clinging of the weak, the flattery of the servile... The endless vanity shifts into a memetic lifeform, seeking a host that covets both fame and fortune.",
+        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>The boasting of bystanders, the clinging of the weak, the flattery of the servile... The endless vanity shifts into a memetic lifeform, seeking a host that covets both fame and fortune.",
         "Stats": {
             "HP": 1.25,
             "ATK": 18.0,
@@ -6132,7 +6557,7 @@ var _monster = {
         "_id": 3014022,
         "Key": "Monster_W3_Death_00_Config_RLBoss",
         "Name": "Memory Zone Meme \"Something Unto Death\" (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is one that is imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"Death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is one that is imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"Death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -6173,6 +6598,51 @@ var _monster = {
         "Icon": "mostericon/Monster_3014020.png",
         "Figure": "monsterfigure/Monster_3014020.png",
         "IsComplete": 1
+    },
+    "3014024": {
+        "_id": 3014024,
+        "Key": "Monster_W3_Death_00_Config_StarBattle",
+        "Name": "Memory Zone Meme \"Something Unto Death\"",
+        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Stats": {
+            "HP": 22.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 24.0
+        },
+        "Weak": [
+            "Fire",
+            "Wind",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "Frozen": 0.5,
+            "Entangle": 0.5
+        },
+        "HPCount": 2,
+        "Skills": [
+            301402401,
+            301402402,
+            301402403,
+            301402404,
+            301402405,
+            301402406,
+            301402407,
+            301402409,
+            301402408
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 11,
+        "Icon": "mostericon/Monster_3014020.png",
+        "Figure": "monsterfigure/Monster_3014020.png"
     },
     "3021020": {
         "_id": 3021020,
@@ -6244,6 +6714,39 @@ var _monster = {
         "Icon": "mostericon/Monster_3021020.png",
         "Figure": "monsterfigure/Monster_3021020.png"
     },
+    "3021022": {
+        "_id": 3021022,
+        "Key": "Monster_W2_ArgentiTotem_01_Config_IF",
+        "Name": "The Honored",
+        "Desc": "A statue of \"The Honored.\" Legend has it that there was once a rose kissed by the Beauty, imbuing it with everlasting appeal.",
+        "Stats": {
+            "HP": 4.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 90.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "Skills": [
+            302102201,
+            302102202
+        ],
+        "Rank": "Minion",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3021020.png",
+        "Figure": "monsterfigure/Monster_3021020.png"
+    },
     "3021030": {
         "_id": 3021030,
         "Key": "Monster_W2_ArgentiTotem_00_Config",
@@ -6305,6 +6808,38 @@ var _monster = {
         "Skills": [
             302103101,
             302103102
+        ],
+        "Rank": "Minion",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3021030.png",
+        "Figure": "monsterfigure/Monster_3021030.png"
+    },
+    "3021032": {
+        "_id": 3021032,
+        "Key": "Monster_W2_ArgentiTotem_00_Config_IF",
+        "Name": "Speartip",
+        "Desc": "A statue of \"The Spear.\" Encircling the Soul of the Beauty, the Spear and Shield are interdependent, and the Spear stands for the courage to pierce through the darkness.",
+        "Stats": {
+            "HP": 3.75,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "Skills": [
+            302103201,
+            302103202
         ],
         "Rank": "Minion",
         "Camp": 0,
@@ -6381,14 +6916,46 @@ var _monster = {
         "Icon": "mostericon/Monster_3021040.png",
         "Figure": "monsterfigure/Monster_3021040.png"
     },
+    "3021042": {
+        "_id": 3021042,
+        "Key": "Monster_W2_ArgentiTotem_02_Config_IF",
+        "Name": "The Shield",
+        "Desc": "A statue of \"The Shield.\" Encircling the Soul of the Beauty, the Spear and Shield are interdependent, and the Shield stands for the determination to defend the living.",
+        "Stats": {
+            "HP": 4.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 90.0,
+            "Stance": 3.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Elec",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "Skills": [
+            302104201,
+            302104202
+        ],
+        "Rank": "Minion",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3021040.png",
+        "Figure": "monsterfigure/Monster_3021040.png"
+    },
     "3022010": {
         "_id": 3022010,
         "Key": "Monster_W3_SundayPart_00_Config",
-        "Name": "Penacony Boss's Summon",
-        "Desc": "...",
+        "Name": "Echo of Faded Dreams",
+        "Desc": "The echoes of the memories someone once held of their beloved family. Across the long night, they will accompany him in the past, present, and future.",
         "Stats": {
             "HP": 3.0,
-            "ATK": 18.0,
+            "ATK": 19.565279999999998,
             "DEF": 1.0,
             "SPD": 144.0,
             "Stance": 3.0
@@ -6419,7 +6986,7 @@ var _monster = {
         "_id": 3024010,
         "Key": "Monster_W2_Argenti_00_Config",
         "Name": "Argenti",
-        "Desc": "A classic knight of the \"Knights of Beauty\" who is piously seeking his missing Aeon Idrila the \"Beauty.\"<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the Cosmos espousing the virtues of Idrila's good name.",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -6464,7 +7031,7 @@ var _monster = {
         "_id": 3024011,
         "Key": "Monster_W2_Argenti_00_Config_RL",
         "Name": "Argenti (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is a paragon among the Knights of Beauty.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is a paragon among the Knights of Beauty.",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -6509,7 +7076,7 @@ var _monster = {
         "_id": 3024012,
         "Key": "Monster_W2_Argenti_00_Config_Pingshu",
         "Name": "Argenti",
-        "Desc": "A classic knight of the \"Knights of Beauty\" who is piously seeking his missing Aeon Idrila the \"Beauty.\"<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
         "Stats": {
             "HP": 35.0,
             "ATK": 18.0,
@@ -6539,6 +7106,66 @@ var _monster = {
             302401204,
             302401205,
             302401207
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3024010.png",
+        "Figure": "monsterfigure/Monster_3024010.png"
+    },
+    "3024013": {
+        "_id": 3024013,
+        "Key": "Monster_W2_Argenti_00_Config_IF",
+        "Name": "Silver Knight of Virtuous Gallantry",
+        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Stats": {
+            "HP": 62.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 105.0,
+            "Stance": 28.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            302401301,
+            302401302,
+            302401305,
+            302401311,
+            302401312,
+            302401313,
+            302401314,
+            302401315,
+            302401316,
+            302401317,
+            302401319,
+            302401303,
+            302401304,
+            302401306,
+            302401307,
+            302401308,
+            302401310,
+            302401318,
+            302401320,
+            302401321,
+            302401322,
+            302401323,
+            302401324,
+            302401325,
+            302401326
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
@@ -6682,11 +7309,57 @@ var _monster = {
         "Icon": "mostericon/Monster_3024020.png",
         "Figure": "monsterfigure/Monster_3024020.png"
     },
+    "3024023": {
+        "_id": 3024023,
+        "Key": "Monster_W3_Sam_00_RLBoss_Config",
+        "Name": "Stellaron Hunter: Sam (Complete)",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is one of the Stellaron Hunters, a mysterious warrior donning formidable armor. The mech suit wields the power to unleash fiery onslaughts, engulfing the battlefield in flames.",
+        "Stats": {
+            "HP": 17.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 120.0,
+            "Stance": 24.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.75
+        },
+        "HPCount": 3,
+        "Skills": [
+            302402301,
+            302402302,
+            302402303,
+            302402304,
+            302402305,
+            302402306,
+            302402307,
+            302402308,
+            302402309,
+            302402310
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3024020.png",
+        "Figure": "monsterfigure/Monster_3024020.png",
+        "IsComplete": 1
+    },
     "3025010": {
         "_id": 3025010,
         "Key": "Monster_W3_Sunday_00_Config",
-        "Name": "Penacony Boss",
-        "Desc": "...",
+        "Name": "\"Harmonious Choir\" The Great Septimus",
+        "Desc": "Dominicus, the wisher of the Harmonious Choir, is one of the many embodiments of Xipe the Harmony. Due to the interferences from the Order, his appearance is different from before. Materialized as the Hive Mind's response to wishes, the hymns he conducts can reshape the world and create new laws per the wishes, and all who made this wish will become the source of his power.",
         "Stats": {
             "HP": 60.0,
             "ATK": 19.565279999999998,
@@ -6738,7 +7411,7 @@ var _monster = {
         "_id": 302501001,
         "Key": "Monster_W3_Sunday_00_Config",
         "Name": "\"Embryo of Philosophy\" Sunday",
-        "Desc": "...",
+        "Desc": "Using the Harmonious Choir as a foundation, the power of Order and Harmony intertwine to form the shell of an egg, within which the newborn god slumbers. The metaphysical embryo mumbles the olden dreams of childhood as the fetal movement of Paths throbs in the long night, futilely resisting the rising dawn.",
         "Stats": {
             "HP": 60.0,
             "ATK": 19.565279999999998,
@@ -6790,8 +7463,8 @@ var _monster = {
     "3025011": {
         "_id": 3025011,
         "Key": "Monster_W3_Sunday_01_Config",
-        "Name": "Penacony Boss",
-        "Desc": "...",
+        "Name": "\"Harmonious Choir\" The Great Septimus",
+        "Desc": "Dominicus, the wisher of the Harmonious Choir, is one of the many embodiments of Xipe the Harmony. Due to the interferences from the Order, his appearance is different from before. Materialized as the Hive Mind's response to wishes, the hymns he conducts can reshape the world and create new laws per the wishes, and all who made this wish will become the source of his power.",
         "Stats": {
             "HP": 60.0,
             "ATK": 19.565279999999998,
@@ -6831,8 +7504,8 @@ var _monster = {
     "3025012": {
         "_id": 3025012,
         "Key": "Monster_W3_Sunday_02_Config",
-        "Name": "Penacony Boss",
-        "Desc": "...",
+        "Name": "\"Harmonious Choir\" The Great Septimus",
+        "Desc": "Dominicus, the wisher of the Harmonious Choir, is one of the many embodiments of Xipe the Harmony. Due to the interferences from the Order, his appearance is different from before. Materialized as the Hive Mind's response to wishes, the hymns he conducts can reshape the world and create new laws per the wishes, and all who made this wish will become the source of his power.",
         "Stats": {
             "HP": 60.0,
             "ATK": 19.565279999999998,
@@ -9741,7 +10414,7 @@ var _monster = {
         "_id": 8024010,
         "Key": "Monster_SW_Boss_00_Config",
         "Name": "Swarm: True Sting (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is a mature True Sting. Sir Duroy, a member of the Intelligentsia Guild, explored the starry seas and authored the thirty-volume of the <i>Chronicles of Interdimensional Insects</i>. The book provides detailed records of over a dozen confirmed species of lepisma and countless subspecies spanning across the stars.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is a mature True Sting. Sir Duroy, a member of the Intelligentsia Guild, explored the starry seas and authored the thirty-volume of the <i>Chronicles of Interdimensional Insects</i>. The book provides detailed records of over a dozen confirmed species of lepisma and countless subspecies spanning across the stars.",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -9842,7 +10515,7 @@ var _monster = {
         "_id": 8024012,
         "Key": "Monster_SW_Boss_00_Config",
         "Name": "Swarm: True Sting (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is a mature True Sting. Sir Duroy, a member of the Intelligentsia Guild, explored the starry seas and authored the thirty-volume of the <i>Chronicles of Interdimensional Insects</i>. The book provides detailed records of over a dozen confirmed species of lepisma and countless subspecies spanning across the stars.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is a mature True Sting. Sir Duroy, a member of the Intelligentsia Guild, explored the starry seas and authored the thirty-volume of the <i>Chronicles of Interdimensional Insects</i>. The book provides detailed records of over a dozen confirmed species of lepisma and countless subspecies spanning across the stars.",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -10030,6 +10703,55 @@ var _monster = {
         "Figure": "monsterfigure/Monster_8032030.png",
         "Csxylic": "SCNonCategorized/8032030"
     },
+    "8032031": {
+        "_id": 8032031,
+        "Key": "Monster_W3_AventurinePart_00_Config_RL",
+        "Name": "\"All or Nothing\"",
+        "Desc": "A game die metamorphosed from the \"Aventurine of Stratagems,\" which shall decide the gamblers' destiny in the Gamble.",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 0.0
+        },
+        "Weak": [],
+        "RESBase": {},
+        "StatusRESBase": 0.0,
+        "Skills": [
+            803203101,
+            803203102,
+            803203103
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_8032030.png",
+        "Figure": "monsterfigure/Monster_8032030.png"
+    },
+    "8032032": {
+        "_id": 8032032,
+        "Key": "Monster_W3_AventurinePart_01_Config_RL",
+        "Name": "\"All or Nothing\"",
+        "Desc": "A game die metamorphosed from the \"Aventurine of Stratagems,\" which shall decide the gamblers' destiny in the Gamble.",
+        "Stats": {
+            "HP": 2.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 100.0,
+            "Stance": 0.0
+        },
+        "Weak": [],
+        "RESBase": {},
+        "StatusRESBase": 0.0,
+        "Skills": [
+            803203201,
+            803203202
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_8032030.png",
+        "Figure": "monsterfigure/Monster_8032030.png"
+    },
     "8033010": {
         "_id": 8033010,
         "Key": "Monster_W1_Mecha03_02_Config",
@@ -10133,7 +10855,6 @@ var _monster = {
             "Elec"
         ],
         "RESBase": {
-            "Fire": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2,
             "Imaginary": 0.4
@@ -10159,6 +10880,54 @@ var _monster = {
         "Icon": "mostericon/Monster_8034010.png",
         "Figure": "monsterfigure/Monster_8034010.png",
         "Csxylic": "SCInterastralPeaceCorporation/8034010"
+    },
+    "8034011": {
+        "_id": 8034011,
+        "Key": "Monster_W3_Aventurine_00_Config_RL",
+        "Name": "Ten Stonehearts: Aventurine of Stratagems (Complete)",
+        "Desc": "A complete projection produced by compromised codes. The referenced entity is a senior manager in the IPC Strategic Investment Department and one of the Ten Stonehearts. Using his Cornerstone, he obtained a share of the authority of an Emanator of Preservation. He throws his own body into the game as a die, ready to face death in order to walk away alive.",
+        "Stats": {
+            "HP": 15.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 20.0
+        },
+        "Weak": [
+            "Phys",
+            "Ice",
+            "Elec"
+        ],
+        "RESBase": {
+            "Fire": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2,
+            "Imaginary": 0.4
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 0.75
+        },
+        "HPCount": 3,
+        "Skills": [
+            803401101,
+            803401102,
+            803401103,
+            803401104,
+            803401105,
+            803401106,
+            803401107,
+            803401108,
+            803401109,
+            803401110,
+            803401111,
+            803401112
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 9,
+        "Icon": "mostericon/Monster_8034010.png",
+        "Figure": "monsterfigure/Monster_8034010.png",
+        "IsComplete": 1
     }
 }
 
@@ -10181,12 +10950,28 @@ var _monsterlist = [
     1002014,
     1002015,
     100201501,
+    100201502,
+    100201503,
+    100201504,
+    100201505,
     1002016,
     100201601,
+    100201602,
+    100201603,
+    100201604,
+    100201605,
     1002017,
     100201702,
+    100201703,
+    100201704,
+    100201705,
+    100201706,
     1002018,
     100201802,
+    100201803,
+    100201804,
+    100201805,
+    100201806,
     1002020,
     100202001,
     100202002,
@@ -10224,8 +11009,10 @@ var _monsterlist = [
     100203013,
     100203016,
     100203017,
+    100203018,
     100203019,
     100203020,
+    100203021,
     1002040,
     100204001,
     100204002,
@@ -10252,6 +11039,7 @@ var _monsterlist = [
     100204023,
     100204024,
     100204025,
+    100204026,
     100204027,
     1002041,
     100204101,
@@ -10277,8 +11065,25 @@ var _monsterlist = [
     100205019,
     100205020,
     100205021,
+    100205022,
     100205023,
     100205024,
+    100206001,
+    100206002,
+    100206003,
+    100206004,
+    100206101,
+    100206102,
+    100206103,
+    100206104,
+    100206201,
+    100206202,
+    100206203,
+    100206204,
+    100206301,
+    100206302,
+    100206303,
+    100206304,
     1003010,
     100301001,
     100301002,
@@ -10304,6 +11109,7 @@ var _monsterlist = [
     100301022,
     100301023,
     100301024,
+    100301025,
     1003011,
     100301101,
     1003012,
@@ -10316,9 +11122,14 @@ var _monsterlist = [
     100401005,
     100401006,
     100401007,
+    100401008,
     1004011,
     1004012,
     1004013,
+    100401401,
+    100401402,
+    100401403,
+    100401404,
     1004020,
     100402001,
     100402002,
@@ -10336,6 +11147,11 @@ var _monsterlist = [
     1004023,
     1004024,
     1004025,
+    1004026,
+    100402601,
+    100402602,
+    100402603,
+    100402604,
     1004027,
     100402701,
     100402702,
@@ -10345,6 +11161,7 @@ var _monsterlist = [
     100403003,
     100403004,
     100403005,
+    100403006,
     1004031,
     100403101,
     100403102,
@@ -10353,6 +11170,10 @@ var _monsterlist = [
     1005011,
     1005012,
     1005013,
+    100501401,
+    100501402,
+    100501403,
+    100501404,
     1012010,
     101201001,
     101201002,
@@ -10468,6 +11289,7 @@ var _monsterlist = [
     101302027,
     101302028,
     101302029,
+    101302030,
     1013021,
     1013022,
     1013023,
@@ -10487,7 +11309,6 @@ var _monsterlist = [
     101401012,
     1014011,
     1014012,
-    101401201,
     1014013,
     101401301,
     101401302,
@@ -10559,6 +11380,7 @@ var _monsterlist = [
     102302003,
     102302004,
     102302005,
+    102302007,
     1023021,
     102302101,
     2002010,
@@ -10583,6 +11405,7 @@ var _monsterlist = [
     200203002,
     200203003,
     200203004,
+    200203005,
     2002031,
     200203103,
     200203201,
@@ -10609,7 +11432,6 @@ var _monsterlist = [
     2004021,
     2004022,
     200402201,
-    200402202,
     2004023,
     2004024,
     200402401,
@@ -10648,6 +11470,7 @@ var _monsterlist = [
     201302004,
     201302006,
     201302007,
+    201302008,
     201302009,
     2013021,
     2022010,
@@ -10692,17 +11515,24 @@ var _monsterlist = [
     202206004,
     202206005,
     202206006,
+    202206007,
     202206008,
     202206009,
     2022070,
     202207001,
+    202207002,
+    202207003,
+    202207004,
     2022071,
     202207101,
     2022080,
     202208001,
+    202208002,
+    202208003,
     2022081,
     202208101,
     2022090,
+    202209002,
     2022091,
     202209101,
     2022100,
@@ -10713,6 +11543,7 @@ var _monsterlist = [
     202211002,
     202211003,
     202211004,
+    202211005,
     2023010,
     202301001,
     202301002,
@@ -10737,6 +11568,7 @@ var _monsterlist = [
     202302006,
     202302007,
     202302008,
+    202302009,
     2023021,
     2023030,
     202303001,
@@ -10750,10 +11582,12 @@ var _monsterlist = [
     202303009,
     202303010,
     202303011,
+    202303012,
     2023031,
     2024010,
     202401001,
     202401002,
+    202401004,
     202401005,
     202401006,
     2024011,
@@ -10762,8 +11596,10 @@ var _monsterlist = [
     2024013,
     2024014,
     202401401,
+    202401402,
     202401403,
     202401404,
+    2024015,
     2024020,
     202402001,
     202402002,
@@ -10771,6 +11607,7 @@ var _monsterlist = [
     202402004,
     202402005,
     202402006,
+    2024021,
     3001010,
     300101001,
     300101002,
@@ -10787,6 +11624,9 @@ var _monsterlist = [
     300201003,
     300201004,
     300201005,
+    300201006,
+    300201007,
+    300201008,
     3002030,
     300203001,
     300203002,
@@ -10794,13 +11634,19 @@ var _monsterlist = [
     300203004,
     300203005,
     300203006,
+    300203007,
+    300203008,
     300203009,
     3002040,
     300204001,
     300204002,
+    300204003,
     3002050,
     300205002,
+    300205003,
+    300205004,
     3002051,
+    3002052,
     3002089,
     3003010,
     300301001,
@@ -10814,26 +11660,37 @@ var _monsterlist = [
     300302001,
     300302002,
     300302003,
+    300302004,
     3003021,
     3003022,
     300303001,
     3003031,
     300303101,
+    3003032,
+    3003033,
     3003041,
     300304101,
+    3003042,
+    3003043,
     300305001,
+    300305002,
     3003051,
     300305101,
+    3003052,
+    3003053,
     300401001,
+    3004011,
     3011010,
     3012010,
     301201001,
     3012020,
     301202001,
+    301202002,
     3012030,
     3012031,
     3013010,
     301301001,
+    301301002,
     3013011,
     3014020,
     301402001,
@@ -10841,23 +11698,33 @@ var _monsterlist = [
     301402003,
     301402004,
     301402005,
+    301402006,
     3014021,
     3014022,
     301402201,
+    3014024,
     3021020,
     302102001,
+    302102002,
     3021021,
+    3021022,
     3021030,
     302103001,
+    302103002,
     3021031,
+    3021032,
     3021040,
     302104001,
+    302104002,
     3021041,
+    3021042,
     3024010,
     302401001,
     302401002,
     302401003,
     302401004,
+    302401005,
+    302401006,
     302401007,
     302401008,
     3024011,
@@ -10865,13 +11732,21 @@ var _monsterlist = [
     3024012,
     302401201,
     302401202,
+    302401203,
+    3024013,
+    302401301,
+    302401302,
+    302401303,
+    302401304,
     3024020,
     302402001,
     302402002,
+    302402003,
     302402004,
     3024021,
     3024022,
     302402201,
+    3024023,
     3025010,
     3025011,
     8001010,
@@ -10910,6 +11785,7 @@ var _monsterlist = [
     800102014,
     800102015,
     800102016,
+    800102017,
     8001030,
     800103001,
     800103002,
@@ -11025,6 +11901,7 @@ var _monsterlist = [
     8002059,
     8002060,
     8002061,
+    800206101,
     8002070,
     8002071,
     8002080,
@@ -11054,6 +11931,7 @@ var _monsterlist = [
     800301015,
     800301016,
     8003011,
+    800301101,
     8003020,
     800302001,
     800302002,
@@ -11074,7 +11952,9 @@ var _monsterlist = [
     800302017,
     800302019,
     800302020,
+    800302021,
     8003021,
+    800302101,
     8003030,
     800303001,
     800303002,
@@ -11095,6 +11975,7 @@ var _monsterlist = [
     800303018,
     8003031,
     800303101,
+    800303102,
     8003040,
     800304001,
     800304002,
@@ -11108,6 +11989,7 @@ var _monsterlist = [
     800304010,
     800304011,
     800304012,
+    800304013,
     8003041,
     8003042,
     8003050,
@@ -11124,6 +12006,7 @@ var _monsterlist = [
     800305011,
     800305012,
     800305015,
+    800305016,
     800305017,
     800305018,
     8003051,
@@ -11241,6 +12124,7 @@ var _monsterlist = [
     801301019,
     801301021,
     801301022,
+    801301023,
     8013011,
     8013012,
     8013013,
@@ -11260,6 +12144,7 @@ var _monsterlist = [
     8024010,
     8024011,
     802401101,
+    802401102,
     8024012,
     8025010,
     802501001,
@@ -11270,6 +12155,7 @@ var _monsterlist = [
     803201004,
     803201005,
     803201006,
+    803201007,
     8032020,
     803202001,
     803202002,
@@ -11277,20 +12163,25 @@ var _monsterlist = [
     803202004,
     803202005,
     803202006,
+    803202007,
     8032030,
+    8032031,
+    8032032,
     8033010,
     803301001,
     803301002,
     803301003,
     803301004,
     803301005,
+    803301006,
     8033011,
     803301101,
     803301202,
     8034010,
     803401001,
     803401002,
-    803401003
+    803401003,
+    8034011
 ]
 
 var _status = {
@@ -11470,7 +12361,7 @@ var _status = {
         "CanNotDispel": true
     },
     "210040223": {
-        "Name": "Shield for All",
+        "Name": "Collective Shield",
         "Modifier": "MAvatar_Gepard_00_RL_ShieldIcon",
         "Desc": "A Shield that absorbs DMG taken by all enemies. While the Shield persists, allies' attacks will not reduce the Shielded enemies' HP.",
         "Type": "Buff",
@@ -11479,7 +12370,7 @@ var _status = {
     "210040224": {
         "Name": "Weakness Protected",
         "Modifier": "MAvatar_Gepard_00_RL_ShieldIcon2",
-        "Desc": "Before Shield for All ends, enemy targets' Toughness cannot be depleted.",
+        "Desc": "Before the Collective Shield ends, enemy targets' Toughness cannot be reduced.",
         "Type": "Buff",
         "CanNotDispel": true
     },
@@ -11617,13 +12508,13 @@ var _status = {
     "220040204": {
         "Name": "Sword Formation",
         "Modifier": "MMonster_W2_Yanqing_00_Skill02_UnknownWeakPoint_Core",
-        "Desc": "Yanqing's Toughness cannot be depleted, and his SPD increases by <color style='color:#f29e38;'>[MDF_SpeedDelta]</color>. Destroy all of Yanqing's Flying Swords to dispel that effect and cause DMG to Yanqing.",
+        "Desc": "Yanqing's Toughness cannot be reduced, and his SPD increases by <color style='color:#f29e38;'>[MDF_SpeedDelta]</color>. Destroy all of Yanqing's Flying Swords to dispel this effect and cause DMG to Yanqing.",
         "CanNotDispel": true
     },
     "220040211": {
         "Name": "Sword Formation",
         "Modifier": "MMonster_W2_Yanqing_00_Skill02_UnknownWeakPoint_Core_RL",
-        "Desc": "Yanqing's Toughness cannot be depleted, and his SPD increases by <color style='color:#f29e38;'>[MDF_SpeedDelta]</color>. Destroy all of Yanqing's Flying Swords to dispel this effect and cause DMG to Yanqing.",
+        "Desc": "Yanqing's Toughness cannot be reduced, and his SPD increases by <color style='color:#f29e38;'>[MDF_SpeedDelta]</color>. Destroy all of Yanqing's Flying Swords to dispel this effect and cause DMG to Yanqing.",
         "CanNotDispel": true
     },
     "220040212": {
@@ -11642,7 +12533,7 @@ var _status = {
     "220130102": {
         "Name": "Sanction Mode",
         "Modifier": "MMonster_W2_Mecha03_00_Overdrive_On",
-        "Desc": "The Aurumaton Gatekeeper's Toughness cannot be damaged. Its SPD increases by <color style='color:#f29e38;'>[MDF_SpeedAddedValue]</color> and it activates the abilities Restraint and Enchainment.",
+        "Desc": "The Aurumaton Gatekeeper's Toughness cannot be reduced. Its SPD increases by <color style='color:#f29e38;'>[MDF_SpeedAddedValue]</color> and it activates the abilities Restraint and Enchainment.",
         "Type": "Buff",
         "CanNotDispel": true
     },
@@ -11655,7 +12546,7 @@ var _status = {
     "220130112": {
         "Name": "Sanction Mode: Punisher",
         "Modifier": "Monster_W2_Mecha03_00_Overdrive_On_RLElite",
-        "Desc": "The Aurumaton Gatekeeper's Toughness cannot be damaged. Its SPD increases by <color style='color:#f29e38;'>[MDF_SpeedUpRatio]</color>, and it activates the ability Track Down.",
+        "Desc": "The Aurumaton Gatekeeper's Toughness cannot be reduced. Its SPD increases by <color style='color:#f29e38;'>[MDF_SpeedUpRatio]</color>, and it activates the ability Track Down.",
         "Type": "Buff",
         "CanNotDispel": true
     },
@@ -11753,7 +12644,7 @@ var _status = {
     "220240101": {
         "Name": "Hardy Leaf Sheath",
         "Modifier": "MMonster_W2_Xuanlu_00_Skill07_NoWeakness",
-        "Desc": "Increases DEF. Toughness cannot be reduced.",
+        "Desc": "DEF increases, Toughness cannot be reduced.",
         "Type": "Buff"
     },
     "220240111": {
@@ -11863,7 +12754,7 @@ var _status = {
     "230240202": {
         "Name": "Weakness Protected",
         "Modifier": "Monster_W3_Sam_00_WeakPointProtected",
-        "Desc": "Sam cannot lose Toughness before entering the Secondary Combustion state.",
+        "Desc": "Sam's Toughness cannot be reduced before entering the Secondary Combustion state.",
         "CanNotDispel": true
     },
     "230240203": {

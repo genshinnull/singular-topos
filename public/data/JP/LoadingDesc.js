@@ -1,6 +1,7 @@
 // Auto Generated
 
 var _loadvers = [
+    "2.3",
     "2.2",
     "2.1",
     "2.0",
@@ -123,16 +124,16 @@ var _loadingdesc = [
         "Desc": "Tayzzyronth, who amidst hatred and solitude ascended to become the Aeon of Propagation.<br>Then, a vast \"Swarm\" swept across the universe."
     },
     {
+        "_id": 10175,
+        "Ver": 2.2,
+        "Name": "ロビン",
+        "Desc": "銀河で知らない人はいない有名歌手。天賦の才能を持つ星空ステージの主役。<br>自身の歌声をもって、「調和」の美名を全宇宙に向けて歌う。"
+    },
+    {
         "_id": 10149,
         "Ver": 2.0,
         "Name": "Aventurine",
         "Desc": "A senior manager in the IPC Strategic Investment Department and one of the Ten Stonehearts, known for his cornerstone \"Aventurine of stratagems.\"<br>He always dons a smile that conceals his true intentions and lives by the principle of \"the greater the risk, the greater the reward.\""
-    },
-    {
-        "_id": 10151,
-        "Ver": 2.0,
-        "Name": "Sam",
-        "Desc": "One of the Stellaron Hunters, a warrior donning formidable armor.<br>The mecha suit possesses the power to unleash fiery attacks, engulfing the battlefield in flames."
     },
     {
         "_id": 10156,
@@ -219,12 +220,6 @@ var _loadingdesc = [
         "Desc": "A memento provided to all guests staying at The Reverie Hotel, featuring a range of functions."
     },
     {
-        "_id": 10175,
-        "Ver": 2.2,
-        "Name": "ロビン",
-        "Desc": "銀河で知らない人はいない有名歌手。天賦の才能を持つ星空ステージの主役。<br>自身の歌声をもって、「調和」の美名を全宇宙に向けて歌う。"
-    },
-    {
         "_id": 10182,
         "Ver": 2.2,
         "Name": "ドリームリーフ",
@@ -247,6 +242,18 @@ var _loadingdesc = [
         "Ver": 2.2,
         "Name": "ピノコニー大劇場",
         "Desc": "荘厳華麗で、贅沢の限りを尽くした大劇場。<br>「調和セレモニー」の舞台とするため、ファミリーがかつての監獄を原型として設計した大型建築である。"
+    },
+    {
+        "_id": 10186,
+        "Ver": 2.3,
+        "Name": "Radiant Feldspar",
+        "Desc": "A luxury airship crafted by The Family, touring the ocean of memoria, once temporarily halted for some reason."
+    },
+    {
+        "_id": 10151,
+        "Ver": 2.0,
+        "Name": "Sam",
+        "Desc": "One of the Stellaron Hunters, a warrior donning formidable armor.<br>The mecha suit possesses the power to unleash fiery attacks, engulfing the battlefield in flames."
     },
     {
         "_id": 20014,
@@ -282,6 +289,7 @@ var _loadingdesc = [
 
 var _option = [
     "All",
+    "2.3",
     "2.2",
     "2.1",
     "2.0",

@@ -1,13 +1,14 @@
 // Auto Generated
 
 var _achievementdata = [
+    2.3,
+    881,
     2.2,
-    837,
-    2.1,
-    762
+    837
 ]
 
 var _achievementvers = [
+    "2.3",
     "2.2",
     "2.1",
     "2.0",
@@ -6716,11 +6717,364 @@ var _achievement = [
         "Name": "…",
         "Desc": "…",
         "Reward": 20
+    },
+    {
+        "_id": 4033301,
+        "Ver": 2.3,
+        "Series": 3,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 10
+    },
+    {
+        "_id": 4033302,
+        "Ver": 2.3,
+        "Series": 3,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 10
+    },
+    {
+        "_id": 4033303,
+        "Ver": 2.3,
+        "Series": 3,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 10
+    },
+    {
+        "_id": 4033304,
+        "Ver": 2.3,
+        "Series": 3,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 10
+    },
+    {
+        "_id": 4033305,
+        "Ver": 2.3,
+        "Series": 3,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 10
+    },
+    {
+        "_id": 4033306,
+        "Ver": 2.3,
+        "Series": 3,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 10
+    },
+    {
+        "_id": 4043301,
+        "Ver": 2.3,
+        "Series": 4,
+        "Name": "气球，向着明天——",
+        "Desc": "打破{TEXTJOIN#87}中的特殊石头老板气球",
+        "Reward": 5
+    },
+    {
+        "_id": 4043302,
+        "Ver": 2.3,
+        "Series": 4,
+        "Name": "可惜不是吹奏部",
+        "Desc": "拯救{TEXTJOIN#87}上的迷钟「老大」",
+        "Reward": 5
+    },
+    {
+        "_id": 4053205,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 10
+    },
+    {
+        "_id": 4053301,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4053302,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4053303,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4053304,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "未曾设想的合照",
+        "Desc": "「折纸小鸟对对碰」活动中，拍摄大合照",
+        "Reward": 10
+    },
+    {
+        "_id": 4053305,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "Omega Ruby",
+        "Desc": "「折纸小鸟对对碰」活动中，将银狼小鸟、流萤小鸟与开拓小鸟摆放在同一侧街机上",
+        "Reward": 5
+    },
+    {
+        "_id": 4053306,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "Alpha Sapphire",
+        "Desc": "「折纸小鸟对对碰」活动中，将开拓小鸟与三月小鸟摆放在相邻街机上",
+        "Reward": 5
+    },
+    {
+        "_id": 4053307,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "根本难不倒它",
+        "Desc": "「折纸小鸟对对碰」活动中，单局对战内触发30.0次小鸟技能",
+        "Reward": 5
+    },
+    {
+        "_id": 4053308,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "愤怒的折纸小鸟",
+        "Desc": "「折纸小鸟对对碰」活动中，单局对战内手动触发15.0次炸弹组合",
+        "Reward": 5
+    },
+    {
+        "_id": 4053309,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "鸟！鸟！鸟！",
+        "Desc": "「折纸小鸟对对碰」活动中，单局对战内小鸟最高战斗力达到300.0",
+        "Reward": 5
+    },
+    {
+        "_id": 4053310,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4053311,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4053312,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4053313,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4053315,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4053316,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4053317,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4053318,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4053319,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4053320,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4053321,
+        "Ver": 2.3,
+        "Series": 8,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4053322,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4053323,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4053324,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4053325,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4073301,
+        "Ver": 2.3,
+        "Series": 7,
+        "Name": "盛会之星专项组",
+        "Desc": "使用同时包含托帕&账账、真理医生、砂金、翡翠的队伍获得 1.0 场战斗的胜利",
+        "Reward": 5
+    },
+    {
+        "_id": 4073302,
+        "Ver": 2.3,
+        "Series": 7,
+        "Name": "《救猫咪》",
+        "Desc": "使用同时包含银狼、刃、卡芙卡、流萤的队伍获得 1.0 场战斗的胜利",
+        "Reward": 5
+    },
+    {
+        "_id": 4073303,
+        "Ver": 2.3,
+        "Series": 7,
+        "Name": "致命契约",
+        "Desc": "单场战斗中，当友方持有翡翠战技【收债人】效果时，将当前生命值消耗至1.0",
+        "Reward": 5
+    },
+    {
+        "_id": 4073304,
+        "Ver": 2.3,
+        "Series": 7,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4073305,
+        "Ver": 2.3,
+        "Series": 7,
+        "Name": "我将，点燃大海！",
+        "Desc": "单场战斗中，使用装甲「萨姆」在「完全燃烧」状态结束前施放4.0次【火萤Ⅳ型-死星过载】",
+        "Reward": 5
+    },
+    {
+        "_id": 4083301,
+        "Ver": 2.3,
+        "Series": 8,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4073306,
+        "Ver": 2.3,
+        "Series": 7,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4053326,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4053327,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4053328,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
+    },
+    {
+        "_id": 4053329,
+        "Ver": 2.3,
+        "Series": 5,
+        "Name": "…",
+        "Desc": "…",
+        "Reward": 5
     }
 ]
 
 var _option = [
     "全部",
+    "2.3",
     "2.2",
     "2.1",
     "2.0",
@@ -6750,19 +7104,19 @@ var _achievementseries = [
         "_id": 3,
         "Name": "通往群星的轨道",
         "Icon": "MainLineAchievementIcon.png",
-        "Count": 35
+        "Count": 41
     },
     {
         "_id": 4,
         "Name": "众秘探奇",
         "Icon": "ExploreAchievementIcon.png",
-        "Count": 104
+        "Count": 106
     },
     {
         "_id": 5,
         "Name": "与你同行的回忆",
         "Icon": "ReputationAchievementIcon.png",
-        "Count": 277
+        "Count": 305
     },
     {
         "_id": 6,
@@ -6774,13 +7128,13 @@ var _achievementseries = [
         "_id": 7,
         "Name": "战意奔涌",
         "Icon": "BattleAchievementIcon.png",
-        "Count": 159
+        "Count": 165
     },
     {
         "_id": 8,
         "Name": "瞬息欢愉",
         "Icon": "TrackAchievementIcon.png",
-        "Count": 75
+        "Count": 77
     },
     {
         "_id": 9,
