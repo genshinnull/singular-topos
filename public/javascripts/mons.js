@@ -602,6 +602,7 @@ $(function () {
         var sk = cur_mon.Skills
         sk.forEach(function (skid) {
             var skill = _monsterskill[skid]
+            if (!skill.Name.length) return
             $('.mon_body_').render({
                 template: {
                     div: [
