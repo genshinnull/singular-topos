@@ -6889,7 +6889,8 @@ var _monster = {
         "Rank": "Minion",
         "Camp": 0,
         "Icon": "mostericon/Monster_3021020.png",
-        "Figure": "monsterfigure/Monster_3021020.png"
+        "Figure": "monsterfigure/Monster_3021020.png",
+        "New": true
     },
     "3021030": {
         "_id": 3021030,
@@ -11090,9 +11091,9 @@ var _monsterlist = [
     100401404,
     100501404,
     100402604,
+    3021022,
     3021032,
     3021042,
-    3021052,
     3024023,
     8034011,
     3004011,
@@ -11864,7 +11865,6 @@ var _monsterlist = [
     302102001,
     302102002,
     3021021,
-    3021022,
     3021030,
     302103001,
     302103002,
