@@ -420,45 +420,6 @@ var _monster_2 = {
         "Icon": "mostericon/Monster_1002011.png",
         "Figure": "monsterfigure/Monster_1002012.png"
     },
-    "100201605": {
-        "_id": 100201605,
-        "Key": "Monster_W1_CocoliaP1_00_Weapon02_Config_RL",
-        "Name": "冰锋",
-        "Desc": "守护者创造的巨大冰矛，能释放出席卷全场的刺骨霜风。",
-        "Stats": {
-            "HP": 3.3,
-            "ATK": 18.0,
-            "DEF": 1.0,
-            "SPD": 144.0,
-            "Stance": 3.0
-        },
-        "StatsExtra": {
-            "Stance": 1.0
-        },
-        "Weak": [
-            "Wind",
-            "Quantum"
-        ],
-        "RESBase": {
-            "Phys": 0.2,
-            "Ice": 0.2,
-            "Elec": 0.2,
-            "Wind": 0.2,
-            "Imaginary": 0.2
-        },
-        "StatusRESBase": 0.2,
-        "DebuffRES": {
-            "Frozen": 1.0
-        },
-        "Skills": [
-            100201601,
-            100201602
-        ],
-        "Rank": "MinionLv2",
-        "Camp": 0,
-        "Icon": "mostericon/Monster_1002011.png",
-        "Figure": "monsterfigure/Monster_1002012.png"
-    },
     "100201702": {
         "_id": 100201702,
         "Key": "Monster_W1_CocoliaP2_04_Config",

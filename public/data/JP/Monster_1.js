@@ -23,51 +23,51 @@ var _kingdoms = [
     },
     {
         "_id": 6,
-        "Name": "Antimatter Legion"
+        "Name": "反物質レギオン"
     },
     {
         "_id": 3,
-        "Name": "Fragmentum Monsters"
+        "Name": "裂界造物"
     },
     {
         "_id": 1,
-        "Name": "Jarilo-VI"
+        "Name": "ヤリーロ-VI"
     },
     {
         "_id": 2,
-        "Name": "The Xianzhou Luofu"
+        "Name": "仙舟「羅浮」"
     },
     {
         "_id": 4,
-        "Name": "Simulated Universe"
+        "Name": "模擬宇宙"
     },
     {
         "_id": 5,
-        "Name": "Stellaron Hunters"
+        "Name": "星核ハンター"
     },
     {
         "_id": 8,
-        "Name": "The Swarm"
+        "Name": "スウォーム"
     },
     {
         "_id": 9,
-        "Name": "Interastral Peace Corporation"
+        "Name": "スターピースカンパニー"
     },
     {
         "_id": 10,
-        "Name": "Dreamjolt Troupe"
+        "Name": "ナイトメア劇団"
     },
     {
         "_id": 11,
-        "Name": "Memory Zone Meme"
+        "Name": "記憶域ミーム"
     },
     {
         "_id": 7,
-        "Name": "Cosmos"
+        "Name": "銀河"
     },
     {
         "_id": 99,
-        "Name": "Other"
+        "Name": "その他"
     },
     {
         "_id": 7000,
@@ -153,8 +153,8 @@ var _monster = {
     "1002011": {
         "_id": 1002011,
         "Key": "Monster_W1_CocoliaP1_01_Config",
-        "Name": "Ice Edge",
-        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the field.",
+        "Name": "氷刃",
+        "Desc": "守護者が創造した巨大な氷の矛。フィールドを圧倒する冷たい風を吹かす。",
         "Stats": {
             "HP": 0.75,
             "ATK": 18.0,
@@ -189,8 +189,8 @@ var _monster = {
     "1002012": {
         "_id": 1002012,
         "Key": "Monster_W1_CocoliaP1_02_Config",
-        "Name": "Ice Edge",
-        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the field.",
+        "Name": "氷刃",
+        "Desc": "守護者が創造した巨大な氷の矛。フィールドを圧倒する冷たい風を吹かす。",
         "Stats": {
             "HP": 0.75,
             "ATK": 18.0,
@@ -225,8 +225,8 @@ var _monster = {
     "1002013": {
         "_id": 1002013,
         "Key": "Monster_W1_CocoliaP2_01_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "無尽なる冬の槊",
+        "Desc": "カカリアが召喚した巨大な氷の矛、刃の如く鋭い極寒の気流を纏っている。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -260,8 +260,8 @@ var _monster = {
     "1002014": {
         "_id": 1002014,
         "Key": "Monster_W1_CocoliaP2_02_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "無尽なる冬の槊",
+        "Desc": "カカリアが召喚した巨大な氷の矛、刃の如く鋭い極寒の気流を纏っている。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -295,8 +295,8 @@ var _monster = {
     "1002015": {
         "_id": 1002015,
         "Key": "Monster_W1_CocoliaP1_00_Weapon01_Config_RL",
-        "Name": "Ice Edge",
-        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the field.",
+        "Name": "氷刃",
+        "Desc": "守護者が創造した巨大な氷の矛。フィールドを圧倒する冷たい風を吹かす。",
         "Stats": {
             "HP": 0.75,
             "ATK": 18.0,
@@ -331,8 +331,8 @@ var _monster = {
     "1002016": {
         "_id": 1002016,
         "Key": "Monster_W1_CocoliaP1_00_Weapon02_Config_RL",
-        "Name": "Ice Edge",
-        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the field.",
+        "Name": "氷刃",
+        "Desc": "守護者が創造した巨大な氷の矛。フィールドを圧倒する冷たい風を吹かす。",
         "Stats": {
             "HP": 0.75,
             "ATK": 18.0,
@@ -364,11 +364,51 @@ var _monster = {
         "Icon": "mostericon/Monster_1002011.png",
         "Figure": "monsterfigure/Monster_1002012.png"
     },
+    "100201605": {
+        "_id": 100201605,
+        "Key": "Monster_W1_CocoliaP1_00_Weapon02_Config_RL",
+        "Name": "氷刃",
+        "Desc": "守護者が創造した巨大な氷の矛。フィールドを圧倒する冷たい風を吹かす。",
+        "Stats": {
+            "HP": 3.3,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201601,
+            100201602
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002011.png",
+        "Figure": "monsterfigure/Monster_1002012.png",
+        "New": true
+    },
     "1002017": {
         "_id": 1002017,
         "Key": "Monster_W1_CocoliaP2_04_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "無尽なる冬の槊",
+        "Desc": "カカリアが召喚した巨大な氷の矛、刃の如く鋭い極寒の気流を纏っている。",
         "Stats": {
             "HP": 2.25,
             "ATK": 18.0,
@@ -404,8 +444,8 @@ var _monster = {
     "1002018": {
         "_id": 1002018,
         "Key": "Monster_W1_CocoliaP2_05_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "無尽なる冬の槊",
+        "Desc": "カカリアが召喚した巨大な氷の矛、刃の如く鋭い極寒の気流を纏っている。",
         "Stats": {
             "HP": 2.25,
             "ATK": 18.0,
@@ -441,8 +481,8 @@ var _monster = {
     "1002020": {
         "_id": 1002020,
         "Key": "Monster_W1_Soldier01_03_Config",
-        "Name": "Vagrant",
-        "Desc": "In order to survive, some Underworlders are desperate enough to venture deep into the Fragmentum in search of anything salvageable. Ancient machinery that they dug up has become their best helper.",
+        "Name": "流浪者",
+        "Desc": "下層部に閉じ込められた人々は、生計のために危険な裂界で使えそうな物資を探すことが多い。その途中で掘り出した古代機械は彼らの良き「助っ人」となっている。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -478,8 +518,8 @@ var _monster = {
     "1002030": {
         "_id": 1002030,
         "Key": "Monster_W1_Soldier04_00_Config",
-        "Name": "Silvermane Cannoneer",
-        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies.",
+        "Name": "シルバーメイン・砲兵",
+        "Desc": "シルバーメインの砲兵、持っているハンドキャノンで戦闘を行う。<br> 戦闘中、シルバーメイン砲兵は他の目標と猛烈な連携攻撃を発動する。",
         "Stats": {
             "HP": 2.1,
             "ATK": 18.0,
@@ -517,8 +557,8 @@ var _monster = {
     "1002040": {
         "_id": 1002040,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "シルバーメイン・近衛",
+        "Desc": "ベロブルグの戍衛部隊である「シルバーメイン」の近衛戦士、敵の陣地に突入する役割を果たしている。<br>戦闘中、シルバーメイン・近衛の攻撃は味方の防御力をダウンさせる。",
         "Stats": {
             "HP": 1.3,
             "ATK": 18.0,
@@ -553,8 +593,8 @@ var _monster = {
     "1002041": {
         "_id": 1002041,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "シルバーメイン・近衛",
+        "Desc": "ベロブルグの戍衛部隊である「シルバーメイン」の近衛戦士、敵の陣地に突入する役割を果たしている。<br>戦闘中、シルバーメイン・近衛の攻撃は味方の防御力をダウンさせる。",
         "Stats": {
             "HP": 1.3,
             "ATK": 18.0,
@@ -588,8 +628,8 @@ var _monster = {
     "1002050": {
         "_id": 1002050,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "シルバーメイン・狙撃手",
+        "Desc": "ベロブルグの戍衛部隊である「シルバーメイン」の狙撃手、狙撃の役割を果たしている。<br>戦闘中、シルバーメイン・狙撃手の射撃は味方に裂創を与える。",
         "Stats": {
             "HP": 1.1,
             "ATK": 18.0,
@@ -624,8 +664,8 @@ var _monster = {
     "1003010": {
         "_id": 1003010,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "シルバーメイン・尉官",
+        "Desc": "ベロブルグの戍衛部隊である「シルバーメイン」の分隊指揮官。<br>戦闘中、シルバーメイン・尉官は巨大なシールドを立て自分を強化する。シールド状態のシルバーメイン・尉官を攻撃すると、強力なカウンターを受ける。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -663,8 +703,8 @@ var _monster = {
     "1003011": {
         "_id": 1003011,
         "Key": "Monster_W1_Soldier03_00_Config_A",
-        "Name": "Silvermane Lieutenant (Bug)",
-        "Desc": "A false projection produced by compromised codes. The original reference entity is the leader of a squad of Belobog's Silvermane Guards.<br>As long as there are remaining friendly units, Silvermane Lieutenants will persistently raise a giant shield during combat. Attacking a Silvermane Lieutenant with their shield raised will result in a fierce counterattack.",
+        "Name": "シルバーメイン・尉官（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。ベロブルグの戍衛部隊である「シルバーメイン」の分隊指揮官を参照にしている。<br>戦闘中、敵と味方がいる限り、シルバーメイン・尉官は巨大なシールドを立てている。その状態のシルバーメイン・尉官を攻撃すると、強力なカウンターを受ける。",
         "Stats": {
             "HP": 16.0,
             "ATK": 18.0,
@@ -704,8 +744,8 @@ var _monster = {
     "1003012": {
         "_id": 1003012,
         "Key": "Monster_W1_Soldier03_00_Config_RL",
-        "Name": "Silvermane Lieutenant (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is the leader of a squad of Belobog's Silvermane Guards.",
+        "Name": "シルバーメイン・尉官（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。ベロブルグの戍衛部隊である「シルバーメイン」の分隊指揮官を参照にしている。",
         "Stats": {
             "HP": 4.5,
             "ATK": 19.99998,
@@ -740,8 +780,8 @@ var _monster = {
     "1003013": {
         "_id": 1003013,
         "Key": "Monster_W1_Soldier03_00_Config_RL",
-        "Name": "Silvermane Lieutenant (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is the leader of a squad of Belobog's Silvermane Guards.",
+        "Name": "シルバーメイン・尉官（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。ベロブルグの戍衛部隊である「シルバーメイン」の分隊指揮官を参照にしている。",
         "Stats": {
             "HP": 4.5,
             "ATK": 19.99998,
@@ -779,8 +819,8 @@ var _monster = {
     "1004010": {
         "_id": 1004010,
         "Key": "Monster_W1_CocoliaP1_00_Config",
-        "Name": "Cocolia",
-        "Desc": "The Guardian of Belobog, and the indisputable ruler of the Towering Citadel, Belobog.<br>Cocolia possesses the divine authority passed down through the generations of Guardians, giving her command over ice and snow to freeze her enemies in battle.",
+        "Name": "カカリア",
+        "Desc": "ベロブルグの守護者、永屹の城・ベロブルグの最高統治者。<br>カカリアは歴代の守護者より神の権能を引き継がれ、戦闘中に氷雪を召喚し敵を凍結することができる。",
         "Stats": {
             "HP": 17.5,
             "ATK": 18.0,
@@ -825,8 +865,8 @@ var _monster = {
     "1004011": {
         "_id": 1004011,
         "Key": "Monster_W1_CocoliaP1_00_Config_RL",
-        "Name": "Cocolia (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is the Guardian of Belobog, the indisputable ruler of the Towering Citadel of Belobog.<br>As the Guardian, Cocolia (Complete) has inherited divine powers, giving her absolute command over the power of ice to freeze her enemies in battle.",
+        "Name": "カカリア（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。ベロブルグの守護者、永屹の城・ベロブルグの最高統治者を参考にしている。<br>カカリア（スペック）は歴代の守護者より神の権能を引き継がれ、戦闘中に氷雪を召喚し敵を凍結することができる。",
         "Stats": {
             "HP": 8.0,
             "ATK": 18.0,
@@ -874,8 +914,8 @@ var _monster = {
     "1004012": {
         "_id": 1004012,
         "Key": "Monster_W1_CocoliaP1_00_Config_RL",
-        "Name": "Cocolia (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is the Guardian of Belobog, the indisputable ruler of the Towering Citadel of Belobog.<br>As the Guardian, Cocolia (Complete) has inherited divine powers, giving her absolute command over the power of ice to freeze her enemies in battle.",
+        "Name": "カカリア（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。ベロブルグの守護者、永屹の城・ベロブルグの最高統治者を参考にしている。<br>カカリア（スペック）は歴代の守護者より神の権能を引き継がれ、戦闘中に氷雪を召喚し敵を凍結することができる。",
         "Stats": {
             "HP": 8.0,
             "ATK": 18.0,
@@ -923,8 +963,8 @@ var _monster = {
     "1004013": {
         "_id": 1004013,
         "Key": "Monster_W1_CocoliaP1_00_IF_Config",
-        "Name": "Cocolia (Illusion)",
-        "Desc": "The Guardian of Belobog, and the ruler of the Towering Citadel of Belobog.<br>As the Guardian, Cocolia has inherited divine powers, giving her absolute command over the ice to freeze her enemies in battle. This entity is a phantom borne from your memories.",
+        "Name": "カカリア（幻像）",
+        "Desc": "ベロブルグの守護者、永屹の城・ベロブルグの最高統治者。<br>カカリアは歴代の守護者より神の権能を引き継がれ、戦闘中に氷雪を召喚し敵を凍結することができる。ここに現れたのはあなたの記憶をもとにシミュレートされた幻である。",
         "Stats": {
             "HP": 48.0,
             "ATK": 18.0,
@@ -969,8 +1009,8 @@ var _monster = {
     "100401404": {
         "_id": 100401404,
         "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
-        "Name": "Annihilator of Desolation Mistral",
-        "Desc": "The Guardian of Belobog, and the indisputable ruler of the Towering Citadel, Belobog.<br>The Annihilator of Desolation Mistral possesses the divine authority passed down through the generations of Guardians, giving her command over ice and snow to freeze her enemies in battle.",
+        "Name": "望みなき凛冽たる風の幻滅者",
+        "Desc": "ベロブルグの守護者、永屹の城・ベロブルグの最高統治者。<br>望みなき凛冽たる風の幻滅者は歴代の守護者より神の権能を引き継ぎ、戦闘中に氷雪を召喚し敵を凍結させることができる。",
         "Stats": {
             "HP": 65.0,
             "ATK": 18.0,
@@ -1018,8 +1058,8 @@ var _monster = {
     "1004020": {
         "_id": 1004020,
         "Key": "Monster_W1_Gepard_00_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
+        "Name": "ジェパード",
+        "Desc": "シルバーメインの戍衛官。<br>ジェパードは麾下の兵士に集中攻撃を仕掛けるよう命令する。同時に、兵士に攻撃を1回無効化できるバリアを付与する。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -1062,8 +1102,8 @@ var _monster = {
     "1004021": {
         "_id": 1004021,
         "Key": "Monster_W1_Gepard_00_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
+        "Name": "ジェパード",
+        "Desc": "シルバーメインの戍衛官。<br>ジェパードは麾下の兵士に集中攻撃を仕掛けるよう命令する。同時に、兵士に攻撃を1回無効化できるバリアを付与する。",
         "Stats": {
             "HP": 8.0,
             "ATK": 14.99994,
@@ -1106,8 +1146,8 @@ var _monster = {
     "1004022": {
         "_id": 1004022,
         "Key": "Monster_W1_Gepard_00_Config_RL",
-        "Name": "Gepard (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is the leader of the Silvermane Guards.<br>Gepard (Complete) can command his soldiers to focus their attacks and offer soldiers a shield to block attacks.",
+        "Name": "ジェパード（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。シルバーメインの戍衛官を参考にしている。<br>ジェパード（スペック）は麾下の兵士が集中攻撃を仕掛けるよう命令し、兵士にダメージを防げるバリアを付与する。",
         "Stats": {
             "HP": 6.5,
             "ATK": 14.99994,
@@ -1161,8 +1201,8 @@ var _monster = {
     "1004023": {
         "_id": 1004023,
         "Key": "Monster_W1_Gepard_00_Config_SPRL",
-        "Name": "Gepard (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is the leader of the Silvermane Guards.<br>Gepard (Complete) can command his soldiers to focus their attacks and offer soldiers a shield to block attacks.",
+        "Name": "ジェパード（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。シルバーメインの戍衛官を参考にしている。<br>ジェパード（スペック）は麾下の兵士が集中攻撃を仕掛けるよう命令し、兵士にダメージを防げるバリアを付与する。",
         "Stats": {
             "HP": 6.5,
             "ATK": 14.99994,
@@ -1218,8 +1258,8 @@ var _monster = {
     "1004024": {
         "_id": 1004024,
         "Key": "Monster_W1_Gepard_00_IF_02_Config",
-        "Name": "Gepard (Illusion)",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard will provide soldiers with a shield that can block DMG taken. What you see here is a simulated illusion based on your own memories.",
+        "Name": "ジェパード（幻像）",
+        "Desc": "シルバーメインの戍衛官。<br>ジェパードは兵士にダメージを防げるバリアを付与する。ここに現れたのはあなたの記憶をもとにシミュレートされた幻である。",
         "Stats": {
             "HP": 25.0,
             "ATK": 18.0,
@@ -1267,8 +1307,8 @@ var _monster = {
     "1004025": {
         "_id": 1004025,
         "Key": "Monster_W1_Gepard_00_Config_IF_03",
-        "Name": "Gepard (Illusion)",
-        "Desc": "Leader of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and offer a barrier to immune any attack once. This entity is a phantom borne from your memories.",
+        "Name": "ジェパード（幻像）",
+        "Desc": "シルバーメインの戍衛官。<br>ジェパードは麾下の兵士に集中攻撃を仕掛けるよう命令する。同時に、兵士に攻撃を1回無効化できるバリアを付与する。ここに現れたのはあなたの記憶をもとにシミュレートされた幻である。",
         "Stats": {
             "HP": 42.5,
             "ATK": 18.0,
@@ -1318,8 +1358,8 @@ var _monster = {
     "1004026": {
         "_id": 1004026,
         "Key": "Monster_W1_Gepard_00_IF_04_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard will provide soldiers with a shield that can block DMG taken.",
+        "Name": "ジェパード",
+        "Desc": "シルバーメインの戍衛官。<br>ジェパードは兵士にダメージを防げるバリアを付与する。",
         "Stats": {
             "HP": 30.0,
             "ATK": 18.0,
@@ -1357,8 +1397,8 @@ var _monster = {
     "100402604": {
         "_id": 100402604,
         "Key": "Monster_W1_Gepard_00_IF_04_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard will provide soldiers with a shield that can block DMG taken.",
+        "Name": "ジェパード",
+        "Desc": "シルバーメインの戍衛官。<br>ジェパードは兵士にダメージを防げるバリアを付与する。",
         "Stats": {
             "HP": 30.0,
             "ATK": 18.0,
@@ -1397,8 +1437,8 @@ var _monster = {
     "1004027": {
         "_id": 1004027,
         "Key": "Monster_W1_Gepard_01_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
+        "Name": "ジェパード",
+        "Desc": "シルバーメインの戍衛官。<br>ジェパードは麾下の兵士に集中攻撃を仕掛けるよう命令する。同時に、兵士に攻撃を1回無効化できるバリアを付与する。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -1442,8 +1482,8 @@ var _monster = {
     "1004030": {
         "_id": 1004030,
         "Key": "Monster_W1_Bronya_00_Config",
-        "Name": "Bronya",
-        "Desc": "Successor to Belobog's Guardian, and commander of the Silvermane Guards.<br>Bronya can use various tactics to attack her enemies, and greatly enhance the battle prowess of all allies.",
+        "Name": "ブローニャ",
+        "Desc": "ベロブルグ守護者の後継者、シルバーメインの最高司令官。<br>ブローニャは多様な戦略で敵を攻撃し、味方の作戦能力を大幅にアップする。",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -1481,8 +1521,8 @@ var _monster = {
     "1004031": {
         "_id": 1004031,
         "Key": "Monster_W1_Bronya_00_Config_RL",
-        "Name": "Bronya (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is Belobog's Guardian successor and commander of the Silvermane Guards.<br>Bronya (complete) can use various tactics to attack her enemies, and greatly enhance the battle prowess of all allies.",
+        "Name": "ブローニャ（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。ベロブルグ守護者の後継者、シルバーメイン（スペック）の最高司令官を参考にしている。<br>ブローニャは多様な戦略で敵を攻撃し、味方の作戦能力を大幅にアップする。",
         "Stats": {
             "HP": 6.0,
             "ATK": 18.0,
@@ -1520,8 +1560,8 @@ var _monster = {
     "1004032": {
         "_id": 1004032,
         "Key": "Monster_W1_Bronya_00_Config_IF_02",
-        "Name": "Bronya (Illusion)",
-        "Desc": "Successor to Belobog's Guardian, and commander of the Silvermane Guards.<br>Bronya can use various tactics to attack her enemies, and greatly enhance the battle prowess of friendly units. This entity is a phantom borne from your memories.",
+        "Name": "ブローニャ（幻像）",
+        "Desc": "ベロブルグ守護者の後継者、シルバーメインの最高司令官。<br>ブローニャは多様な戦略で敵を攻撃し、味方の作戦能力を大幅にアップする。ここに現れたのはあなたの記憶をもとにシミュレートされた幻である。",
         "Stats": {
             "HP": 42.5,
             "ATK": 18.0,
@@ -1565,8 +1605,8 @@ var _monster = {
     "1005010": {
         "_id": 1005010,
         "Key": "Monster_W1_CocoliaP2_00_Config",
-        "Name": "Cocolia, Mother of Deception",
-        "Desc": "After being assimilated by the overflowing Fragmentum energy of the Stellaron, the Supreme Guardian transforms into a singer able to control Imaginary Energy and the mouthpiece of its promised \"new world.\"",
+        "Name": "カカリア・虚妄の母",
+        "Desc": "「星核」から溢れる裂界エネルギーに同化され、大守護者は虚数エネルギーを操る歌者に幻化した、そしてそれこそ彼女が約束した「新世界」の代弁者である。",
         "Stats": {
             "HP": 19.0,
             "ATK": 18.0,
@@ -1616,8 +1656,8 @@ var _monster = {
     "1005011": {
         "_id": 1005011,
         "Key": "Monster_W1_CocoliaP2_00_Config_A",
-        "Name": "Cocolia, Mother of Deception",
-        "Desc": "After being assimilated by the overflowing Fragmentum energy of the Stellaron, the Supreme Guardian transforms into a singer able to control Imaginary Energy and the mouthpiece of its promised \"new world.\"",
+        "Name": "カカリア・虚妄の母",
+        "Desc": "「星核」から溢れる裂界エネルギーに同化され、大守護者は虚数エネルギーを操る歌者に幻化した、そしてそれこそ彼女が約束した「新世界」の代弁者である。",
         "Stats": {
             "HP": 19.0,
             "ATK": 18.0,
@@ -1666,8 +1706,8 @@ var _monster = {
     "1005012": {
         "_id": 1005012,
         "Key": "Monster_W1_CocoliaP2_03_Config",
-        "Name": "Cocolia, Mother of Deception",
-        "Desc": "After being assimilated by the overflowing Fragmentum energy of the Stellaron, the Supreme Guardian transforms into a chantress able to control Imaginary Energy and the mouthpiece of the Stellaron's promised \"new world.\"",
+        "Name": "カカリア・虚妄の母",
+        "Desc": "「星核」から溢れる裂界エネルギーに同化され、大守護者は虚数エネルギーを操る歌者に幻化した、そしてそれこそ彼女が約束した「新世界」の代弁者である。",
         "Stats": {
             "HP": 19.0,
             "ATK": 18.0,
@@ -1717,8 +1757,8 @@ var _monster = {
     "1005013": {
         "_id": 1005013,
         "Key": "Monster_W1_CocoliaP2_00_IF_Config",
-        "Name": "Cocolia, Mother of Deception (Illusion)",
-        "Desc": "After being assimilated by the overflowing Fragmentum energy of the Stellaron, the Supreme Guardian transforms into a singer able to control Imaginary Energy and the mouthpiece of its promised \"new world.\" This entity is a phantom borne from your memories.",
+        "Name": "カカリア・虚妄の母（幻像）",
+        "Desc": "「星核」から溢れる裂界エネルギーと同化し、大守護者は虚数エネルギーを操る歌者に幻化した。そして、それこそが彼女が約束した「新世界」の代弁者である。ここに現れたのはあなたの記憶をもとにシミュレートされた幻である。",
         "Stats": {
             "HP": 52.5,
             "ATK": 18.0,
@@ -1765,8 +1805,8 @@ var _monster = {
     "100501404": {
         "_id": 100501404,
         "Key": "Monster_W1_CocoliaP2_00_IF_02_Config",
-        "Name": "Annihilator of Desolation Mistral: Mother of Deception",
-        "Desc": "After being assimilated by the overflowing Fragmentum energy of the Stellaron, the Supreme Guardian transforms into a chantress able to control Imaginary Energy and the mouthpiece of the Stellaron's promised \"new world.\"",
+        "Name": "望みなき凛冽たる風の幻滅者・虚妄の母",
+        "Desc": "「星核」から溢れる裂界エネルギーに同化され、大守護者は虚数エネルギーを操る歌者に幻化した、そしてそれこそ彼女が約束した「新世界」の代弁者である。",
         "Stats": {
             "HP": 65.0,
             "ATK": 18.0,
@@ -1817,8 +1857,8 @@ var _monster = {
     "1012010": {
         "_id": 1012010,
         "Key": "Monster_W1_Mecha02_00_Config",
-        "Name": "Automaton Hound",
-        "Desc": "An automaton pieced together with Old World technology. It looks like a transportation vehicle whose purpose has long been forgotten.<br>In combat, Automaton Hounds can provide support and restore HP to its allies.",
+        "Name": "自動機兵・サバーカ",
+        "Desc": "旧世界が残した技術で作られた機械ユニット、乗り物の形をしているが、人たちはとっくにこの用途を忘れているだろう。<br>戦闘中、自動機兵「サバーカ」は味方のHPを回復できる。",
         "Stats": {
             "HP": 1.4,
             "ATK": 18.0,
@@ -1851,8 +1891,8 @@ var _monster = {
     "1012011": {
         "_id": 1012011,
         "Key": "Monster_W1_Mecha02_00_Config",
-        "Name": "Automaton Hound",
-        "Desc": "An automaton pieced together with Old World technology. It looks like a transportation vehicle whose purpose has long been forgotten.<br>In combat, Automaton Hounds can provide support and restore HP to its allies.",
+        "Name": "自動機兵・サバーカ",
+        "Desc": "旧世界が残した技術で作られた機械ユニット、乗り物の形をしているが、人たちはとっくにこの用途を忘れているだろう。<br>戦闘中、自動機兵「サバーカ」は味方のHPを回復できる。",
         "Stats": {
             "HP": 0.7,
             "ATK": 18.0,
@@ -1884,8 +1924,8 @@ var _monster = {
     "1012020": {
         "_id": 1012020,
         "Key": "Monster_W1_Mecha01_00_Config",
-        "Name": "Automaton Spider",
-        "Desc": "An automaton pieced together with Old World technology, tasked with replacing humans in performing the most basic forms of physical labor.<br>In combat, Automaton Spiders are highly unstable, capable of exploding when damaged.",
+        "Name": "自動機兵・パウーク",
+        "Desc": "旧世界が残した技術で作られた機械ユニット、人類の代わりに基礎的な体力労働を担っている。<br>戦闘中、自動機兵「パウーク」の動力は非常に不安定で、故障時自爆事故が発生する可能性が高い。",
         "Stats": {
             "HP": 0.75,
             "ATK": 18.0,
@@ -1921,8 +1961,8 @@ var _monster = {
     "1012021": {
         "_id": 1012021,
         "Key": "Monster_W1_Mecha01_00_Config",
-        "Name": "Automaton Spider",
-        "Desc": "An automaton pieced together with Old World technology, tasked with replacing humans in performing the most basic forms of physical labor.<br>In combat, Automaton Spiders are highly unstable, capable of exploding when damaged.",
+        "Name": "自動機兵・パウーク",
+        "Desc": "旧世界が残した技術で作られた機械ユニット、人類の代わりに基礎的な体力労働を担っている。<br>戦闘中、自動機兵「パウーク」の動力は非常に不安定で、故障時自爆事故が発生する可能性が高い。",
         "Stats": {
             "HP": 0.75,
             "ATK": 18.0,
@@ -1956,8 +1996,8 @@ var _monster = {
     "1012030": {
         "_id": 1012030,
         "Key": "Monster_W1_Mecha01_01_Config",
-        "Name": "Automaton Beetle",
-        "Desc": "An automaton pieced together with Old World technology. A signal light is placed on its legs, and the unit may have been used for mining or construction operations.<br>In combat, Automaton Beetles can create forcefields to shield themselves.",
+        "Name": "自動機兵・ジューク",
+        "Desc": "旧世界が残した技術で作られた機械ユニット、移動用の手足に何かしらの信号灯が付いている、採集や建造の作業を担っていたらしい。<br>戦闘中、自動機兵「ジューク」は力場バリアを創り自身を保護する。",
         "Stats": {
             "HP": 1.4,
             "ATK": 18.0,
@@ -1989,8 +2029,8 @@ var _monster = {
     "1012040": {
         "_id": 1012040,
         "Key": "Monster_W1_SvarogPart_00_Config",
-        "Name": "Auxiliary Robot Arm Unit",
-        "Desc": "A mechanical device controlled by Svarog.<br>When active on battlefield for certain turns, it will ruthlessly attack its enemies.",
+        "Name": "マニピュレーターユニット",
+        "Desc": "スヴァローグに操られる機械装置。<br>マニピュレーターは一定ターンを経て、味方を猛攻撃する。",
         "Stats": {
             "HP": 3.5,
             "ATK": 18.0,
@@ -2036,8 +2076,8 @@ var _monster = {
     "1012041": {
         "_id": 1012041,
         "Key": "Monster_W1_SvarogPart_00_Config_RL",
-        "Name": "Auxiliary Robot Arm Unit",
-        "Desc": "A mechanical device controlled by Svarog.<br>When active on battlefield for certain turns, it will ruthlessly attack its enemies.",
+        "Name": "マニピュレーターユニット",
+        "Desc": "スヴァローグに操られる機械装置。<br>マニピュレーターは一定ターンを経て、味方を猛攻撃する。",
         "Stats": {
             "HP": 1.75,
             "ATK": 18.0,
@@ -2084,8 +2124,8 @@ var _monster = {
     "1012042": {
         "_id": 1012042,
         "Key": "Monster_W1_SvarogPart_00_Config_RL",
-        "Name": "Auxiliary Robot Arm Unit",
-        "Desc": "A mechanical device controlled by Svarog.<br>After being active on the battlefield for a certain number of turns, this robot arm will ruthlessly attack its targets.",
+        "Name": "マニピュレーターユニット",
+        "Desc": "スヴァローグに操られる機械装置。<br>マニピュレーターは一定ターンを経て、味方を猛攻撃する。",
         "Stats": {
             "HP": 1.75,
             "ATK": 18.0,
@@ -2132,8 +2172,8 @@ var _monster = {
     "1013010": {
         "_id": 1013010,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自動機兵・グリズリー",
+        "Desc": "旧世界が残した技術で作られた機械ユニット、分厚い鎧を着せられ、敵陣を陥れシルバーメインを保護する役割を果たす。<br>戦闘中、自動機兵「グリズリー」は「パウーク」を召喚し共同作戦を行う、同時に、エネルギーをチャージし強力な一撃を繰り出す。",
         "Stats": {
             "HP": 13.0,
             "ATK": 18.0,
@@ -2173,8 +2213,8 @@ var _monster = {
     "1013011": {
         "_id": 1013011,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly (Bug)",
-        "Desc": "A false projection produced by compromised codes. The original reference entity is an automaton pieced together with Old World technology. It's been reinforced with durable armor to charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlies (Bug) will send out a signal to summon Automaton Spiders and Beatles, and at the same time unleash powerful charged attacks.",
+        "Name": "自動機兵・グリズリー（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。旧世界が残した技術で作られた機械ユニットを参考にしている。分厚い鎧を着せられ、敵陣を陥れシルバーメインを保護する役割を果たす。<br>戦闘中、自動機兵「グリズリー」（バグ）は「パウーク」と「ジューク」を召喚し共同作戦を行う、同時に、エネルギーをチャージし強力な攻撃を繰り出す。",
         "Stats": {
             "HP": 18.0,
             "ATK": 18.0,
@@ -2215,8 +2255,8 @@ var _monster = {
     "1013012": {
         "_id": 1013012,
         "Key": "Monster_W1_Mecha03_00_Config_RL",
-        "Name": "Automaton Grizzly (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is an automaton pieced together with Old World technology. It's been reinforced with durable armor so that it could charge into battle and offer protection for the Silvermane Guards.<br>In combat, Automaton Grizzly (Complete) will send out a signal to summon Automaton Spiders, and at the same time unleash powerful charged attacks.",
+        "Name": "自動機兵・グリズリー（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。旧世界が残した技術で作られた機械ユニットを参考にしている。分厚い鎧を着せられ、敵陣を陥れシルバーメインを保護する役割を果たす。<br>戦闘中、自動機兵「グリズリー」（スペック）は「パウーク」を召喚し共同作戦を行う、同時に、エネルギーをチャージし強力な一撃を繰り出す。",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -2266,8 +2306,8 @@ var _monster = {
     "1013013": {
         "_id": 1013013,
         "Key": "Monster_W1_Mecha03_00_Config_RL_A",
-        "Name": "Automaton Grizzly (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is an automaton pieced together with Old World technology. It's been reinforced with durable armor so that it could charge into battle and offer protection for the Silvermane Guards.<br>In combat, Automaton Grizzly (Complete) will send out a signal to summon Automaton Spiders, and at the same time unleash powerful charged attacks.",
+        "Name": "自動機兵・グリズリー（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。旧世界が残した技術で作られた機械ユニットを参考にしている。分厚い鎧を着せられ、敵陣を陥れシルバーメインを保護する役割を果たす。<br>戦闘中、自動機兵「グリズリー」（スペック）は「パウーク」を召喚し共同作戦を行う、同時に、エネルギーをチャージし強力な一撃を繰り出す。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -2317,8 +2357,8 @@ var _monster = {
     "1013014": {
         "_id": 1013014,
         "Key": "Monster_W1_Mecha03_00_Config_RL",
-        "Name": "Automaton Grizzly (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is an automaton pieced together with Old World technology. It's been reinforced with durable armor so that it could charge into battle and offer protection for the Silvermane Guards.<br>In combat, Automaton Grizzly (Complete) will send out a signal to summon Automaton Spiders, and at the same time unleash powerful charged attacks.",
+        "Name": "自動機兵・グリズリー（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。旧世界が残した技術で作られた機械ユニットを参考にしている。分厚い鎧を着せられ、敵陣を陥れシルバーメインを保護する役割を果たす。<br>戦闘中、自動機兵「グリズリー」（スペック）は「パウーク」を召喚し共同作戦を行う、同時に、エネルギーをチャージし強力な一撃を繰り出す。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -2362,8 +2402,8 @@ var _monster = {
     "1013020": {
         "_id": 1013020,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自動機兵・ヴォルク",
+        "Desc": "旧世界が残した技術で作られた機械ユニット、あまり見れない人型の機械、右腕の一部にチェーンソーが付いていて、採集や建造の作業を担っていたらしい。<br>戦闘中、自動機兵「ヴォルク」のチェーンソーは裂創を与え、相手のHPを継続的に減らす。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -2402,8 +2442,8 @@ var _monster = {
     "1013021": {
         "_id": 1013021,
         "Key": "Monster_W1_Mecha04_00_Config_A",
-        "Name": "Automaton Direwolf (Bug)",
-        "Desc": "A false projection produced by compromised codes. The referenced entity is an automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolf will use its chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自動機兵・ヴォルク（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。旧世界が残した技術で作られた機械ユニットを参考にしている。あまり見れない人型の機械、右腕の一部にチェーンソーが付いていて、採集や建造の作業を担っていたらしい。<br>戦闘中、自動機兵「ヴォルク」のチェーンソーは裂創を作り、相手のHPを継続的に減らす。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -2443,8 +2483,8 @@ var _monster = {
     "1013022": {
         "_id": 1013022,
         "Key": "Monster_W1_Mecha04_00_Config_RL",
-        "Name": "Automaton Direwolf (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is an automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolf (Complete) will use its chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自動機兵・ヴォルク（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。旧世界が残した技術で作られた機械ユニットを参考にしている。あまり見れない人型の機械、右腕の一部にチェーンソーが付いていて、採集や建造の作業を担っていたらしい。<br>戦闘中、自動機兵「ヴォルク」（スペック）のチェーンソーは裂創を作り、相手のHPを継続的に減らす。",
         "Stats": {
             "HP": 4.75,
             "ATK": 18.0,
@@ -2495,8 +2535,8 @@ var _monster = {
     "1013023": {
         "_id": 1013023,
         "Key": "Monster_W1_Mecha04_00_Config_RL_A",
-        "Name": "Automaton Direwolf (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is an automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolf (Complete) will use its chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自動機兵・ヴォルク（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。旧世界が残した技術で作られた機械ユニットを参考にしている。あまり見れない人型の機械、右腕の一部にチェーンソーが付いていて、採集や建造の作業を担っていたらしい。<br>戦闘中、自動機兵「ヴォルク」（スペック）のチェーンソーは裂創を作り、相手のHPを継続的に減らす。",
         "Stats": {
             "HP": 6.0,
             "ATK": 18.0,
@@ -2547,8 +2587,8 @@ var _monster = {
     "1013024": {
         "_id": 1013024,
         "Key": "Monster_W1_Mecha04_00_Config_RL",
-        "Name": "Automaton Direwolf (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is an automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolf (Complete) will use its chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自動機兵・ヴォルク（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。旧世界が残した技術で作られた機械ユニットを参考にしている。あまり見れない人型の機械、右腕の一部にチェーンソーが付いていて、採集や建造の作業を担っていたらしい。<br>戦闘中、自動機兵「ヴォルク」（スペック）のチェーンソーは裂創を作り、相手のHPを継続的に減らす。",
         "Stats": {
             "HP": 5.0,
             "ATK": 18.0,
@@ -2592,8 +2632,8 @@ var _monster = {
     "1014010": {
         "_id": 1014010,
         "Key": "Monster_W1_Svarog_00_Config",
-        "Name": "Svarog",
-        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Name": "スヴァローグ",
+        "Desc": "旧世界の古い遺物、地髄開拓団の時代に残した自動コントロールユニット、知能を持たない大半のロボットと違って、スヴァローグは複雑な思考能力を持っている。<br>戦闘中、スヴァローグはマニピュレーターを呼び出して敵を制御し、重い一撃を与える。",
         "Stats": {
             "HP": 16.0,
             "ATK": 18.0,
@@ -2643,8 +2683,8 @@ var _monster = {
     "1014011": {
         "_id": 1014011,
         "Key": "Monster_W1_Svarog_00_Config_RL",
-        "Name": "Svarog (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is an ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog (Complete) can summon various machines as well as a robot arm unit to grab and control enemies while unleashing devastating strikes.",
+        "Name": "スヴァローグ（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。旧世界の古い遺物、地髄開拓団の時代に残した自動コントロールユニットを参考にしている。知能を持たない大半のロボットと違って、スヴァローグは複雑な思考能力を持っている。<br>戦闘中、スヴァローグ（スペック）はいろんな機械ユニットとマニピュレーターを呼び出して敵を制御し、重い一撃を与える。",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -2700,8 +2740,8 @@ var _monster = {
     "1014012": {
         "_id": 1014012,
         "Key": "Monster_W1_Svarog_00_Config_RL",
-        "Name": "Svarog (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is an ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog (Complete) can summon various machines as well as a robot arm unit to grab and control enemies while unleashing devastating strikes.",
+        "Name": "スヴァローグ（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。旧世界の古い遺物、地髄開拓団の時代に残した自動コントロールユニットを参考にしている。知能を持たない大半のロボットと違って、スヴァローグは複雑な思考能力を持っている。<br>戦闘中、スヴァローグ（スペック）はいろんな機械ユニットとマニピュレーターを呼び出して敵を制御し、重い一撃を与える。",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -2757,8 +2797,8 @@ var _monster = {
     "1014013": {
         "_id": 1014013,
         "Key": "Monster_W1_Svarog_00_Config_Fever",
-        "Name": "Svarog",
-        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Name": "スヴァローグ",
+        "Desc": "旧世界の古い遺物、地髄開拓団の時代に残した自動コントロールユニット、知能を持たない大半のロボットと違って、スヴァローグは複雑な思考能力を持っている。<br>戦闘中、スヴァローグはマニピュレーターを呼び出して敵を制御し、重い一撃を与える。",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -2808,8 +2848,8 @@ var _monster = {
     "1022010": {
         "_id": 1022010,
         "Key": "Monster_W1_Soldier01_02_Config",
-        "Name": "Everwinter Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by an icicle of faceless ice.<br>Everwinter Shadewalkers will swing their ice ax and slow their enemies in battle.",
+        "Name": "永冬の災影",
+        "Desc": "寒波が訪れた後、裂界を彷徨う影。それは歪んだ形でシルバーメインの外見を模倣し、甲冑はベロブルグの戦士と変わりないが、頭は目鼻立ちのない氷でできている。<br>戦闘中、永冬の災影は氷の斧を振るい、敵の行動を遅らせる。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -2844,8 +2884,8 @@ var _monster = {
     "1022020": {
         "_id": 1022020,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "焚火の災影",
+        "Desc": "寒波が訪れた後、裂界を彷徨う影。それは歪んだ形でシルバーメインの外見を模倣し、甲冑はベロブルグの戦士と変わりないが、頭は目鼻立ちのない炎でできている。<br>戦闘中、焚火の災影は炎を斧を振る舞い敵を燃やす。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -2883,8 +2923,8 @@ var _monster = {
     "1023010": {
         "_id": 1023010,
         "Key": "Monster_W1_Mecha04_01_Config",
-        "Name": "Searing Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Searing Prowler's attacks will deal extra damage against enemies afflicted with Burn.",
+        "Name": "灼焔徘徊者",
+        "Desc": "裂界を彷徨う機械ユニット、だが紛れもなくこれは人間の造物ではない、裂界の歪んだ力が模倣して作った化け物だ。<br>灼焔徘徊者の攻撃は燃焼状態の敵に対して追加ダメージを与える。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -2928,8 +2968,8 @@ var _monster = {
     "1023011": {
         "_id": 1023011,
         "Key": "Monster_W1_Mecha04_01_Config_A",
-        "Name": "Searing Prowler (Bug)",
-        "Desc": "A false projection produced by compromised codes. The referenced entity is a machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>The attacks of Searing Prowler (Bug) will deal extra damage against Burned enemies.",
+        "Name": "灼焔徘徊者（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。裂界を彷徨う機械ユニットを参考にしている。だが紛れもなくこれは人間の造物ではない、裂界の歪んだ力が模倣して作った化け物だ。<br>灼焔徘徊者（バグ）の攻撃は燃焼状態の敵に対して追加ダメージを与える。",
         "Stats": {
             "HP": 14.0,
             "ATK": 18.0,
@@ -2975,8 +3015,8 @@ var _monster = {
     "1023020": {
         "_id": 1023020,
         "Key": "Monster_W1_Mecha03_01_Config",
-        "Name": "Frigid Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Frigid Prowlers will attract Everwinter Shadewalkers and reduce its enemy's SPD and Ice RES.",
+        "Name": "冷寒徘徊者",
+        "Desc": "裂界を彷徨う機械ユニット、だが紛れもなくこれは人間の造物ではない、裂界の歪んだ力が模倣して作った化け物だ。<br>冷寒徘徊者は永冬の災影を引き寄せる、同時に味方の速度と氷属性耐性をダウンさせる。",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -3023,8 +3063,8 @@ var _monster = {
     "1023021": {
         "_id": 1023021,
         "Key": "Monster_W1_Mecha03_01_Config_A",
-        "Name": "Frigid Prowler (Bug)",
-        "Desc": "A false projection produced by compromised codes. The referenced entity is a machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Frigid Prowler (Bug) will attract Everwinter Shadewalker and reduce its opponents' SPD and Ice RES.",
+        "Name": "冷寒徘徊者（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。裂界を彷徨う機械ユニットを参考にしている。だが紛れもなくこれは人間の造物ではない、裂界の歪んだ力が模倣して作った化け物だ。<br>冷寒徘徊者（バグ）は永冬の災影を引き寄せる、同時に味方の速度と氷属性耐性をダウンさせる。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -3072,8 +3112,8 @@ var _monster = {
     "2002010": {
         "_id": 2002010,
         "Key": "Monster_W2_Knight01_00_Config",
-        "Name": "Cloud Knights Patroller",
-        "Desc": "Member of the ground patrol division of the Xianzhou Luofu Cloud Knights. Wearing a light set of silver armor and with a Devastator Glaive in hand, they are in charge of maintaining order in every delve.",
+        "Name": "雲騎軍・見廻兵士",
+        "Desc": "羅浮仙舟、雲騎軍の地上見廻部隊の兵士、陣刀を持ち、軽銀でできた甲冑を身にまとい、各洞天の秩序を維持する。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -3111,8 +3151,8 @@ var _monster = {
     "2002020": {
         "_id": 2002020,
         "Key": "Monster_W2_Yanqing_01_Config",
-        "Name": "Flying Sword",
-        "Desc": "Qi-controlled hovering attack unit, also named \"Flying Sword.\" Closely connected to the wielder's psyche and can be used as an extension of its wielder's will.",
+        "Name": "飛剣",
+        "Desc": "真気で操る浮遊攻撃ユニット、「飛剣」とも呼ばれる武器。御剣の者と心が繋がっていて、己が腕の如く操ることができる。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -3147,8 +3187,8 @@ var _monster = {
     "2002021": {
         "_id": 2002021,
         "Key": "Monster_W2_Yanqing_02_Config",
-        "Name": "Flying Sword",
-        "Desc": "Qi-controlled hovering attack unit, also named \"Flying Sword.\" Closely connected to the wielder's psyche and can be used as an extension of its wielder's will.",
+        "Name": "飛剣",
+        "Desc": "真気で操る浮遊攻撃ユニット、「飛剣」とも呼ばれる武器。御剣の者と心が繋がっていて、己が腕の如く操ることができる。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -3182,8 +3222,8 @@ var _monster = {
     "2002030": {
         "_id": 2002030,
         "Key": "Monster_W2_Valkyrie01_00_Config",
-        "Name": "Wraith Warden",
-        "Desc": "A somber warrior that accompanies the Judges of the Ten-Lords Commission to execute missions.<br>Adorned with the black and white mask that symbolizes the netherworld envoy, they wield a guillotine blade, their strikes echoing the weighty and unyielding duty of the Ten-Lords Commission.",
+        "Name": "幽府武弁",
+        "Desc": "十王司判官に追従して任務を執行する武衛。<br>冥界の使者を象徴する白黒仮面をつけ、鍘刀を持つ。その攻撃は十王司の使命のように重く、逆らうことを許さない。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -3219,8 +3259,8 @@ var _monster = {
     "2002031": {
         "_id": 2002031,
         "Key": "Monster_W2_Valkyrie01_00_Config",
-        "Name": "Wraith Warden",
-        "Desc": "A somber warrior that accompanies the Judges of the Ten-Lords Commission to execute missions.<br>Adorned with the black and white mask that symbolizes the netherworld envoy, they wield a guillotine blade, their strikes echoing the weighty and unyielding duty of the Ten-Lords Commission.",
+        "Name": "幽府武弁",
+        "Desc": "十王司判官に追従して任務を執行する武衛。<br>冥界の使者を象徴する白黒仮面をつけ、鍘刀を持つ。その攻撃は十王司の使命のように重く、逆らうことを許さない。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -3251,8 +3291,8 @@ var _monster = {
     "2004010": {
         "_id": 2004010,
         "Key": "Monster_W2_Kafka_00_Config",
-        "Name": "Stellaron Hunter: Kafka",
-        "Desc": "One of the Stellaron Hunters. A beautiful assassin wearing an enigmatic smile, she excels in manipulation and various weaponry. It was by her design that the Astral Express was led here, all of which was simply part of a certain plan...",
+        "Name": "「星核ハンター」カフカ",
+        "Desc": "「星核ハンター」の一員。掴みどころのない笑みを浮かべる美しい殺し屋で、様々な武器の扱いとマインドコントロールに長けている。星穹列車をここまで誘導したのも、ある計画を実現するためである……",
         "Stats": {
             "HP": 14.0,
             "ATK": 18.0,
@@ -3296,8 +3336,8 @@ var _monster = {
     "2004011": {
         "_id": 2004011,
         "Key": "Monster_W2_Kafka_00_Config_RL",
-        "Name": "Stellaron Hunter: Kafka (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is one of the Stellaron Hunters. A beautiful assassin wearing an enigmatic smile, she excels in manipulation and weaponry of various kinds. It was by her design that the Astral Express was led where it is now, all of which was simply part of a certain unknown plan...",
+        "Name": "「星核ハンター」カフカ（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。「星核ハンター」の一員を参考にしている。掴みどころのない笑みを浮かべる美しい殺し屋で、様々な武器の扱いとマインドコントロールに長けている。星穹列車をここまで誘導したのも、ある計画を実現するためである……",
         "Stats": {
             "HP": 9.0,
             "ATK": 18.0,
@@ -3347,8 +3387,8 @@ var _monster = {
     "2004012": {
         "_id": 2004012,
         "Key": "Monster_W2_Kafka_00_Config_RL",
-        "Name": "Stellaron Hunter: Kafka (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is one of the Stellaron Hunters. A beautiful assassin wearing an enigmatic smile, she excels in manipulation and weaponry of various kinds. It was by her design that the Astral Express was led where it is now, all of which was simply part of a certain unknown plan...",
+        "Name": "「星核ハンター」カフカ（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。「星核ハンター」の一員を参考にしている。掴みどころのない笑みを浮かべる美しい殺し屋で、様々な武器の扱いとマインドコントロールに長けている。星穹列車をここまで誘導したのも、ある計画を実現するためである……",
         "Stats": {
             "HP": 9.0,
             "ATK": 18.0,
@@ -3398,8 +3438,8 @@ var _monster = {
     "2004013": {
         "_id": 2004013,
         "Key": "Monster_W2_Kafka_00_IF02_Config",
-        "Name": "Stellaron Hunter: Kafka (Illusion)",
-        "Desc": "One of the Stellaron Hunters. A beautiful assassin wearing an enigmatic smile, she excels in manipulation and various weaponry. It was by her design that the Astral Express was led here, all of which was simply part of a certain plan... This entity is a phantom borne from your memories.",
+        "Name": "「星核ハンター」カフカ（幻像）",
+        "Desc": "「星核ハンター」の一員。掴みどころのない笑みを浮かべる美しい殺し屋で、様々な武器の扱いとマインドコントロールに長けている。星穹列車をここまで誘導したのも、ある計画を実現するためである……ここに現れたのはあなたの記憶をもとにシミュレートされた幻である。",
         "Stats": {
             "HP": 70.0,
             "ATK": 18.0,
@@ -3447,7 +3487,7 @@ var _monster = {
     "2004020": {
         "_id": 2004020,
         "Key": "Monster_W2_Yanqing_00_Config",
-        "Name": "Cloud Knight Lieutenant: Yanqing",
+        "Name": "雲騎驍衛・彦卿",
         "Desc": "...",
         "Stats": {
             "HP": 15.0,
@@ -3495,7 +3535,7 @@ var _monster = {
     "2004021": {
         "_id": 2004021,
         "Key": "Monster_W2_Yanqing_00_Config_RL",
-        "Name": "Cloud Knight Lieutenant: Yanqing (Complete)",
+        "Name": "雲騎驍衛・彦卿（スペック）",
         "Desc": "...",
         "Stats": {
             "HP": 10.0,
@@ -3548,8 +3588,8 @@ var _monster = {
     "2004022": {
         "_id": 2004022,
         "Key": "Monster_W2_Yanqing_00_Config_RL",
-        "Name": "Cloud Knight Lieutenant: Yanqing (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is General Jing Yuan's retainer, a gifted swordsman who hasn't even come of age.",
+        "Name": "雲騎驍衛・彦卿（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。将軍景元の護衛であり、まだ総角の歳に過ぎない剣の天才。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -3595,8 +3635,8 @@ var _monster = {
     "2004023": {
         "_id": 2004023,
         "Key": "Monster_W2_Yanqing_00_IF_Config",
-        "Name": "Cloud Knight Lieutenant: Yanqing (Illusion)",
-        "Desc": "General Jing Yuan's retainer. A gifted swordsman who hasn't even come of age. This entity is a phantom borne from your memories.",
+        "Name": "雲騎驍衛・彦卿（幻像）",
+        "Desc": "景元将軍の護衛であり、まだ総角の歳に過ぎない剣の天才。ここに現れたのはあなたの記憶をもとにシミュレートされた幻である。",
         "Stats": {
             "HP": 70.0,
             "ATK": 18.0,
@@ -3643,8 +3683,8 @@ var _monster = {
     "2004024": {
         "_id": 2004024,
         "Key": "Monster_W2_Yanqing_03_Config",
-        "Name": "Cloud Knight Lieutenant: Yanqing",
-        "Desc": "General Jing Yuan's retainer. A gifted swordsman who hasn't even come of age.",
+        "Name": "雲騎驍衛・彦卿",
+        "Desc": "景元将軍の護衛であり、まだ総角の歳に過ぎない剣の天才。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -3689,8 +3729,8 @@ var _monster = {
     "2011010": {
         "_id": 2011010,
         "Key": "Monster_W2_Mecha01_00_Config",
-        "Name": "Entranced Ingenium: Obedient Dracolion",
-        "Desc": "An ingenium casually made by craftsmasters of the Artisanship Commission. It was originally an inanimate alarm bell used for warnings, but now it has been given a short-lived \"life\" due to certain mutations.",
+        "Name": "入魔機巧・統率狻猊",
+        "Desc": "工造司の匠が片手間に作り上げた発明品。元は知能を持たないただの警報機だったが、とある異変により短い「命」を付与された。",
         "Stats": {
             "HP": 0.9,
             "ATK": 18.0,
@@ -3725,8 +3765,8 @@ var _monster = {
     "2011020": {
         "_id": 2011020,
         "Key": "Monster_W2_Mecha01_01_Config",
-        "Name": "Entranced Ingenium: Golden Cloud Toad",
-        "Desc": "An ingenium casually made by craftsmasters of the Artisanship Commission. It was originally an inanimate burner used for purifying the air, but now it has been given a short-lived \"life\" due to certain mutations.",
+        "Name": "入魔機巧・黒雲金ガマ",
+        "Desc": "工造司の匠が片手間に作り上げた発明品。元は知能を持たない空気を浄化するただの香炉だったが、とある異変により短い「命」を付与された。",
         "Stats": {
             "HP": 0.9,
             "ATK": 18.0,
@@ -3761,8 +3801,8 @@ var _monster = {
     "2012010": {
         "_id": 2012010,
         "Key": "Monster_W2_Mecha02_00_Config",
-        "Name": "Entranced Ingenium: Illumination Dragonfish",
-        "Desc": "An ingenium casually made by craftsmasters of the Artisanship Commission. It was originally an inanimate illuminator used for casting light upon darkness, but now it has been given a short-lived \"life\" due to certain mutations.",
+        "Name": "入魔機巧・灯火龍魚",
+        "Desc": "工造司の匠が片手間に作り上げた発明品。元は知能を持たない暗闇を照らすただの灯具だったが、とある異変により短い「命」を付与された。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -3798,8 +3838,8 @@ var _monster = {
     "2013010": {
         "_id": 2013010,
         "Key": "Monster_W2_Mecha03_00_Config",
-        "Name": "Aurumaton Gatekeeper",
-        "Desc": "Garrison aurumaton created with ancient ingenium technology.<br>Countless years ago, the aurumatons set sail with the Xianzhou to seek divine recipes of immortality, and were tasked to oversee humanity and to aid humankind during warfare. However, after countless rebellions, they were finally overpowered by the Xianzhou natives.<br>Now, all aurumatons are strictly controlled with talismans, and are employed to guard important places.",
+        "Name": "金人・門番",
+        "Desc": "古い機巧術で鋳造された金人。<br>太古の昔、金人は仙舟と共に仙方を求める旅に出た。当時の金人は人間を監視し、戦いを補助する立場であったが、反乱を経て最終的に仙舟人に降伏した。<br>今日に至っては、すべての金人は呪符によって厳重に牽制されており、要地を守るために使われている。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -3838,8 +3878,8 @@ var _monster = {
     "2013011": {
         "_id": 2013011,
         "Key": "Monster_W2_Mecha03_00_Config_RLElite",
-        "Name": "Aurumaton Gatekeeper (Bug)",
-        "Desc": "A false projection produced by compromised codes. The original referent entity is the garrison aurumatons created with ancient ingenium technology.<br>Countless years ago, the aurumatons set sail with the Xianzhou to seek divine recipes of immortality, and were tasked to oversee humanity and to aid humankind during warfare. However, after countless rebellions, they were finally overpowered by the Xianzhou natives.<br>Now, all aurumatons are strictly controlled with talismans, and are employed to guard important places.",
+        "Name": "金人・門番（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。古い機巧術で鋳造された金人を参照している。<br>太古の昔、金人は仙舟と共に仙方を求める旅に出た。当時の金人は人間を監視し、戦いを補助する立場であったが、反乱を経て最終的に仙舟人に降伏した。<br>今日に至っては、すべての金人は呪符によって厳重に牽制されており、要地を守るために使われている。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -3880,8 +3920,8 @@ var _monster = {
     "2013012": {
         "_id": 2013012,
         "Key": "Monster_W2_Mecha03_00_Config",
-        "Name": "Aurumaton Gatekeeper",
-        "Desc": "Garrison aurumaton created with ancient ingenium technology.<br>Countless years ago, the aurumatons set sail with the Xianzhou to seek divine recipes of immortality, and were tasked with overseeing humanity and aiding humankind during warfare. However, after countless rebellions, they were finally overpowered by the Xianzhou natives.<br>Now, all aurumatons are strictly controlled with talismans and are employed to guard important places.",
+        "Name": "金人・門番",
+        "Desc": "古い機巧術で鋳造された金人。<br>太古の昔、金人は仙舟と共に仙方を求める旅に出た。当時の金人は人間を監視し、戦いを補助する立場であったが、反乱を経て最終的に仙舟人に降伏した。<br>今日に至っては、すべての金人は呪符によって厳重に牽制されており、要地を守るために使われている。",
         "Stats": {
             "HP": 10.0,
             "ATK": 12.00006,
@@ -3919,8 +3959,8 @@ var _monster = {
     "2013020": {
         "_id": 2013020,
         "Key": "Monster_W2_Valkyrie02_00_Config",
-        "Name": "Aurumaton Spectral Envoy",
-        "Desc": "A law-enforcing aurumaton engraved with the Ten-Lords Martial Scriptures and taking orders from the Ten-Lords Commission.<br>Living beings are susceptible to the corporeal and mental existence of the self, but gold and metal will never be swayed and will unwaveringly follow the Ten-Lords' edicts.<br>These aurumaton law enforcers use their strength to subdue evils that have strayed from the natural order of life, and bring them to the Netherworld to meet their sentence. Its authority is sometimes even greater than that of a judge.",
+        "Name": "金人・勾魂",
+        "Desc": "『十王武経』を記録しており、十王司の命に従い、法を執行する金人。<br>血肉は五陰の苦に囚われやすいが、金鉄の心は揺るがずに十王の勅令を執行できる。<br>この金人執行者は生命の秩序から逸脱した邪悪を力でねじ伏せ、幽府に連行して判決を下す。その権限は時に判官すらを凌駕する。",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -3961,8 +4001,8 @@ var _monster = {
     "2013021": {
         "_id": 2013021,
         "Key": "Monster_W2_Valkyrie02_00_Config_RLElite",
-        "Name": "Aurumaton Spectral Envoy (Bug)",
-        "Desc": "A false projection produced by compromised codes. The original reference entity is a law-enforcing aurumaton engraved with the Ten-Lords Martial Scriptures and taking orders from the Ten-Lords Commission.<br>Living beings are susceptible to the corporeal and mental existence of the self, but gold and metal will never be swayed and will unwaveringly follow the Ten-Lords' edicts.<br>These aurumaton law enforcers use their strength to subdue evils that have strayed from the natural order of life, and bring them to the Netherworld to meet their sentence. Its authority is sometimes even greater than that of a judge.",
+        "Name": "金人・勾魂（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。『十王武経』の記録を参考にしており、十王司の命に従い、法を執行する金人。<br>血肉は五陰の苦に囚われやすいが、金鉄の心は揺るがずに十王の勅令を執行できる。<br>この金人執行者は生命の秩序から逸脱した邪悪を力でねじ伏せ、幽府に連行して判決を下す。その権限は時に判官すらを凌駕する。",
         "Stats": {
             "HP": 17.0,
             "ATK": 18.0,
@@ -4005,8 +4045,8 @@ var _monster = {
     "2022010": {
         "_id": 2022010,
         "Key": "Monster_W2_Abomi01_00_Config",
-        "Name": "Mara-Struck Soldier",
-        "Desc": "Soldiers of the Xianzhou who somehow fell into madness. Their bodies continue to grow and mutate and have long lost their humanoid form. It is said that the long-lived Xianzhou natives would eventually be stricken with mara.",
+        "Name": "魔陰の身・兵卒",
+        "Desc": "何らかの理由により狂乱に陥った仙舟の兵士。もう人としての原形を保てておらず、増殖と変異を無限に繰り返すだけとなっている。無尽の命の中、仙舟人は「魔陰の身」と呼ばれる状態に堕ちると言われている。",
         "Stats": {
             "HP": 1.2,
             "ATK": 18.0,
@@ -4045,8 +4085,8 @@ var _monster = {
     "2022020": {
         "_id": 2022020,
         "Key": "Monster_W2_Abomi02_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Internal Alchemist",
-        "Desc": "A member of the Disciples of Sanctus Medicus, the secret sect that hid within the Xianzhou Luofu. <br>With medicine, purify the heart. With elixir, transform one's body. They long to revive the ancient mysteries of Abundance, hoping to spur Xianzhou natives towards their next stage of evolution.",
+        "Name": "薬王秘伝・内丹士",
+        "Desc": "仙舟羅浮に潜む「薬王秘伝」のメンバー。<br>薬を得て心を鍛え、丹を結し己を鍛える。彼らは古い豊穣の秘密を復興し、仙舟人を次の進化に導くことを渇望している。",
         "Stats": {
             "HP": 1.2,
             "ATK": 18.0,
@@ -4084,8 +4124,8 @@ var _monster = {
     "2022040": {
         "_id": 2022040,
         "Key": "Monster_W2_Beast01_00_Config",
-        "Name": "Abundance Sprite: Golden Hound",
-        "Desc": "A gilded hunting hound that moves with grace and speed.<br>When the Ambrosial Arbor still stood, the Xianzhou people bred many fantastic creatures with esoteric techniques. Golden Hounds were one of the war beasts that walked alongside the army.",
+        "Name": "豊穣の霊獣・婁金",
+        "Desc": "金の糸を飾った狩り犬、動きが優雅で素早い。<br>前回「建木」が佇立した時、仙舟人は奇術で数多の珍獣を育種した。その中で、婁金は従軍する戦獣の1つである。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -4118,8 +4158,8 @@ var _monster = {
     "2022050": {
         "_id": 2022050,
         "Key": "Monster_W2_Beast01_01_Config",
-        "Name": "Abundance Sprite: Wooden Lupus",
-        "Desc": "A wolf surrounded with haze, its movement is elusive and unexpected.<br>When the Ambrosial Arbor still stood, the Xianzhou people bred many fantastic creatures with esoteric techniques. Wooden Lupuses were one of the war beasts that walked alongside the army.",
+        "Name": "豊穣の霊獣・奎木",
+        "Desc": "煙霧を纏う奔狼、ふらふらと動き見通しがつかない。<br>前回「建木」が佇立した時、仙舟人は奇術で数多の珍獣を育種した。その中で、奎木は従軍する戦獣の1つである。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -4156,8 +4196,8 @@ var _monster = {
     "2022051": {
         "_id": 2022051,
         "Key": "Monster_W2_Beast01_02_Config",
-        "Name": "Shadow Jackhyena",
-        "Desc": "Illusion formed by a Wooden Lupus.",
+        "Name": "狽影",
+        "Desc": "奎木が凝成した幻影。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -4192,8 +4232,8 @@ var _monster = {
     "2022060": {
         "_id": 2022060,
         "Key": "Monster_W2_Abomi03_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Ballistarius",
-        "Desc": "A member of the Disciples of Sanctus Medicus, the secret organization that had lain hidden in the Xianzhou Luofu.<br>They pursue cultivation using tools and merge with them. They long to revive the lost secrets of Abundance, hoping to spur Xianzhou natives toward their next stage of evolution.",
+        "Name": "薬王秘伝・器元士",
+        "Desc": "仙舟羅浮に潜む「薬王秘伝」のメンバー。<br>器を借りて修道し、それと一体になる。彼らは古い豊穣の秘密を復興し、仙舟人を次の進化に導くことを渇望している。",
         "Stats": {
             "HP": 2.2,
             "ATK": 18.0,
@@ -4225,8 +4265,8 @@ var _monster = {
     "2022070": {
         "_id": 2022070,
         "Key": "Monster_W2_Xuanlu_01_Config",
-        "Name": "Twig of Wintry Wind",
-        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint",
+        "Name": "厳風の梢",
+        "Desc": "玄鹿の足跡に生える建木の枝先。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -4261,8 +4301,8 @@ var _monster = {
     "2022071": {
         "_id": 2022071,
         "Key": "Monster_W2_Xuanlu_01_Config_RL",
-        "Name": "Twig of Wintry Wind",
-        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint",
+        "Name": "厳風の梢",
+        "Desc": "玄鹿の足跡に生える建木の枝先。",
         "Stats": {
             "HP": 1.3,
             "ATK": 18.0,
@@ -4297,8 +4337,8 @@ var _monster = {
     "2022080": {
         "_id": 2022080,
         "Key": "Monster_W2_Xuanlu_02_Config",
-        "Name": "Twig of Marple Leaf",
-        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint",
+        "Name": "黄葉の梢",
+        "Desc": "玄鹿の足跡に生える建木の枝先。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -4336,8 +4376,8 @@ var _monster = {
     "2022081": {
         "_id": 2022081,
         "Key": "Monster_W2_Xuanlu_02_Config_RL",
-        "Name": "Twig of Marple Leaf",
-        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint.",
+        "Name": "黄葉の梢",
+        "Desc": "玄鹿の足跡に生える建木の枝先。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -4375,8 +4415,8 @@ var _monster = {
     "2022090": {
         "_id": 2022090,
         "Key": "Monster_W2_Xuanlu_03_Config",
-        "Name": "Twig of Glorious Blooms",
-        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint",
+        "Name": "万花の梢",
+        "Desc": "玄鹿の足跡に生える建木の枝先。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -4408,8 +4448,8 @@ var _monster = {
     "2022091": {
         "_id": 2022091,
         "Key": "Monster_W2_Xuanlu_03_Config",
-        "Name": "Twig of Glorious Blooms",
-        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint.",
+        "Name": "万花の梢",
+        "Desc": "玄鹿の足跡に生える建木の枝先。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -4440,8 +4480,8 @@ var _monster = {
     "2022100": {
         "_id": 2022100,
         "Key": "Monster_W2_Xuanlu_04_Config",
-        "Name": "Twig of Lavish Fruits",
-        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint",
+        "Name": "嘉実の梢",
+        "Desc": "玄鹿の足跡に生える建木の枝先。",
         "Stats": {
             "HP": 2.4,
             "ATK": 18.0,
@@ -4477,8 +4517,8 @@ var _monster = {
     "2022101": {
         "_id": 2022101,
         "Key": "Monster_W2_Xuanlu_04_Config",
-        "Name": "Twig of Lavish Fruits",
-        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint.",
+        "Name": "嘉実の梢",
+        "Desc": "玄鹿の足跡に生える建木の枝先。",
         "Stats": {
             "HP": 3.0,
             "ATK": 18.0,
@@ -4513,8 +4553,8 @@ var _monster = {
     "2022110": {
         "_id": 2022110,
         "Key": "Monster_W2_Valkyrie01_01_Config",
-        "Name": "Mara-Struck Warden",
-        "Desc": "A Ten-Lords Commission soldier that has fallen to mara.<br>As long as they are still mortals of flesh and blood, the people of Xianzhou will never be able to escape their fate.",
+        "Name": "魔陰武弁",
+        "Desc": "魔陰の身に堕ちた十王司武衛。<br>血肉の身である以上、仙舟人は宿命を断じられない。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -4551,8 +4591,8 @@ var _monster = {
     "2023010": {
         "_id": 2023010,
         "Key": "Monster_W2_Abomi04_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Shape Shifter",
-        "Desc": "A cultivator who longs to revive the ancient mysteries of Abundance, and to guide the Xianzhou natives back on the liberating path of immortality.<br>Now, their wish has been fulfilled. Gifted by the power of the ancient miracle and using it as both weapon and armor, they managed to touch on the secret of immortality.",
+        "Name": "薬王秘伝・鍛錬者",
+        "Desc": "古の豊穣の秘儀を復活させ、仙舟人が再び解脱登仙の道へと入るのを渇望する鍛錬者。<br>そして今、彼らの願いは成就した。古の神跡の力を授かり、それを甲冑や武具とし、彼らは長生不死の秘密に触れた。",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -4592,8 +4632,8 @@ var _monster = {
     "2023011": {
         "_id": 2023011,
         "Key": "Monster_W2_Abomi04_00_Config_RLElite",
-        "Name": "Disciples of Sanctus Medicus: Shape Shifter (Bug)",
-        "Desc": "A false projection produced by compromised codes. The original referent entity is a cultivator who longs to revive the ancient mysteries of Abundance, and to guide the Xianzhou natives back on the liberating path of immortality.<br>Now, their wish has been fulfilled. Gifted by the power of the ancient miracle and using it as both weapon and armor, they managed to touch on the secret of immortality.",
+        "Name": "薬王秘伝・鍛錬者（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。古の豊穣の秘儀を復活させ、仙舟人が再び解脱登仙の道へと入るのを渇望する鍛錬者を参照している。<br>そして今、彼らの願いは成就した。古の神跡の力を授かり、それを甲冑や武具とし、彼らは長生不死の秘密に触れた。",
         "Stats": {
             "HP": 17.0,
             "ATK": 18.0,
@@ -4634,8 +4674,8 @@ var _monster = {
     "2023020": {
         "_id": 2023020,
         "Key": "Monster_W2_Beast02_00_Config",
-        "Name": "Abundance Sprite: Malefic Ape",
-        "Desc": "An ape as tall as mountainous boulders with terrifying might.<br>When the Ambrosial Arbor still stood, the Xianzhou people bred many fantastic creatures with their esoteric techniques. Malefic Apes were one of the war beasts that walked alongside the army.",
+        "Name": "豊穣の霊獣・長右",
+        "Desc": "岩のように大きな蒼猿、凄まじい破壊力を持つ。<br>前回「建木」が佇立した時、仙舟人は奇術で数多の珍獣を育種した。その中で、長右は従軍する戦獣の1つである。",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -4677,8 +4717,8 @@ var _monster = {
     "2023021": {
         "_id": 2023021,
         "Key": "Monster_W2_Beast02_00_Config_RLElite",
-        "Name": "Abundance Sprite: Malefic Ape (Bug)",
-        "Desc": "A false projection produced by compromised codes. The referenced entity is an ape as tall as mountainous boulders with terrifying might.<br>When the Ambrosial Arbor still stood, the Xianzhou people bred many fantastic creatures with their esoteric techniques. Malefic Apes were one of the war beasts that walked alongside the army.",
+        "Name": "豊穣の霊獣・長右（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。凄まじい破壊力を持ち、岩のように大きな蒼猿を参照している。<br>前回「建木」が佇立した時、仙舟人は奇術で数多の珍獣を育種した。その中で、長右は従軍する戦獣の1つである。",
         "Stats": {
             "HP": 18.0,
             "ATK": 18.0,
@@ -4718,8 +4758,8 @@ var _monster = {
     "2023030": {
         "_id": 2023030,
         "Key": "Monster_XP_Elite02_02_Config",
-        "Name": "The Ascended",
-        "Desc": "The form that the Disciples of Sanctus Medicus crave. A true appearance that cast off the burdens of humanity and has been reforged using the way of immortality.<br>In ancient times, those who sought immortality received wisdom from the Ambrosial Arbor and called themselves Celestials. They lived without restraints and molded the flesh of themselves and others at will. They have long forgotten their original appearances after countless metamorphoses.",
+        "Name": "承露天人",
+        "Desc": "「薬王秘伝」の信徒が渇望する形態、人間性の重荷を捨て、仙道で再構築した真体。<br>太古の時代、求道者たちは建木を通して玄旨を悟り、「仙人」を自称した。「仙人」たちは自在に振舞い、血肉と衆生を泥土のように塑形する。数え切れないほどの変化を経て、やがて自身の本来の姿を忘れてしまった。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -4760,8 +4800,8 @@ var _monster = {
     "2023031": {
         "_id": 2023031,
         "Key": "Monster_XP_Elite02_02_Config_RLElite",
-        "Name": "The Ascended (Bug)",
-        "Desc": "A false projection produced by compromised codes. The referenced entity is the form that the Disciples of Sanctus Medicus crave. A true shape that cast off the burdens of humanity and has been reforged using the way of immortality.<br>In ancient times, those who sought immortality received wisdom from the Ambrosial Arbor and called themselves Celestials. They lived without restraints, and molded the flesh of themselves and others at will. They have long forgotten their original appearances after countless metamorphoses.",
+        "Name": "承露天人（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。「薬王秘伝」の信徒が渇望する形態、人間性の重荷を捨て、仙道で再構築した真体を参照している。<br>太古の時代、求道者たちは建木を通して玄旨を悟り、「仙人」を自称した。彼らは自在に振舞い、血肉と衆生を泥土のように塑形する。数え切れないほどの変化を経て、彼らは自身の本来の姿を忘れてしまった。",
         "Stats": {
             "HP": 16.5,
             "ATK": 18.0,
@@ -4801,8 +4841,8 @@ var _monster = {
     "2024010": {
         "_id": 2024010,
         "Key": "Monster_W2_Xuanlu_00_Config",
-        "Name": "Abundant Ebon Deer",
-        "Desc": "An auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Name": "豊穣の玄鹿",
+        "Desc": "「建木」から生まれ、その根を守る霊瑞の獣。足跡は、潤いに満ち、梢が生い茂る。<br>自ら滅びた太古の時代の戦争のあと、「建木」は星核による修復で再度成長を始めた。当時、仙人たちが創った奇妙な獣たちが昔の夢から目覚めたように往来する。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -4851,8 +4891,8 @@ var _monster = {
     "2024011": {
         "_id": 2024011,
         "Key": "Monster_W2_Xuanlu_10_Config_RL",
-        "Name": "Abundant Ebon Deer (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is an auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Name": "豊穣の玄鹿（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。「建木」から生まれ、その根を守る霊瑞の獣を参照にしている。足跡は、潤いに満ち、梢が生い茂る。<br>自ら滅びた太古の時代の戦争のあと、「建木」は星核による修復で再度成長を始めた。当時、仙人たちが創った奇妙な獣たちが昔の夢から目覚めたように往来する。",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -4908,8 +4948,8 @@ var _monster = {
     "2024012": {
         "_id": 2024012,
         "Key": "Monster_W2_Xuanlu_10_Config_RL",
-        "Name": "Abundant Ebon Deer (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is an auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Name": "豊穣の玄鹿（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。「建木」から生まれ、その根を守る霊瑞の獣を参照にしている。足跡は、潤いに満ち、梢が生い茂る。<br>自ら滅びた太古の時代の戦争のあと、「建木」は星核による修復で再度成長を始めた。当時、仙人たちが創った奇妙な獣たちが昔の夢から目覚めたように往来する。",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -4965,8 +5005,8 @@ var _monster = {
     "2024013": {
         "_id": 2024013,
         "Key": "Monster_W2_Xuanlu_00_IF_Config",
-        "Name": "Abundant Ebon Deer (Illusion)",
-        "Desc": "An auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again. This entity is a phantom borne from your memories.",
+        "Name": "豊穣の玄鹿（幻像）",
+        "Desc": "「建木」から生まれ、その根を守る霊瑞の獣。足跡は、潤いに満ち、梢が生い茂る。<br>自ら滅びた太古の時代の戦争のあと、「建木」は星核による修復で再度成長を始めた。当時、仙人たちが創った奇妙な獣たちが昔の夢から目覚めたように往来する。ここに現れたのはあなたの記憶をもとにシミュレートされた幻である。",
         "Stats": {
             "HP": 52.5,
             "ATK": 18.0,
@@ -5018,8 +5058,8 @@ var _monster = {
     "2024014": {
         "_id": 2024014,
         "Key": "Monster_W2_Xuanlu_00_Config_Pingshu",
-        "Name": "Abundant Ebon Deer",
-        "Desc": "An auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Name": "豊穣の玄鹿",
+        "Desc": "「建木」から生まれ、その根を守る霊瑞の獣。足跡は、潤いに満ち、梢が生い茂る。<br>自ら滅びた太古の時代の戦争のあと、「建木」は星核による修復で再度成長を始めた。当時、仙人たちが創った奇妙な獣たちが昔の夢から目覚めたように往来する。",
         "Stats": {
             "HP": 32.5,
             "ATK": 18.0,
@@ -5062,8 +5102,8 @@ var _monster = {
     "2024015": {
         "_id": 2024015,
         "Key": "Monster_W2_Xuanlu_10_Config_RL",
-        "Name": "Abundant Ebon Deer (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is an auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Name": "豊穣の玄鹿（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。「建木」から生まれ、その根を守る霊瑞の獣を参照にしている。足跡は、潤いに満ち、梢が生い茂る。<br>自ら滅びた太古の時代の戦争のあと、「建木」は星核による修復で再度成長を始めた。当時、仙人たちが創った奇妙な獣たちが昔の夢から目覚めたように往来する。",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -5114,8 +5154,8 @@ var _monster = {
     "2024020": {
         "_id": 2024020,
         "Key": "Monster_W2_Fuyan_00_Config",
-        "Name": "Cirrus",
-        "Desc": "A fragment of the great heliobus, Ignamar. Gather the numerous fragments of the heliobus to recreate Ignamar's spirit.",
+        "Name": "浮煙",
+        "Desc": "大歳陽「燎原」の欠片。多くの歳陽の欠片を融合し、「燎原」の気迫をこの世に再現しようとしている。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -5143,8 +5183,8 @@ var _monster = {
     "2024021": {
         "_id": 2024021,
         "Key": "Monster_W2_Fuyan_00_Config_RLBoss",
-        "Name": "Cirrus (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is a fragment of the great heliobus, Ignamar. Gather the numerous fragments of the heliobus to recreate Ignamar's spirit.",
+        "Name": "浮煙（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。大歳陽「燎原」の欠片を参照にしている。多くの歳陽の欠片を融合し、「燎原」の気迫を再現しようとしている。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -5173,8 +5213,8 @@ var _monster = {
     "3001010": {
         "_id": 3001010,
         "Key": "Monster_W2_Mecha01_02_Config",
-        "Name": "Dreamjolt Troupe's Spring Loader",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a tool for entertainment on the card table, it is still shaking the dice in its hands after losing control, continuing the game in a crude manner.",
+        "Name": "ナイトメア劇団・スプリングディーラー",
+        "Desc": "ピノコニーのサービスロボット。夢境で感情に干渉されたことで、暴走してしまった。<br>本来はテーブルの上の娯楽道具だった。暴走した後もサイコロを振り続け、荒々しくゲームを続けている。",
         "Stats": {
             "HP": 1.0,
             "ATK": 18.0,
@@ -5209,8 +5249,8 @@ var _monster = {
     "3001020": {
         "_id": 3001020,
         "Key": "Monster_XP_Minion01_04_Config",
-        "Name": "Dreamjolt Troupe's Birdskull",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a prop in the theater, it is still performing the farce on the stage after losing control, bringing cacophonic dance steps to every direction.",
+        "Name": "ナイトメア劇団・踊る仮面の鳥",
+        "Desc": "ピノコニーのサービスロボット。夢境で感情に干渉されたことで、暴走してしまった。<br>本来は劇中の演出道具だった。暴走した後も舞台の上で茶番劇を演じ、至る所でその混乱のステップを踏んでいる。",
         "Stats": {
             "HP": 1.0,
             "ATK": 18.0,
@@ -5242,8 +5282,8 @@ var _monster = {
     "3002010": {
         "_id": 3002010,
         "Key": "Monster_W3_TV_00_Config",
-        "Name": "Dreamjolt Troupe's Mr. Domescreen",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally an entertainer in TV shows, it is still portraying its ever-changing roles after losing control and continues to bring surprises or scares to the audience.",
+        "Name": "ナイトメア劇団・Mr.円幕",
+        "Desc": "ピノコニーのサービスロボット。夢境で感情に干渉されたことで、暴走してしまった。<br>本来はテレビ番組の中のエンターテイナーだった。暴走した後も千変万化な役を演じ、観客に思わぬ喜びまたは恐怖をもたらしている。",
         "Stats": {
             "HP": 2.75,
             "ATK": 18.0,
@@ -5282,8 +5322,8 @@ var _monster = {
     "3002020": {
         "_id": 3002020,
         "Key": "Monster_W1_Mecha01_02_Config",
-        "Name": "Dreamjolt Troupe's Fortune Seller",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a prize-drawing robot made to bring surprise to guests, it still bears all kinds of gifts even after losing control, and longs to prove the good luck of the guest by sacrificing itself.",
+        "Name": "ナイトメア劇団・ラッキーショップ",
+        "Desc": "ピノコニーのサービスロボット。夢境で感情に干渉されたことで、暴走してしまった。<br>本来はゲストにサプライズを提供する抽選機だった。暴走した後もさまざまな賞品の用意を続けており、訪れる者の幸運を証明しようとしている。",
         "Stats": {
             "HP": 2.25,
             "ATK": 18.0,
@@ -5319,8 +5359,8 @@ var _monster = {
     "3002030": {
         "_id": 3002030,
         "Key": "Monster_W2_Beast01_03_Config",
-        "Name": "Dreamjolt Troupe's Bubble Hound",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a delivery robot of SoulGlad, it is still dispensing sweetness after losing control, inviting everyone to taste this delicacy.",
+        "Name": "ナイトメア劇団・ソーダドッグ",
+        "Desc": "ピノコニーのサービスロボット。夢境で感情に干渉されたことで、暴走してしまった。<br>本来は「スラーダ」の配達員だった。、暴走した後も甘い幸せを撒き散らし、人々にこの芳しいドリンクを味わってもらおうとしている。",
         "Stats": {
             "HP": 2.25,
             "ATK": 18.0,
@@ -5357,8 +5397,8 @@ var _monster = {
     "3002040": {
         "_id": 3002040,
         "Key": "Monster_W3_Clock_00_Config",
-        "Name": "Dreamjolt Troupe's Winder Goon",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a waiter in The Reverie, it is still performing its duty of announcing the time after losing control, jolting dreamers awake in the most crude manner.",
+        "Name": "ナイトメア劇団・ゼンマイ暴徒",
+        "Desc": "ピノコニーのサービスロボット。夢境で感情に干渉されたことで、暴走してしまった。<br>本来はホテル・レバリーの従業員だった。暴走した後も時間知らせの職務を全うしており、一番ストレートな方法で人々を夢から覚ます。",
         "Stats": {
             "HP": 1.75,
             "ATK": 18.0,
@@ -5392,8 +5432,8 @@ var _monster = {
     "3002050": {
         "_id": 3002050,
         "Key": "Monster_W3_Junk_00_Config",
-        "Name": "Lordly Trashcan",
-        "Desc": "A peculiar entity born within the realm of fiction, its story documented in the nameless chronicles: a lone and valiant trashcan bearing the mission of the Garbage King to seek formidable warriors to eliminate all waste that threatens the world.",
+        "Name": "王のゴミ箱",
+        "Desc": "虚構から誕生した奇怪なモノ。その物語は無名の史書に記されている：孤高で勇敢なゴミ箱はゴミキングが下した使命を背負い、世間を脅かすスクラップを掃討するため、強い戦士を探し求めている。",
         "Stats": {
             "HP": 50.0,
             "ATK": 18.0,
@@ -5418,8 +5458,8 @@ var _monster = {
     "3002051": {
         "_id": 3002051,
         "Key": "Monster_W3_Junk_00_Config_ActivityTelevision",
-        "Name": "Lordly Trashcan (Projection)",
-        "Desc": "A peculiar entity born within the realm of fiction, its story documented in the nameless chronicles: a lone and valiant trashcan bearing the mission of the Garbage King to seek formidable warriors to eliminate all waste that threatens the world.",
+        "Name": "王のゴミ箱（投影）",
+        "Desc": "虚構から誕生した奇怪なモノ。その物語は無名の史書に記されている：孤高で勇敢なゴミ箱はゴミキングが下した使命を背負い、世間を脅かすスクラップを掃討するため、強い戦士を探し求めている。",
         "Stats": {
             "HP": 100.0,
             "ATK": 18.0,
@@ -5443,8 +5483,8 @@ var _monster = {
     "3002052": {
         "_id": 3002052,
         "Key": "Monster_W3_Junk_00_Config",
-        "Name": "Lordly Trashcan",
-        "Desc": "A peculiar entity born within the realm of fiction, its story documented in the nameless chronicles: a lone and valiant trashcan bearing the mission of the Garbage King to seek formidable warriors to eliminate all waste that threatens the world.",
+        "Name": "王のゴミ箱",
+        "Desc": "虚構から誕生した奇怪なモノ。その物語は無名の史書に記されている：孤高で勇敢なゴミ箱はゴミキングが下した使命を背負い、世間を脅かすスクラップを掃討するため、強い戦士を探し求めている。",
         "Stats": {
             "HP": 150.0,
             "ATK": 18.0,
@@ -5506,8 +5546,8 @@ var _monster = {
     "3003010": {
         "_id": 3003010,
         "Key": "Monster_W3_Dinosaur_00_Config",
-        "Name": "Dreamjolt Troupe's Beyond Overcooked",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a culinary robot, it is still breathing fire for grilling ingredients after losing control, intending to burn the diners to crisps.",
+        "Name": "ナイトメア劇団・エクセスウェルダン",
+        "Desc": "ピノコニーのサービスロボット。夢境で感情に干渉されたことで、暴走してしまった。<br>本来は料理ロボットだった。暴走した後も食材を炙るために炎を吐き続け、客人さえも黒焦げにしようと企んでいる。",
         "Stats": {
             "HP": 18.0,
             "ATK": 18.0,
@@ -5554,8 +5594,8 @@ var _monster = {
     "3003011": {
         "_id": 3003011,
         "Key": "Monster_W3_Dinosaur_00_Config_ActivityTelevision",
-        "Name": "Dreamjolt Troupe's Beyond Overcooked (Projection)",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a culinary robot, it is still breathing fire for grilling ingredients after losing control, intending to burn the diners to crisps.",
+        "Name": "ナイトメア劇団・エクセスウェルダン（投影）",
+        "Desc": "ピノコニーのサービスロボット。夢境で感情に干渉されたことで、暴走してしまった。<br>本来は料理ロボットだった。暴走した後も食材を炙るために炎を吐き続け、客人さえも黒焦げにしようと企んでいる。",
         "Stats": {
             "HP": 125.0,
             "ATK": 18.0,
@@ -5596,8 +5636,8 @@ var _monster = {
     "3003012": {
         "_id": 3003012,
         "Key": "Monster_W3_Dinosaur_00_Config_RLElite",
-        "Name": "Dreamjolt Troupe's Beyond Overcooked (Bug)",
-        "Desc": "A false projection produced by compromised codes. The referenced entity is Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a culinary robot, it is still breathing fire for grilling ingredients after losing control, intending to burn the diners to crisps.",
+        "Name": "ナイトメア劇団・エクセスウェルダン（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。夢境での感情の干渉により、暴走してしまったピノコニーのサービスロボットを参照にしている。<br>本来は料理ロボットだった。暴走した後も食材を炙るために炎を吐き続け、客人さえも黒焦げにしようと企んでいる。",
         "Stats": {
             "HP": 27.0,
             "ATK": 18.0,
@@ -5635,8 +5675,8 @@ var _monster = {
     "3003020": {
         "_id": 3003020,
         "Key": "Monster_W2_Beast02_01_Config",
-        "Name": "Dreamjolt Troupe's Sweet Gorilla",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a transport robot of SoulGlad, it is still carrying the burden of the delicacy after losing control while launching its gift to guests passing by.",
+        "Name": "ナイトメア劇団・スウィート・ゴリラ",
+        "Desc": "ピノコニーのサービスロボット。夢境で感情に干渉されたことで、暴走してしまった。<br>本来は「スラーダ」の搬送員だった。暴走した後も職務を放棄せず、来客たちにプレゼントを投げ捨てている。",
         "Stats": {
             "HP": 18.0,
             "ATK": 18.0,
@@ -5671,8 +5711,8 @@ var _monster = {
     "3003021": {
         "_id": 3003021,
         "Key": "Monster_W2_Beast02_01_Config_ActivityTelevision",
-        "Name": "Dreamjolt Troupe's Sweet Gorilla (Projection)",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a transport robot of SoulGlad, it is still carrying the burden of the delicacy after losing control while launching its gift to guests passing by.",
+        "Name": "ナイトメア劇団・スウィート・ゴリラ（投影）",
+        "Desc": "ピノコニーのサービスロボット。夢境で感情に干渉されたことで、暴走してしまった。<br>本来は「スラーダ」の搬送員だった。暴走した後も職務を放棄せず、来客たちにプレゼントを投げ捨てている。",
         "Stats": {
             "HP": 150.0,
             "ATK": 18.0,
@@ -5709,8 +5749,8 @@ var _monster = {
     "3003022": {
         "_id": 3003022,
         "Key": "Monster_W2_Beast02_01_Config_RLElite",
-        "Name": "Dreamjolt Troupe's Sweet Gorilla (Bug)",
-        "Desc": "A false projection produced by compromised codes. The referenced entity is one Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a transport robot of SoulGlad, it is still carrying the burden of the delicacy after losing control while launching its gift to guests passing by.",
+        "Name": "ナイトメア劇団・スウィート・ゴリラ（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。夢境での感情の干渉により、暴走してしまったピノコニーのサービスロボットを参照にしている。<br>本来は「スラーダ」の搬送員だった。暴走した後も職務を放棄せず、来客たちにプレゼントを投げ捨てている。",
         "Stats": {
             "HP": 21.0,
             "ATK": 18.0,
@@ -5745,8 +5785,8 @@ var _monster = {
     "3003030": {
         "_id": 3003030,
         "Key": "Monster_W3_Figure_02_Config",
-        "Name": "\"Past Confined and Caged\"",
-        "Desc": "An artist playing the role of the prisoner in the Sweet Dreams Troupe. It should be performing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Past.\" The past is an immortal chain, its tranquil flame igniting within a cage, beckoning the jailer's authority with mere candlelight.",
+        "Name": "「囚われの身の過去」",
+        "Desc": "スウィート・ドリーム劇団で囚人を演じる役者。本来は「調和セレモニー」で演技を披露するはずだったが、今では「秩序」に縛られ、「過去」を題材にした演目を上演している。往日は朽ちることのない鎖となり、籠の中に安寧の火を灯した。そのロウソクの光で司獄の権力者を引き寄せる。",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -5783,8 +5823,8 @@ var _monster = {
     "3003031": {
         "_id": 3003031,
         "Key": "Monster_W3_Figure_02_Config",
-        "Name": "\"Past Confined and Caged\"",
-        "Desc": "An artist playing the role of the prisoner in the Sweet Dreams Troupe. It should be performing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Past.\" The past is an immortal chain, its tranquil flame igniting within a cage, beckoning the jailer's authority with mere candlelight.",
+        "Name": "「囚われの身の過去」",
+        "Desc": "スウィート・ドリーム劇団で囚人を演じる役者。本来は「調和セレモニー」で演技を披露するはずだったが、今では「秩序」に縛られ、「過去」を題材にした演目を上演している。往日は朽ちることのない鎖となり、籠の中に安寧の火を灯した。そのロウソクの光で司獄の権力者を引き寄せる。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -5825,8 +5865,8 @@ var _monster = {
     "3003032": {
         "_id": 3003032,
         "Key": "Monster_W3_Figure_02_Config_RLElite",
-        "Name": "\"Past Confined and Caged\" (Bug)",
-        "Desc": "A false projection produced by compromised codes. The referenced entity is an artist playing the role of the prisoner in the Sweet Dreams Troupe. It should be performing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Past.\" The past is an immortal chain, its tranquil flame igniting within a cage, beckoning the jailer's authority with mere candlelight.",
+        "Name": "「囚われの身の過去」（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。参照する本体はスウィート・ドリーム劇団で囚人を演じる役者。本来は「調和セレモニー」で上演されるはずだったが、今では「秩序」に縛られ「過去」に関する演目が上演されている。在りし日々とは朽ちることなき鎖であり、安寧の火種は籠の中に灯され、ロウソクの光が司獄の権力者を引き寄せる。",
         "Stats": {
             "HP": 22.5,
             "ATK": 18.0,
@@ -5865,8 +5905,8 @@ var _monster = {
     "3003033": {
         "_id": 3003033,
         "Key": "Monster_W3_Figure_02_Config_RLElite",
-        "Name": "\"Past Confined and Caged\" (Bug)",
-        "Desc": "A false projection produced by compromised codes. The referenced entity is an artist playing the role of the prisoner in the Sweet Dreams Troupe. It should be performing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Past.\" The past is an immortal chain, its tranquil flame igniting within a cage, beckoning the jailer's authority with mere candlelight.",
+        "Name": "「囚われの身の過去」（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。参照する本体はスウィート・ドリーム劇団で囚人を演じる役者。本来は「調和セレモニー」で上演されるはずだったが、今では「秩序」に縛られ「過去」に関する演目が上演されている。在りし日々とは朽ちることなき鎖であり、安寧の火種は籠の中に灯され、ロウソクの光が司獄の権力者を引き寄せる。",
         "Stats": {
             "HP": 9.0,
             "ATK": 18.0,
@@ -5908,8 +5948,8 @@ var _monster = {
     "3003040": {
         "_id": 3003040,
         "Key": "Monster_W3_Figure_00_Config",
-        "Name": "\"Tomorrow in Harmonious Chords\"",
-        "Desc": "A musician responsible for playing the harmonious tune in the Sweet Dreams Troupe. It should be playing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Future.\" The future is an eternal ballad, a vision of happiness strung together, calling to the composing sovereign with the melody of a harp.",
+        "Name": "「調律された未来」",
+        "Desc": "スウィート・ドリーム劇団で調和を奏でる音楽家。本来は「調和セレモニー」で演奏を披露するはずだったが、今では「秩序」に縛られ、「未来」を題材にした曲を演奏している。来る日とは永遠の歌声である。幸福のビジョンが弦に集い、琴の音で作曲の王を召喚する。",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -5946,8 +5986,8 @@ var _monster = {
     "3003041": {
         "_id": 3003041,
         "Key": "Monster_W3_Figure_00_Config",
-        "Name": "\"Tomorrow in Harmonious Chords\"",
-        "Desc": "A musician responsible for playing the harmonious tune in the Sweet Dreams Troupe. It should be playing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Future.\" The future is an eternal ballad, a vision of happiness strung together, calling to the composing sovereign with the melody of a harp.",
+        "Name": "「調律された未来」",
+        "Desc": "スウィート・ドリーム劇団で調和を奏でる音楽家。本来は「調和セレモニー」で演奏を披露するはずだったが、今では「秩序」に縛られ、「未来」を題材にした曲を演奏している。来る日とは永遠の歌声である。幸福のビジョンが弦に集い、琴の音で作曲の王を召喚する。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -5988,8 +6028,8 @@ var _monster = {
     "3003042": {
         "_id": 3003042,
         "Key": "Monster_W3_Figure_00_Config_RLElite",
-        "Name": "\"Tomorrow in Harmonious Chords\" (Bug)",
-        "Desc": "A false projection produced by compromised codes. The referenced entity is a musician responsible for playing the harmonious tune in the Sweet Dreams Troupe. It should be playing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Future.\" The future is an eternal ballad, a vision of happiness strung together, calling to the composing sovereign with the melody of a harp.",
+        "Name": "「調律された未来」（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。参照する本体はスウィート・ドリーム劇団で調和を演奏する琴師。本来は「調和セレモニー」で演奏されるはずだったが、今では「秩序」に縛られ「未来」に関する演目が上演されている。来る日とは永遠の歌声であり、幸福な風景は弦に集まり、弦の響きで作曲の王を召喚する。",
         "Stats": {
             "HP": 16.0,
             "ATK": 18.0,
@@ -6029,8 +6069,8 @@ var _monster = {
     "3003043": {
         "_id": 3003043,
         "Key": "Monster_W3_Figure_00_Config_RLElite",
-        "Name": "\"Tomorrow in Harmonious Chords\" (Bug)",
-        "Desc": "A false projection produced by compromised codes. The referenced entity is a musician responsible for playing the harmonious tune in the Sweet Dreams Troupe. It should be playing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Future.\" The future is an eternal ballad, a vision of happiness strung together, calling to the composing sovereign with the melody of a harp.",
+        "Name": "「調律された未来」（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。参照する本体はスウィート・ドリーム劇団で調和を演奏する琴師。本来は「調和セレモニー」で演奏されるはずだったが、今では「秩序」に縛られ「未来」に関する演目が上演されている。来る日とは永遠の歌声であり、幸福な風景は弦に集まり、弦の響きで作曲の王を召喚する。",
         "Stats": {
             "HP": 9.0,
             "ATK": 18.0,
@@ -6073,8 +6113,8 @@ var _monster = {
     "3003050": {
         "_id": 3003050,
         "Key": "Monster_W3_Figure_01_Config",
-        "Name": "\"Present Inebriated in Revelry\"",
-        "Desc": "A waiter responsible for entertaining the guests in the Sweet Dreams Troupe. It should be serving in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Present.\" The present is a feast lasting through the night, desire for joy rippling in each cup, offering fine brews to the host who sets the banquet.",
+        "Name": "「宴に酔いしれる現在」",
+        "Desc": "スウィート・ドリーム劇団でゲストを楽しませるソムリエ。本来は「調和セレモニー」で美酒を奉げるはずだったが、今では「秩序」に縛られ、「現在」を題材にした演目を上演している。今この時とは夜を徹した宴である。グラスの中では愉悦への渇望が漂い、祝宴の主には美酒が奉げられる。",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -6111,8 +6151,8 @@ var _monster = {
     "3003051": {
         "_id": 3003051,
         "Key": "Monster_W3_Figure_01_Config",
-        "Name": "\"Present Inebriated in Revelry\"",
-        "Desc": "A waiter responsible for entertaining the guests in the Sweet Dreams Troupe. It should be serving in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Present.\" The present is a feast lasting through the night, desire for joy rippling in each cup, offering fine brews to the host who sets the banquet.",
+        "Name": "「宴に酔いしれる現在」",
+        "Desc": "スウィート・ドリーム劇団でゲストを楽しませるソムリエ。本来は「調和セレモニー」で美酒を奉げるはずだったが、今では「秩序」に縛られ、「現在」を題材にした演目を上演している。今この時とは夜を徹した宴である。グラスの中では愉悦への渇望が漂い、祝宴の主には美酒が奉げられる。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -6153,8 +6193,8 @@ var _monster = {
     "3003052": {
         "_id": 3003052,
         "Key": "Monster_W3_Figure_01_Config_RLElite",
-        "Name": "\"Present Inebriated in Revelry\" (Bug)",
-        "Desc": "A false projection produced by compromised codes. The referenced entity is a waiter responsible for entertaining the guests in the Sweet Dreams Troupe. It should be serving in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Present.\" The present is a feast lasting through the night, desire for joy rippling in each cup, offering fine brews to the host who sets the banquet.",
+        "Name": "「宴に酔いしれる現在」（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。参照する本体はスウィート・ドリーム劇団でゲストの歓心を買うソムリエ。本来は「調和セレモニー」でお酒を奉げるはずだったが、今では「秩序」に縛られ「現在」に関する演目が上演されている。今この時とは夜通しの宴であり、愉悦への渇望がグラスの中でゆらりと揺れ、祝宴の主には美酒が奉げられる。",
         "Stats": {
             "HP": 16.0,
             "ATK": 18.0,
@@ -6193,8 +6233,8 @@ var _monster = {
     "3003053": {
         "_id": 3003053,
         "Key": "Monster_W3_Figure_01_Config_RLElite",
-        "Name": "\"Present Inebriated in Revelry\" (Bug)",
-        "Desc": "A false projection produced by compromised codes. The referenced entity is a waiter responsible for entertaining the guests in the Sweet Dreams Troupe. It should be serving in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Present.\" The present is a feast lasting through the night, desire for joy rippling in each cup, offering fine brews to the host who sets the banquet.",
+        "Name": "「宴に酔いしれる現在」（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。参照する本体はスウィート・ドリーム劇団でゲストの歓心を買うソムリエ。本来は「調和セレモニー」でお酒を奉げるはずだったが、今では「秩序」に縛られ「現在」に関する演目が上演されている。今この時とは夜通しの宴であり、愉悦への渇望がグラスの中でゆらりと揺れ、祝宴の主には美酒が奉げられる。",
         "Stats": {
             "HP": 9.0,
             "ATK": 18.0,
@@ -6236,8 +6276,8 @@ var _monster = {
     "3004010": {
         "_id": 3004010,
         "Key": "Monster_W3_FigureBoss_00_Config",
-        "Name": "The Past, Present, and Eternal Show",
-        "Desc": "The actors of the Sweet Dreams Troupe have accepted the grace of the Order and become puppets that declare the law. They dance under the supreme commandments, beginning a show that will welcome the coming of paradise.",
+        "Name": "過去、今、そして永遠に続く演目",
+        "Desc": "スウィート・ドリーム劇団の役者たちは「秩序」の恩恵を受け、掟を宣明する傀儡と化した。彼らは至高なる戒めのもと、楽園を迎える演目を披露している。",
         "Stats": {
             "HP": 33.0,
             "ATK": 18.0,
@@ -6268,8 +6308,8 @@ var _monster = {
     "3004011": {
         "_id": 3004011,
         "Key": "Monster_W3_FigureBoss_00_Config_RLBOSS",
-        "Name": "The Past, Present, and Eternal Show (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is the actors of the Sweet Dreams Troupe have accepted the grace of the Order and become puppets that declare the law. They dance under the supreme commandments, beginning a show that will welcome the coming of paradise.",
+        "Name": "過去、今、そして永遠に続く演目（スペック）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。参照する本体はスウィート・ドリーム劇団の役者たち。彼らは「秩序」の恩恵を受けて法を宣揚する傀儡となり、至高の命ずるままに踊り、楽園を迎える演目を上演している。",
         "Stats": {
             "HP": 24.0,
             "ATK": 18.0,
@@ -6299,8 +6339,8 @@ var _monster = {
     "3011010": {
         "_id": 3011010,
         "Key": "Monster_AML_Minion01_02_Config",
-        "Name": "Memory Zone Meme \"Allseer\"",
-        "Desc": "An entity infused with a certain cognition, constructed from fragments of subconsciousness in the Memory Zone.<br>Observation, retrospection, inspection... In the pursuit of preservation and existential understanding of the self, the memories of \"seeing\" and \"looking\" go hand-in-hand, eventually becoming an integral part of life itself.",
+        "Name": "記憶域ミーム「遍在する視線」",
+        "Desc": "特定の認識を持つ実体。記憶域にある潜在意識の欠片が積み重なってできたもの。<br>注目する、振り返る、見極める…生命の生存行為と自身の生存に対する理解の中で、「目視」と「観測」の記憶が影のようにまとわりつき、最終的に命そのものとなる。",
         "Stats": {
             "HP": 1.0,
             "ATK": 18.0,
@@ -6332,8 +6372,8 @@ var _monster = {
     "3012010": {
         "_id": 3012010,
         "Key": "Monster_W3_TV_01_Config",
-        "Name": "Memory Zone Meme \"Something In The Mirror\"",
-        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>Life forms use mirrors to understand the world and build their self-cognition. The shapeless memetic entity reflects in the mirror, leaving behind ever-shifting mirages.",
+        "Name": "記憶域ミーム「鏡に潜むのは何物」",
+        "Desc": "特定の認識を持つ実体。記憶域にある潜在意識の欠片が積み重なってできたもの。<br>命は鏡像を通じて世界を認識し、自我認識を構築する。目に見えないミームは鏡の中で映し出され、多様に変化する謎の影を残す。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -6366,8 +6406,8 @@ var _monster = {
     "3012020": {
         "_id": 3012020,
         "Key": "Monster_W3_Clock_01_Config",
-        "Name": "Memory Zone Meme \"Heartbreaker\"",
-        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>Life is parceled in impenetrable barriers, obstructing the intrusion of the alien. But beneath that ironclad shell, there is a region both nameless and fragile.",
+        "Name": "記憶域ミーム「砕け散った心」",
+        "Desc": "特定の認識を持つ実体。記憶域にある潜在意識の欠片が積み重なってできたもの。<br>堅牢な障壁が命を包み込み、異分子を阻む。しかしその頑強な体躯の内側は脆い無名地帯だ。",
         "Stats": {
             "HP": 1.4,
             "ATK": 18.0,
@@ -6403,8 +6443,8 @@ var _monster = {
     "3012030": {
         "_id": 3012030,
         "Key": "Monster_W3_DeathPart_00_Config",
-        "Name": "Sombrous Sepulcher",
-        "Desc": "Shattered existences serve as symbols of ultimate closure. Across the ethereal expanse, spirits cast their gaze upon the mortal realm, their eyes reflecting the etchings of oblivion and separation.<br>Innocent souls slumber within the Sombrous Sepulcher. Defeat the Tomb to awaken them.",
+        "Name": "永眠の墓碑",
+        "Desc": "砕け散った命が集まって終焉の印を作り、彼岸の魂は依然としてこちらを見つめている。その目には忘却と離別の碑文が映っている。<br>無辜の魂は永眠の墓碑で眠っている。永眠の墓碑を消し去れば彼らを目覚めさせることができる。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -6442,8 +6482,8 @@ var _monster = {
     "3012031": {
         "_id": 3012031,
         "Key": "Monster_W3_DeathPart_00_Config_Main2",
-        "Name": "Sombrous Sepulcher",
-        "Desc": "Shattered existences serve as symbols of ultimate closure. Across the ethereal expanse, spirits cast their gaze upon the mortal realm, their eyes reflecting the etchings of oblivion and separation.<br>Innocent souls slumber within the Sombrous Sepulcher. Defeat the Tomb to awaken them.",
+        "Name": "永眠の墓碑",
+        "Desc": "砕け散った命が集まって終焉の印を作り、彼岸の魂は依然としてこちらを見つめている。その目には忘却と離別の碑文が映っている。<br>無辜の魂は永眠の墓碑で眠っている。永眠の墓碑を消し去れば彼らを目覚めさせることができる。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -6480,8 +6520,8 @@ var _monster = {
     "3012040": {
         "_id": 3012040,
         "Key": "Monster_W3_Ghost_00_Config",
-        "Name": "Memory Zone Meme \"Insatiable Vanity\"",
-        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>The boasting of bystanders, the clinging of the weak, the flattery of the servile... The endless vanity shifts into a memetic lifeform, seeking a host that covets both fame and fortune.",
+        "Name": "記憶域ミーム「満たされぬ虚栄心」",
+        "Desc": "特定の認識を持つ実体。記憶域にある潜在意識の欠片が積み重なってできたもの。<br>傍人の称賛、弱者の懇願、奸臣の追従…満たされることのない虚栄心がミーム生命体となり、名声と利益を貪る宿主を求めている。",
         "Stats": {
             "HP": 1.25,
             "ATK": 18.0,
@@ -6514,8 +6554,8 @@ var _monster = {
     "3013010": {
         "_id": 3013010,
         "Key": "Monster_W3_Dinosaur_01_Config",
-        "Name": "Memory Zone Meme \"Shell of Faded Rage\"",
-        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>Memories of anguish burn like flames, scorching the heart. When the suffering fades away, the life born from resentment will rise from the ashes, accumulating boundless fury.",
+        "Name": "記憶域ミーム「怒りの抜け殻」",
+        "Desc": "特定の認識を持つ実体。記憶域にある潜在意識の欠片が積み重なってできたもの。<br>悲しみと苦しみの記憶は業火のように心を焼く。苦難が過ぎた後、無限なる怒りを携えて、恨みが化した生命が灰燼の中から誕生する。",
         "Stats": {
             "HP": 14.0,
             "ATK": 18.0,
@@ -6554,8 +6594,8 @@ var _monster = {
     "3013011": {
         "_id": 3013011,
         "Key": "Monster_W3_Dinosaur_01_Config",
-        "Name": "Memory Zone Meme \"Shell of Faded Rage\"",
-        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>Memories of anguish burn like flames, scorching the heart. When the suffering fades away, the life born from resentment will rise from the ashes, accumulating boundless fury.",
+        "Name": "記憶域ミーム「怒りの抜け殻」",
+        "Desc": "特定の認識を持つ実体。記憶域にある潜在意識の欠片が積み重なってできたもの。<br>悲しみと苦しみの記憶は業火のように心を焼く。苦難が過ぎた後、無限なる怒りを携えて、恨みが化した生命が灰燼の中から誕生する。",
         "Stats": {
             "HP": 18.0,
             "ATK": 18.0,
@@ -6596,8 +6636,8 @@ var _monster = {
     "3014020": {
         "_id": 3014020,
         "Key": "Monster_W3_Death_00_Config",
-        "Name": "Memory Zone Meme \"Something Unto Death\"",
-        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Name": "記憶域ミーム「死へ向かうのは何物」",
+        "Desc": "特定の認識を持つ実体。記憶域にある潜在意識の欠片が積み重なってできたもの。<br>神秘的で危険な記憶域ミーム。夢の中では存在しないはずの「死亡」と見なされている。それは十二の刻を彷徨い、鋭い刃で悪夢を散布し、死の影で美しき夢を覆う。この記憶域ミームが至るところには、必ず災禍が降りかかる。",
         "Stats": {
             "HP": 22.0,
             "ATK": 18.0,
@@ -6648,8 +6688,8 @@ var _monster = {
     "3014021": {
         "_id": 3014021,
         "Key": "Monster_W3_Death_00_Config",
-        "Name": "Memory Zone Meme \"Something Unto Death\" (Projection)",
-        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Name": "記憶域ミーム「死へ向かうのは何物」（投影）",
+        "Desc": "特定の認識を持つ実体。記憶域にある潜在意識の欠片が積み重なってできたもの。<br>神秘的で危険な記憶域ミーム。夢の中では存在しないはずの「死亡」と見なされている。それは十二の刻を彷徨い、鋭い刃で悪夢を散布し、死の影で美しき夢を覆う。この記憶域ミームが至るところには、必ず災禍が降りかかる。",
         "Stats": {
             "HP": 22.0,
             "ATK": 18.0,
@@ -6699,8 +6739,8 @@ var _monster = {
     "3014022": {
         "_id": 3014022,
         "Key": "Monster_W3_Death_00_Config_RLBoss",
-        "Name": "Memory Zone Meme \"Something Unto Death\" (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is one that is imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"Death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Name": "記憶域ミーム「死へ向かうのは何物」（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。記憶域にある潜在意識の欠片が積み重なってできた、特定の認識を持つ実体を参照にしている。<br>神秘的で危険な記憶域ミーム。夢の中では存在しないはずの「死亡」と見なされている。それは十二の刻を彷徨い、鋭い刃で悪夢を散布し、死の影で美しき夢を覆う。この記憶域ミームが至るところには、必ず災禍が降りかかる。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -6745,8 +6785,8 @@ var _monster = {
     "3014024": {
         "_id": 3014024,
         "Key": "Monster_W3_Death_00_Config_StarBattle",
-        "Name": "Memory Zone Meme \"Something Unto Death\"",
-        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Name": "記憶域ミーム「死へ向かうのは何物」",
+        "Desc": "特定の認識を持つ実体。記憶域にある潜在意識の欠片が積み重なってできたもの。<br>神秘的で危険な記憶域ミーム。夢の中では存在しないはずの「死亡」と見なされている。それは十二の刻を彷徨い、鋭い刃で悪夢を散布し、死の影で美しき夢を覆う。この記憶域ミームが至るところには、必ず災禍が降りかかる。",
         "Stats": {
             "HP": 22.0,
             "ATK": 18.0,
@@ -6791,8 +6831,8 @@ var _monster = {
     "3021020": {
         "_id": 3021020,
         "Key": "Monster_W2_ArgentiTotem_01_Config",
-        "Name": "\"The Honored\"",
-        "Desc": "A statue of \"The Honored.\" Legend has it that there was once a rose kissed by the Beauty, imbuing it with everlasting appeal.",
+        "Name": "「叙勲」",
+        "Desc": "「叙勲」の彫刻。伝説によると、かつて女神に口づけされた1本のバラが存在して、その美しさは永遠に朽ちない。",
         "Stats": {
             "HP": 2.75,
             "ATK": 18.0,
@@ -6828,8 +6868,8 @@ var _monster = {
     "3021021": {
         "_id": 3021021,
         "Key": "Monster_W2_ArgentiTotem_01_Config_RL",
-        "Name": "\"The Honored\"",
-        "Desc": "A statue of \"The Honored.\" Legend has it that there was once a rose kissed by the goddess, imbuing it with everlasting appeal.",
+        "Name": "「叙勲」",
+        "Desc": "「叙勲」の彫刻。伝説によると、かつて女神に口づけされた1本のバラが存在して、その美しさは永遠に朽ちない。",
         "Stats": {
             "HP": 6.25,
             "ATK": 18.0,
@@ -6861,8 +6901,8 @@ var _monster = {
     "3021022": {
         "_id": 3021022,
         "Key": "Monster_W2_ArgentiTotem_01_Config_IF",
-        "Name": "The Honored",
-        "Desc": "A statue of \"The Honored.\" Legend has it that there was once a rose kissed by the Beauty, imbuing it with everlasting appeal.",
+        "Name": "「叙勲」",
+        "Desc": "「叙勲」の彫刻。伝説によると、かつて女神に口づけされた1本のバラが存在して、その美しさは永遠に朽ちない。",
         "Stats": {
             "HP": 4.0,
             "ATK": 18.0,
@@ -6895,8 +6935,8 @@ var _monster = {
     "3021030": {
         "_id": 3021030,
         "Key": "Monster_W2_ArgentiTotem_00_Config",
-        "Name": "\"Speartip\"",
-        "Desc": "A statue of \"The Spear.\" Encircling the Soul of the Beauty, the Spear and Shield are interdependent, and the Spear stands for the courage to pierce through the darkness.",
+        "Name": "「槍先」",
+        "Desc": "「槍」の彫刻。純美の魂がまとわりついており、槍と盾が寄り添っている。槍は暗闇を打ち破る勇気である。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -6929,8 +6969,8 @@ var _monster = {
     "3021031": {
         "_id": 3021031,
         "Key": "Monster_W2_ArgentiTotem_00_Config_RL",
-        "Name": "\"Speartip\"",
-        "Desc": "A statue of \"The Spear.\" Encircling the Soul of the Beauty, the Spear and Shield are interdependent, and the Spear stands for the courage to pierce through the darkness.",
+        "Name": "「槍先」",
+        "Desc": "「槍」の彫刻。純美の魂がまとわりついており、槍と盾が寄り添っている。槍は暗闇を打ち破る勇気である。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -6962,8 +7002,8 @@ var _monster = {
     "3021032": {
         "_id": 3021032,
         "Key": "Monster_W2_ArgentiTotem_00_Config_IF",
-        "Name": "Speartip",
-        "Desc": "A statue of \"The Spear.\" Encircling the Soul of the Beauty, the Spear and Shield are interdependent, and the Spear stands for the courage to pierce through the darkness.",
+        "Name": "「槍先」",
+        "Desc": "「槍」の彫刻。純美の魂がまとわりついており、槍と盾が寄り添っている。槍は暗闇を打ち破る勇気である。",
         "Stats": {
             "HP": 3.75,
             "ATK": 18.0,
@@ -6995,8 +7035,8 @@ var _monster = {
     "3021040": {
         "_id": 3021040,
         "Key": "Monster_W2_ArgentiTotem_02_Config",
-        "Name": "\"The Shield\"",
-        "Desc": "A statue of \"The Shield.\" Encircling the Soul of the Beauty, the Spear and Shield are interdependent, and the Shield stands for the determination to defend the living.",
+        "Name": "「盾」",
+        "Desc": "「盾」の彫刻。純美の魂がまとわりついており、槍と盾が寄り添っている。盾は命あるものを守る決心である。",
         "Stats": {
             "HP": 1.9,
             "ATK": 18.0,
@@ -7032,8 +7072,8 @@ var _monster = {
     "3021041": {
         "_id": 3021041,
         "Key": "Monster_W2_ArgentiTotem_02_Config_RL",
-        "Name": "\"The Shield\"",
-        "Desc": "A statue of \"The Shield.\" Encircling the Soul of the Beauty, the Spear and Shield are interdependent, and the Shield stands for the determination to defend the living.",
+        "Name": "「盾」",
+        "Desc": "「盾」の彫刻。純美の魂がまとわりついており、槍と盾が寄り添っている。盾は命あるものを守る決心である。",
         "Stats": {
             "HP": 4.5,
             "ATK": 18.0,
@@ -7065,8 +7105,8 @@ var _monster = {
     "3021042": {
         "_id": 3021042,
         "Key": "Monster_W2_ArgentiTotem_02_Config_IF",
-        "Name": "The Shield",
-        "Desc": "A statue of \"The Shield.\" Encircling the Soul of the Beauty, the Spear and Shield are interdependent, and the Shield stands for the determination to defend the living.",
+        "Name": "「盾」",
+        "Desc": "「盾」の彫刻。純美の魂がまとわりついており、槍と盾が寄り添っている。盾は命あるものを守る決心である。",
         "Stats": {
             "HP": 4.5,
             "ATK": 18.0,
@@ -7098,8 +7138,8 @@ var _monster = {
     "3022010": {
         "_id": 3022010,
         "Key": "Monster_W3_SundayPart_00_Config",
-        "Name": "Echo of Faded Dreams",
-        "Desc": "The echoes of the memories someone once held of their beloved family. Across the long night, they will accompany him in the past, present, and future.",
+        "Name": "往日の夢のこだま",
+        "Desc": "誰かの家族に対する記憶の余韻。長い夜、それは彼と共にある——過去も、今も、これからも。",
         "Stats": {
             "HP": 3.0,
             "ATK": 19.565279999999998,
@@ -7131,8 +7171,8 @@ var _monster = {
     "3024010": {
         "_id": 3024010,
         "Key": "Monster_W2_Argenti_00_Config",
-        "Name": "Argenti",
-        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the Cosmos espousing the virtues of Idrila's good name.",
+        "Name": "アルジェンティ",
+        "Desc": "「純美の騎士団」の古典的な騎士。行方不明になっている「純美」の星神イドリラを敬虔に慕っていた。<br>正直で、堂々とした性格の人。宇宙を漫遊し、イドリラの名を広めている。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -7176,8 +7216,8 @@ var _monster = {
     "3024011": {
         "_id": 3024011,
         "Key": "Monster_W2_Argenti_00_Config_RL",
-        "Name": "Argenti (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is a paragon among the Knights of Beauty.",
+        "Name": "アルジェンティ（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。「純美の騎士団」の古典的な騎士を参照にしている。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -7221,8 +7261,8 @@ var _monster = {
     "3024012": {
         "_id": 3024012,
         "Key": "Monster_W2_Argenti_00_Config_Pingshu",
-        "Name": "Argenti",
-        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Name": "アルジェンティ",
+        "Desc": "「純美の騎士団」の古典的な騎士。行方不明になっている「純美」の星神イドリラを敬虔に慕っていた。<br>正直で、堂々とした性格の人。宇宙を漫遊し、イドリラの名を広めている。",
         "Stats": {
             "HP": 35.0,
             "ATK": 18.0,
@@ -7261,8 +7301,8 @@ var _monster = {
     "3024013": {
         "_id": 3024013,
         "Key": "Monster_W2_Argenti_00_Config_IF",
-        "Name": "Silver Knight of Virtuous Gallantry",
-        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Name": "高潔で公正な銀騎士",
+        "Desc": "「純美の騎士団」の古典的な騎士。行方不明になっている「純美」の星神イドリラを敬虔に慕っていた。<br>正直で、堂々とした性格の人。宇宙を漫遊し、イドリラの名を広めている。",
         "Stats": {
             "HP": 62.5,
             "ATK": 18.0,
@@ -7321,8 +7361,8 @@ var _monster = {
     "302401304": {
         "_id": 302401304,
         "Key": "Monster_W2_Argenti_00_Config_IF",
-        "Name": "Silver Knight of Virtuous Gallantry",
-        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Name": "高潔で公正な銀騎士",
+        "Desc": "「純美の騎士団」の古典的な騎士。行方不明になっている「純美」の星神イドリラを敬虔に慕っていた。<br>正直で、堂々とした性格の人。宇宙を漫遊し、イドリラの名を広めている。",
         "Stats": {
             "HP": 62.5,
             "ATK": 18.0,
@@ -7382,8 +7422,8 @@ var _monster = {
     "3024020": {
         "_id": 3024020,
         "Key": "Monster_W3_Sam_00_Config",
-        "Name": "Stellaron Hunter: Sam",
-        "Desc": "One of the Stellaron Hunters, a mysterious warrior donning formidable armor. The mech suit wields the power to unleash fiery onslaughts, engulfing the battlefield in flames.",
+        "Name": "「星核ハンター」サム",
+        "Desc": "「星核ハンター」の一員、重装甲を纏った謎の戦士。彼の鉄甲は灼熱の炎を放ち、戦場を火の海に変え、烈火の如き攻撃を仕掛けることができる。",
         "Stats": {
             "HP": 50.0,
             "ATK": 18.0,
@@ -7430,8 +7470,8 @@ var _monster = {
     "3024021": {
         "_id": 3024021,
         "Key": "Monster_W3_Sam_00_Config_Main",
-        "Name": "Stellaron Hunter: Sam",
-        "Desc": "One of the Stellaron Hunters, a mysterious warrior donning formidable armor. The mech suit wields the power to unleash fiery onslaughts, engulfing the battlefield in flames.",
+        "Name": "「星核ハンター」サム",
+        "Desc": "「星核ハンター」の一員、重装甲を纏った謎の戦士。彼の鉄甲は灼熱の炎を放ち、戦場を火の海に変え、烈火の如き攻撃を仕掛けることができる。",
         "Stats": {
             "HP": 77.5,
             "ATK": 18.0,
@@ -7477,8 +7517,8 @@ var _monster = {
     "3024022": {
         "_id": 3024022,
         "Key": "Monster_W3_Sam_00_Config_SP",
-        "Name": "Stellaron Hunter: Sam",
-        "Desc": "One of the Stellaron Hunters, a mysterious warrior donning formidable armor. The mech suit wields the power to unleash fiery onslaughts, engulfing the battlefield in flames.",
+        "Name": "「星核ハンター」サム",
+        "Desc": "「星核ハンター」の一員、重装甲を纏った謎の戦士。彼の鉄甲は灼熱の炎を放ち、戦場を火の海に変え、烈火の如き攻撃を仕掛けることができる。",
         "Stats": {
             "HP": 77.5,
             "ATK": 18.0,
@@ -7519,8 +7559,8 @@ var _monster = {
     "3024023": {
         "_id": 3024023,
         "Key": "Monster_W3_Sam_00_RLBoss_Config",
-        "Name": "Stellaron Hunter: Sam (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is one of the Stellaron Hunters, a mysterious warrior donning formidable armor. The mech suit wields the power to unleash fiery onslaughts, engulfing the battlefield in flames.",
+        "Name": "「星核ハンター」サム（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。参照する本体は「星核ハンター」メンバーの重装甲をまとった謎の戦士。彼の鉄甲は灼熱の炎を放って戦場を火の海に変え、烈火の如く攻撃をしかける。",
         "Stats": {
             "HP": 17.5,
             "ATK": 18.0,
@@ -7566,8 +7606,8 @@ var _monster = {
     "3025010": {
         "_id": 3025010,
         "Key": "Monster_W3_Sunday_00_Config",
-        "Name": "\"Harmonious Choir\" The Great Septimus",
-        "Desc": "Dominicus, the wisher of the Harmonious Choir, is one of the many embodiments of Xipe the Harmony. Due to the interferences from the Order, his appearance is different from before. Materialized as the Hive Mind's response to wishes, the hymns he conducts can reshape the world and create new laws per the wishes, and all who made this wish will become the source of his power.",
+        "Name": "「ハルモニア聖歌隊」ディエス・ドミニ",
+        "Desc": "「ハルモニア聖歌隊」衆願のドミニクス、「調和」のシぺの数ある化身の1つ。「秩序」の干渉により、今までとは異なる姿で顕現した。人々の「思い」に対する答えとして、彼の指揮する賛歌は幾千万もの願いに沿って世界を作り変え、新たな法則を確立する。そして、すべての祈願者がその力の源となる。",
         "Stats": {
             "HP": 60.0,
             "ATK": 19.565279999999998,
@@ -7618,8 +7658,8 @@ var _monster = {
     "3025011": {
         "_id": 3025011,
         "Key": "Monster_W3_Sunday_01_Config",
-        "Name": "\"Harmonious Choir\" The Great Septimus",
-        "Desc": "Dominicus, the wisher of the Harmonious Choir, is one of the many embodiments of Xipe the Harmony. Due to the interferences from the Order, his appearance is different from before. Materialized as the Hive Mind's response to wishes, the hymns he conducts can reshape the world and create new laws per the wishes, and all who made this wish will become the source of his power.",
+        "Name": "「ハルモニア聖歌隊」ディエス・ドミニ",
+        "Desc": "「ハルモニア聖歌隊」衆願のドミニクス、「調和」のシぺの数ある化身の1つ。「秩序」の干渉により、今までとは異なる姿で顕現した。人々の「思い」に対する答えとして、彼の指揮する賛歌は幾千万もの願いに沿って世界を作り変え、新たな法則を確立する。そして、すべての祈願者がその力の源となる。",
         "Stats": {
             "HP": 60.0,
             "ATK": 19.565279999999998,
@@ -7659,8 +7699,8 @@ var _monster = {
     "3025012": {
         "_id": 3025012,
         "Key": "Monster_W3_Sunday_02_Config",
-        "Name": "\"Harmonious Choir\" The Great Septimus",
-        "Desc": "Dominicus, the wisher of the Harmonious Choir, is one of the many embodiments of Xipe the Harmony. Due to the interferences from the Order, his appearance is different from before. Materialized as the Hive Mind's response to wishes, the hymns he conducts can reshape the world and create new laws per the wishes, and all who made this wish will become the source of his power.",
+        "Name": "「ハルモニア聖歌隊」ディエス・ドミニ",
+        "Desc": "「ハルモニア聖歌隊」衆願のドミニクス、「調和」のシぺの数ある化身の1つ。「秩序」の干渉により、今までとは異なる姿で顕現した。人々の「思い」に対する答えとして、彼の指揮する賛歌は幾千万もの願いに沿って世界を作り変え、新たな法則を確立する。そして、すべての祈願者がその力の源となる。",
         "Stats": {
             "HP": 60.0,
             "ATK": 19.565279999999998,
@@ -7711,8 +7751,8 @@ var _monster = {
     "8001010": {
         "_id": 8001010,
         "Key": "Monster_XP_Minion01_00_Config",
-        "Name": "Flamespawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird emitting intense heat, burning everything in its path.",
+        "Name": "炎の造物",
+        "Desc": "裂界を彷徨う結晶体の元素、簡単な知能しか持っていない。その形はまるで高い熱量を発散する、激しく燃え盛る鳥のようだ。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -7747,8 +7787,8 @@ var _monster = {
     "8001020": {
         "_id": 8001020,
         "Key": "Monster_XP_Minion01_01_Config",
-        "Name": "Frostspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird releasing eerily low temperatures, freezing everything around it.",
+        "Name": "霜の造物",
+        "Desc": "裂界を彷徨う結晶体の元素、簡単な知能しか持っていない。その形はまるで低温を発散する、すべてを凍らせる鳥のようだ。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -7783,8 +7823,8 @@ var _monster = {
     "8001030": {
         "_id": 8001030,
         "Key": "Monster_XP_Minion03_00_Config",
-        "Name": "Mask of No Thought",
-        "Desc": "Victims of Fragmentum corrosion pieced together into one bizarre creature, their numb faces forming a sphere without thought or emotion. Any part that was once human has since vanished.",
+        "Name": "無想仮面",
+        "Desc": "裂界に侵蝕された被害者たちで繋ぎ合わされた怪奇な造物。朴訥な顔が羅列されており、思想もなく、情緒もなく、かつて人と呼ばれた部分は全て消え去った。",
         "Stats": {
             "HP": 1.0,
             "ATK": 18.0,
@@ -7821,8 +7861,8 @@ var _monster = {
     "8001040": {
         "_id": 8001040,
         "Key": "Monster_XP_Minion01_03_Config",
-        "Name": "Thunderspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird brimming with electricity, releasing thunderclaps in all directions.",
+        "Name": "雷の造物",
+        "Desc": "裂界を彷徨う結晶体の元素、簡単な知能しか持っていない。その形はまるで電気を纏い、稲妻を噴き出す鳥のようだ。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -7860,8 +7900,8 @@ var _monster = {
     "8001050": {
         "_id": 8001050,
         "Key": "Monster_XP_Minion01_02_Config",
-        "Name": "Windspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird engulfed in twisting winds, raging on like a tornado.",
+        "Name": "風の造物",
+        "Desc": "裂界を彷徨う結晶体の元素、簡単な知能しか持っていない。その形はまるで気流を纏い、疾風を翔ける鳥のようだ。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -7899,8 +7939,8 @@ var _monster = {
     "8002010": {
         "_id": 8002010,
         "Key": "Monster_XP_Minion02_00_Config",
-        "Name": "Imaginary Weaver",
-        "Desc": "Strange beings that do not belong to this world. Passing through countless barriers, they arrive from the other side of the vast, dark, starry sky. Their bodies are like diseased branches breaching into reality, using Imaginary power to twist reality at will.",
+        "Name": "虚数の葉を織る者",
+        "Desc": "この世に属さない怪異な生命体、黯淡な星空の彼方より、幾重もの帷幕を超えてやって来た。その身体はまるで病に患った枝葉が現実に突き出したように、虚数の力で現実を意のままに書き換える。",
         "Stats": {
             "HP": 1.9,
             "ATK": 18.0,
@@ -7938,8 +7978,8 @@ var _monster = {
     "8002040": {
         "_id": 8002040,
         "Key": "Monster_XP_Minion04_00_Config",
-        "Name": "Warp Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "次元プーマン",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -8008,8 +8048,8 @@ var _monster = {
     "8002050": {
         "_id": 8002050,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列プーマン",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -8043,8 +8083,8 @@ var _monster = {
     "8002051": {
         "_id": 8002051,
         "Key": "Monster_XP_Minion04_05_Config",
-        "Name": "Trot Prime",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "プー一郎",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -8078,8 +8118,8 @@ var _monster = {
     "8002052": {
         "_id": 8002052,
         "Key": "Monster_XP_Minion04_06_Config",
-        "Name": "Trot Deuce",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "プー次郎",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -8113,8 +8153,8 @@ var _monster = {
     "8002053": {
         "_id": 8002053,
         "Key": "Monster_XP_Minion04_07_Config",
-        "Name": "Trot Tri",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "プー三郎",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -8148,8 +8188,8 @@ var _monster = {
     "8002054": {
         "_id": 8002054,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列プーマン",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -8182,8 +8222,8 @@ var _monster = {
     "8002055": {
         "_id": 8002055,
         "Key": "Monster_XP_Minion04_05_Config",
-        "Name": "Trot Prime",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "プー一郎",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -8216,8 +8256,8 @@ var _monster = {
     "8002056": {
         "_id": 8002056,
         "Key": "Monster_XP_Minion04_06_Config",
-        "Name": "Trot Deuce",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "プー次郎",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -8250,8 +8290,8 @@ var _monster = {
     "8002057": {
         "_id": 8002057,
         "Key": "Monster_XP_Minion04_07_Config",
-        "Name": "Trot Tri",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "プー三郎",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -8284,8 +8324,8 @@ var _monster = {
     "8002058": {
         "_id": 8002058,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列プーマン",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -8318,8 +8358,8 @@ var _monster = {
     "8002059": {
         "_id": 8002059,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter (Rare)",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列プーマン（レア）",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -8352,8 +8392,8 @@ var _monster = {
     "8002060": {
         "_id": 8002060,
         "Key": "Monster_XP_Minion04_02_Config",
-        "Name": "Trotter of Destruction",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "壊滅プーマン",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -8391,8 +8431,8 @@ var _monster = {
     "8002061": {
         "_id": 8002061,
         "Key": "Monster_XP_Minion04_02_Config",
-        "Name": "Trotter of Destruction",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "壊滅プーマン",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -8426,8 +8466,8 @@ var _monster = {
     "8002070": {
         "_id": 8002070,
         "Key": "Monster_XP_Minion04_03_Config",
-        "Name": "Trotter of Abundance",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "豊穣プーマン",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 6.0,
             "ATK": 18.0,
@@ -8465,8 +8505,8 @@ var _monster = {
     "8002071": {
         "_id": 8002071,
         "Key": "Monster_XP_Minion04_03_Config",
-        "Name": "Trotter of Abundance",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "豊穣プーマン",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 6.0,
             "ATK": 18.0,
@@ -8500,8 +8540,8 @@ var _monster = {
     "8002080": {
         "_id": 8002080,
         "Key": "Monster_XP_Minion04_04_Config",
-        "Name": "Trotter of Preservation",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "存護プーマン",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 1.8,
             "ATK": 18.0,
@@ -8539,8 +8579,8 @@ var _monster = {
     "8002081": {
         "_id": 8002081,
         "Key": "Monster_XP_Minion04_04_Config",
-        "Name": "Trotter of Preservation",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "存護プーマン",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 1.8,
             "ATK": 18.0,
@@ -8580,8 +8620,8 @@ var _monster = {
     "8002082": {
         "_id": 8002082,
         "Key": "Monster_XP_Minion04_04_Config",
-        "Name": "Trotter of Preservation",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "存護プーマン",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 1.8,
             "ATK": 18.0,
@@ -8615,8 +8655,8 @@ var _monster = {
     "8002090": {
         "_id": 8002090,
         "Key": "Monster_XP_Minion04_08_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列プーマン",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -8649,8 +8689,8 @@ var _monster = {
     "8002091": {
         "_id": 8002091,
         "Key": "Monster_XP_Minion04_09_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列プーマン",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -8683,8 +8723,8 @@ var _monster = {
     "8002100": {
         "_id": 8002100,
         "Key": "Monster_XP_Minion04_05_Config",
-        "Name": "Trot Prime",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "プー一郎",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -8717,8 +8757,8 @@ var _monster = {
     "8002101": {
         "_id": 8002101,
         "Key": "Monster_XP_Minion04_06_Config",
-        "Name": "Trot Deuce",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "プー次郎",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -8751,8 +8791,8 @@ var _monster = {
     "8002102": {
         "_id": 8002102,
         "Key": "Monster_XP_Minion04_07_Config",
-        "Name": "Trot Tri",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "プー三郎",
+        "Desc": "群星に迷い込んだ異空間の生物。温かく、甘い、食べられない。生命の大半を、食べることと逃げることに費やす。出会うことは旅人の間で吉兆とされている。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -8785,8 +8825,8 @@ var _monster = {
     "8003010": {
         "_id": 8003010,
         "Key": "Monster_XP_Elite01_01_Config",
-        "Name": "Ice Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum brought by the Stellaron, it feeds upon this world's root structures to obtain energy. Its armor reflects the gloomy and profound starry sky.<br>In combat, the Ice Out of Space will freeze targets it touches.",
+        "Name": "宇宙からの氷",
+        "Desc": "この世界に属さない怪異なる生命体、星核がもたらした裂界より生まれ、世界の根に寄生しエネルギーを吸収する。その甲冑には暗き星空が映っている。<br>戦闘中、宇宙からの氷は容易に敵を凍結できる。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -8828,8 +8868,8 @@ var _monster = {
     "8003011": {
         "_id": 8003011,
         "Key": "Monster_XP_Elite01_01_Config_A",
-        "Name": "Ice Out of Space (Bug)",
-        "Desc": "A false projection produced by compromised codes. The original referent entity is an alien life form that was born out of the Fragmentum brought by a Stellaron and feeds on this world's energy. Its armor reflects the gloomy and profound starry sky.<br>In combat, the Ice Out of Space (Bug) will freeze targets it touches and delay their actions.",
+        "Name": "宇宙からの氷（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。この世界に属さない怪異なる生命体、星核がもたらした裂界より生まれ、世界の根に寄生しエネルギーを吸収する。その甲冑には暗き星空が映っている。<br>戦闘中、宇宙からの氷は容易に敵を凍結し、行動を遅延できる。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -8873,8 +8913,8 @@ var _monster = {
     "8003020": {
         "_id": 8003020,
         "Key": "Monster_XP_Elite01_00_Config",
-        "Name": "Blaze Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Name": "宇宙からの炎",
+        "Desc": "この世界に属さない怪異なる生命体、星核がもたらした裂界より生まれ、世界の根に寄生しエネルギーを吸収する。その甲冑には星のコアが燃える様が映っている。<br>戦闘中、宇宙からの炎は容易に敵を灰に燃やせる。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -8916,8 +8956,8 @@ var _monster = {
     "8003021": {
         "_id": 8003021,
         "Key": "Monster_XP_Elite01_00_Config_A",
-        "Name": "Blaze Out of Space (Bug)",
-        "Desc": "A false projection produced by compromised codes. The original referent entity is an alien life form that was born out of the Fragmentum brought by a Stellaron and feeds on this world's energy. Its armor carries the flames taken from the core of a star.<br>In combat, the Blaze Out of Space (Bug) will incinerate anything it touches.",
+        "Name": "宇宙からの炎（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。この世界に属さない怪異なる生命体を参考にしている。星核がもたらした裂界より生まれ、世界の根に寄生しエネルギーを吸収する。その甲冑には星のコアが燃える様が映っている。<br>戦闘中、宇宙からの炎（バグ）は容易に敵を灰に燃やせる。",
         "Stats": {
             "HP": 16.0,
             "ATK": 18.0,
@@ -8961,8 +9001,8 @@ var _monster = {
     "8003030": {
         "_id": 8003030,
         "Key": "Monster_XP_Elite02_00_Config",
-        "Name": "Guardian Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. This energy wanders around aimlessly, acting only when executing the will of its master.",
+        "Name": "守護者の影",
+        "Desc": "星核の力によって生み出された虚影、裂界の絶えず拡張する意思を執行している。<br>知的生命の欲求が裂界の中に投影され形成された生命エネルギー。まるで1粒の沙が貝の中で真珠となったようである。この力は、当てもなく辺りを彷徨い、主の意志を感じた時にやっとそれに従い行動する。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -9008,8 +9048,8 @@ var _monster = {
     "8003031": {
         "_id": 8003031,
         "Key": "Monster_XP_Elite02_00_Config",
-        "Name": "Guardian Shadow (Bug)",
-        "Desc": "A false projection produced by compromised codes. The original referent entity is a shadow manifested by the power of Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A physical manifestation of the desires of intelligent life in the Fragmentum, like a pearl created from a single grain of sand. This force wanders around aimlessly, acting only when executing the will of its master.",
+        "Name": "守護者の影（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。星核の力によって生み出された虚影を参考にしている。裂界の絶えず拡張する意思を執行している。<br>知的生命の欲求が裂界の中に投影され形成された生命エネルギー。まるで1粒の沙が貝の中で真珠となったようである。この力は、当てもなく辺りを彷徨い、主の意志を感じた時にやっとそれに従い行動する。",
         "Stats": {
             "HP": 13.0,
             "ATK": 18.0,
@@ -9054,8 +9094,8 @@ var _monster = {
     "8003040": {
         "_id": 8003040,
         "Key": "Monster_XP_Elite02_01_Config",
-        "Name": "Decaying Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. However, the desire that drove it has long since been twisted and distorted.",
+        "Name": "蚕食者の影",
+        "Desc": "星核の力によって生み出された虚影、裂界の絶えず拡張する意思を執行している。<br>知的生命の欲求が裂界の中に投影され形成された生命エネルギー。まるで1粒の沙が貝の中で真珠となったようである。それの原動力となる欲望はとっくに、歪み、ぼやけている。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -9097,8 +9137,8 @@ var _monster = {
     "8003041": {
         "_id": 8003041,
         "Key": "Monster_XP_Elite02_01_Config_A",
-        "Name": "Decaying Shadow (Bug)",
-        "Desc": "A false projection produced by compromised codes. The original referent entity is a shadow manifested by the power of Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A physical embodiment of the desires of intelligent life in the Fragmentum, like a pearl created from a single grain of sand. However, its purpose has long since been twisted and distorted.",
+        "Name": "蚕食者の影（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。星核の力によって生み出された虚影を参考にしている。裂界の絶えず拡張する意思を執行している。<br>知的生命の欲求が裂界の中に投影され形成された生命エネルギー。まるで1粒の沙が貝の中で真珠となったようである。それの原動力となる欲望はとっくに、歪み、ぼやけている。",
         "Stats": {
             "HP": 13.0,
             "ATK": 18.0,
@@ -9142,8 +9182,8 @@ var _monster = {
     "8003042": {
         "_id": 8003042,
         "Key": "Monster_XP_Elite02_01_Config",
-        "Name": "Decaying Shadow",
-        "Desc": "A shadow manifested by the power of Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A physical embodiment of the desires of intelligent life in the Fragmentum, like a pearl created from a single grain of sand. However, its purpose has long been twisted and distorted.",
+        "Name": "蚕食者の影",
+        "Desc": "星核の力によって生み出された虚影、裂界の絶えず拡張する意思を執行している。<br>知的生命の欲求が裂界の中に投影され形成された生命エネルギー。まるで1粒の沙が貝の中で真珠となったようである。それの原動力となる欲望はとっくに、歪み、ぼやけている。",
         "Stats": {
             "HP": 8.0,
             "ATK": 18.0,
@@ -9187,8 +9227,8 @@ var _monster = {
     "8003050": {
         "_id": 8003050,
         "Key": "Monster_AML_Elite01_01_Config",
-        "Name": "Stormbringer",
-        "Desc": "Monsters that have experienced corrosion as the Fragmentum expanded. They now have a more nimble way of fighting after the source of their power mutated.<br>Stormbringers utilize the power of the wind to aid them in battle, enabling them to fire arrows more rapidly.",
+        "Name": "ストーム",
+        "Desc": "裂界拡大の途中で侵蝕されたモンスター、力の源が変異した後、より柔軟な戦闘スタイルを得た。<br>ストームは風の力を利用して戦いを有利に進め、追い風に乗った迅速な矢を放つ。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -9230,8 +9270,8 @@ var _monster = {
     "8003051": {
         "_id": 8003051,
         "Key": "Monster_AML_Elite01_01_Config_A",
-        "Name": "Stormbringer (Bug)",
-        "Desc": "A false projection produced by compromised codes. The referenced entity is a monster that underwent corrosion in the expanse of the Fragmentum. It has developed a more agile fighting style ever since its original form became distorted.<br>The Stormbringer utilizes the power of the wind to its advantage in battle, enabling it to fire arrows more rapidly. It can also summon Windspawn to aid in combat.",
+        "Name": "ストーム（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。裂界拡大の途中で侵蝕されたモンスターを参考にしている。力の源が変異した後、より柔軟な戦闘スタイルを得た。<br>ストームは風の力を利用して戦いを有利に進め、追い風に乗った迅速な矢を放つ。そして戦闘中に風の造物を召喚し、共に戦う。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -9276,8 +9316,8 @@ var _monster = {
     "8003052": {
         "_id": 8003052,
         "Key": "Monster_AML_Elite01_01_Tutorial_Config",
-        "Name": "Stormbringer",
-        "Desc": "Monsters that have experienced corrosion as the Fragmentum expanded. They now have a more nimble way of fighting after the source of their power mutated.<br>Stormbringers utilize the power of the wind to aid them in battle, enabling them to fire arrows more rapidly.",
+        "Name": "ストーム",
+        "Desc": "裂界拡大の途中で侵蝕されたモンスター、力の源が変異した後、より柔軟な戦闘スタイルを得た。<br>ストームは風の力を利用して戦いを有利に進め、追い風に乗った迅速な矢を放つ。",
         "Stats": {
             "HP": 9.5,
             "ATK": 18.0,
@@ -9317,8 +9357,8 @@ var _monster = {
     "8011010": {
         "_id": 8011010,
         "Key": "Monster_AML_Minion01_00_Config",
-        "Name": "Baryon",
-        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Baryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Name": "バリオン",
+        "Desc": "「反物質レギオン」が反粒子消散による対消滅を防ぐために、作った「バリオン」と「反バリオン」と呼ばれる持ち運び型の小型イオントラップ。<br>「バリオン」は基本的な知能を有し、戦場では「ヴォイドレンジャー」の意志と召喚に反応でき、道を切り開く。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -9350,8 +9390,8 @@ var _monster = {
     "8011020": {
         "_id": 8011020,
         "Key": "Monster_AML_Minion01_01_Config",
-        "Name": "Antibaryon",
-        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Antibaryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Name": "反バリオン",
+        "Desc": "「反物質レギオン」が反粒子消散による対消滅を防ぐために、作った「バリオン」と「反バリオン」と呼ばれる持ち運び型の小型イオントラップ。<br>「反バリオン」は基本的な知能を有し、戦場では「ヴォイドレンジャー」の意志と召喚に反応でき、道を切り開く。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -9383,8 +9423,8 @@ var _monster = {
     "8012010": {
         "_id": 8012010,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "ヴォイドレンジャー・略奪",
+        "Desc": "未だ死に絶えていない戦士が「戦争洪炉」の再鋳造によって「壊滅」という名の力を獲得した姿。反物質は彼らの残躯を満たし、負粒子がその体内で震えている。<br>「反物質レギオン」の基本作戦ユニット、「壊滅」の意志の具現化。破壊的な本能のままに行動し、強烈な攻撃性を持つ。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -9421,8 +9461,8 @@ var _monster = {
     "8012020": {
         "_id": 8012020,
         "Key": "Monster_AML_Minion03_00_Config",
-        "Name": "Voidranger: Distorter",
-        "Desc": "A Voidranger that has successfully survived particle annihilation, the positive and negative particles in its body have temporarily achieved a strange balance, granting them more power than ordinary reavers.<br>Basic combat units of the Antimatter Legion. They possess some intelligence and are able to control reavers within a small surrounding area.",
+        "Name": "ヴォイドレンジャー・改ざん",
+        "Desc": "対消滅の反応を耐え抜いた「ヴォイドレンジャー」、プラスとマイナスの粒子が奇妙な形態で体内にて短時間の均衡を保ち、「略奪者」以上の特殊な力を持つ。<br>「反物質レギオン」の基本作戦ユニット、知性を有し、狭い範囲で「略奪者」の行動を制御できる。",
         "Stats": {
             "HP": 1.8,
             "ATK": 18.0,
@@ -9458,8 +9498,8 @@ var _monster = {
     "8012021": {
         "_id": 8012021,
         "Key": "Monster_AML_Minion03_00_Config",
-        "Name": "Voidranger: Distorter",
-        "Desc": "A Voidranger that has successfully survived particle annihilation, the positive and negative particles in its body have temporarily achieved a strange balance, granting them more power than ordinary reavers.<br>Basic combat units of the Antimatter Legion. They possess some intelligence and are able to control reavers within a small surrounding area.",
+        "Name": "ヴォイドレンジャー・改ざん",
+        "Desc": "対消滅の反応を耐え抜いた「ヴォイドレンジャー」、プラスとマイナスの粒子が奇妙な形態で体内にて短時間の均衡を保ち、「略奪者」以上の特殊な力を持つ。<br>「反物質レギオン」の基本作戦ユニット、知性を有し、狭い範囲で「略奪者」の行動を制御できる。",
         "Stats": {
             "HP": 1.8,
             "ATK": 18.0,
@@ -9494,8 +9534,8 @@ var _monster = {
     "8012030": {
         "_id": 8012030,
         "Key": "Monster_AML_Minion04_00_Config",
-        "Name": "Voidranger: Eliminator",
-        "Desc": "Bodies that continued to be corroded by the Fragmentum after death. While their vital signs have changed, they continue to carry out their orders to eliminate.<br>Voidranger: Eliminators will mark enemies they hit, causing them to take extra damage when attacked.",
+        "Name": "ヴォイドレンジャー・抹消",
+        "Desc": "死亡後、裂界に侵蝕された亡骸、異質なバイタルサインを発しているが、生前と変わらず抹消命令を執行している。<br>ヴォイドレンジャー・抹消は攻撃が命中した味方をマークする、マークされたターゲットは攻撃されるとさらにダメージを受ける。",
         "Stats": {
             "HP": 2.1,
             "ATK": 18.0,
@@ -9532,8 +9572,8 @@ var _monster = {
     "8012140": {
         "_id": 8012140,
         "Key": "Monster_AML_Boss_00_Part1_Config",
-        "Name": "Disaster's Right Hand",
-        "Desc": "Only the echoes of pain remain on the devastated earth — the march of the end times.<br>Disaster's Right Hand is adept at drawing upon Imaginary power to create large-scale attacks.",
+        "Name": "厄災の右手",
+        "Desc": "災厄に見舞われた大地に残るのは苦痛の反響だけ、それこそ終末にあるべき進行曲。<br>厄災の右手は虚数属性の広範囲攻撃を行う。",
         "Stats": {
             "HP": 5.0,
             "ATK": 18.0,
@@ -9574,8 +9614,8 @@ var _monster = {
     "8012142": {
         "_id": 8012142,
         "Key": "Monster_AML_Boss_00_Part3_Config",
-        "Name": "Dawn's Left Hand",
-        "Desc": "At the last dawn before the end, even the bright and clear morning sun will tremble and cower away.<br>Dawn's Left Hand is adept at drawing upon Quantum power to launch attacks at single targets.",
+        "Name": "黎明の左手",
+        "Desc": "終末が降臨する前の最後の黎明、明潔な朝日も怯え慄きひっそりと退場する。<br>黎明の左手は量子属性の単体攻撃を行う。",
         "Stats": {
             "HP": 5.0,
             "ATK": 18.0,
@@ -9615,8 +9655,8 @@ var _monster = {
     "8012143": {
         "_id": 8012143,
         "Key": "Monster_AML_Boss_00_Part1_Config",
-        "Name": "Disaster's Right Hand",
-        "Desc": "Only the echoes of pain remain on the devastated earth — the march of the end times.<br>Disaster's Right Hand is adept at drawing upon Imaginary power to create large-scale attacks.",
+        "Name": "厄災の右手",
+        "Desc": "災厄に見舞われた大地に残るのは苦痛の反響だけ、それこそ終末にあるべき進行曲。<br>厄災の右手は虚数属性の広範囲攻撃を行う。",
         "Stats": {
             "HP": 4.0,
             "ATK": 14.4,
@@ -9648,8 +9688,8 @@ var _monster = {
     "8012145": {
         "_id": 8012145,
         "Key": "Monster_AML_Boss_00_Part3_Config",
-        "Name": "Dawn's Left Hand",
-        "Desc": "At the last dawn before the end, even the bright and clear morning sun will tremble and cower away.<br>Dawn's Left Hand is adept at drawing upon Quantum power to launch attacks at single targets.",
+        "Name": "黎明の左手",
+        "Desc": "終末が降臨する前の最後の黎明、明潔な朝日も怯え慄きひっそりと退場する。<br>黎明の左手は量子属性の単体攻撃を行う。",
         "Stats": {
             "HP": 4.0,
             "ATK": 14.4,
@@ -9681,8 +9721,8 @@ var _monster = {
     "8012200": {
         "_id": 8012200,
         "Key": "Monster_W2_HuanlongPart_00_Config",
-        "Name": "Abundance Lotus",
-        "Desc": "A phantom flower that blooms without roots and forms out of thin air. Phantylia used the Ambrosial Arbor as her host to forge a physical body and to touch upon Abundance's authority.",
+        "Name": "豊穣の玄蓮",
+        "Desc": "根無し然れど自ずと開き、拠り所もなく生まれた幻の花。幻朧は「建木」に身を委ね、肉身を錬成した、そして彼女は豊穣の権能にも触れた。",
         "Stats": {
             "HP": 1.35,
             "ATK": 18.0,
@@ -9718,8 +9758,8 @@ var _monster = {
     "8012201": {
         "_id": 8012201,
         "Key": "Monster_W2_HuanlongPart_02_Config",
-        "Name": "Abundance Lotus",
-        "Desc": "A phantom flower that blooms without roots and forms out of thin air. Phantylia used the Ambrosial Arbor as her host to forge a physical body and to touch upon Abundance's authority.",
+        "Name": "豊穣の玄蓮",
+        "Desc": "根無し然れど自ずと開き、拠り所もなく生まれた幻の花。幻朧は「建木」に身を委ね、肉身を錬成した、そして彼女は豊穣の権能にも触れた。",
         "Stats": {
             "HP": 1.35,
             "ATK": 18.0,
@@ -9755,8 +9795,8 @@ var _monster = {
     "8012202": {
         "_id": 8012202,
         "Key": "Monster_W2_HuanlongPart_00_Config",
-        "Name": "Abundance Lotus",
-        "Desc": "A phantom flower that blooms without roots and forms out of thin air. Phantylia used the Ambrosial Arbor as her host to forge a physical body and to touch upon Abundance's authority.",
+        "Name": "豊穣の玄蓮",
+        "Desc": "根無し然れど自ずと開き、拠り所もなく生まれた幻の花。幻朧は「建木」に身を委ね、肉身を錬成した、そして彼女は豊穣の権能にも触れた。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -9793,8 +9833,8 @@ var _monster = {
     "8012203": {
         "_id": 8012203,
         "Key": "Monster_W2_HuanlongPart_02_Config",
-        "Name": "Abundance Lotus",
-        "Desc": "A phantom flower that blooms without roots and forms out of thin air. Phantylia used the Ambrosial Arbor as her host to forge a physical body and to touch upon Abundance's authority.",
+        "Name": "豊穣の玄蓮",
+        "Desc": "根無し然れど自ずと開き、拠り所もなく生まれた幻の花。幻朧は「建木」に身を委ね、肉身を錬成した、そして彼女は豊穣の権能にも触れた。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -9831,8 +9871,8 @@ var _monster = {
     "8012210": {
         "_id": 8012210,
         "Key": "Monster_W2_HuanlongPart_01_Config",
-        "Name": "Destruction Lotus",
-        "Desc": "A phantom flower that blooms without root and forms out of thin air. Phantylia used the Ambrosial Arbor as her host to forge a physical body, yet never let go of Destruction's authority.",
+        "Name": "破滅の玄蓮",
+        "Desc": "根無し然れど自ずと開き、拠り所もなく生まれた幻の花。幻朧は「建木」に身を委ね、肉身を錬成した。だが彼女は壊滅の権能を手放していない。",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -9877,8 +9917,8 @@ var _monster = {
     "8012211": {
         "_id": 8012211,
         "Key": "Monster_W2_HuanlongPart_03_Config",
-        "Name": "Destruction Lotus",
-        "Desc": "A phantom flower that blooms without root and forms out of thin air. Phantylia used the Ambrosial Arbor as her host to forge a physical body, yet never let go of Destruction's authority.",
+        "Name": "破滅の玄蓮",
+        "Desc": "根無し然れど自ずと開き、拠り所もなく生まれた幻の花。幻朧は「建木」に身を委ね、肉身を錬成した。だが彼女は壊滅の権能を手放していない。",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -9923,8 +9963,8 @@ var _monster = {
     "8012212": {
         "_id": 8012212,
         "Key": "Monster_W2_HuanlongPart_01_Config",
-        "Name": "Destruction Lotus",
-        "Desc": "A phantom flower that blooms without root and forms out of thin air. Phantylia used the Ambrosial Arbor as her host to forge a physical body, yet never let go of Destruction's authority.",
+        "Name": "破滅の玄蓮",
+        "Desc": "根無し然れど自ずと開き、拠り所もなく生まれた幻の花。幻朧は「建木」に身を委ね、肉身を錬成した。だが彼女は壊滅の権能を手放していない。",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -9970,8 +10010,8 @@ var _monster = {
     "8012213": {
         "_id": 8012213,
         "Key": "Monster_W2_HuanlongPart_03_Config",
-        "Name": "Destruction Lotus",
-        "Desc": "A phantom flower that blooms without root and forms out of thin air. Phantylia used the Ambrosial Arbor as her host to forge a physical body, yet never let go of Destruction's authority.",
+        "Name": "破滅の玄蓮",
+        "Desc": "根無し然れど自ずと開き、拠り所もなく生まれた幻の花。幻朧は「建木」に身を委ね、肉身を錬成した。だが彼女は壊滅の権能を手放していない。",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -10017,8 +10057,8 @@ var _monster = {
     "8013010": {
         "_id": 8013010,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "ヴォイドレンジャー・蹂躙",
+        "Desc": "「反物質レギオン」が「戦争洪炉」で戦士と古獣の残片を鋳造して融合させた産物。<br> 数は比較的少ないが、戦士の知性と古獣の強さと機動力を併せ持ち、そのいななきは大量のヴォイドレンジャーを呼び寄せることができる。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -10058,8 +10098,8 @@ var _monster = {
     "8013011": {
         "_id": 8013011,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Voidranger: Trampler (Bug)",
-        "Desc": "A false projection produced by compromised codes. The referenced entity is a product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon many Voidrangers.",
+        "Name": "ヴォイドレンジャー・蹂躙（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。「反物質レギオン」が「戦争洪炉」で戦士と古獣の残片を鋳造して融合させた産物を参考にしている。<br>数は比較的少ないが、戦士の知性と古獣の強さと機動力を併せ持ち、そのいななきは大量のヴォイドレンジャーを呼び寄せることができる。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -10099,8 +10139,8 @@ var _monster = {
     "8013012": {
         "_id": 8013012,
         "Key": "Monster_AML_Elite01_00_Config_N2",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "ヴォイドレンジャー・蹂躙",
+        "Desc": "「反物質レギオン」が「戦争洪炉」で戦士と古獣の残片を鋳造して融合させた産物。<br> 数は比較的少ないが、戦士の知性と古獣の強さと機動力を併せ持ち、そのいななきは大量のヴォイドレンジャーを呼び寄せることができる。",
         "Stats": {
             "HP": 9.0,
             "ATK": 18.0,
@@ -10138,8 +10178,8 @@ var _monster = {
     "8013013": {
         "_id": 8013013,
         "Key": "Monster_AML_Elite01_00_Tutorial_Config",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "ヴォイドレンジャー・蹂躙",
+        "Desc": "「反物質レギオン」が「戦争洪炉」で戦士と古獣の残片を鋳造して融合させた産物。<br> 数は比較的少ないが、戦士の知性と古獣の強さと機動力を併せ持ち、そのいななきは大量のヴォイドレンジャーを呼び寄せることができる。",
         "Stats": {
             "HP": 9.64997,
             "ATK": 18.0,
@@ -10178,8 +10218,8 @@ var _monster = {
     "8013141": {
         "_id": 8013141,
         "Key": "Monster_AML_Boss_00_Part2_Config",
-        "Name": "Antimatter Engine",
-        "Desc": "The ultimate embodiment of power. The form of the energy that accumulates behind it remains unknown.<br>The Antimatter Engine will grant energy to other enemies and enhance their abilities.",
+        "Name": "反物質エンジン",
+        "Desc": "力の根源を象徴する極致の化身、それが持つエネルギーの形式はまだ解明されていない。<br>反物質エンジンは他の敵にエネルギーを供給し、それらのスキルを強化する。",
         "Stats": {
             "HP": 9.4,
             "ATK": 18.0,
@@ -10224,8 +10264,8 @@ var _monster = {
     "8013144": {
         "_id": 8013144,
         "Key": "Monster_AML_Boss_00_Part2_Config",
-        "Name": "Antimatter Engine",
-        "Desc": "The ultimate embodiment of power. The form of the energy that accumulates behind it remains unknown.<br>The Antimatter Engine will grant energy to other enemies and enhance their abilities.",
+        "Name": "反物質エンジン",
+        "Desc": "力の根源を象徴する極致の化身、それが持つエネルギーの形式はまだ解明されていない。<br>反物質エンジンは他の敵にエネルギーを供給し、それらのスキルを強化する。",
         "Stats": {
             "HP": 6.75,
             "ATK": 14.4,
@@ -10266,8 +10306,8 @@ var _monster = {
     "8015010": {
         "_id": 8015010,
         "Key": "Monster_AML_Boss_00_Config",
-        "Name": "Doomsday Beast",
-        "Desc": "Using fragments of the Dusk Leviathan as the foundation, and the weeping bones of thousands of the dead in the Warforge as the agent, the Antimatter Legion cast the Doomsday Beast. The resentful spirits' senseless obsession turns into a tangible hand, and the shadow of the old disaster conceals the heavens. The Doomsday Beast detains the will of all beings that are not at ease and have yet to die. Anger, mourning, or delusional joy — all is revealed, and all evil eagerly throb. The Doomsday Beast's core is a dark matter engine.",
+        "Name": "終末獣",
+        "Desc": "「反物質レギオン」が黄昏古獣の残片を基に、「戦争洪炉」の幾万もの死者の恨みと悲しみで鍛え上げた「終末獣」の1種。怨霊の執念は形ある手となり、古い災厄の影は天を覆う尾に凝縮された。「終末獣」は、解放されることもなく、死ぬこともないすべての存在の意志を縛った。憤怒、悲歎、狂喜——混乱が明らかになった時、すべての悪が動く。「終末獣」のコアは1つの暗黒物質を動力とするエンジンである。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -10301,8 +10341,8 @@ var _monster = {
     "8015011": {
         "_id": 8015011,
         "Key": "Monster_AML_Boss_00_Config",
-        "Name": "Doomsday Beast",
-        "Desc": "Using fragments of the Dusk Leviathan as the foundation, and the weeping bones of thousands of the dead in the Warforge as the agent, the Antimatter Legion cast the Doomsday Beast. The resentful spirits' senseless obsession turns into a tangible hand, and the shadow of the old disaster conceals the heavens. The Doomsday Beast detains the will of all beings that are not at ease and have yet to die. Anger, mourning, or delusional joy — all is revealed, and all evil eagerly throb. The Doomsday Beast's core is a dark matter engine.",
+        "Name": "終末獣",
+        "Desc": "「反物質レギオン」が黄昏古獣の残片を基に、「戦争洪炉」の幾万もの死者の恨みと悲しみで鍛え上げた「終末獣」の1種。怨霊の執念は形ある手となり、古い災厄の影は天を覆う尾に凝縮された。「終末獣」は、解放されることもなく、死ぬこともないすべての存在の意志を縛った。憤怒、悲歎、狂喜——混乱が明らかになった時、すべての悪が動く。「終末獣」のコアは1つの暗黒物質を動力とするエンジンである。",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -10337,7 +10377,7 @@ var _monster = {
     "8015020": {
         "_id": 8015020,
         "Key": "Monster_W2_Huanlong_00_Config_A",
-        "Name": "Phantylia the Undying",
+        "Name": "不死の神実・幻朧",
         "Desc": "...",
         "Stats": {
             "HP": 13.0,
@@ -10393,7 +10433,7 @@ var _monster = {
     "8015021": {
         "_id": 8015021,
         "Key": "Monster_W2_Huanlong_00_Config",
-        "Name": "Phantylia the Undying",
+        "Name": "不死の神実・幻朧",
         "Desc": "...",
         "Stats": {
             "HP": 13.0,
@@ -10448,8 +10488,8 @@ var _monster = {
     "8022010": {
         "_id": 8022010,
         "Key": "Monster_SW_Minion01_00_Config",
-        "Name": "Juvenile Sting",
-        "Desc": "The youngling of a True Sting. Based on their growth stage, young True Stings can be further divided into Juvenile Stings and Lesser Stings.",
+        "Name": "幼蟄虫",
+        "Desc": "真蟄虫の幼体。「真蟄虫」の幼体は成長の程度によって「幼蟄虫」と「次蟄虫」に分けられる。",
         "Stats": {
             "HP": 2.25,
             "ATK": 18.0,
@@ -10490,8 +10530,8 @@ var _monster = {
     "8022020": {
         "_id": 8022020,
         "Key": "Monster_SW_Minion01_01_Config",
-        "Name": "Lesser Sting",
-        "Desc": "The youngling of a True Sting. Based on their growth stage, young True Stings can be further divided into Juvenile Stings and Lesser Stings.",
+        "Name": "次蟄虫",
+        "Desc": "真蟄虫の幼体。「真蟄虫」の幼体は成長の程度によって「幼蟄虫」と「次蟄虫」に分けられる。",
         "Stats": {
             "HP": 3.15,
             "ATK": 18.0,
@@ -10533,8 +10573,8 @@ var _monster = {
     "8022030": {
         "_id": 8022030,
         "Key": "Monster_SW_Minion01_02_Config",
-        "Name": "Gnaw Sting",
-        "Desc": "A subspecies of Stings that underwent mutations during reproduction, adept at using quantum toxins in their mandibles to corrode away the bodies of their prey.",
+        "Name": "蝕蟄虫",
+        "Desc": "繁殖中に変異を起こした蟄虫の亜種。量子毒素を含む顎で獲物の身体を蝕むのが得意である。",
         "Stats": {
             "HP": 2.25,
             "ATK": 18.0,
@@ -10567,8 +10607,8 @@ var _monster = {
     "8024010": {
         "_id": 8024010,
         "Key": "Monster_SW_Boss_00_Config",
-        "Name": "Swarm: True Sting (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is a mature True Sting. Sir Duroy, a member of the Intelligentsia Guild, explored the starry seas and authored the thirty-volume of the <i>Chronicles of Interdimensional Insects</i>. The book provides detailed records of over a dozen confirmed species of lepisma and countless subspecies spanning across the stars.",
+        "Name": "スウォーム・真蟄虫（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。成熟体の真蟄虫を参考としている。博識学会のデュロワ士爵は星海を漫遊し、 30 巻からなる『諸界異虫記』を書いた。これまで確認された十数種類の物を食い荒らす虫の種類および星系間に存在する数えきれないほどの亜種が記されている。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -10619,8 +10659,8 @@ var _monster = {
     "8024011": {
         "_id": 8024011,
         "Key": "Monster_SW_Boss_00_Normal_Config",
-        "Name": "Swarm: True Sting",
-        "Desc": "Mature True Sting. Sir Duroy, a member of the Intelligentsia Guild, explored the starry seas and authored the thirty-volume of the <i>Chronicles of Interdimensional Insects</i>. The book provides detailed records of over a dozen confirmed species of lepisma and countless subspecies spanning across the stars.",
+        "Name": "スウォーム・真蟄虫",
+        "Desc": "成熟体の真蟄虫。博識学会のデュロワ士爵は星海を漫遊し、 30 巻からなる『諸界異虫記』を書いた。これまで確認された十数種類の物を食い荒らす虫の種類および星系間に存在する数えきれないほどの亜種が記されている。",
         "Stats": {
             "HP": 18.0,
             "ATK": 18.0,
@@ -10668,8 +10708,8 @@ var _monster = {
     "8024012": {
         "_id": 8024012,
         "Key": "Monster_SW_Boss_00_Config",
-        "Name": "Swarm: True Sting (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is a mature True Sting. Sir Duroy, a member of the Intelligentsia Guild, explored the starry seas and authored the thirty-volume of the <i>Chronicles of Interdimensional Insects</i>. The book provides detailed records of over a dozen confirmed species of lepisma and countless subspecies spanning across the stars.",
+        "Name": "スウォーム・真蟄虫（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。成熟体の真蟄虫を参考としている。博識学会のデュロワ士爵は星海を漫遊し、 30 巻からなる『諸界異虫記』を書いた。これまで確認された十数種類の物を食い荒らす虫の種類および星系間に存在する数えきれないほどの亜種が記されている。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -10715,8 +10755,8 @@ var _monster = {
     "8025010": {
         "_id": 8025010,
         "Key": "Monster_SW_Boss_01_Config",
-        "Name": "Starcrusher Swarm King: Skaracabaz (Synthetic)",
-        "Desc": "The replica of the Emanator of Propagation cultivated by Ruan Mei, briefly manifesting in the world in an incomplete form. Its original form is a giant lepisma that inherited the mandibles of the Imperator Insectorum. It can collect in its mouthparts the death ray that fragmented celestial bodies, and make shattered stars incubators for procreating offspring. It was once one of the nightmares across multiple worlds during the Swarm Disaster.",
+        "Name": "砕星王虫・スキャラカバズ（模造）",
+        "Desc": "ルアン・メェイが育てた「繁殖」の使令の複製体。欠けた姿でこの世界にしばし出現した。原型は蟲の王の顎を継承した巨大な蟲。口器に天体を引き裂く死の光を集め、砕いた星を子孫を育てる温床とする。かつては宇宙の蝗害における諸界の悪夢の1つであった。",
         "Stats": {
             "HP": 24.0,
             "ATK": 18.0,
@@ -10760,8 +10800,8 @@ var _monster = {
     "8032010": {
         "_id": 8032010,
         "Key": "Monster_W1_Soldier02_01_Config",
-        "Name": "Grunt: Field Personnel",
-        "Desc": "An Interastral Peace Corporation grunt worker whose job mainly deals with shady \"business oversights.\" With a meager salary, the only lodging they can afford is a shared room on one of the IPC's enterprise ships.",
+        "Name": "平社員・外勤",
+        "Desc": "「スターピースカンパニー」の平社員。主に表に出ない「業務の漏れ」を処理するのが仕事である。給料は高くないため、カンパニー傘下の企業艦でシェアハウスするしかない。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -10798,8 +10838,8 @@ var _monster = {
     "8032020": {
         "_id": 8032020,
         "Key": "Monster_W1_Soldier01_04_Config",
-        "Name": "Grunt: Security Personnel",
-        "Desc": "An Interastral Peace Corporation grunt worker whose job mainly involves maintaining order in locations ruled by the IPC. With a meager salary, the only lodging they can afford is a shared room on one of the IPC's enterprise ships.",
+        "Name": "平社員・警備",
+        "Desc": "「スターピースカンパニー」の平社員。主にカンパニーの管轄地域の治安や秩序を維持するのが仕事である。給料は高くないため、カンパニー傘下の企業艦でシェアハウスするしかない。",
         "Stats": {
             "HP": 2.2,
             "ATK": 18.0,
@@ -10836,8 +10876,8 @@ var _monster = {
     "8032030": {
         "_id": 8032030,
         "Key": "Monster_W3_AventurinePart_00_Config",
-        "Name": "\"All or Nothing\"",
-        "Desc": "A game die metamorphosed from the \"Aventurine of Stratagems,\" which shall decide the gamblers' destiny in the Gamble.",
+        "Name": "「オール・オア・ナッシング」",
+        "Desc": "「博戯の砂金石」が化した博戯のサイコロ。賭けのステージで、博徒たちの運命を裁断する。",
         "Stats": {
             "HP": 0.5,
             "ATK": 18.0,
@@ -10860,8 +10900,8 @@ var _monster = {
     "8032031": {
         "_id": 8032031,
         "Key": "Monster_W3_AventurinePart_00_Config_RL",
-        "Name": "\"All or Nothing\"",
-        "Desc": "A game die metamorphosed from the \"Aventurine of Stratagems,\" which shall decide the gamblers' destiny in the Gamble.",
+        "Name": "「オール・オア・ナッシング」",
+        "Desc": "「博戯の砂金石」が化した博戯のサイコロ。賭けのステージで、博徒たちの運命を裁断する。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -10885,8 +10925,8 @@ var _monster = {
     "8032032": {
         "_id": 8032032,
         "Key": "Monster_W3_AventurinePart_01_Config_RL",
-        "Name": "\"All or Nothing\"",
-        "Desc": "A game die metamorphosed from the \"Aventurine of Stratagems,\" which shall decide the gamblers' destiny in the Gamble.",
+        "Name": "「オール・オア・ナッシング」",
+        "Desc": "「博戯の砂金石」が化した博戯のサイコロ。賭けのステージで、博徒たちの運命を裁断する。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -10909,8 +10949,8 @@ var _monster = {
     "8033010": {
         "_id": 8033010,
         "Key": "Monster_W1_Mecha03_02_Config",
-        "Name": "Senior Staff: Team Leader",
-        "Desc": "An Interastral Peace Corporation senior staff member with a minimal rank of project team leader. The mech they drive belongs to the IPC. If damaged, its repair fees have to be paid out-of-pocket. With a half-decent salary, they can at least afford to rent a one-bedroom apartment on one of the IPC's enterprise ships.",
+        "Name": "ベテラン社員・チームリーダー",
+        "Desc": "「スターピースカンパニー」のベテラン社員。階級は少なくともプロジェクトチームのリーダー程度はある。操縦しているメカは公有財産で、壊したら自費で弁償しなければならない。給料はまあまあで、カンパニー傘下の企業艦に1LDKの物件を借りられる。",
         "Stats": {
             "HP": 16.0,
             "ATK": 18.0,
@@ -10951,8 +10991,8 @@ var _monster = {
     "8033011": {
         "_id": 8033011,
         "Key": "Monster_W1_Mecha03_02_Config_RLElite",
-        "Name": "Senior Staff: Team Leader (Bug)",
-        "Desc": "A false projection produced by compromised codes. The original reference entity is an Interastral Peace Corporation senior staff member with a minimal rank of project team leader. The mech they drive belongs to the IPC. If damaged, its repair fees have to be paid out-of-pocket. With a half-decent salary, they can at least afford to rent a one-bedroom apartment on one of the IPC's enterprise ships.",
+        "Name": "ベテラン社員・チームリーダー（バグ）",
+        "Desc": "コードが影響を受けた後、バグってしまった投影。「スターピースカンパニー」のベテラン社員を参考にしており。階級は少なくともプロジェクトチームのリーダー程度はある。操縦しているメカは公有財産で、壊したら自費で弁償しなければならない。給料はまあまあで、カンパニー傘下の企業艦に1LDKの物件を借りられる。",
         "Stats": {
             "HP": 19.0,
             "ATK": 18.0,
@@ -10994,8 +11034,8 @@ var _monster = {
     "8034010": {
         "_id": 8034010,
         "Key": "Monster_W3_Aventurine_00_Config",
-        "Name": "Ten Stonehearts: Aventurine of Stratagems",
-        "Desc": "A senior manager in the IPC Strategic Investment Department and one of the Ten Stonehearts. Using his Cornerstone, he obtained a share of the authority of an Emanator of Preservation. He throws his own body into the game as a die, ready to face death in order to walk away alive.",
+        "Name": "「十の石心」博戯の砂金石",
+        "Desc": "スターピースカンパニー「戦略投資部」の高級幹部であり、「十の石心」の1人。基石を通して「存護」の使令の権能を手に入れた。その身をダイスとして、死地に立ちながら生を手にする。",
         "Stats": {
             "HP": 24.0,
             "ATK": 18.0,
@@ -11038,8 +11078,8 @@ var _monster = {
     "8034011": {
         "_id": 8034011,
         "Key": "Monster_W3_Aventurine_00_Config_RL",
-        "Name": "Ten Stonehearts: Aventurine of Stratagems (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is a senior manager in the IPC Strategic Investment Department and one of the Ten Stonehearts. Using his Cornerstone, he obtained a share of the authority of an Emanator of Preservation. He throws his own body into the game as a die, ready to face death in order to walk away alive.",
+        "Name": "「十の石心」博戯の砂金石（スペック）",
+        "Desc": "コードが影響を受けた後の正常な投影。参照する本体はスターピースカンパニー「戦略投資部」の高級幹部であり、「十の石心」の1人。基石を通して「存護」の使令の権能を手に入れた。その身をダイスとして、死地に立ちながら生を手にする。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -11091,6 +11131,7 @@ var _monsterlist = [
     100401404,
     100501404,
     100402604,
+    100201605,
     3021022,
     3021032,
     3021042,
@@ -11122,7 +11163,6 @@ var _monsterlist = [
     100201602,
     100201603,
     100201604,
-    100201605,
     1002017,
     100201702,
     100201703,
@@ -12341,477 +12381,477 @@ var _monsterlist = [
 
 var _status = {
     "30010006": {
-        "Name": "DEF Reduction",
+        "Name": "防御力ダウン",
         "Modifier": "MCommon_DefenceRatioDown",
-        "Desc": "DEF -<color style='color:#f29e38;'> [MDF_PropertyValue] </color>.",
+        "Desc": "防御力-<color style='color:#f29e38;'> [MDF_PropertyValue] </color>。",
         "Type": "Debuff"
     },
     "30010017": {
-        "Name": "Weaken",
+        "Name": "虚弱",
         "Modifier": "MCommon_FatigueRatio",
-        "Desc": "DMG dealt -<color style='color:#f29e38;'> [MDF_PropertyValue] </color>.",
+        "Desc": "与ダメージ-<color style='color:#f29e38;'> [MDF_PropertyValue] </color>。",
         "Type": "Debuff"
     },
     "30010041": {
-        "Name": "Vulnerability",
+        "Name": "被ダメージアップ",
         "Modifier": "MCommon_AllDamageTypeTakenRatio",
-        "Desc": "Increases DMG taken by <color style='color:#f29e38;'> [MDF_PropertyValue] </color>.",
+        "Desc": "被ダメージ+<color style='color:#f29e38;'> [MDF_PropertyValue] </color>。",
         "Type": "Debuff"
     },
     "30010067": {
-        "Name": "Speed Reduction",
+        "Name": "速度ダウン",
         "Modifier": "MCommon_SpeedDown",
-        "Desc": "SPD -<color style='color:#f29e38;'> [MDF_PropertyValue] </color>.",
+        "Desc": "速度-<color style='color:#f29e38;'> [MDF_PropertyValue] </color>。",
         "Type": "Debuff"
     },
     "30020002": {
-        "Name": "Burn",
+        "Name": "燃焼",
         "Modifier": "MCommon_DOT_Burn",
-        "Desc": "Takes Fire DMG at the start of each turn for a certain number of turns.",
+        "Desc": "数ターンの間、ターンが回ってくるたびに炎属性ダメージを受ける。",
         "Type": "Debuff"
     },
     "30020003": {
-        "Name": "Wind Shear",
+        "Name": "風化",
         "Modifier": "MCommon_DOT_Poison",
-        "Desc": "Takes Wind DMG at the start of each turn for a certain number of turns.",
+        "Desc": "数ターンの間、ターンが回ってくるたびに風属性ダメージを受ける。",
         "Type": "Debuff"
     },
     "30020004": {
-        "Name": "Shock",
+        "Name": "感電",
         "Modifier": "MCommon_DOT_Electric",
-        "Desc": "Takes Lightning DMG at the start of each turn for a certain number of turns.",
+        "Desc": "数ターンの間、ターンが回ってくるたびに雷属性ダメージを受ける。",
         "Type": "Debuff"
     },
     "30020005": {
-        "Name": "Bleed",
+        "Name": "裂創",
         "Modifier": "MCommon_DOT_Tear",
-        "Desc": "Takes Physical DMG at the start of each turn for a certain number of turns.",
+        "Desc": "数ターンの間、ターンが回ってくるたびに物理ダメージを受ける。",
         "Type": "Debuff"
     },
     "30020010": {
-        "Name": "Taunt",
+        "Name": "挑発",
         "Modifier": "MCommon_CTRL_Taunt",
-        "Desc": "Can only select <color style='color:#f29e38;'>%CasterName</color> as the target to attack.",
+        "Desc": "<color style='color:#f29e38;'>%CasterName</color>のみターゲットとして選択可能。",
         "Type": "Debuff"
     },
     "30020012": {
-        "Name": "Frozen",
+        "Name": "凍結",
         "Modifier": "MCommon_CTRL_Frozen",
-        "Desc": "Cannot take action for a certain number of turns and takes Additional Ice DMG at the beginning of each turn.",
+        "Desc": "数ターンの間行動不能、ターンが回ってくるたびに氷属性付加ダメージを受ける。",
         "Type": "Debuff"
     },
     "30020013": {
-        "Name": "Imprisonment",
+        "Name": "禁錮",
         "Modifier": "MCommon_Confine",
-        "Desc": "Action is delayed and SPD is reduced.",
+        "Desc": "行動順が遅らされ、同時に速度ダウン。",
         "Type": "Debuff"
     },
     "30020027": {
-        "Name": "Entanglement",
+        "Name": "もつれ",
         "Modifier": "MCommon_Entangle",
-        "Desc": "Action delayed and receives Additional Quantum DMG at the start of the next turn.<br>This Additional DMG is increased when Entangled enemies are attacked. This effect can stack up to 5 times.",
+        "Desc": "行動順が遅延し、次のターンが回ってきた時に量子属性付加ダメージを受ける。<br>もつれ状態の敵が攻撃を受けるたび、その付加ダメージがアップする、この効果は最大で5層累積できる。",
         "Type": "Debuff"
     },
     "30020028": {
-        "Name": "Dominated",
+        "Name": "支配",
         "Modifier": "MCommon_MindControl",
-        "Desc": "Makes a single target unable to take action. Target will use Basic ATK to attack a random ally of theirs. If an ability is cast on the target to remove a debuff, the Dominated status will be removed first.",
+        "Desc": "味方単体を行動不能にし、他の味方1名をランダムに攻撃させる。スキルを受けデバフを解除される時、「支配」状態は優先的に解除される。",
         "Type": "Debuff"
     },
     "30020030": {
-        "Name": "Prana-Siphoned",
+        "Name": "噬命",
         "Modifier": "MCommon_BlackBlood",
-        "Desc": "Decreases Maximum Recoverable HP by <color style='color:#f29e38;'> [MDF_DirtyHPRatio] </color>.",
+        "Desc": "回復できる最大HP-<color style='color:#f29e38;'> [MDF_DirtyHPRatio] </color>。",
         "Type": "Debuff"
     },
     "30020029": {
-        "Name": "Outrage",
+        "Name": "怒噪",
         "Modifier": "MCommon_CTRL_Crazy",
-        "Desc": "Cannot be controlled. Automatically attacks a random enemy target. If the target is about to have any debuff removed by an ability, then the Outrage state will be prioritized for removal.",
+        "Desc": "操作不能になり、自動でランダムな敵を攻撃する。スキルを受けデバフを解除される時、「怒噪」状態は優先的に解除される。",
         "Type": "Debuff"
     },
     "210010101": {
-        "Name": "DEF Reduction",
+        "Name": "防御力ダウン",
         "Modifier": "Monster_W1_Soldier01_00_DefenceRatioDown",
-        "Desc": "DEF -<color style='color:#f29e38;'> [MDF_PropertyValue] </color>.",
+        "Desc": "防御力-<color style='color:#f29e38;'> [MDF_PropertyValue] </color>。",
         "Type": "Debuff"
     },
     "210020201": {
-        "Name": "ATK Boost",
+        "Name": "攻撃力アップ",
         "Modifier": "Monster_W1_Soldier01_03_Buff",
-        "Desc": "ATK +<color style='color:#f29e38;'> [Modifier_AttackAddedRatio] </color>.",
+        "Desc": "攻撃力+<color style='color:#f29e38;'> [Modifier_AttackAddedRatio] </color>。",
         "Type": "Buff"
     },
     "210020301": {
-        "Name": "Support",
+        "Name": "支援",
         "Modifier": "MMonster_W1_Soldier04_00_SkillP01_Supporting",
-        "Desc": "When a Supported friendly unit attacks any target, this unit will immediately launch a follow-up attack on the target.",
+        "Desc": "自身の支援を受けた敵単体が味方に攻撃を行った後、自身はその攻撃を受けた味方に追加攻撃を1回行う。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "210020302": {
-        "Name": "Reinforced",
+        "Name": "増援",
         "Modifier": "MMonster_W1_Soldier04_00_SkillP01_Supported",
-        "Desc": "Receives Support from <color style='color:#f29e38;'>%CasterName</color>.",
+        "Desc": "<color style='color:#f29e38;'>%CasterName</color>の支援を受けている。",
         "CanNotDispel": true
     },
     "210030102": {
-        "Name": "Counter",
+        "Name": "カウンター",
         "Modifier": "MMonster_W1_Soldier03_00_ListenBeingAttacked",
-        "Desc": "Uses a Powerful Counter on the attacker after being attacked.",
+        "Desc": "攻撃を受けると、攻撃者に強力なカウンターを発動する。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "210030201": {
-        "Name": "Aggravate",
+        "Name": "集中攻撃",
         "Modifier": "Monster_Gepard_Attack_Sign",
-        "Desc": "Silvermane Guards will focus their attacks on this target.",
+        "Desc": "すべてのシルバーメインにターゲットとしてロックオンされる。",
         "Type": "Debuff"
     },
     "210030204": {
-        "Name": "Barrier",
+        "Name": "バリア",
         "Modifier": "MMonster_W1_Gepard_00_BlockDamage",
-        "Desc": "Nullifies all DMG received except for DoT until after being attacked.",
+        "Desc": "持続ダメージ以外のすべてのダメージを防ぐ。この効果は攻撃を受けた後に解除される。",
         "Type": "Buff"
     },
     "210040111": {
-        "Name": "DMG Boost",
+        "Name": "ダメージアップ",
         "Modifier": "Monster_W1_CocoliaP1_00_RL_DamageUp",
-        "Desc": "Increases DMG dealt by <color style='color:#f29e38;'> [MDF_DamageUpRatio_PerLayer] </color>. This effect can stack.",
+        "Desc": "与ダメージ+<color style='color:#f29e38;'> [MDF_DamageUpRatio_PerLayer] </color>、この効果は累積できる。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "210040113": {
-        "Name": "Restrain",
+        "Name": "束縛",
         "Modifier": "Monster_W1_Svarog_00_RL_Control_Modifier",
-        "Desc": "Restrained. Cannot take action.",
+        "Desc": "「束縛」状態のターゲットは行動できない。",
         "Type": "Debuff",
         "CanNotDispel": true
     },
     "210040114": {
-        "Name": "DMG Boost",
+        "Name": "ダメージアップ",
         "Modifier": "Monster_W1_CocoliaP1_00_RL_Skill05_Buff",
-        "Desc": "Increases DMG dealt by <color style='color:#f29e38;'> [ModifierDamageUpValue] </color>.",
+        "Desc": "与ダメージ+<color style='color:#f29e38;'> [ModifierDamageUpValue] </color>。",
         "Type": "Buff"
     },
     "210040204": {
-        "Name": "Restrain",
+        "Name": "束縛",
         "Modifier": "Svarog_Control_Modifier",
-        "Desc": "Restrained. Cannot take action.",
+        "Desc": "「束縛」状態のターゲットは行動できない。",
         "Type": "Debuff",
         "CanNotDispel": true
     },
     "210040221": {
-        "Name": "DMG Boost",
+        "Name": "ダメージアップ",
         "Modifier": "Monster_W1_Gepard_00_RL_DamageUP",
-        "Desc": "Increases DMG dealt by <color style='color:#f29e38;'> [MDF_DamageAddedRatio] </color>.",
+        "Desc": "与ダメージ+<color style='color:#f29e38;'> [MDF_DamageAddedRatio] </color>。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "210040222": {
-        "Name": "Counter",
+        "Name": "カウンター",
         "Modifier": "MMonster_W1_Gepard_00_RL_ListenBeingAttacked",
-        "Desc": "Uses a Powerful Counter on the attacker after being attacked.",
+        "Desc": "攻撃を受けると、攻撃者に強力なカウンターを発動する。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "210040223": {
-        "Name": "Collective Shield",
+        "Name": "全体バリア",
         "Modifier": "MAvatar_Gepard_00_RL_ShieldIcon",
-        "Desc": "A Shield that absorbs DMG taken by all enemies. While the Shield persists, allies' attacks will not reduce the Shielded enemies' HP.",
+        "Desc": "敵全体の受けたダメージを防ぐバリア。バリアが消耗もしくは効果が切れる前の味方の攻撃は、バリアを持つ敵のHPを削ることはできない。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "210040224": {
-        "Name": "Weakness Protected",
+        "Name": "弱点無効",
         "Modifier": "MAvatar_Gepard_00_RL_ShieldIcon2",
-        "Desc": "Before the Collective Shield ends, enemy targets' Toughness cannot be reduced.",
+        "Desc": "「全体バリア」が解除されるまで、敵の靭性が削られなくなる。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "210050101": {
-        "Name": "Harbinger of Annihilation",
+        "Name": "滅世紀の兆し",
         "Modifier": "MMonster_W1_CocoliaP2_00_Skill10_TargetLock",
-        "Desc": "<color style='color:#f29e38;'>%CasterName</color> will focus attacks on this target.",
+        "Desc": "<color style='color:#f29e38;'>%CasterName</color>にターゲットとしてロックオンされる。",
         "CanNotDispel": true
     },
     "210050105": {
-        "Name": "The Creation's Prelude",
+        "Name": "創世紀のプレリュード",
         "Modifier": "MMonster_W1_CocoliaP2_00_Skill08_Charge",
-        "Desc": "The next attack will cause Last Choir of Genesis to all targets.",
+        "Desc": "次の攻撃で味方全体に「創世の絶唱」を発動。",
         "CanNotDispel": true
     },
     "210120401": {
-        "Name": "Overload Countdown",
+        "Name": "過負荷時間制限",
         "Modifier": "Monster_W1_SvarogPart_00_CountDown",
-        "Desc": "Auxiliary Robot Arm Unit initiates Overload countdown. After the countdown ends, cast Overload Warning.",
+        "Desc": "マニピュレーターユニットが過負荷のカウントダウンを始める。カウントダウンが終わると「過負荷警告」を発動する。",
         "CanNotDispel": true
     },
     "210120402": {
-        "Name": "Overload",
+        "Name": "過負荷",
         "Modifier": "Monster_W1_SvarogPart_00_Overload",
-        "Desc": "Casts Controlled Blasting in the next action.",
+        "Desc": "次の行動で「制御起爆」を発動する。",
         "CanNotDispel": true
     },
     "210120411": {
-        "Name": "Overload Countdown",
+        "Name": "過負荷時間制限",
         "Modifier": "Monster_W1_SvarogPart_00_RL_CountDown",
-        "Desc": "Auxiliary Robot Arm Unit initiates Overload countdown. After the countdown ends, cast Overload Warning.",
+        "Desc": "マニピュレーターユニットが過負荷のカウントダウンを始める。カウントダウンが終わると「過負荷警告」を発動する。",
         "CanNotDispel": true
     },
     "210130101": {
-        "Name": "Charge",
+        "Name": "チャージ",
         "Modifier": "W1_Mecha02_AttackBuff",
-        "Desc": "Increases DMG dealt by <color style='color:#f29e38;'> [ModifierDamageUpValue] </color>.",
+        "Desc": "味方への与ダメージ+<color style='color:#f29e38;'> [ModifierDamageUpValue] </color>。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "210130122": {
-        "Name": "DMG Boost",
+        "Name": "ダメージアップ",
         "Modifier": "Monster_W1_Mecha03_00_RL_Skill03_DamageUp",
-        "Desc": "Increases DMG dealt by <color style='color:#f29e38;'> [MDF_DamageUpRatio_PerLayer] </color>. This effect can stack.",
+        "Desc": "与ダメージ+<color style='color:#f29e38;'> [MDF_DamageUpRatio_PerLayer] </color>。この効果は累積できる。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "210130201": {
-        "Name": "Lock On",
+        "Name": "ロックオン",
         "Modifier": "Sign_W1_Mecha02",
-        "Desc": "<color style='color:#f29e38;'>%CasterName</color> will focus attacks on this target.",
+        "Desc": "<color style='color:#f29e38;'>%CasterName</color>にターゲットとしてロックオンされる。",
         "CanNotDispel": true
     },
     "210130202": {
-        "Name": "Bleed",
+        "Name": "裂創",
         "Modifier": "W1_Mecha02_ThunderDOT",
-        "Desc": "For a certain number of turns, receive Physical DMG based on Max HP at the beginning of each turn, stacking up to <color style='color:#f29e38;'> [MDF_MaxLayer] </color> time(s).",
+        "Desc": "数ターンの間、ターンが回ってくるたびに最大HPに応じた物理ダメージを受ける。最大で<color style='color:#f29e38;'> [MDF_MaxLayer] </color>回累積できる。",
         "Type": "Debuff"
     },
     "210130221": {
-        "Name": "Combat Speed-Up",
+        "Name": "作戦加速",
         "Modifier": "Monster_W1_Mecha04_00_RL_Phase3Passive",
-        "Desc": "Increases SPD by <color style='color:#f29e38;'> [MDF_SpeedAddedRatio] </color>. SPD increases further every time Teamwork Order is used.",
+        "Desc": "速度+<color style='color:#f29e38;'> [MDF_SpeedAddedRatio] </color>。「協力指令」を発動するたびに、速度がさらにアップする。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "210130222": {
-        "Name": "SPD Boost",
+        "Name": "加速",
         "Modifier": "Monster_W1_Mecha04_00_RL_Skill12_SpeedUp",
-        "Desc": "Increases SPD by <color style='color:#f29e38;'> [MDF_SpeedAddedRatio_PerLayer] </color>. This effect can stack.",
+        "Desc": "速度+<color style='color:#f29e38;'> [MDF_SpeedAddedRatio_PerLayer] </color>。この効果は累積可能。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "210230101": {
-        "Name": "Out of Control",
+        "Name": "制御不能",
         "Modifier": "Monster_W1_Mecha_Fire_Passive",
-        "Desc": "Increases DMG dealt by <color style='color:#f29e38;'> [ModifierCriticalChanceRatio] </color>. Stack up to 5 times.",
+        "Desc": "与ダメージ+<color style='color:#f29e38;'> [ModifierCriticalChanceRatio] </color>、最大で5層累積できる。",
         "Type": "Buff"
     },
     "210230102": {
-        "Name": "Mania",
+        "Name": "狂熱",
         "Modifier": "Monster_W1_Mecha_Fire_Burning",
-        "Desc": "Increases ATK by <color style='color:#f29e38;'> [Modifier_AttackAddedRatio] </color> and SPD by <color style='color:#f29e38;'> [Modifier_SpeedDelta] </color> pts.",
+        "Desc": "攻撃力+<color style='color:#f29e38;'> [Modifier_AttackAddedRatio] </color>、速度+<color style='color:#f29e38;'> [Modifier_SpeedDelta] </color>。",
         "Type": "Buff"
     },
     "210230202": {
-        "Name": "Deep Freeze",
+        "Name": "冷寒",
         "Modifier": "Monster_W1_Mecha03_01_Frozen",
-        "Desc": "Reduces Ice RES by <color style='color:#f29e38;'> [MDF_IceResistanceRatio_PerLayer] </color> and SPD by <color style='color:#f29e38;'> [MDF_SpeedAddedDelta_PerLayer] </color>. Can stack up to <color style='color:#f29e38;'> [MDF_MaxLayer] </color> time(s).",
+        "Desc": "氷属性耐性-<color style='color:#f29e38;'> [MDF_IceResistanceRatio_PerLayer] </color>、速度-<color style='color:#f29e38;'> [MDF_SpeedAddedDelta_PerLayer] </color>、最大で<color style='color:#f29e38;'> [MDF_MaxLayer] </color>層累積できる。",
         "Type": "Debuff"
     },
     "210230203": {
-        "Name": "DEF Reduction",
+        "Name": "防御力ダウン",
         "Modifier": "Monster_W1_Mecha03_01_Overheat",
-        "Desc": "DEF -<color style='color:#f29e38;'> [MDF_DefenceAddedRatio] </color>.",
+        "Desc": "防御力-<color style='color:#f29e38;'> [MDF_DefenceAddedRatio] </color>。",
         "Type": "Debuff"
     },
     "210230207": {
-        "Name": "Surpass",
+        "Name": "限度超過",
         "Modifier": "Monster_W1_Mecha03_01_Rage",
-        "Desc": "ATK +<color style='color:#f29e38;'> [MDF_AttackAddedRatio] </color>.",
+        "Desc": "攻撃力+<color style='color:#f29e38;'> [MDF_AttackAddedRatio] </color>。",
         "Type": "Buff"
     },
     "210230208": {
-        "Name": "Lock On",
+        "Name": "ロックオン",
         "Modifier": "Monster_W1_Mecha03_01_Sign",
-        "Desc": "<color style='color:#f29e38;'>%CasterName</color> will focus attacks on this target.",
+        "Desc": "<color style='color:#f29e38;'>%CasterName</color>にターゲットとしてロックオンされる。",
         "CanNotDispel": true
     },
     "220020301": {
-        "Name": "Reverberation",
+        "Name": "震とう",
         "Modifier": "MCommon_Unstable",
-        "Desc": "After receiving an attack, enters Strong Reverberation, then dispels Reverberation.",
+        "Desc": "攻撃を受けた後、「強烈震とう」状態になる、そして「震とう」状態を解除する。",
         "Type": "Debuff"
     },
     "220040111": {
-        "Name": "DMG Boost",
+        "Name": "ダメージアップ",
         "Modifier": "Monster_W2_Kafka_00_RL_DamageUp",
-        "Desc": "Increases DMG dealt by <color style='color:#f29e38;'> [MDF_DamageUpRatio_PerLayer] </color>. This effect can stack.",
+        "Desc": "与ダメージ+<color style='color:#f29e38;'> [MDF_DamageUpRatio_PerLayer] </color>。この効果は累積できる。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "220040112": {
-        "Name": "Psychological Suggestion",
+        "Name": "心理暗示",
         "Modifier": "Monster_W2_Kafka_00_RL_MindControl_True",
-        "Desc": "Triggered at the next Revelation. Can be removed before that action.",
+        "Desc": "次に「公開」する時、触発される。デバフを解除する時、このデバフは優先的に解除される。",
         "Type": "Debuff"
     },
     "220040201": {
-        "Name": "Formation Core",
+        "Name": "陣眼",
         "Modifier": "MMonster_W2_Yanqing_00_Skill02_UnknownWeakPoint_01",
-        "Desc": "The Weakness of the target enemy is one of the following: Wind, Lightning, Imaginary. Use attacks of the corresponding Types to figure out the real Weakness Type. Inflict Weakness Break on the target to destroy the enemy.",
+        "Desc": "この敵の弱点属性は風、雷、虚数のうちの一つ。正確な属性の攻撃を当てると、弱点属性が明らかになる。弱点撃破されると、この敵は消滅する。",
         "CanNotDispel": true
     },
     "220040204": {
-        "Name": "Sword Formation",
+        "Name": "剣陣",
         "Modifier": "MMonster_W2_Yanqing_00_Skill02_UnknownWeakPoint_Core",
-        "Desc": "Yanqing's Toughness cannot be reduced, and his SPD increases by <color style='color:#f29e38;'> [MDF_SpeedDelta] </color>. Destroy all of Yanqing's Flying Swords to dispel this effect and cause DMG to Yanqing.",
+        "Desc": "彦卿の靭性が削られなくなる、速度+<color style='color:#f29e38;'> [MDF_SpeedDelta] </color>。すべての「飛剣」を消滅させるとこの効果が解除され、彦卿にダメージを与える。",
         "CanNotDispel": true
     },
     "220040211": {
-        "Name": "Sword Formation",
+        "Name": "剣陣",
         "Modifier": "MMonster_W2_Yanqing_00_Skill02_UnknownWeakPoint_Core_RL",
-        "Desc": "Yanqing's Toughness cannot be reduced, and his SPD increases by <color style='color:#f29e38;'> [MDF_SpeedDelta] </color>. Destroy all of Yanqing's Flying Swords to dispel this effect and cause DMG to Yanqing.",
+        "Desc": "彦卿の靭性が削られなくなる、速度+<color style='color:#f29e38;'> [MDF_SpeedDelta] </color>。すべての「飛剣」を消滅させるとこの効果が解除され、彦卿にダメージを与える。",
         "CanNotDispel": true
     },
     "220040212": {
-        "Name": "Ordeal",
+        "Name": "練磨",
         "Modifier": "MMonster_W2_Yanqing_00_SwordPowerUp",
-        "Desc": "This summon receives an enhancement and increases Max Toughness. After attacking, there is a high chance of Freezing the target.",
+        "Desc": "この召喚物が強化され、最大靭性がアップ。攻撃発動後、高確率で、ターゲットを凍結状態にする。",
         "CanNotDispel": true
     },
     "220040215": {
-        "Name": "Chilling Light",
+        "Name": "冷光",
         "Modifier": "MMonster_W2_Yanqing_00_Common_Overdrive",
-        "Desc": "DMG dealt increases by <color style='color:#f29e38;'> [MDF_AllDamageTypeAddedRatio] </color>. This effect can stack.",
+        "Desc": "与ダメージ+<color style='color:#f29e38;'> [MDF_AllDamageTypeAddedRatio] </color>。この効果は累積できる。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "220130102": {
-        "Name": "Sanction Mode",
+        "Name": "懲罰モード",
         "Modifier": "MMonster_W2_Mecha03_00_Overdrive_On",
-        "Desc": "The Aurumaton Gatekeeper's Toughness cannot be reduced. Its SPD increases by <color style='color:#f29e38;'> [MDF_SpeedAddedValue] </color> and it activates the abilities Restraint and Enchainment.",
+        "Desc": "金人・門番の靭性が削られなくなる、速度+<color style='color:#f29e38;'> [MDF_SpeedAddedValue] </color>。スキル戒退、首枷が使用可能になる。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "220130111": {
-        "Name": "Lock On",
+        "Name": "ロックオン",
         "Modifier": "Monster_W2_Mecha03_00_Sign",
-        "Desc": "<color style='color:#f29e38;'>%CasterName</color> will focus attacks on this target.",
+        "Desc": "<color style='color:#f29e38;'>%CasterName</color>にターゲットとしてロックオンされる。",
         "CanNotDispel": true
     },
     "220130112": {
-        "Name": "Sanction Mode: Punisher",
+        "Name": "懲罰モード・慎刑",
         "Modifier": "Monster_W2_Mecha03_00_Overdrive_On_RLElite",
-        "Desc": "The Aurumaton Gatekeeper's Toughness cannot be reduced. Its SPD increases by <color style='color:#f29e38;'> [MDF_SpeedUpRatio] </color>, and it activates the ability Track Down.",
+        "Desc": "金人・門番の靭性が削られなくなる、速度+<color style='color:#f29e38;'> [MDF_SpeedUpRatio] </color>。スキル追摂が使用可能になる。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "220220101": {
-        "Name": "Rebirth",
+        "Name": "復活",
         "Modifier": "Monster_W2_Abomi01_00_Revive",
-        "Desc": "Upon receiving a killing blow, restores a certain amount of HP.",
+        "Desc": "HPが0になる攻撃を受けた時、一定のHPを回復する。",
         "Type": "Buff"
     },
     "220220102": {
-        "Name": "SPD Boost",
+        "Name": "加速",
         "Modifier": "Monster_W2_Abomi01_00_Accelerate",
-        "Desc": "SPD Increased.",
+        "Desc": "速度アップ。",
         "Type": "Buff"
     },
     "220220203": {
-        "Name": "Spur of Thunderwoe",
+        "Name": "雷劫来たす",
         "Modifier": "Monster_W2_Abomi02_00_Mark",
-        "Desc": "Upon receiving a killing blow, the Disciples of Sanctus Medicus: Internal Alchemist deals DMG 1 time to targets that are inflicted with Spur of Thunderwoe by them.",
+        "Desc": "薬王秘伝・内丹士はHPが0になる攻撃を受けた時、自身が付与した「雷劫来たす」状態にあるすべての味方にダメージを1回与える。",
         "Type": "Debuff"
     },
     "220220204": {
-        "Name": "Core Formation",
+        "Name": "結丹者",
         "Modifier": "Monster_W2_Abomi02_00_TargetList",
-        "Desc": "Upon receiving a killing blow, the unit deals DMG 1 time to targets that are afflicted with Spur of Thunderwoe by them.<br>The current targets who have Spur of Thunderwoe on them are: <color style='color:#f29e38;'>%DynamicTargetName</color>.",
+        "Desc": "HPが0になる攻撃を受けた時、自身が付与した「雷劫来たす」状態にあるすべての味方にダメージを1回与える。<br>現在「雷劫来たす」状態の味方は：<color style='color:#f29e38;'>%DynamicTargetName</color>。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "220220801": {
-        "Name": "Retaliation",
+        "Name": "復元",
         "Modifier": "MMonster_W2_Xuanlu_02_Counter",
-        "Desc": "When attacked by an enemy, deals DMG to that enemy.",
+        "Desc": "攻撃を受けた後、攻撃者にダメージを与える。",
         "Type": "Buff"
     },
     "220220802": {
-        "Name": "Engender",
+        "Name": "繁生",
         "Modifier": "MMonster_W2_Xuanlu_02_Buff",
-        "Desc": "Increases ATK.",
+        "Desc": "攻撃力アップ。",
         "Type": "Buff"
     },
     "220221001": {
-        "Name": "Lavish Fruit",
+        "Name": "嘉実",
         "Modifier": "MMonster_W2_Xuanlu_04_Charge",
-        "Desc": "When there are 2 Lavish Fruits on the field, the Abundant Ebon Deer will immediately use Flamboyant Gore.",
+        "Desc": "フィールド上に「嘉実」が2つ存在する時、豊穣の玄鹿は即座に「斑竜触」を発動する。",
         "CanNotDispel": true
     },
     "220221101": {
-        "Name": "Maddened",
+        "Name": "怨念",
         "Modifier": "MMonster_W2_Valkyrie01_01_SkillP01_ComboAttack",
-        "Desc": "Attack changes to Sawing Evil: Sever.",
+        "Desc": "攻撃が「断悪・斬」になる。",
         "Type": "Buff"
     },
     "220230101": {
-        "Name": "Draining Hit",
+        "Name": "命中回復",
         "Modifier": "MMonster_W2_Abomi04_00_HitToHeal",
-        "Desc": "When there are other enemy targets with \"Rebirth\" remaining on the field, Disciples of Sanctus Medicus: Shape Shifter will have the following effect — restores its HP when its attack hits.",
+        "Desc": "フィールド上の他の敵に「復活」が付与されている場合、薬王秘伝・鍛錬者は以下の効果を得る：味方に攻撃が命中すると、HPを回復する。",
         "Type": "Buff"
     },
     "220230201": {
-        "Name": "Gusto",
+        "Name": "元気",
         "Modifier": "Monster_W2_Beast02_00_Bullet",
-        "Desc": "Malefic Ape's current Gusto amount.",
+        "Desc": "現在「長右」が所持している「元気」。",
         "CanNotDispel": true
     },
     "220230203": {
-        "Name": "Barrier",
+        "Name": "バリア",
         "Modifier": "MMonster_W2_Beast02_00_BlockDamage",
-        "Desc": "Nullifies all DMG received except DoTs. This status is dispelled after being attacked.",
+        "Desc": "持続ダメージ以外のすべてのダメージを防ぐ。この効果は攻撃を受けた後に解除される。",
         "Type": "Buff"
     },
     "220230204": {
-        "Name": "Monitor",
+        "Name": "監視",
         "Modifier": "Monster_Beast02_Attack_Sign",
-        "Desc": "Marked by <color style='color:#f29e38;'>%CasterName</color> for Monitoring.",
+        "Desc": "<color style='color:#f29e38;'>%CasterName</color>に警戒ターゲットとしてマークされる。",
         "CanNotDispel": true
     },
     "220230205": {
-        "Name": "DMG Boost",
+        "Name": "与ダメージアップ",
         "Modifier": "Monster_Common_Layer_DamageUP",
-        "Desc": "Increases DMG dealt by <color style='color:#f29e38;'> [MDF_DamageAddedRatio] </color> for up to <color style='color:#f29e38;'> [MDF_MaxLayer] </color> stacks.",
+        "Desc": "与ダメージ+<color style='color:#f29e38;'> [MDF_DamageAddedRatio] </color>、最大<color style='color:#f29e38;'> [MDF_MaxLayer] </color>層累積可能。",
         "Type": "Buff"
     },
     "220230211": {
-        "Name": "Gather Courage",
+        "Name": "勇気鼓舞",
         "Modifier": "MMonster_W2_Beast02_00_RLElite_GennkiMark",
-        "Desc": "<color style='color:#f29e38;'> [MDF_PropertyValue] </color> stacks of Gusto accumulated.",
+        "Desc": "元気の層数：<color style='color:#f29e38;'> [MDF_PropertyValue] </color>",
         "CanNotDispel": true
     },
     "220230212": {
-        "Name": "Monitor",
+        "Name": "監視",
         "Modifier": "Monster_W2_Beast02_00_RLElite_Attack_Sign",
-        "Desc": "Marked by <color style='color:#f29e38;'>%CasterName</color> for Monitoring.",
+        "Desc": "<color style='color:#f29e38;'>%CasterName</color>に警戒ターゲットとしてマークされる。",
         "CanNotDispel": true
     },
     "220240101": {
-        "Name": "Hardy Leaf Sheath",
+        "Name": "覆蕉",
         "Modifier": "MMonster_W2_Xuanlu_00_Skill07_NoWeakness",
-        "Desc": "DEF increases, Toughness cannot be reduced.",
+        "Desc": "防御力アップ、靭性が削られなくなる。",
         "Type": "Buff"
     },
     "220240111": {
-        "Name": "Synwood Renewal",
+        "Name": "若木化生",
         "Modifier": "MMonster_W2_Xuanlu_10_EnergyDrain",
-        "Desc": "In every turn, restores HP equal to <color style='color:#f29e38;'> [MMonster_W2_Xuanlu_10_EnergyDrain_TurnHealRatio] </color> of the unit's Max HP.",
+        "Desc": "ターンが回ってくるたびに、HPを最大HP<color style='color:#f29e38;'> [MMonster_W2_Xuanlu_10_EnergyDrain_TurnHealRatio] </color>分回復する。",
         "Type": "Buff"
     },
     "220240112": {
-        "Name": "Vigor Overflow",
+        "Name": "生気充満",
         "Modifier": "MMonster_W2_Xuanlu_10_RL_DamageUp",
-        "Desc": "Increases DMG dealt by <color style='color:#f29e38;'> [MDF_DamageUpRatio_PerLayer] </color>. This effect is stackable.",
+        "Desc": "与ダメージ+<color style='color:#f29e38;'> [MDF_DamageUpRatio_PerLayer] </color>。この効果は累積できる。",
         "Type": "Buff",
         "CanNotDispel": true
     },
@@ -12822,173 +12862,173 @@ var _status = {
         "Type": "Debuff"
     },
     "230020101": {
-        "Name": "Surprise Channel",
+        "Name": "どっきりチャンネル",
         "Modifier": "MModifier_Monster_W3_TV_00_Side1",
-        "Desc": "Mr. Domescreen can use the \"Surprise Variety Show\" ability. After it has been attacked, switches to the Fright Channel state.",
+        "Desc": "Mr.円幕はスキル「どっきりバラエティ」を使う。攻撃を受けた後、「びっくりチャンネル」状態に切り替わる。",
         "CanNotDispel": true
     },
     "230020102": {
-        "Name": "Fright Channel",
+        "Name": "びっくりチャンネル",
         "Modifier": "MModifier_Monster_W3_TV_00_Side2",
-        "Desc": "Mr. Domescreen can use the \"Startling Broadcast\" ability. After it has been attacked, switches to the Surprise Channel state.",
+        "Desc": "Mr.円幕はスキル「びっくりニュース」を使う。攻撃を受けた後、「どっきりチャンネル」状態に切り替わる。",
         "CanNotDispel": true
     },
     "230020301": {
-        "Name": "SoulGlad Revel",
+        "Name": "スラーダ酔い",
         "Modifier": "Monster_W2_Beast01_03_LayerCount",
-        "Desc": "Enhances ability effects, stacking up to <color style='color:#f29e38;'> [MDF_ShowValue] </color> times.",
+        "Desc": "スキル効果を強化する。最大で<color style='color:#f29e38;'> [MDF_ShowValue] </color>層累積できる。",
         "CanNotDispel": true
     },
     "230030104": {
-        "Name": "Simmer",
+        "Name": "弱火",
         "Modifier": "MModifier_Monster_W3_Dinosaur_00_Calm",
-        "Desc": "When this unit is attacked or takes DoT, gain 1 stack of Stove Heating.",
+        "Desc": "自身が攻撃を受ける、または持続ダメージを受ける時、「コンロ加熱」を1層獲得する。",
         "CanNotDispel": true
     },
     "230030105": {
-        "Name": "Boil",
+        "Name": "強火",
         "Modifier": "MModifier_Monster_W3_Dinosaur_00_Fury",
-        "Desc": "When this unit is attacked or takes DoT, gain 1 stack of Stove Heating.",
+        "Desc": "自身が攻撃を受ける、または持続ダメージを受ける時、「コンロ加熱」を1層獲得する。",
         "CanNotDispel": true
     },
     "230120201": {
-        "Name": "Safeguard",
+        "Name": "守備",
         "Modifier": "MCommon_SuperArmor",
-        "Desc": "DMG taken decreases. This effect is removed when Weakness is Broken. This unit's action will be delayed further when it is Weakness Broken and also takes increased DMG.",
+        "Desc": "被ダメージがダウンする、弱点撃破された時に解除される。弱点撃破された時、行動順の遅延量がアップし、弱点撃破状態の被ダメージがアップする。",
         "CanNotDispel": true
     },
     "230130101": {
-        "Name": "Obscure Blaze",
+        "Name": "怒りの炎",
         "Modifier": "MMonster_W3_Dinosaur_01_Common_Growth",
-        "Desc": "Each stack causes Bonepiercing Odium to deal DMG 1 additional time, up to 5 times. This state will be dispelled after being Weakness Broken.",
+        "Desc": "1層につき「骨を刺す嫌悪」がさらにダメージを1回与える、最大で5層累積できる。この効果は弱点撃破された時に解除される。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "230140201": {
-        "Name": "Morbid Dream",
+        "Name": "夢死",
         "Modifier": "M_Death_CTRL",
-        "Desc": "Cannot be selected, cannot take action.",
+        "Desc": "ターゲットとして選択できない。行動もできない。",
         "CanNotDispel": true
     },
     "230140202": {
-        "Name": "Nightfall",
+        "Name": "夜の降臨",
         "Modifier": "Modifier_W3_Death_00_ChargeShoot",
-        "Desc": "Locks on to the next 2 characters who either use their Basic ATK, Skill, or Ultimate.",
+        "Desc": "次に通常攻撃、戦闘スキル、必殺技を使用する味方2人をロックオンする。",
         "CanNotDispel": true
     },
     "230140204": {
-        "Name": "Sunset",
+        "Name": "日没",
         "Modifier": "Modifier_W3_Death_00_HuntingMode1",
-        "Desc": "Gained 1 stack of Sunset.",
+        "Desc": "「日没」を1層獲得した。",
         "CanNotDispel": true
     },
     "230140207": {
-        "Name": "Biting Obituary",
+        "Name": "鋭い弔辞",
         "Modifier": "Monster_W3_Death_00_AllDamageUp",
-        "Desc": "Increases DMG dealt by <color style='color:#f29e38;'> [MDF_ShowValue1] </color>. This effect is removed when this unit becomes Weakness Broken.",
+        "Desc": "与ダメージ+<color style='color:#f29e38;'> [MDF_ShowValue1] </color>、この効果は弱点撃破された後に解除される。",
         "Type": "Buff"
     },
     "230240101": {
-        "Name": "Soulfreed",
+        "Name": "魂の解放",
         "Modifier": "MMonster_W2_Argenti_00_Power",
-        "Desc": "The knight's prayers bid the liberation of souls. Abilities have been enhanced.",
+        "Desc": "騎士の祈りが魂を解放し、スキルが強化された。",
         "Type": "Buff"
     },
     "230240102": {
-        "Name": "DMG Boost",
+        "Name": "ダメージアップ",
         "Modifier": "MMonster_Argenti_DamageUP",
-        "Desc": "DMG dealt increases by <color style='color:#f29e38;'> [MDF_ShowValue1] </color>.",
+        "Desc": "与ダメージ+<color style='color:#f29e38;'> [MDF_ShowValue1] </color>。",
         "Type": "Buff"
     },
     "230240201": {
-        "Name": "Secondary Combustion",
+        "Name": "二次燃焼",
         "Modifier": "Monster_W3_Sam_00_Enhance",
-        "Desc": "All attacks consume HP. Increases SPD by <color style='color:#f29e38;'> [MDF_SpeedUpRatio] </color> and gains an additional action. When only <color style='color:#f29e38;'> [MDF_CurrentPoint] </color> point(s) of Molten Energy remain, the Secondary Combustion state expires.",
+        "Desc": "攻撃時にHPを消費すると同時に速度+<color style='color:#f29e38;'> [MDF_SpeedUpRatio] </color>、さらに追加で1回行動できる。現在の残りの「熔火エネルギー」が<color style='color:#f29e38;'> [MDF_CurrentPoint] </color>のとき、「二次燃焼」を解除する。",
         "CanNotDispel": true
     },
     "230240202": {
-        "Name": "Weakness Protected",
+        "Name": "弱点無効",
         "Modifier": "Monster_W3_Sam_00_WeakPointProtected",
-        "Desc": "Sam's Toughness cannot be reduced before entering the Secondary Combustion state.",
+        "Desc": "「二次燃焼」に入るまで、サムの靭性が削られなくなる。",
         "CanNotDispel": true
     },
     "230240203": {
-        "Name": "Molten Core",
+        "Name": "熔火フィールド",
         "Modifier": "Monster_W3_Sam_00_BurningBP",
-        "Desc": "When consuming Combusted Skill Points, the attacking ally loses HP and additionally deals a set amount of Fire DMG equal to <color style='color:#f29e38;'> [MDF_DamageUpRatio] </color> of the original DMG. When they receive healing from other characters, the amount of HP restored is massively reduced.",
+        "Desc": "味方が燃えるSPを消費した時、HPを消費し、さらに敵に本来のダメージ<color style='color:#f29e38;'> [MDF_DamageUpRatio] </color>分の炎属性固定ダメージを与え、他の味方に治癒される時の治癒量が大幅にダウンする。",
         "CanNotDispel": true
     },
     "230240204": {
-        "Name": "Vulnerability",
+        "Name": "被ダメージアップ",
         "Modifier": "Monster_W3_Sam_00_TakenDamage",
-        "Desc": "Takes <color style='color:#f29e38;'> [MDF_DamageTakenUpRatio_PerLayer] </color> more DMG. This effect expires when Sam recovers from Weakness Break state.",
+        "Desc": "被ダメージ+<color style='color:#f29e38;'> [MDF_DamageTakenUpRatio_PerLayer] </color>、この効果はサムが弱点撃破状態から回復した時に解除される。",
         "Type": "Debuff"
     },
     "280010301": {
-        "Name": "ATK Boost",
+        "Name": "攻撃力アップ",
         "Modifier": "Monster_XP_Minion03_00_Attack",
-        "Desc": "ATK +<color style='color:#f29e38;'> [MDF_AttackAddedRatio] </color>.",
+        "Desc": "攻撃力+<color style='color:#f29e38;'> [MDF_AttackAddedRatio] </color>。",
         "Type": "Buff"
     },
     "280020102": {
-        "Name": "Defensive Position",
+        "Name": "後手",
         "Modifier": "XP_Minion02_00_Attack",
-        "Desc": "Uses Carolburst during the next action and increases DMG dealt to targets by <color style='color:#f29e38;'> [MDF_DamageAddedRatio] </color>.",
+        "Desc": "次の行動で「賛歌爆発」を発動し、味方への与ダメージ+<color style='color:#f29e38;'> [MDF_DamageAddedRatio] </color>。",
         "Type": "Buff"
     },
     "280020601": {
-        "Name": "T—Taking Revenge",
+        "Name": "ふ…復讐してやる",
         "Modifier": "MMonster_XP_Minion04_02_Introduce",
-        "Desc": "When a friendly unit is attacked, Trotter of Destruction will attack all targets. The attack count is equal to the number of the targets attacked.",
+        "Desc": "味方が敵を攻撃した後、「壊滅プーマン」は味方全体に攻撃を行う、攻撃回数はその回の攻撃が命中した敵の数に相当する。",
         "CanNotDispel": true
     },
     "280020701": {
-        "Name": "C—Cure You",
+        "Name": "な…治してあげる",
         "Modifier": "MMonster_XP_Minion04_03_Introduce",
-        "Desc": "When a friendly unit is attacked by a target, Trotter of Abundance consumes its own HP to heal the attacked friendly unit.",
+        "Desc": "「豊穣プーマン」以外の敵が味方の攻撃を受けた後、自身の残りHPを消費して、攻撃を受けた敵のHPを回復する。",
         "CanNotDispel": true
     },
     "280020801": {
-        "Name": "P—Protect You",
+        "Name": "ま…守ってあげる",
         "Modifier": "MMonster_XP_Minion04_02_Cunhu_Buff",
-        "Desc": "Each stack of P—Protect You can absorb DMG from 1 incoming hit. P—Protect You stacks are shared across the team.",
+        "Desc": "「ま…守ってあげる」1層につき、ダメージを1回防げる。「ま…守ってあげる」の層数は敵全体で共有する。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "280030101": {
-        "Name": "Freezing Point",
+        "Name": "氷点",
         "Modifier": "XP_Ice_Elite_Powerful_Modifier",
-        "Desc": "Ice Out of Space's attack mode is enhanced.",
+        "Desc": "宇宙からの氷の攻撃モードを強化できる。",
         "CanNotDispel": true
     },
     "280030202": {
-        "Name": "Spontaneous Combustion",
+        "Name": "自然発火",
         "Modifier": "XP_Fire_Elite_Burning_Modifier_2",
-        "Desc": "Blaze Out of Space's attack mode is enhanced.",
+        "Desc": "宇宙からの炎の攻撃モードを強化できる。",
         "CanNotDispel": true
     },
     "280030203": {
-        "Name": "Enkindle",
+        "Name": "焼却",
         "Modifier": "MMonster_XP_Elite01_00_Burn",
-        "Desc": "Takes Fire DMG at the beginning of each turn for a certain number of turns.",
+        "Desc": "数ターンの間、ターンが回ってくるたびに炎属性ダメージを受ける。",
         "Type": "Debuff"
     },
     "280030301": {
-        "Name": "Ban",
+        "Name": "禁令",
         "Modifier": "Monster_XP_Elite02_00_Edict01",
-        "Desc": "Whoever attacks <color style='color:#f29e38;'>%CasterName</color> will be attacked 1 time.",
+        "Desc": "<color style='color:#f29e38;'>%CasterName</color>を攻撃すると、攻撃を1回受ける。",
         "Type": "Debuff"
     },
     "280030302": {
-        "Name": "Ban",
+        "Name": "禁令",
         "Modifier": "Monster_XP_Elite02_00_Edict02",
-        "Desc": "Whoever uses Basic ATK will be attacked 1 time.",
+        "Desc": "通常攻撃を行うと、攻撃を1回受ける。",
         "Type": "Debuff"
     },
     "280030303": {
-        "Name": "Ban",
+        "Name": "禁令",
         "Modifier": "Monster_XP_Elite02_00_Edict03",
-        "Desc": "Whoever uses Skills will be attacked 1 time.",
+        "Desc": "戦闘スキルを発動すると、攻撃を1回受ける。",
         "Type": "Debuff"
     },
     "280030306": {
@@ -12999,171 +13039,171 @@ var _status = {
         "CanNotDispel": true
     },
     "280030405": {
-        "Name": "Gauge Recollection",
+        "Name": "追憶の深度",
         "Modifier": "Monster_XP_Elite02_01_EnergyLayer",
-        "Desc": "Current stacks of Gauge Recollection: <color style='color:#f29e38;'> [ModifierLayers] </color>. Loses 1 stack of Gauge Recollection after being hit.",
+        "Desc": "現在「追憶のスケール」を<color style='color:#f29e38;'> [ModifierLayers] </color>層所持、攻撃を1回受けるたびに「追憶のスケール」を1層失う。",
         "CanNotDispel": true
     },
     "280030603": {
-        "Name": "Japa",
+        "Name": "持呪",
         "Modifier": "Monster_XP_Elite02_02_ChargeEffect",
-        "Desc": "Uses Black Prana's Snare on all targets during the next action.",
+        "Desc": "次の行動で味方全体に「玄気噬身」を発動する。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "280120101": {
-        "Name": "SPD Boost",
+        "Name": "速度アップ",
         "Modifier": "Monster_AML_Minion02_00_SpeedUp",
-        "Desc": "Increases SPD by <color style='color:#f29e38;'> [MDF_SpeedAddedRatio_PerLayer] </color>. Can stack up to <color style='color:#f29e38;'> [MDF_MaxLayer] </color> time(s).",
+        "Desc": "速度+<color style='color:#f29e38;'> [MDF_SpeedAddedRatio_PerLayer] </color>、最大で<color style='color:#f29e38;'> [MDF_MaxLayer] </color>層累積できる。",
         "Type": "Buff"
     },
     "280120201": {
-        "Name": "Lock On",
+        "Name": "ロックオン",
         "Modifier": "MMonster_AML_Minion03_00_Target",
-        "Desc": "<color style='color:#f29e38;'>%CasterName</color> will focus attacks on this target.",
+        "Desc": "<color style='color:#f29e38;'>%CasterName</color>にターゲットとしてロックオンされる。",
         "CanNotDispel": true
     },
     "280120301": {
-        "Name": "Detonated",
+        "Name": "起爆",
         "Modifier": "MMonster_AML_Minion04_00_Mark",
-        "Desc": "Has been attached a detonator by <color style='color:#f29e38;'>Voidranger: Eliminator</color>. Takes Additional DMG after being attacked.",
+        "Desc": "<color style='color:#f29e38;'>ヴォイドレンジャー・抹消</color>に起爆物を付けられ、攻撃を受けると付加ダメージを1回受ける。",
         "Type": "Debuff"
     },
     "280120302": {
-        "Name": "Overloaded",
+        "Name": "オーバーヒート",
         "Modifier": "MMonster_AML_Minion04_00_Overheat",
-        "Desc": "Temporarily unable to attack due to Energy overload.",
+        "Desc": "エネルギーが負荷を超えているため、しばらく攻撃を行えません。",
         "Type": "Debuff",
         "CanNotDispel": true
     },
     "280130101": {
-        "Name": "Lock On",
+        "Name": "ロックオン",
         "Modifier": "MMonster_AML_Elite01_00_Aim",
-        "Desc": "<color style='color:#f29e38;'>%CasterName</color> will focus attacks on this target.",
+        "Desc": "<color style='color:#f29e38;'>%CasterName</color>にターゲットとしてロックオンされる。",
         "CanNotDispel": true
     },
     "280130201": {
-        "Name": "Lock On",
+        "Name": "ロックオン",
         "Modifier": "MMonster_AML_Elite01_01_DOTAim",
-        "Desc": "<color style='color:#f29e38;'>%CasterName</color> will focus attacks on this target.",
+        "Desc": "<color style='color:#f29e38;'>%CasterName</color>にターゲットとしてロックオンされる。",
         "CanNotDispel": true
     },
     "280130202": {
-        "Name": "ATK Boost",
+        "Name": "攻撃力アップ",
         "Modifier": "MMonster_AML_Elite01_01_AttackAdd",
-        "Desc": "Increases ATK by <color style='color:#f29e38;'> [ModifierAttackAddedRatio] </color>, stacking up to <color style='color:#f29e38;'> [ModifierMaxLayer] </color> time(s).",
+        "Desc": "攻撃力+<color style='color:#f29e38;'> [ModifierAttackAddedRatio] </color>、最大で<color style='color:#f29e38;'> [ModifierMaxLayer] </color>層累積できる。",
         "Type": "Buff"
     },
     "280150102": {
-        "Name": "Lingering Power",
+        "Name": "余威",
         "Modifier": "MMonster_WMonster_W0_Boss_00_Unselectable",
-        "Desc": "Cannot be targeted until Disaster's Right Hand, Dawn's Left Hand, and Antimatter Engine have all been destroyed.",
+        "Desc": "「厄災の右手」、「黎明の左手」、「反物質エンジン」がすべて倒されるまで、ターゲットに指定できない。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "280150103": {
-        "Name": "Buff",
+        "Name": "増幅",
         "Modifier": "MMonster_W0_Boss_00_Part2_AttackUp",
-        "Desc": "ATK +<color style='color:#f29e38;'> [MDF_AttackAddedRatio] </color>. Abilities are enhanced.",
+        "Desc": "攻撃力+<color style='color:#f29e38;'> [MDF_AttackAddedRatio] </color>、スキルが強化される。",
         "Type": "Buff"
     },
     "280150104": {
-        "Name": "Ascend",
+        "Name": "昇格",
         "Modifier": "MMonster_WMonster_W0_Boss_00_Part2_Skill07",
-        "Desc": "Toughness fully regenerates and Weakness Type changes.",
+        "Desc": "靭性が全回復し、弱点が変わる。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "280150105": {
-        "Name": "Burst",
+        "Name": "バースト",
         "Modifier": "MMonster_W0_Boss_00_Part2_OnPhase3SpeedUp",
-        "Desc": "Speed increased.",
+        "Desc": "速度アップ。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "280150202": {
-        "Name": "Lock On",
+        "Name": "ロックオン",
         "Modifier": "Monster_W2_Huanlong_00_Sign",
-        "Desc": "<color style='color:#f29e38;'>%CasterName</color> will focus attacks on this target.",
+        "Desc": "<color style='color:#f29e38;'>%CasterName</color>にターゲットとしてロックオンされる。",
         "CanNotDispel": true
     },
     "280150203": {
-        "Name": "Vigor",
+        "Name": "癒合",
         "Modifier": "Monster_W2_HuanlongPart_00_Heal",
-        "Desc": "Every action taken restores <color style='color:#f29e38;'> [MDF_HealRatio] </color> HP.",
+        "Desc": "行動するたびにHPを<color style='color:#f29e38;'> [MDF_HealRatio] </color>回復する。",
         "Type": "Buff"
     },
     "280150204": {
-        "Name": "Bloom",
+        "Name": "開花",
         "Modifier": "Monster_W2_HuanlongPart_01_Activity",
-        "Desc": "Will use Havoc during the next action. This status can be dispelled by abilities.",
+        "Desc": "次の行動で「破滅」を発動する。この状態はスキルで解除できる。",
         "Type": "Buff"
     },
     "280150205": {
-        "Name": "Vulnerability",
+        "Name": "被ダメージアップ",
         "Modifier": "Monster_W2_HuanlongPart_01_Success",
-        "Desc": "Increases DMG received by <color style='color:#f29e38;'> [MDF_DamageTakenUpRatio_PerLayer] </color>. This effect is stackable.",
+        "Desc": "被ダメージ+<color style='color:#f29e38;'> [MDF_DamageTakenUpRatio_PerLayer] </color>。この効果は累積できる。",
         "Type": "Debuff"
     },
     "280150206": {
-        "Name": "Repose",
+        "Name": "休眠",
         "Modifier": "Monster_W2_HuanlongPart_01_Dormancy",
-        "Desc": "In Repose.",
+        "Desc": "「休眠」状態にある。",
         "CanNotDispel": true
     },
     "280150208": {
-        "Name": "Weakness Protected",
+        "Name": "弱点無効",
         "Modifier": "Monster_W2_HuanlongPart_01_WeakControl",
-        "Desc": "When Destruction Lotus is not in Bloom, its Toughness cannot be reduced.",
+        "Desc": "「破滅の玄蓮」が「開花」状態ではない時、自身の靭性が削られなくなる。",
         "CanNotDispel": true
     },
     "280240101": {
-        "Name": "Wind Shear",
+        "Name": "風化",
         "Modifier": "Monster_SW_Boss_00_DOT_Poison",
-        "Desc": "Takes Wind DMG at the start of each turn for a certain number of turns.",
+        "Desc": "数ターンの間、ターンが回ってくるたびに風属性ダメージを受ける。",
         "Type": "Debuff"
     },
     "280240102": {
-        "Name": "DMG Boost",
+        "Name": "ダメージアップ",
         "Modifier": "Monster_SW_Boss_00_DamageUp",
-        "Desc": "Increases DMG dealt by <color style='color:#f29e38;'> [MDF_DamageUpRatio_PerLayer] </color>. This effect is stackable.",
+        "Desc": "与ダメージ+<color style='color:#f29e38;'> [MDF_DamageUpRatio_PerLayer] </color>、この効果は累積できる。",
         "Type": "Buff",
         "CanNotDispel": true
     },
     "280240103": {
-        "Name": "Vulnerability",
+        "Name": "被ダメージアップ",
         "Modifier": "Monster_SW_Boss_00_DamageTakenUp",
-        "Desc": "Increases DMG received by <color style='color:#f29e38;'> [MDF_DamageTakenUpRatio_PerLayer] </color>. This effect is stackable.",
+        "Desc": "被ダメージ+<color style='color:#f29e38;'> [MDF_DamageTakenUpRatio_PerLayer] </color>。この効果は累積できる。",
         "Type": "Debuff"
     },
     "280240104": {
-        "Name": "Mitosis: Warning",
+        "Name": "分裂・警告",
         "Modifier": "Monster_SW_Minion01_00_Split",
-        "Desc": "Propagate after <color style='color:#f29e38;'> [Modifier_TurnCount] </color> turn(s). Cannot propagate during the turn in which this unit recovers from Weakness Break.",
+        "Desc": "<color style='color:#f29e38;'> [Modifier_TurnCount] </color>ターン後に増殖する。弱点撃破状態から回復したターンは増殖できない。",
         "CanNotDispel": true
     },
     "280240105": {
-        "Name": "Propagation",
+        "Name": "増殖",
         "Modifier": "Monster_SW_Minion01_00_SplitEffect",
-        "Desc": "Propagate in the next turn.",
+        "Desc": "次のターンで増殖を行う。",
         "CanNotDispel": true
     },
     "280330101": {
-        "Name": "Performance Points",
+        "Name": "KPI",
         "Modifier": "Monster_Company_Coin",
-        "Desc": "Interastral Peace Corporation's employee Performance Points. Each stack increases DMG dealt by <color style='color:#f29e38;'> [MDF_DamageUpRatio] </color>, stacking up to <color style='color:#f29e38;'> [MaxLayer] </color> time(s). All Performance Points are consumed when this unit uses an attack. Performance Points can be seized by the attacker when this unit's Weakness is Broken or this unit receives a killing blow.",
+        "Desc": "スターピースカンパニーの社員の「KPI」。1層につき、所持者の与ダメージ+<color style='color:#f29e38;'> [MDF_DamageUpRatio] </color>、最大で<color style='color:#f29e38;'> [MaxLayer] </color>層累積できる。攻撃を行った時にすべてのKPIを消費する。自身が弱点撃破された時、またはHPが0になる攻撃を受けた時、攻撃者に奪われる。",
         "Type": "Buff"
     },
     "220020302": {
-        "Name": "Strong Reverberation",
+        "Name": "強烈震とう",
         "Modifier": "MCommon_Shake",
-        "Desc": "Action delayed. Cannot take actions for a certain number of turns.",
+        "Desc": "行動が後れ、一定ターンの間行動不能。",
         "Type": "Debuff"
     },
     "230250105": {
-        "Name": "Alien Dream",
+        "Name": "異夢",
         "Modifier": "MCommon_CTRL_Sleep",
-        "Desc": "Cannot take action within a certain number of turns and regenerates minor amounts of HP at the start of every turn. When this unit is attacked, greatly increase the DMG it takes. Getting attacked dispels the Alien Dream state.",
+        "Desc": "一定ターンの間、行動不能になる。また、ターンが回って来るたびに少量のHPを回復する。攻撃を受ける時、被ダメージが大幅にアップし、攻撃を受けた後に「異夢」状態が解除される。",
         "Type": "Debuff"
     }
 }
