@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "20008": "自时光中凝取的稀薄力量。正是所有微不足道的刹那，编织成了壮绝的命运。<br><br><i>「口渴时，万物总是甜的。」</i>"
+    "20008": "A drop of strength condensed from time itself. All the seemingly insignificant moments come together to form the magnificent choir of fate. <br><br><i>\"Everything tastes sweet for those desperate for water.\"</i>"
 }
 
 var _weaponskill_ = {
     "20008": {
         "Live": {
-            "Name": "甘美",
+            "Name": "Savor",
             "Desc": [
-                "战斗开始时，立即为我方全体恢复 <color style='color:#f29e38;'>6.0</color> / <color style='color:#f29e38;'>7.5</color> / <color style='color:#f29e38;'>9.0</color> / <color style='color:#f29e38;'>10.5</color> / <color style='color:#f29e38;'>12.0</color> 点能量。"
+                "At the start of the battle, immediately regenerates <color style='color:#f29e38;'>6.0</color> / <color style='color:#f29e38;'>7.5</color> / <color style='color:#f29e38;'>9.0</color> / <color style='color:#f29e38;'>10.5</color> / <color style='color:#f29e38;'>12.0</color>  Energy for all allies."
             ]
         }
     }

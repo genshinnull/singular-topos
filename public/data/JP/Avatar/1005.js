@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100501": {
         "Pre": {
-            "Name": "止まない夜の喧騒",
+            "Name": "Midnight Tumult",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体にカフカの攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Lightning DMG equal to @ <b>#1[p]</b> # of Kafka's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100502": {
         "Pre": {
-            "Name": "月明かりが撫でる連綿",
+            "Name": "Caressing Moonlight",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "拡散攻撃",
-            "Desc": "指定した敵単体にカフカの攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与え、隣接する敵にカフカの攻撃力@ <b>#3[p]</b> #分の雷属性ダメージを与える。<br>指定した敵が持続ダメージ系デバフである場合、付与された全持続ダメージ系デバフが、本来のダメージ@ <b>#2[p]</b> #分のダメージを発生する。",
+            "Type": "Skill",
+            "Tag": "Blast",
+            "Desc": "Deals Lightning DMG equal to @ <b>#1[p]</b> # of Kafka's ATK to a target enemy and Lightning DMG equal to @ <b>#3[p]</b> # of Kafka's ATK to enemies adjacent to it.<br>If the target enemy is currently receiving DoT, all DoTs currently placed on that enemy immediately produce DMG equal to @ <b>#2[p]</b> # of their original DMG.",
             "Params": [
                 [
                     0.8,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "100503": {
         "Pre": {
-            "Name": "悲劇最果ての顫音",
+            "Name": "Twilight Trill",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "全体攻撃",
-            "Desc": "敵全体にカフカの攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与え、 <b>#2[p]</b> の<u>基礎確率</u>で攻撃を受けた敵を感電状態にし、付与された感電状態が本来のダメージ@ <b>#5[p]</b> #分のダメージを発生する。感電状態は <b>#3[f]</b> ターン継続。<br>感電状態の敵はターンが回ってくるたびに、カフカの攻撃力@ <b>#4[p]</b> #分の雷属性持続ダメージを受ける。",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Deals Lightning DMG equal to @ <b>#1[p]</b> # of Kafka's ATK to all enemies, with a  <b>#2[p]</b>  <u>base chance</u> for enemies hit to become Shocked and immediately take DMG from their current Shock state, equal to @ <b>#5[p]</b> # of its original DMG. Shock lasts for  <b>#3[f]</b>  turn(s).<br>While Shocked, enemies receive Lightning DoT equal to @ <b>#4[p]</b> # of Kafka's ATK at the beginning of each turn.",
             "Params": [
                 [
                     0.48,
@@ -259,6 +259,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -270,11 +271,11 @@ var _avatarskill_ = {
     },
     "100504": {
         "Pre": {
-            "Name": "優しさもまた残酷",
+            "Name": "Gentle but Cruel",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "単体攻撃",
-            "Desc": "カフカ以外の味方が敵に通常攻撃を行った後、カフカは<u>追加攻撃</u>を行い、その敵にカフカの攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与え、 <b>#2[p]</b> の<u>基礎確率</u>で攻撃を受けた敵を必殺技が与えるものと同じ感電状態にする、 <b>#3[f]</b> ターン継続。この効果はターンが回って来るたびに1回まで発動できる。<br><br>@<b>追加攻撃</b>#<br>条件を満たした時に自動で発動し、さらにターゲットに攻撃を1回行う。",
+            "Type": "Talent",
+            "Tag": "Single Target",
+            "Desc": "After an ally of Kafka's uses Basic ATK on an enemy target, Kafka immediately launches 1 <u>follow-up attack</u> and deals Lightning DMG equal to @ <b>#1[p]</b> # of her ATK to that target, with a  <b>#2[p]</b>  <u>base chance</u> to inflict Shock equivalent to that applied by her Ultimate to the attacked enemy target, lasting for  <b>#3[f]</b>  turns. This effect can only be triggered 1 time per turn.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
             "Params": [
                 [
                     0.42,
@@ -364,11 +365,11 @@ var _avatarskill_ = {
     },
     "100506": {
         "Pre": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -385,11 +386,11 @@ var _avatarskill_ = {
     },
     "100507": {
         "Pre": {
-            "Name": "許しは慈悲に非ず",
+            "Name": "Mercy Is Not Forgiveness",
             "MaxLevel": 1,
-            "Type": "秘技",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "一定範囲内のすべての敵を攻撃。戦闘に入った後、敵全体にカフカの攻撃力 <b>#3[p]</b> 分の雷属性ダメージを与え、 <b>#1[p]</b> の<u>基礎確率</u>で敵単体それぞれを、必殺技が与えるものと同じ感電状態にする、 <b>#2[f]</b> ターン継続。",
+            "Desc": "Immediately attacks all enemies within a set range. After entering battle, deals Lightning DMG equal to  <b>#3[p]</b>  of Kafka's ATK to all enemies, with a  <b>#1[p]</b>  <u>base chance</u> to inflict Shock equivalent to that applied by her Ultimate on every enemy target for  <b>#2[f]</b>  turn(s).",
             "Params": [
                 [
                     1.0,
@@ -419,18 +420,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "苛み",
-                "Desc": "必殺技を発動した時、敵は「付与された感電状態がダメージを発生する」から「付与されたすべての持続ダメージ系デバフがダメージを発生する」に変更される。",
+                "Name": "Torture",
+                "Desc": "When the Ultimate is used, enemy targets will now receive DMG immediately from all currently applied DoT sources instead of just receiving DMG immediately from the currently applied Shock state.",
                 "Icon": "SkillIcon_1005_SkillTree1"
             },
             "Tree2": {
-                "Name": "略奪",
-                "Desc": "感電状態の敵が倒された時、カフカはさらにEPを <b><color style='color:#f29e38'>5.0</color></b> 回復する。",
+                "Name": "Plunder",
+                "Desc": "If an enemy is defeated while Shocked, Kafka additionally regenerates  <b><color style='color:#f29e38'>5.0</color></b>  Energy.",
                 "Icon": "SkillIcon_1005_SkillTree2"
             },
             "Tree3": {
-                "Name": "いばら",
-                "Desc": "必殺技、秘技、天賦による追加攻撃が敵に感電状態を付与する基礎確率+ <b><color style='color:#f29e38'>30.0%</color></b> 。",
+                "Name": "Thorns",
+                "Desc": "The base chance for target enemies to get Shocked by the Ultimate, the Technique, or the Talent-triggered follow-up attack increases by  <b><color style='color:#f29e38'>30.0%</color></b> .",
                 "Icon": "SkillIcon_1005_SkillTree3"
             }
         }
@@ -441,48 +442,48 @@ var _avatarrank_ = {
     "100501": {
         "Pre": {
             "Rank": 1,
-            "Name": "無窮に動く！無窮に",
-            "Desc": "天賦効果により追加攻撃を行った時、 <b><color style='color:#f29e38'>100.0%</color></b> の基礎確率でターゲットの持続被ダメージ+ <b><color style='color:#f29e38'>30.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
+            "Name": "Da Capo",
+            "Desc": "When the Talent triggers a follow-up attack, there is a  <b><color style='color:#f29e38'>100.0%</color></b>  base chance to increase the DoT received by the target by  <b><color style='color:#f29e38'>30.0%</color></b>  for  <b><color style='color:#f29e38'>2.0</color></b>  turn(s).",
             "Icon": "SkillIcon_1005_Rank1"
         }
     },
     "100502": {
         "Pre": {
             "Rank": 2,
-            "Name": "狂想者の嗚咽",
-            "Desc": "カフカがフィールド上にいる時、味方全体の持続与ダメージ+ <b><color style='color:#f29e38'>25.0%</color></b> 。",
+            "Name": "Fortississimo",
+            "Desc": "While Kafka is on the field, DoT dealt by all allies increases by  <b><color style='color:#f29e38'>25.0%</color></b> .",
             "Icon": "SkillIcon_1005_Rank2"
         }
     },
     "100503": {
         "Pre": {
             "Rank": 3,
-            "Name": "即興の賛美",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "Capriccio",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_1005_BP"
         }
     },
     "100504": {
         "Pre": {
             "Rank": 4,
-            "Name": "この叙唱を",
-            "Desc": "カフカが敵に付与した感電状態がダメージを発生する時、カフカのEPをさらに <b><color style='color:#f29e38'>2.0</color></b> 回復する。",
+            "Name": "Recitativo",
+            "Desc": "When an enemy target takes DMG from the Shock status inflicted by Kafka, Kafka additionally regenerates  <b><color style='color:#f29e38'>2.0</color></b>  Energy.",
             "Icon": "SkillIcon_1005_Rank4"
         }
     },
     "100505": {
         "Pre": {
             "Rank": 5,
-            "Name": "今晩だけの奏鳴",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "Doloroso",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_1005_Ultra"
         }
     },
     "100506": {
         "Pre": {
             "Rank": 6,
-            "Name": "回る、静かに",
-            "Desc": "必殺技、秘技、天賦による追加攻撃が敵に付与する感電状態のダメージ倍率+ <b><color style='color:#f29e38'>156.0%</color></b> 、感電状態の継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。",
+            "Name": "Leggiero",
+            "Desc": "The Shock inflicted on the enemy target by the Ultimate, the Technique, or the Talent-triggered follow-up attack has a DMG multiplier increase of  <b><color style='color:#f29e38'>156.0%</color></b>  and lasts  <b><color style='color:#f29e38'>1.0</color></b>  turn(s) longer.",
             "Icon": "SkillIcon_1005_Rank6"
         }
     }

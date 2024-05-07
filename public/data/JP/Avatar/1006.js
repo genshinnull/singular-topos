@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100601": {
         "Pre": {
-            "Name": "|システム警告|",
+            "Name": "System Warning",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体に銀狼の攻撃力@ <b>#1[p]</b> #分の量子属性ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Quantum DMG equal to @ <b>#1[p]</b> # of Silver Wolf's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100602": {
         "Pre": {
-            "Name": "変更を許可しますか？",
+            "Name": "Allow Changes?",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "単体攻撃",
-            "Desc": "@ <b>#2[p]</b> #の<u>基礎確率</u>で指定した敵単体に、フィールド上の味方が有する属性の内1つを弱点として埋め込む、さらにその弱点属性の属性耐性- <b>#4[p]</b> 、 <b>#3[f]</b> ターン継続。元からあった弱点を埋め込んだ場合、対応属性の属性耐性がダウンする効果は発動されない。<br>1体の敵に対し、銀狼が埋め込める弱点は1つまで。銀狼が同じ敵に対して再度弱点を埋め込む時、最後に埋め込んだ弱点のみが残される。<br> <b>#5[p]</b> の<u>基礎確率</u>でさらにその敵の全耐性-@ <b>#6[p]</b> #、 <b>#7[f]</b> ターン継続。<br>その敵に銀狼の攻撃力@ <b>#1[p]</b> #分の量子属性ダメージを与える。",
+            "Type": "Skill",
+            "Tag": "Single Target",
+            "Desc": "There is a @ <b>#2[p]</b> # <u>base chance</u> to add 1 Weakness of an on-field character's Type to the target enemy. This also reduces the enemy's DMG RES to that Weakness Type by  <b>#4[p]</b>  for  <b>#3[f]</b>  turn(s). If the enemy already has that Type Weakness, the effect of DMG RES reduction to that Weakness Type will not be triggered.<br>Each enemy can only have 1 Weakness implanted by Silver Wolf. When Silver Wolf implants another Weakness to the target, only the most recent implanted Weakness will be kept.<br>In addition, there is a  <b>#5[p]</b>  <u>base chance</u> to further reduce the All-Type RES of the enemy by @ <b>#6[p]</b> # for  <b>#7[f]</b>  turn(s).<br>Deals Quantum DMG equal to @ <b>#1[p]</b> # of Silver Wolf's ATK to this enemy.",
             "Params": [
                 [
                     0.98,
@@ -205,11 +205,11 @@ var _avatarskill_ = {
     },
     "100603": {
         "Pre": {
-            "Name": "|アカウントがBANされた|",
+            "Name": "User Banned",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "単体攻撃",
-            "Desc": "@ <b>#2[p]</b> #の<u>基礎確率</u>で指定した敵単体の防御力-@ <b>#3[p]</b> #、 <b>#4[f]</b> ターン継続。その敵に銀狼の攻撃力@ <b>#1[p]</b> #分の量子属性ダメージを与える。",
+            "Type": "Ultimate",
+            "Tag": "Single Target",
+            "Desc": "There's a @ <b>#2[p]</b> # <u>base chance</u> to decrease the target enemy's DEF by @ <b>#3[p]</b> # for  <b>#4[f]</b>  turn(s). And at the same time, deals Quantum DMG equal to @ <b>#1[p]</b> # of Silver Wolf's ATK to the target enemy.",
             "Params": [
                 [
                     2.28,
@@ -304,6 +304,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 110.0,
             "AttackType": "Ultra",
             "Stance": [
                 3.0,
@@ -315,11 +316,11 @@ var _avatarskill_ = {
     },
     "100604": {
         "Pre": {
-            "Name": "プログラム応答なし…",
+            "Name": "Awaiting System Response...",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "妨害",
-            "Desc": "銀狼は以下の3つの「欠陥」を作成できる：攻撃力-@ <b>#1[p]</b> #、防御力-@ <b>#2[p]</b> #、速度-@ <b>#3[p]</b> #。<br>銀狼が攻撃を行った後、@ <b>#4[p]</b> #の<u>基礎確率</u>で攻撃を受けた敵にランダムな「欠陥」を1つ埋め込む、 <b>#5[f]</b> ターン継続。",
+            "Type": "Talent",
+            "Tag": "Impair",
+            "Desc": "Silver Wolf can create three types of Bugs: reduce ATK by @ <b>#1[p]</b> #, reduce DEF by @ <b>#2[p]</b> #, and reduce SPD by @ <b>#3[p]</b> #.<br>Every time Silver Wolf attacks, she has a @ <b>#4[p]</b> # <u>base chance</u> to implant a random Bug that lasts for  <b>#5[f]</b>  turn(s) in an enemy target.",
             "Params": [
                 [
                     0.05,
@@ -439,11 +440,11 @@ var _avatarskill_ = {
     },
     "100606": {
         "Pre": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -460,11 +461,11 @@ var _avatarskill_ = {
     },
     "100607": {
         "Pre": {
-            "Name": "|プロセス強制終了|",
+            "Name": "Force Quit Program",
             "MaxLevel": 1,
-            "Type": "秘技",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵全体に銀狼の攻撃力 <b>#1[p]</b> 分の量子属性ダメージを与え、弱点属性を無視して敵全体の靭性を削る。この秘技で敵を弱点撃破した時、量子属性の弱点撃破効果を発動する。",
+            "Desc": "Immediately attacks the enemy. After entering battle, deals Quantum DMG equal to  <b>#1[p]</b>  of Silver Wolf's ATK to all enemies, and ignores Weakness Types and reduces Toughness from all enemies. Enemies with their Weakness Broken in this way will trigger the Quantum Weakness Break effect.",
             "Params": [
                 [
                     0.8
@@ -492,18 +493,18 @@ var _avatarskilltree_ = {
                 "QuantumAddedRatio": 0.08
             },
             "Tree1": {
-                "Name": "作成",
-                "Desc": "「欠陥」の継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。敵が弱点撃破された時、銀狼は <b><color style='color:#f29e38'>65.0%</color></b> の基礎確率でその敵にランダムな「欠陥」を1つ埋め込む。",
+                "Name": "Generate",
+                "Desc": "Bug's duration is extended for  <b><color style='color:#f29e38'>1.0</color></b>  turn(s). Every time an enemy is inflicted with Weakness Break, Silver Wolf has a  <b><color style='color:#f29e38'>65.0%</color></b>  base chance of implanting a random Bug in the enemy.",
                 "Icon": "SkillIcon_1006_SkillTree1"
             },
             "Tree2": {
-                "Name": "注入",
-                "Desc": "戦闘スキルを発動した時、敵に埋め込む弱点の継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。",
+                "Name": "Inject",
+                "Desc": "The duration of the Weakness implanted by Silver Wolf's Skill increases by  <b><color style='color:#f29e38'>1.0</color></b>  turn(s).",
                 "Icon": "SkillIcon_1006_SkillTree2"
             },
             "Tree3": {
-                "Name": "アノテーション",
-                "Desc": "戦闘スキルを発動した時、敵にあるデバフが <b><color style='color:#f29e38'>3.0</color></b> つ以上の場合、戦闘スキルによる敵の全耐性ダウン効果がさらに <b><color style='color:#f29e38'>3.0%</color></b> ダウンする。",
+                "Name": "Side Note",
+                "Desc": "If there are  <b><color style='color:#f29e38'>3.0</color></b>  or more debuff(s) affecting the enemy when the Skill is used, then the Skill decreases the enemy's All-Type RES by an additional  <b><color style='color:#f29e38'>3.0%</color></b> .",
                 "Icon": "SkillIcon_1006_SkillTree3"
             }
         }
@@ -514,48 +515,48 @@ var _avatarrank_ = {
     "100601": {
         "Pre": {
             "Rank": 1,
-            "Name": "社会工学",
-            "Desc": "必殺技で敵を攻撃した後、敵にデバフが1つあるごとに、銀狼はEPを <b><color style='color:#f29e38'>7.0</color></b> 回復する。この効果は一回の必殺技発動につき、最大で <b><color style='color:#f29e38'>5.0</color></b> 回発動できる。",
+            "Name": "Social Engineering",
+            "Desc": "After using her Ultimate to attack enemies, Silver Wolf regenerates  <b><color style='color:#f29e38'>7.0</color></b>  Energy for every debuff that the target enemy currently has. This effect can be triggered up to  <b><color style='color:#f29e38'>5.0</color></b>  time(s) in each use of her Ultimate.",
             "Icon": "SkillIcon_1006_Rank1"
         }
     },
     "100602": {
         "Pre": {
             "Rank": 2,
-            "Name": "ボットネット",
-            "Desc": "敵が戦闘に入る時、効果抵抗- <b><color style='color:#f29e38'>20.0%</color></b> 。",
+            "Name": "Zombie Network",
+            "Desc": "When an enemy enters battle, reduces their Effect RES by  <b><color style='color:#f29e38'>20.0%</color></b> .",
             "Icon": "SkillIcon_1006_Rank2"
         }
     },
     "100603": {
         "Pre": {
             "Rank": 3,
-            "Name": "ペイロード",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "Payload",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_1006_BP"
         }
     },
     "100604": {
         "Pre": {
             "Rank": 4,
-            "Name": "バウンス攻撃",
-            "Desc": "必殺技で敵を攻撃した後、その敵にあるデバフ1つにつき、さらに銀狼の攻撃力 <b><color style='color:#f29e38'>20.0%</color></b> 分の量子属性付加ダメージを与える。この効果は1回の必殺技で、最大で <b><color style='color:#f29e38'>5.0</color></b> 回発動できる。",
+            "Name": "Bounce Attack",
+            "Desc": "After using her Ultimate to attack enemies, deals Additional Quantum DMG equal to  <b><color style='color:#f29e38'>20.0%</color></b>  of Silver Wolf's ATK for every debuff currently on the enemy target. This effect can be triggered for a maximum of  <b><color style='color:#f29e38'>5.0</color></b>  time(s) during each use of her Ultimate.",
             "Icon": "SkillIcon_1006_Rank4"
         }
     },
     "100605": {
         "Pre": {
             "Rank": 5,
-            "Name": "総当たり攻撃",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "Brute Force Attack",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_1006_Ultra"
         }
     },
     "100606": {
         "Pre": {
             "Rank": 6,
-            "Name": "オーバーレイ<br>ネットワーク",
-            "Desc": "敵にあるデバフ1つにつき、その敵に対する銀狼の与ダメージ+ <b><color style='color:#f29e38'>20.0%</color></b> 、最大で+ <b><color style='color:#f29e38'>100.0%</color></b> 。",
+            "Name": "Overlay Network",
+            "Desc": "For every debuff the target enemy has, the DMG dealt by Silver Wolf increases by  <b><color style='color:#f29e38'>20.0%</color></b> , up to a limit of  <b><color style='color:#f29e38'>100.0%</color></b> .",
             "Icon": "SkillIcon_1006_Rank6"
         }
     }

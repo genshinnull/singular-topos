@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121701": {
         "Pre": {
-            "Name": "令旗•征风召雨",
+            "Name": "Banner: Stormcaller",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于藿藿@<b>#1[p]</b>#生命上限的风属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Wind DMG equal to @<b>#1[p]</b># of Huohuo's Max HP to a target enemy.",
             "Params": [
                 [
                     0.25
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121702": {
         "Pre": {
-            "Name": "灵符•保命护身",
+            "Name": "Talisman: Protection",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "回复",
-            "Desc": "解除指定我方单体的<b>#5[f]</b>个<u>负面效果</u>，立即为指定我方单体回复等同于藿藿@<b>#1[p]</b>#生命上限+@<b>#2[f]</b>#的生命值，同时为其相邻目标回复等同于藿藿@<b>#3[p]</b>#生命上限+@<b>#4[f]</b>#的生命值。<br><br>@<b>负面效果</b>#<br>对战斗有负面效果的所有持续状态，若无特殊说明则可以被解除。",
+            "Type": "Skill",
+            "Tag": "Restore",
+            "Desc": "Dispels <b>#5[f]</b> <u>debuff(s)</u> from a single target ally and immediately restores this ally's HP by an amount equal to @<b>#1[p]</b># of Huohuo's Max HP plus @<b>#2[f]</b>#. At the same time, restores HP for allies that are adjacent to this target ally by an amount equal to @<b>#3[p]</b># of Huohuo's Max HP plus @<b>#4[f]</b>#.<br><br>@<b>Debuff</b>#<br>Debuffs are negative status effects that render units weaker. Unless otherwise specified, debuffs can be dispelled.",
             "Params": [
                 [
                     0.14,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "121703": {
         "Pre": {
-            "Name": "尾巴•遣神役鬼",
+            "Name": "Tail: Spiritual Domination",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "辅助",
-            "Desc": "为除自身以外的队友恢复等同于各自@<b>#1[p]</b>#能量上限的能量，同时使其攻击力提高@<b>#2[p]</b>#，持续<b>#3[f]</b>回合。",
+            "Type": "Ultimate",
+            "Tag": "Support",
+            "Desc": "Regenerates Energy for all allies (excluding this character) by an amount equal to @<b>#1[p]</b># of their respective Max Energy. At the same time, increases their ATK by @<b>#2[p]</b># for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     0.15,
@@ -259,6 +259,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 140.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -270,11 +271,11 @@ var _avatarskill_ = {
     },
     "121704": {
         "Pre": {
-            "Name": "凭附•气通天真",
+            "Name": "Possession: Ethereal Metaflow",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "回复",
-            "Desc": "施放战技后藿藿获得【禳命】，持续<b>#1[f]</b>回合，藿藿每回合开始时持续回合数减1。当藿藿拥有【禳命】时，我方目标回合开始或施放终结技时回复自身等同于藿藿@<b>#3[p]</b>#生命上限+@<b>#5[f]</b>#的生命值，同时对每个当前生命值百分比小于等于<b>#6[p]</b>的我方目标各产生1次回复效果。<br>触发【禳命】为我方目标提供治疗时，解除该目标<b>#2[f]</b>个<u>负面效果</u>，该效果可以触发<b>#7[f]</b>次，再次施放战技后将刷新效果可触发次数。",
+            "Type": "Talent",
+            "Tag": "Restore",
+            "Desc": "After using her Skill, Huohuo gains Divine Provision, lasting for <b>#1[f]</b> turn(s). This duration reduces by 1 turn at the start of Huohuo's every turn. If Huohuo has Divine Provision when an ally's turn starts or when an ally uses their Ultimate, restores HP for that ally by an amount equal to @<b>#3[p]</b># of Huohuo's Max HP plus @<b>#5[f]</b>#. At the same time, every ally with <b>#6[p]</b> HP or lower receives healing once.<br>When Divine Provision is triggered to heal an ally, dispel <b>#2[f]</b> <u>debuff(s)</u> from that ally. This effect can be triggered up to <b>#7[f]</b> time(s). Using the skill again resets the effect's trigger count.",
             "Params": [
                 [
                     2.0,
@@ -424,11 +425,11 @@ var _avatarskill_ = {
     },
     "121706": {
         "Pre": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -445,11 +446,11 @@ var _avatarskill_ = {
     },
     "121707": {
         "Pre": {
-            "Name": "凶煞•劾压鬼物",
+            "Name": "Fiend: Impeachment of Evil",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "妨害",
-            "Desc": "藿藿恐吓周围的敌人，使其陷入【魄散】状态。【魄散】状态下的敌人会向远离藿藿的方向逃跑，持续<b>#4[f]</b>秒。与陷入【魄散】状态的敌人进入战斗后，有<b>#1[p]</b>的<u>基础概率</u>使敌方每个单体目标攻击力降低<b>#2[p]</b>，持续<b>#3[f]</b>回合。",
+            "Type": "Technique",
+            "Tag": "Impair",
+            "Desc": "Huohuo terrorizes surrounding enemies, afflicting Horror-Struck on them. Enemies in Horror-Struck will flee away from Huohuo for <b>#4[f]</b> second(s). When entering battle with enemies in Horror-Struck, there is a <b>#1[p]</b> <u>base chance</u> of reducing every single enemy's ATK by <b>#2[p]</b> for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     1.0,
@@ -480,18 +481,18 @@ var _avatarskilltree_ = {
                 "SpeedDelta": 5.0
             },
             "Tree1": {
-                "Name": "不敢自专",
-                "Desc": "战斗开始时，藿藿获得【禳命】，持续<b><color style='color:#f29e38'>1.0</color></b>回合。",
+                "Name": "Fearful to Act",
+                "Desc": "When battle starts, Huohuo gains Divine Provision, lasting for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
                 "Icon": "SkillIcon_1217_SkillTree1"
             },
             "Tree2": {
-                "Name": "贞凶之命",
-                "Desc": "抵抗控制类负面状态的概率提高<b><color style='color:#f29e38'>35.0%</color></b>。",
+                "Name": "The Cursed One",
+                "Desc": "The chance to resist Crowd Control Debuffs increases by <b><color style='color:#f29e38'>35.0%</color></b>.",
                 "Icon": "SkillIcon_1217_SkillTree2"
             },
             "Tree3": {
-                "Name": "怯惧应激",
-                "Desc": "触发天赋为我方目标提供治疗时，藿藿恢复<b><color style='color:#f29e38'>1.0</color></b>点能量。",
+                "Name": "Stress Reaction to Horror",
+                "Desc": "When her Talent is triggered to heal allies, Huohuo regenerates <b><color style='color:#f29e38'>1.0</color></b> Energy.",
                 "Icon": "SkillIcon_1217_SkillTree3"
             }
         }
@@ -502,48 +503,48 @@ var _avatarrank_ = {
     "121701": {
         "Pre": {
             "Rank": 1,
-            "Name": "岁阳寄体，妖邪依凭",
-            "Desc": "天赋产生的【禳命】持续时间延长<b><color style='color:#f29e38'>1.0</color></b>回合，且当藿藿拥有【禳命】时我方全体提高<b><color style='color:#f29e38'>12.0%</color></b>的速度。",
+            "Name": "Anchored to Vessel, Specters Nestled",
+            "Desc": "The duration of Divine Provision produced by the Talent is extended by <b><color style='color:#f29e38'>1.0</color></b> turn(s). When Huohuo possesses Divine Provision, all allies' SPD increases by <b><color style='color:#f29e38'>12.0%</color></b>.",
             "Icon": "SkillIcon_1217_Rank1"
         }
     },
     "121702": {
         "Pre": {
             "Rank": 2,
-            "Name": "判官书符，镇尾锁灵",
-            "Desc": "当藿藿拥有【禳命】时，若我方目标受到致命攻击，不会陷入无法战斗状态，并立即回复等同于其自身生命上限<b><color style='color:#f29e38'>50.0%</color></b>的生命值，使【禳命】的持续回合数减1。该效果单场战斗中可以触发<b><color style='color:#f29e38'>2.0</color></b>次。",
+            "Name": "Sealed in Tail, Wraith Subdued",
+            "Desc": "If Huohuo possesses Divine Provision when an ally is struck by a killing blow, the ally will not be knocked down, and their HP will immediately be restored by an amount equal to <b><color style='color:#f29e38'>50.0%</color></b> of their Max HP. This reduces the duration of Divine Provision by 1 turn. This effect can only be triggered <b><color style='color:#f29e38'>2.0</color></b> time(s) per battle.",
             "Icon": "SkillIcon_1217_Rank2"
         }
     },
     "121703": {
         "Pre": {
             "Rank": 3,
-            "Name": "贞凶体质，烛火招萤",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "Cursed by Fate, Moths to Flame",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1217_Ultra"
         }
     },
     "121704": {
         "Pre": {
             "Rank": 4,
-            "Name": "坐卧不离，争拗难宁",
-            "Desc": "施放战技或触发天赋为我方目标提供治疗时，目标的当前生命值越低治疗量越高，最多使藿藿提供的治疗量提高<b><color style='color:#f29e38'>80.0%</color></b>。",
+            "Name": "Tied in Life, Bound to Strife",
+            "Desc": "When healing a target ally via Skill or Talent, the less HP the target ally currently has, the higher the amount of healing they will receive. The maximum increase in healing provided by Huohuo is <b><color style='color:#f29e38'>80.0%</color></b>.",
             "Icon": "SkillIcon_1217_Rank4"
         }
     },
     "121705": {
         "Pre": {
             "Rank": 5,
-            "Name": "降妖捉鬼，十王敕令",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "Mandated by Edict, Evils Evicted",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1217_BP"
         }
     },
     "121706": {
         "Pre": {
             "Rank": 6,
-            "Name": "同休共戚，相须而行",
-            "Desc": "为我方目标提供治疗时，使目标造成的伤害提高<b><color style='color:#f29e38'>50.0%</color></b>，持续<b><color style='color:#f29e38'>2.0</color></b>回合。",
+            "Name": "Woven Together, Cohere Forever",
+            "Desc": "When healing a target ally, increases the target ally's DMG dealt by <b><color style='color:#f29e38'>50.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
             "Icon": "SkillIcon_1217_Rank6"
         }
     }

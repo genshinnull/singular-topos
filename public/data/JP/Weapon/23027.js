@@ -1,7 +1,7 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "23027": "彼は深海に落ちたような感覚に陥った。何もかもが自分から離れていく中、空虚な思考だけが藻掻き、苦しんでいる。<br><br>恐怖、不安、孤独、暗闇、怒り…それらの感情は肉体と共に消え去るのではなく、別の形で機械の体に収められ、ますます重くなっていった。<br><br>亡者の叫びが聞こえた。モーターが唸る音が聞こえた。そして青い血が飢えた心臓に流れていき…いくつかの残酷な記憶が蘇る。深く刻み込まれた憎しみは、暗闇の中で朧げな光となり、その光に導かれ、彼はようやく水面に浮かび上がった。<br><br>重い瞼を開けると、目の前で火花が散った。次いで聞こえてきたのは、医者からの祝福の言葉だ——<br><i>「改めて、この世界へようこそ」</i><br>彼は両手を握り締めた——その手は今、冷たい鉄でできている……<br>彼はもう、自分のためには生きられないだろう。"
+    "23027": "He felt as if he had fallen into a deep sea. Everything was departing from him, leaving only his hollow thoughts writhing and struggling all alone.<br><br>Terror, anxiety, loneliness, darkness, rage — these feelings didn't dissipate with his physical body, but remained within the mechanical shell in a different manner — and they were even heavier than before.<br><br>He heard the call of the dead, smelled the scent of something being charred, the whirl of machinery buzzed around his ears, and the new blue blood flew towards his thirsty heart... Some cruel memories resurfaced as the unforgettable hatred turned into a weak light in the darkness. He followed the light to walk toward the end of it all, exerting every ounce of his strength to rise once again to the surface.<br><br>He opened his eyes and a flash of fireworks darted past before hearing the doctor's congratulations — <br><i>\"Welcome to this world, once again.\"</i><br>He balled his hands into fists — hands that were now made of cold iron...<br>He would no longer live for himself."
 }
 
 var _weaponskill_ = {

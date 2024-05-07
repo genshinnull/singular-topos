@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110701": {
         "Pre": {
-            "Name": "クラーラもお手伝いします",
+            "Name": "I Want to Help",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体にクラーラの攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to @ <b>#1[p]</b> # of Clara's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110702": {
         "Pre": {
-            "Name": "スヴァローグが見てる",
+            "Name": "Svarog Watches Over You",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "全体攻撃",
-            "Desc": "敵全体にクラーラの攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。スヴァローグに「反撃の印」を付与された敵に対し、さらにクラーラの攻撃力@ <b>#2[p]</b> #分の物理ダメージを与える。<br>戦闘スキルを発動した後、すべての「反撃の印」が失効する。",
+            "Type": "Skill",
+            "Tag": "AoE",
+            "Desc": "Deals Physical DMG equal to @ <b>#1[p]</b> # of Clara's ATK to all enemies, and additionally deals Physical DMG equal to @ <b>#2[p]</b> # of Clara's ATK to enemies marked by Svarog with a Mark of Counter.<br>All Marks of Counter will be removed after this Skill is used.",
             "Params": [
                 [
                     0.6,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "110703": {
         "Pre": {
-            "Name": "命令じゃなくて約束",
+            "Name": "Promise, Not Command",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "強化",
-            "Desc": "必殺技を発動した後、さらにクラーラの被ダメージ-@ <b>#4[p]</b> #、敵に攻撃される確率が大幅アップ、 <b>#3[f]</b> ターン継続。<br>スヴァローグの<u>カウンター</u>を強化。任意の味方が攻撃を受けた後、スヴァローグが攻撃者に<u>カウンター</u>を行い、<u>カウンター</u>のダメージ倍率+@ <b>#2[p]</b> #、隣接する敵にメインターゲットに対する <b>50%</b> 分のダメージを与える。強化効果は <b>#5[f]</b> 回発動できる。<br><br>@<b>カウンター</b>#<br>対象が攻撃を受けた後に自動で効果を発動する。攻撃者に対し、さらに攻撃を1回行う。<br>カウンターも追加攻撃と見なされる。",
+            "Type": "Ultimate",
+            "Tag": "Enhance",
+            "Desc": "After Clara uses Ultimate, DMG dealt to her is reduced by an extra @ <b>#4[p]</b> #, and she has greatly increased chances of being attacked by enemies for  <b>#3[f]</b>  turn(s).<br>In addition, Svarog's <u>Counter</u> is enhanced. When an ally is attacked, Svarog immediately launches a <u>Counter</u>, and its DMG multiplier against the enemy increases by @ <b>#2[p]</b> #. Enemies adjacent to it take  <b>50%</b>  of the DMG dealt to the target enemy. Enhanced <u>Counter(s)</u> can take effect  <b>#5[f]</b>  time(s).<br><br>@<b>Counter</b>#<br>An effect that automatically triggers when the target is attacked, which unleashes an extra attack on the attacker.<br>Counter is also considered a follow-up attack.",
             "Params": [
                 [
                     5.0,
@@ -244,6 +244,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 110.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -255,11 +256,11 @@ var _avatarskill_ = {
     },
     "110704": {
         "Pre": {
-            "Name": "家族なんだから",
+            "Name": "Because We're Family",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "単体攻撃",
-            "Desc": "クラーラはスヴァローグの保護により被ダメージ- <b>#3[p]</b> 。クラーラを攻撃した敵に対し、スヴァローグが「反撃の印」を付与して<u>カウンター</u>し、クラーラの攻撃力@ <b>#2[p]</b> #分の物理ダメージを与える。",
+            "Type": "Talent",
+            "Tag": "Single Target",
+            "Desc": "Under the protection of Svarog, DMG taken by Clara when hit by enemy attacks is reduced by  <b>#3[p]</b> . Svarog will mark enemies who attack Clara with his Mark of Counter and retaliate with a <u>Counter</u>, dealing Physical DMG equal to @ <b>#2[p]</b> # of Clara's ATK.",
             "Params": [
                 [
                     1.0,
@@ -349,11 +350,11 @@ var _avatarskill_ = {
     },
     "110706": {
         "Pre": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -370,11 +371,11 @@ var _avatarskill_ = {
     },
     "110707": {
         "Pre": {
-            "Name": "勝利の小さな対価",
+            "Name": "A Small Price for Victory",
             "MaxLevel": 1,
-            "Type": "秘技",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、クラーラが敵に攻撃される確率がアップする、 <b>#1[f]</b> ターン継続。",
+            "Desc": "Immediately attacks the enemy. Upon entering battle, the chance Clara will be attacked by enemies increases for  <b>#1[f]</b>  turn(s).",
             "Params": [
                 [
                     2.0,
@@ -403,18 +404,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "家族",
-                "Desc": "攻撃を受けた時、 <b><color style='color:#f29e38'>35.0%</color></b> の固定確率で自身のデバフを1つ解除する。",
+                "Name": "Kinship",
+                "Desc": "When attacked, this character has a  <b><color style='color:#f29e38'>35.0%</color></b>  fixed chance to remove a debuff placed on them.",
                 "Icon": "SkillIcon_1107_SkillTree1"
             },
             "Tree2": {
-                "Name": "守護",
-                "Desc": "行動制限系デバフに抵抗する確率+ <b><color style='color:#f29e38'>35.0%</color></b> 。",
+                "Name": "Under Protection",
+                "Desc": "The chance to resist Crowd Control Debuffs increases by  <b><color style='color:#f29e38'>35.0%</color></b> .",
                 "Icon": "SkillIcon_1107_SkillTree2"
             },
             "Tree3": {
-                "Name": "復讐",
-                "Desc": "スヴァローグのカウンターの与ダメージ+ <b><color style='color:#f29e38'>30.0%</color></b> 。",
+                "Name": "Revenge",
+                "Desc": "Increases Svarog's Counter DMG by  <b><color style='color:#f29e38'>30.0%</color></b> .",
                 "Icon": "SkillIcon_1107_SkillTree3"
             }
         }
@@ -425,48 +426,48 @@ var _avatarrank_ = {
     "110701": {
         "Pre": {
             "Rank": 1,
-            "Name": "大きな後ろ姿",
-            "Desc": "戦闘スキルを発動した後、敵に付与した「反撃の印」が失効しなくなる。",
+            "Name": "A Tall Figure",
+            "Desc": "Using Skill will not remove Marks of Counter on the enemy.",
             "Icon": "SkillIcon_1107_Rank1"
         }
     },
     "110702": {
         "Pre": {
             "Rank": 2,
-            "Name": "ぎゅっとした抱擁",
-            "Desc": "必殺技を発動した後、攻撃力+ <b><color style='color:#f29e38'>30.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
+            "Name": "A Tight Embrace",
+            "Desc": "After using the Ultimate, ATK increases by  <b><color style='color:#f29e38'>30.0%</color></b>  for  <b><color style='color:#f29e38'>2.0</color></b>  turn(s).",
             "Icon": "SkillIcon_1107_Rank2"
         }
     },
     "110703": {
         "Pre": {
             "Rank": 3,
-            "Name": "冷徹な鉄甲",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "Cold Steel Armor",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_1107_BP"
         }
     },
     "110704": {
         "Pre": {
             "Rank": 4,
-            "Name": "家族の温かさ",
-            "Desc": "攻撃を受けた後、クラーラの被ダメージ- <b><color style='color:#f29e38'>30.0%</color></b> 、次のターンが回ってくるまで継続。",
+            "Name": "Family's Warmth",
+            "Desc": "After Clara is hit, the DMG taken by Clara is reduced by  <b><color style='color:#f29e38'>30.0%</color></b> . This effect lasts until the start of her next turn.",
             "Icon": "SkillIcon_1107_Rank4"
         }
     },
     "110705": {
         "Pre": {
             "Rank": 5,
-            "Name": "小さな約束",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "A Small Promise",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_1107_Ultra"
         }
     },
     "110706": {
         "Pre": {
             "Rank": 6,
-            "Name": "長い間の付き添い",
-            "Desc": "他の味方が攻撃された後も、スヴァローグは <b><color style='color:#f29e38'>50.0%</color></b> の固定確率で攻撃者にカウンターを行い、その敵に「反撃の印」を付与する。必殺技を発動した時、さらに強化反撃の回数+ <b><color style='color:#f29e38'>1.0</color></b> 。",
+            "Name": "Long Company",
+            "Desc": "After other allies are hit, Svarog also has a  <b><color style='color:#f29e38'>50.0%</color></b>  fixed chance to trigger a Counter on the attacker and mark them with a Mark of Counter. When using Ultimate, the number of Enhanced Counters increases by  <b><color style='color:#f29e38'>1.0</color></b> .",
             "Icon": "SkillIcon_1107_Rank6"
         }
     }

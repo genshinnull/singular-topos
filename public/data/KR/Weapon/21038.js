@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "21038": "<i>「东西到手了，交给你断后咯。」</i><br>通讯器里传来同伴的声音。<br><br>他看向周围，废弃的巨型建筑内，残存的敌人仍在复杂的结构中穿行，向他逼近。<br><i>「稍等片刻。」</i><br><br>一瞬寂静之后，宛如末日灾难的剧烈爆炸冲天而起。气浪吹起尘埃，烟云四散，致人目盲的强光令夜空亮如白昼。<br><i>「你知道那里面都是他们故意设置的火药吧？」</i><br><br>斗篷猎猎张开，他如同完成了一场悠闲散步。<br><i>「当然。」</i><br><i>「所以点燃他们，我只需当那根火柴就好。」</i>"
+    "21038": "<i>\"Package secured. I'll leave covering our retreat to you.\"</i><br>Their comrade's voice comes through the communicator.<br><br>They glance around the surroundings, watching as the savaged remnants of their enemies continue to pass through the complex architecture inside the vast and abandoned structure. They are drawing ever closer.<br><i>\"Please hold.\"</i><br><br>After a beat of quietude, a series of apocalyptic explosions rocket up into the sky. Waves of displaced air cast clouds of dust high across the battlefield, and smoke scatter in all directions, the blinding white cleaving light into the night.<br><i>\"You know they purposely planted loads of gunpowder in there, right?\"</i><br><br>With a rustle, they flung open the cape as if they just finished a leisurely stroll.<br><i>\"Of course.\"</i><br><i>\"So, let's light it up. All I need to do is play the part of the match.\"</i>"
 }
 
 var _weaponskill_ = {
     "21038": {
         "Live": {
-            "Name": "爆燃",
+            "Name": "Deflagration",
             "Desc": [
-                "当装备者在单次受到攻击中累计损失的生命值超过最大生命值的<b>25.0%</b>，或单次消耗自身生命值超过最大生命值的<b>25.0%</b>，则立即回复等同于装备者生命上限<b>15.0%</b>的生命值，同时使装备者造成的伤害提高 <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>31.25%</color> / <color style='color:#f29e38;'>37.5%</color> / <color style='color:#f29e38;'>43.75%</color> / <color style='color:#f29e38;'>50.0%</color> ，持续<b>2.0</b>回合。该效果每<b>3.0</b>回合只能触发1次。"
+                "When the wearer's cumulative HP loss during one attack exceeds <b>25.0%</b> of their Max HP, or if the amount of their own HP consumed at one time is greater than <b>25.0%</b> of their Max HP, immediately heals the wearer for <b>15.0%</b> of their Max HP, and at the same time, increases the DMG they deal by <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>31.25%</color> / <color style='color:#f29e38;'>37.5%</color> / <color style='color:#f29e38;'>43.75%</color> / <color style='color:#f29e38;'>50.0%</color>  for <b>2.0</b> turn(s). This effect can only be triggered once every <b>3.0</b> turn(s)."
             ]
         }
     }

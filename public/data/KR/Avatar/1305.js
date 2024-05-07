@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "130501": {
         "Pre": {
-            "Name": "知识就是力量",
+            "Name": "Mind is Might",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于真理医生@<b>#1[p]</b>#攻击力的虚数属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Dr. Ratio's ATK to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "130502": {
         "Pre": {
-            "Name": "精神助产术",
+            "Name": "Intellectual Midwifery",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于真理医生@<b>#1[p]</b>#攻击力的虚数属性伤害。",
+            "Type": "Skill",
+            "Tag": "Single Target",
+            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Dr. Ratio's ATK to a single target enemy.",
             "Params": [
                 [
                     0.75
@@ -115,11 +115,11 @@ var _avatarskill_ = {
     },
     "130503": {
         "Pre": {
-            "Name": "三段悖论",
+            "Name": "Syllogistic Paradox",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于真理医生@<b>#1[p]</b>#攻击力的虚数属性伤害，并附上【智者的短见】。真理医生的队友攻击持有【智者的短见】的目标时，真理医生对该目标发动1次天赋的<u>追加攻击</u>。<br>【智者的短见】效果最多触发<b>#2[f]</b>次且仅对真理医生终结技最新施放的目标生效。施放终结技后重置该效果触发次数。<br><br>@<b>追加攻击</b>#<br>满足条件时自动触发的效果，对目标施放1次额外的攻击。",
+            "Type": "Ultimate",
+            "Tag": "Single Target",
+            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Dr. Ratio's ATK to a single target enemy and applies Wiseman's Folly. When Dr. Ratio's allies attack a target afflicted with Wiseman's Folly, Dr. Ratio launches his Talent's <u>follow-up attack</u> for 1 time against this target.<br>Wiseman's Folly can be triggered for up to <b>#2[f]</b> times and only affects the most recent target of Dr. Ratio's Ultimate. This trigger count resets after Dr. Ratio's Ultimate is used.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
             "Params": [
                 [
                     1.44,
@@ -184,6 +184,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 140.0,
             "AttackType": "Ultra",
             "Stance": [
                 3.0,
@@ -195,11 +196,11 @@ var _avatarskill_ = {
     },
     "130504": {
         "Pre": {
-            "Name": "我思故我在",
+            "Name": "Cogito, Ergo Sum",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "单攻",
-            "Desc": "施放战技时，有<b>#2[p]</b>的<u>固定概率</u>对该目标发动1次<u>追加攻击</u>，造成等同于真理医生@<b>#1[p]</b>#攻击力的虚数属性伤害。目标每有1个负面效果，<u>追加攻击</u>发动的<u>固定概率</u>提高<b>#3[p]</b>。若<u>追加攻击</u>施放前目标被消灭则对敌方随机单体发动<u>追加攻击</u>。",
+            "Type": "Talent",
+            "Tag": "Single Target",
+            "Desc": "When using his Skill, Dr. Ratio has a <b>#2[p]</b> <u>fixed chance</u> of launching a <u>follow-up attack</u> against his target for 1 time, dealing Imaginary DMG equal to @<b>#1[p]</b># of Dr. Ratio's ATK. For each debuff the target enemy has, the <u>fixed chance</u> of launching <u>follow-up attack</u> increases by <b>#3[p]</b>. If the target enemy is defeated before the <u>follow-up attack</u> triggers, the <u>follow-up attack</u> will be directed at a single random enemy instead.",
             "Params": [
                 [
                     1.35,
@@ -289,11 +290,11 @@ var _avatarskill_ = {
     },
     "130506": {
         "Pre": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -310,11 +311,11 @@ var _avatarskill_ = {
     },
     "130507": {
         "Pre": {
-            "Name": "偶像塑造",
+            "Name": "Mold of Idolatry",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "妨害",
-            "Desc": "使用秘技后，制造一个特殊领域嘲讽附近敌人，持续<b>#1[f]</b>秒。与处于特殊领域内的敌人进入战斗后，有<b>#2[p]</b><u>基础概率</u>使敌方每个单体目标速度降低<b>#3[p]</b>，持续<b>#4[f]</b>回合。我方制造的领域效果最多存在1个。",
+            "Type": "Technique",
+            "Tag": "Impair",
+            "Desc": "After using Technique, creates a special dimension that Taunts nearby enemies, lasting for <b>#1[f]</b> second(s). After entering battle with enemies in this special dimension, there is a <b>#2[p]</b> <u>base chance</u> to reduce each single enemy target's SPD by <b>#3[p]</b> for <b>#4[f]</b> turn(s). Only 1 dimension created by allies can exist at the same time.",
             "Params": [
                 [
                     10.0,
@@ -345,18 +346,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "归纳",
-                "Desc": "施放战技时，目标每有1个负面效果，真理医生暴击率提高<b><color style='color:#f29e38'>2.5%</color></b>、暴击伤害提高<b><color style='color:#f29e38'>5.0%</color></b>，该效果最多叠加<b><color style='color:#f29e38'>6.0</color></b>层。",
+                "Name": "Summation",
+                "Desc": "When Dr. Ratio uses his Skill, for every debuff on the target, his CRIT Rate increases by <b><color style='color:#f29e38'>2.5%</color></b> and CRIT DMG by <b><color style='color:#f29e38'>5.0%</color></b>. This effect can stack up to <b><color style='color:#f29e38'>6.0</color></b> time(s).",
                 "Icon": "SkillIcon_1305_SkillTree1"
             },
             "Tree2": {
-                "Name": "演绎",
-                "Desc": "施放战技攻击敌方目标后，有<b><color style='color:#f29e38'>100.0%</color></b>的基础概率使受到攻击的敌方目标效果抵抗降低<b><color style='color:#f29e38'>10.0%</color></b>，持续<b><color style='color:#f29e38'>2.0</color></b>回合。",
+                "Name": "Inference",
+                "Desc": "When Skill is used to attack an enemy target, there is a <b><color style='color:#f29e38'>100.0%</color></b> base chance to reduce the attacked target's Effect RES by <b><color style='color:#f29e38'>10.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
                 "Icon": "SkillIcon_1305_SkillTree2"
             },
             "Tree3": {
-                "Name": "推理",
-                "Desc": "造成伤害时，若目标负面状态大于等于<b><color style='color:#f29e38'>3.0</color></b>个，目标每有1个负面效果，真理医生对其造成的伤害提高<b><color style='color:#f29e38'>10.0%</color></b>，最多提高<b><color style='color:#f29e38'>50.0%</color></b>。",
+                "Name": "Deduction",
+                "Desc": "When dealing DMG to a target that has <b><color style='color:#f29e38'>3.0</color></b> or more debuff(s), for each debuff the target has, the DMG dealt by Dr. Ratio to this target increases by <b><color style='color:#f29e38'>10.0%</color></b>, up to a maximum increase of <b><color style='color:#f29e38'>50.0%</color></b>.",
                 "Icon": "SkillIcon_1305_SkillTree3"
             }
         }
@@ -367,48 +368,48 @@ var _avatarrank_ = {
     "130501": {
         "Pre": {
             "Rank": 1,
-            "Name": "倨傲生祸患",
-            "Desc": "行迹【归纳】的叠加层数上限提高<b><color style='color:#f29e38'>4.0</color></b>层。战斗开始时，立即获得<b><color style='color:#f29e38'>4.0</color></b>层【归纳】。需要先解锁行迹【归纳】。",
+            "Name": "Pride Comes Before a Fall",
+            "Desc": "The maximum stackable count for the Trace \"Summation\" increases by <b><color style='color:#f29e38'>4.0</color></b>. When a battle begins, immediately obtains <b><color style='color:#f29e38'>4.0</color></b> stacks of Summation. Needs to unlock Summation first.",
             "Icon": "SkillIcon_1305_Rank1"
         }
     },
     "130502": {
         "Pre": {
             "Rank": 2,
-            "Name": "显微而阐幽",
-            "Desc": "天赋的追加攻击击中目标时，目标每有1个负面效果，则额外造成等同于真理医生<b><color style='color:#f29e38'>20.0%</color></b>攻击力的虚数属性附加伤害。该效果在每次追加攻击中最多触发<b><color style='color:#f29e38'>4.0</color></b>次。",
+            "Name": "The Divine Is in the Details",
+            "Desc": "When his Talent's follow-up attack hits a target, for every debuff the target has, deals Imaginary Additional DMG equal to <b><color style='color:#f29e38'>20.0%</color></b> of Dr. Ratio's ATK. This effect can be triggered for a maximum of <b><color style='color:#f29e38'>4.0</color></b> time(s) during each follow-up attack.",
             "Icon": "SkillIcon_1305_Rank2"
         }
     },
     "130503": {
         "Pre": {
             "Rank": 3,
-            "Name": "认识你自己",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "Know Thyself",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1305_Ultra"
         }
     },
     "130504": {
         "Pre": {
             "Rank": 4,
-            "Name": "盲目造痴愚",
-            "Desc": "触发天赋时，真理医生额外恢复<b><color style='color:#f29e38'>15.0</color></b>点能量。",
+            "Name": "Ignorance Is Blight",
+            "Desc": "When triggering the Talent, additionally regenerates <b><color style='color:#f29e38'>15.0</color></b> Energy for Dr. Ratio.",
             "Icon": "SkillIcon_1305_Rank4"
         }
     },
     "130505": {
         "Pre": {
             "Rank": 5,
-            "Name": "海阔舟无楫",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "Sic Itur Ad Astra",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1305_BP"
         }
     },
     "130506": {
         "Pre": {
             "Rank": 6,
-            "Name": "永恒唯真理",
-            "Desc": "【智者的短见】的触发效果额外增加<b><color style='color:#f29e38'>1.0</color></b>次，天赋的追加攻击造成的伤害提高<b><color style='color:#f29e38'>50.0%</color></b>。",
+            "Name": "Vincit Omnia Veritas",
+            "Desc": "Additionally increases the triggerable count for Wiseman's Folly by <b><color style='color:#f29e38'>1.0</color></b>. The DMG dealt by the Talent's follow-up attack increases by <b><color style='color:#f29e38'>50.0%</color></b>.",
             "Icon": "SkillIcon_1305_Rank6"
         }
     }

@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "21031": "虽然在姐姐身边，她却什么都听不见。<br>只有心底的声音越来越响。<br><br><i>「姐姐的身体冷冷的。」<br>「姐姐的身体不会动。」</i><br><br>愤怒的潮水将她淹没，义无反顾。她已来不及想起——<br><br><i>「姐姐的身体，很早以前就是冷的了。」</i>"
+    "21031": "Even though her sister was close by her side, she could hear nothing.<br>The only thing audible was the voice in the depths of her heart, which only grew louder by the minute.<br><br><i>\"Big sis's body is cold.\"<br>\"Big sis's body is not moving.\"</i><br><br>A violent surge of fury irrevocably overwhelmed her so much that she didn't even find the time to clear her mind, or to remember this crucial yet neglected fact...<br><br><i>\"Big sis's body has been cold like this for a very long time.\"</i>"
 }
 
 var _weaponskill_ = {
     "21031": {
         "Live": {
-            "Name": "汹涌",
+            "Name": "Raging Waves",
             "Desc": [
-                "使装备者暴击率提高 <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> 。暴击后有 <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> 的固定概率解除被攻击敌方目标所持有的1个增益效果，该效果每次攻击只可触发1次。"
+                "Increases the wearer's CRIT Rate by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> . After a CRIT Hit, there is a <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color>  fixed chance to dispel 1 buff on the target enemy. This effect can only trigger 1 time per attack."
             ]
         }
     }

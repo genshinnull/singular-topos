@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "20005": "自时光中凝取的稀薄力量。正是所有微不足道的刹那，编织成了壮绝的命运。<br><br><i>「合指为拳，众志成城。我献出自我，而后收获更高之物——我们。」</i>"
+    "20005": "A drop of strength condensed from time itself. All the seemingly insignificant moments come together to form the magnificent choir of fate.<br><br><i>\"Fingers clutch to make a fist, strength is built via numbers. I give myself for something higher — the concept of us.\"</i>"
 }
 
 var _weaponskill_ = {
     "20005": {
         "Live": {
-            "Name": "协力",
+            "Name": "Concerted",
             "Desc": [
-                "进入战斗后，使我方全体的攻击力提高 <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> 。同类技能无法重复生效。"
+                "After entering battle, increases the ATK of all allies by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> . Effects of the same type cannot stack."
             ]
         }
     }

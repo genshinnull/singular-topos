@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121001": {
         "Pre": {
-            "Name": "喝采満場",
+            "Name": "Standing Ovation",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体に桂乃芬の攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to @ <b>#1[p]</b> # of Guinaifen's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121002": {
         "Pre": {
-            "Name": "出だし好調",
+            "Name": "Blazing Welcome",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "拡散攻撃",
-            "Desc": "指定した敵単体に桂乃芬の攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与え、隣接する敵に桂乃芬の攻撃力@ <b>#2[p]</b> #分の炎属性ダメージを与える。 <b>#3[p]</b> の<u>基礎確率</u>で指定した敵とその隣接する敵に燃焼状態を付与する。燃焼状態の敵は、ターンが回ってくるたびに桂乃芬の攻撃力@ <b>#4[p]</b> #分の炎属性持続ダメージを受ける、 <b>#5[f]</b> ターン継続。",
+            "Type": "Skill",
+            "Tag": "Blast",
+            "Desc": "Deals Fire DMG equal to @ <b>#1[p]</b> # of Guinaifen's ATK to a single enemy and Fire DMG equal to @ <b>#2[p]</b> # of Guinaifen's ATK to any adjacent enemies, with a  <b>#3[p]</b>  <u>base chance</u> to Burn the target and adjacent targets. When Burned, enemies will take a Fire DoT equal to @ <b>#4[p]</b> # of Guinaifen's ATK at the beginning of each turn, lasting for  <b>#5[f]</b>  turn(s).",
             "Params": [
                 [
                     0.6,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "121003": {
         "Pre": {
-            "Name": "十八番を披露するね",
+            "Name": "Watch This Showstopper",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "全体攻撃",
-            "Desc": "敵全体に桂乃芬の攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与える。敵が燃焼状態の場合、付与された燃焼状態が本来のダメージ@ <b>#2[p]</b> #分のダメージを発生する。",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Deals Fire DMG equal to @ <b>#1[p]</b> # of Guinaifen's ATK to all enemies. If the target enemy is currently inflicted with Burn, then their Burn status immediately produces DMG equal to @ <b>#2[p]</b> # of their original DMG.",
             "Params": [
                 [
                     0.72,
@@ -244,6 +244,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -255,11 +256,11 @@ var _avatarskill_ = {
     },
     "121004": {
         "Pre": {
-            "Name": "古来、芸人は君子に頼る",
+            "Name": "PatrAeon Benefits",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "妨害",
-            "Desc": "桂乃芬がフィールド上にいる時、敵が燃焼状態によるダメージを受けた後、 <b>#1[p]</b> の<u>基礎確率</u>で「火喰い」状態になる。「火喰い」状態の敵の被ダメージ+@ <b>#4[p]</b> #、 <b>#5[f]</b> ターン継続。最大で <b>#6[f]</b> 層累積できる。",
+            "Type": "Talent",
+            "Tag": "Impair",
+            "Desc": "When Guinaifen is on the field, there is a  <b>#1[p]</b>  <u>base chance</u> to apply Firekiss to an enemy after their Burn status causes DMG. While inflicted with Firekiss, the enemy receives @ <b>#4[p]</b> # increased DMG, which lasts for  <b>#5[f]</b>  turn(s) and can stack up to  <b>#6[f]</b>  time(s).",
             "Params": [
                 [
                     1.0,
@@ -394,11 +395,11 @@ var _avatarskill_ = {
     },
     "121006": {
         "Pre": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -415,11 +416,11 @@ var _avatarskill_ = {
     },
     "121007": {
         "Pre": {
-            "Name": "大道芸",
+            "Name": "Skill Showcase",
             "MaxLevel": 1,
-            "Type": "秘技",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵にダメージを <b>#2[f]</b> 回与える。1ヒットごとにランダムな敵単体に桂乃芬の攻撃力 <b>#1[p]</b> 分の炎属性ダメージを与え、 <b>#3[p]</b> の<u>基礎確率</u>でその敵を「火喰い」状態にする。",
+            "Desc": "Immediately attacks the enemy. After entering battle, deals DMG for  <b>#2[f]</b>  time(s), dealing Fire DMG equal to  <b>#1[p]</b>  of Guinaifen's ATK to a random single enemy target each time, with a  <b>#3[p]</b>  <u>base chance</u> of inflicting Firekiss on them.",
             "Params": [
                 [
                     0.5,
@@ -449,18 +450,18 @@ var _avatarskilltree_ = {
                 "StatusProbabilityBase": 0.1
             },
             "Tree1": {
-                "Name": "縁竿",
-                "Desc": "通常攻撃は <b><color style='color:#f29e38'>80.0%</color></b> の基礎確率で敵を戦闘スキルが与えるものと同じ燃焼状態にする。",
+                "Name": "High Poles",
+                "Desc": "Basic ATK has a  <b><color style='color:#f29e38'>80.0%</color></b>  base chance of inflicting an enemy with a Burn, equivalent to that of Skill.",
                 "Icon": "SkillIcon_1210_SkillTree1"
             },
             "Tree2": {
-                "Name": "刃の輪くぐり",
-                "Desc": "戦闘開始時、桂乃芬の行動順が <b><color style='color:#f29e38'>25.0%</color></b> 早まる。",
+                "Name": "Bladed Hoop",
+                "Desc": "When the battle begins, Guinaifen's action is advanced forward by  <b><color style='color:#f29e38'>25.0%</color></b> .",
                 "Icon": "SkillIcon_1210_SkillTree2"
             },
             "Tree3": {
-                "Name": "裸足踏刀",
-                "Desc": "燃焼状態の敵に対する与ダメージ+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
+                "Name": "Walking on Knives",
+                "Desc": "Deals  <b><color style='color:#f29e38'>20.0%</color></b>  more DMG to Burned enemies.",
                 "Icon": "SkillIcon_1210_SkillTree3"
             }
         }
@@ -471,48 +472,48 @@ var _avatarrank_ = {
     "121001": {
         "Pre": {
             "Rank": 1,
-            "Name": "逆立ち麺食い",
-            "Desc": "戦闘スキルを発動した時、 <b><color style='color:#f29e38'>100.0%</color></b> の基礎確率で攻撃を受けた敵の効果抵抗- <b><color style='color:#f29e38'>10.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
+            "Name": "Slurping Noodles During Handstand",
+            "Desc": "When Skill is used, there is a  <b><color style='color:#f29e38'>100.0%</color></b>  base chance to reduce the attacked target enemy's Effect RES by  <b><color style='color:#f29e38'>10.0%</color></b>  for  <b><color style='color:#f29e38'>2.0</color></b>  turn(s).",
             "Icon": "SkillIcon_1210_Rank1"
         }
     },
     "121002": {
         "Pre": {
             "Rank": 2,
-            "Name": "歯を磨きながら口笛を吹く",
-            "Desc": "敵が燃焼状態の時、桂乃芬の通常攻撃と戦闘スキルがその敵に付与する燃焼状態のダメージ倍率+ <b><color style='color:#f29e38'>40.0%</color></b> 。",
+            "Name": "Brushing Teeth While Whistling",
+            "Desc": "When an enemy target is being Burned, the DMG multiplier of the Burn status applied by her Basic ATK or Skill increases by  <b><color style='color:#f29e38'>40.0%</color></b> .",
             "Icon": "SkillIcon_1210_Rank2"
         }
     },
     "121003": {
         "Pre": {
             "Rank": 3,
-            "Name": "胸元で岩砕き",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "Smashing Boulder on Chest",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_1210_BP"
         }
     },
     "121004": {
         "Pre": {
             "Rank": 4,
-            "Name": "喉元で槍先受け止め",
-            "Desc": "桂乃芬が付与した燃焼状態がダメージを与えるたびに、桂乃芬のEPを <b><color style='color:#f29e38'>2.0</color></b> 回復する。",
+            "Name": "Blocking Pike with Neck",
+            "Desc": "Every time the Burn status inflicted by Guinaifen causes DMG, Guinaifen regenerates  <b><color style='color:#f29e38'>2.0</color></b>  Energy.",
             "Icon": "SkillIcon_1210_Rank4"
         }
     },
     "121005": {
         "Pre": {
             "Rank": 5,
-            "Name": "剣呑み",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "Swallowing Sword to Stomach",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_1210_Ultra"
         }
     },
     "121006": {
         "Pre": {
             "Rank": 6,
-            "Name": "素手で銃弾つかみ",
-            "Desc": "「火喰い」の累積可能層数+ <b><color style='color:#f29e38'>1.0</color></b> 。",
+            "Name": "Catching Bullet with Hands",
+            "Desc": "Increases the stackable Firekiss count by  <b><color style='color:#f29e38'>1.0</color></b> .",
             "Icon": "SkillIcon_1210_Rank6"
         }
     }

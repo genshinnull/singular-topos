@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "20014": "自时光中凝取的稀薄力量。正是所有微不足道的刹那，编织成了壮绝的命运。<br><br><i>「为自由而战的人不会死，他的故事将被永远传唱。」</i>"
+    "20014": "A drop of strength condensed from time itself. All the seemingly insignificant moments come together to form the magnificent choir of fate.<br><br><i>\"Freedom fighters will never die, as their stories will forever be told.\"</i>"
 }
 
 var _weaponskill_ = {
     "20014": {
         "Live": {
-            "Name": "联盟",
+            "Name": "Alliance",
             "Desc": [
-                "使装备者在消灭敌方目标后，速度提高 <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color> ，持续<b>2.0</b>回合。"
+                "When the wearer defeats an enemy, increases SPD by <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>18.0%</color>  for <b>2.0</b> turn(s)."
             ]
         }
     }

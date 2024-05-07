@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120501": {
         "Pre": {
-            "Name": "支离剑",
+            "Name": "Shard Sword",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于刃@<b>#1[p]</b>#攻击力的风属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals @<b>#1[p]</b># of Blade's ATK as Wind DMG to a target enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120508": {
         "Pre": {
-            "Name": "无间剑树",
+            "Name": "Forest of Swords",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "扩散",
-            "Desc": "消耗等同于刃生命上限<b>#1[p]</b>的生命值，对指定敌方单体造成等同于刃@<b>#2[p]</b>#攻击力+@<b>#4[p]</b>#生命上限的风属性伤害，同时对其相邻目标造成等同于刃@<b>#3[p]</b>#攻击力+@<b>#5[p]</b>#生命上限的风属性伤害。<br>若当前生命值不足，施放【无间剑树】时刃的当前生命值降低至1点。<br>【无间剑树】无法恢复战技点。",
+            "Type": "Basic ATK",
+            "Tag": "Blast",
+            "Desc": "Consumes HP equal to <b>#1[p]</b> of Blade's Max HP and deals Wind DMG equal to the sum of @<b>#2[p]</b># of his ATK and @<b>#4[p]</b># of his Max HP to a single enemy. In addition, deals Wind DMG equal to the sum of @<b>#3[p]</b># of Blade's ATK and @<b>#5[p]</b># of his Max HP to adjacent targets.<br>If Blade's current HP is insufficient, his HP will be reduced to 1 when using Forest of Swords.<br>Forest of Swords cannot regenerate Skill Points.",
             "Params": [
                 [
                     0.1,
@@ -133,11 +133,11 @@ var _avatarskill_ = {
     },
     "120503": {
         "Pre": {
-            "Name": "大辟万死",
+            "Name": "Death Sentence",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "扩散",
-            "Desc": "将刃的当前生命值转化为生命上限的<b>50%</b>，并对敌方单体造成等同于刃@<b>#1[p]</b>#攻击力+@<b>#2[p]</b>#生命上限+@<b>#5[p]</b>#本场战斗中累计已损失生命值的风属性伤害，同时对其相邻目标造成等同于刃@<b>#3[p]</b>#攻击力+@<b>#4[p]</b>#生命上限+@<b>#6[p]</b>#本场战斗中累计已损失生命值的风属性伤害。<br>本场战斗中累计已损失生命值最高不超过刃生命上限的<b>#7[p]</b>，施放终结技后会清空并进行重新累计。",
+            "Type": "Ultimate",
+            "Tag": "Blast",
+            "Desc": "Sets Blade's current HP to <b>50%</b> of his Max HP and deals Wind DMG to a single enemy equal to the sum of @<b>#1[p]</b># of his ATK, @<b>#2[p]</b># of his Max HP, and @<b>#5[p]</b># of the tally of Blade's HP loss in the current battle. At the same time, deals Wind DMG to adjacent targets equal to the sum of @<b>#3[p]</b># of his ATK, @<b>#4[p]</b># of his Max HP, and @<b>#6[p]</b># of the tally of his HP loss in the current battle.<br>The tally of Blade's HP loss in the current battle is capped at <b>#7[p]</b> of his Max HP. This value will be reset and re-accumulated after his Ultimate has been used.",
             "Params": [
                 [
                     0.24,
@@ -277,6 +277,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 130.0,
             "AttackType": "Ultra",
             "Stance": [
                 2.0,
@@ -288,11 +289,11 @@ var _avatarskill_ = {
     },
     "120506": {
         "Pre": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -309,11 +310,11 @@ var _avatarskill_ = {
     },
     "120507": {
         "Pre": {
-            "Name": "业途风",
+            "Name": "Karma Wind",
             "MaxLevel": 1,
-            "Type": "秘技",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "立即攻击敌人，进入战斗后消耗等同于刃生命上限<b>#2[p]</b>的生命值，同时对敌方全体造成等同于刃生命上限<b>#1[p]</b>的风属性伤害。<br>若当前生命值不足，施放秘技时刃的当前生命值降低至1点。",
+            "Desc": "Immediately attacks the enemy. After entering combat, consumes <b>#2[p]</b> of Blade's Max HP while dealing Wind DMG equal to <b>#1[p]</b> of his Max HP to all enemies.<br>If Blade's current HP is insufficient, his HP will be reduced to 1 when this Technique is used.",
             "Params": [
                 [
                     0.4,
@@ -333,11 +334,11 @@ var _avatarskill_ = {
     },
     "120502": {
         "Pre": {
-            "Name": "地狱变",
+            "Name": "Hellscape",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "强化",
-            "Desc": "消耗等同于刃生命上限<b>#1[p]</b>的生命值，进入【地狱变】状态。<br>处于【地狱变】状态时无法施放战技，同时使自身造成的伤害提高@<b>#4[p]</b>#，普攻【支离剑】强化为【无间剑树】，持续<b>#2[f]</b>回合。<br>若当前生命值不足，施放战技时刃的当前生命值降低至1点。<br>该战技无法恢复能量。施放该战技后，本回合不会结束。",
+            "Type": "Skill",
+            "Tag": "Enhance",
+            "Desc": "Consumes HP equal to <b>#1[p]</b> of Blade's Max HP to enter the Hellscape state.<br>When Hellscape is active, his Skill cannot be used, his DMG dealt increases by @<b>#4[p]</b>#, and his Basic ATK Shard Sword is enhanced to Forest of Swords for <b>#2[f]</b> turn(s).<br>If Blade's current HP is insufficient, his HP will be reduced to 1 when he uses his Skill.<br>This Skill does not regenerate Energy. Using this Skill does not end the current turn.",
             "Params": [
                 [
                     0.3,
@@ -443,11 +444,11 @@ var _avatarskill_ = {
     },
     "120504": {
         "Pre": {
-            "Name": "倏忽恩赐",
+            "Name": "Shuhu's Gift",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "群攻",
-            "Desc": "刃受到伤害或消耗生命值时，获得1层充能，最多叠加5层。该效果每次受到攻击最多叠加1层。<br>当充能叠加至上限时，立即对敌方全体施放1次<u>追加攻击</u>，造成等同于刃@<b>#2[p]</b>#攻击力+@<b>#4[p]</b>#生命上限的风属性伤害并回复等同于刃生命上限<b>#3[p]</b>的生命值，施放追加攻击后，消耗所有充能。<br><br>@<b>追加攻击</b>#<br>满足条件时自动触发的效果，对目标施放1次额外的攻击。",
+            "Type": "Talent",
+            "Tag": "AoE",
+            "Desc": "When Blade sustains DMG or consumes his HP, he gains 1 stack of Charge, stacking up to 5 times. A max of 1 Charge stack can be gained every time he is attacked.<br>When Charge stack reaches maximum, immediately launches a <u>follow-up attack</u> on all enemies, dealing Wind DMG equal to @<b>#2[p]</b># of Blade's ATK plus @<b>#4[p]</b># of his Max HP. At the same time, restores Blade's HP by <b>#3[p]</b> of his Max HP. After the follow-up attack, all Charges are consumed.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
             "Params": [
                 [
                     3.0,
@@ -561,18 +562,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "无尽形寿",
-                "Desc": "刃的当前生命值百分比小于等于生命上限的<b><color style='color:#f29e38'>50%</color></b>时，受到治疗时的回复量提高<b><color style='color:#f29e38'>20.0%</color></b>。",
+                "Name": "Vita Infinita",
+                "Desc": "When Blade's current HP is at <b><color style='color:#f29e38'>50%</color></b> of Max HP or lower, Incoming Healing increases by <b><color style='color:#f29e38'>20.0%</color></b>.",
                 "Icon": "SkillIcon_1205_SkillTree1"
             },
             "Tree2": {
-                "Name": "吞忍百死",
-                "Desc": "施放【无间剑树】后，若击中处于弱点击破状态的敌方目标，刃回复等同于自身<b><color style='color:#f29e38'>5.0%</color></b>生命上限+<b><color style='color:#f29e38'>100.0</color></b>的生命值。",
+                "Name": "Neverending Deaths",
+                "Desc": "If Blade hits a Weakness Broken enemy after using Forest of Swords, he will restore HP equal to <b><color style='color:#f29e38'>5.0%</color></b> of his Max HP plus <b><color style='color:#f29e38'>100.0</color></b>.",
                 "Icon": "SkillIcon_1205_SkillTree2"
             },
             "Tree3": {
-                "Name": "坏劫隳亡",
-                "Desc": "天赋施放的追加攻击伤害提高<b><color style='color:#f29e38'>20.0%</color></b>。",
+                "Name": "Cyclone of Destruction",
+                "Desc": "DMG dealt by Talent's follow-up attack increases by <b><color style='color:#f29e38'>20.0%</color></b>.",
                 "Icon": "SkillIcon_1205_SkillTree3"
             }
         }
@@ -583,48 +584,48 @@ var _avatarrank_ = {
     "120501": {
         "Pre": {
             "Rank": 1,
-            "Name": "剑录大限，地狱变相",
-            "Desc": "终结技对指定敌方单体造成的伤害额外提高，提高数值等同于刃<b><color style='color:#f29e38'>150.0%</color></b>本场战斗中累计的已损失生命值。<br>本场战斗中累计已损失生命值最高不超过刃生命上限的<b><color style='color:#f29e38'>90.0%</color></b>，施放终结技后会清空并进行重新累计。",
+            "Name": "Blade Cuts the Deepest in Hell",
+            "Desc": "Blade's Ultimate deals additionally increased DMG to a single enemy target, with the increased amount equal to <b><color style='color:#f29e38'>150.0%</color></b> of the tally of Blade's HP loss in the current battle.<br>The tally of Blade's HP loss in the current battle is capped at <b><color style='color:#f29e38'>90.0%</color></b> of his Max HP. The tally value will be reset and re-accumulated after his Ultimate has been used.",
             "Icon": "SkillIcon_1205_Rank1"
         }
     },
     "120502": {
         "Pre": {
             "Rank": 2,
-            "Name": "支离旧梦，万端遗恨",
-            "Desc": "刃处于【地狱变】状态时，暴击率提高<b><color style='color:#f29e38'>15.0%</color></b>。",
+            "Name": "Ten Thousand Sorrows From One Broken Dream",
+            "Desc": "When Blade is in the Hellscape state, his CRIT Rate increases by <b><color style='color:#f29e38'>15.0%</color></b>.",
             "Icon": "SkillIcon_1205_Rank2"
         }
     },
     "120503": {
         "Pre": {
             "Rank": 3,
-            "Name": "冶炼玄钢，铣淬寒芒",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "Hardened Blade Bleeds Coldest Shade",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1205_Ultra"
         }
     },
     "120504": {
         "Pre": {
             "Rank": 4,
-            "Name": "泉台歧路，百骸回春",
-            "Desc": "当前生命值百分比从大于<b><color style='color:#f29e38'>50%</color></b>降低至小于等于<b><color style='color:#f29e38'>50%</color></b>时，生命上限提高<b><color style='color:#f29e38'>20.0%</color></b>，该效果最多叠加<b><color style='color:#f29e38'>2.0</color></b>层。",
+            "Name": "Rejected by Death, Infected With Life",
+            "Desc": "When Blade's current HP drops to <b><color style='color:#f29e38'>50%</color></b> or lower of his Max HP, increases his Max HP by <b><color style='color:#f29e38'>20.0%</color></b>. Stacks up to <b><color style='color:#f29e38'>2.0</color></b> time(s).",
             "Icon": "SkillIcon_1205_Rank4"
         }
     },
     "120505": {
         "Pre": {
             "Rank": 5,
-            "Name": "十王判死，业镜悬照",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "Death By Ten Lords' Gaze",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1205_BP"
         }
     },
     "120506": {
         "Pre": {
             "Rank": 6,
-            "Name": "命留魂销，复返此身",
-            "Desc": "充能的层数上限降低至4层。天赋触发追加攻击造成的伤害额外提高，提高数值等同于刃<b><color style='color:#f29e38'>50.0%</color></b>的生命上限。",
+            "Name": "Reborn Into an Empty Husk",
+            "Desc": "The maximum number of Charge stacks is reduced to 4. The DMG of the follow-up attack triggered by Blade's Talent additionally increases by <b><color style='color:#f29e38'>50.0%</color></b> of his Max HP.",
             "Icon": "SkillIcon_1205_Rank6"
         }
     }

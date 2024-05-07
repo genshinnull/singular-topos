@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "111001": {
         "Pre": {
-            "Name": "冰攀前齿技术",
+            "Name": "Ice Crampon Technique",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于自身@<b>#1[p]</b>#生命上限的量子属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of this character's Max HP to a single enemy.",
             "Params": [
                 [
                     0.25
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "111002": {
         "Pre": {
-            "Name": "盐渍野营罐头",
+            "Name": "Salted Camping Cans",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "回复",
-            "Desc": "为指定我方单体附上【求生反应】，提高等同于玲可@<b>#1[p]</b>#生命上限+@<b>#2[f]</b>#的生命上限，若该目标为「毁灭」或「存护」命途，被敌方攻击的概率大幅提高，【求生反应】持续<b>#3[f]</b>回合。<br>使该目标回复等同于玲可@<b>#4[p]</b>#生命上限+@<b>#5[f]</b>#的生命值。",
+            "Type": "Skill",
+            "Tag": "Restore",
+            "Desc": "Applies \"Survival Response\" to a single target ally and increases their Max HP by @<b>#1[p]</b># of Lynx's Max HP plus @<b>#2[f]</b>#. If the target ally is a character on the Path of Destruction or Preservation, the chance of them being attacked by enemies will greatly increase. \"Survival Response\" lasts for <b>#3[f]</b> turn(s).<br>Restores the target's HP by @<b>#4[p]</b># of Lynx's Max HP plus @<b>#5[f]</b>#.",
             "Params": [
                 [
                     0.05,
@@ -190,11 +190,11 @@ var _avatarskill_ = {
     },
     "111003": {
         "Pre": {
-            "Name": "雪原急救方案",
+            "Name": "Snowfield First Aid",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "回复",
-            "Desc": "解除我方全体的<b>#1[f]</b>个<u>负面效果</u>，立即为我方全体回复等同于玲可@<b>#2[p]</b>#生命上限+@<b>#3[f]</b>#的生命值。<br><br>@<b>负面效果</b>#<br>对战斗有负面效果的所有持续状态，若无特殊说明则可以被解除。",
+            "Type": "Ultimate",
+            "Tag": "Restore",
+            "Desc": "Dispels <b>#1[f]</b> <u>debuff(s)</u> from all allies and immediately restores their respective HP by an amount equal to @<b>#2[p]</b># of Lynx's Max HP plus @<b>#3[f]</b>#.<br><br>@<b>Debuff</b>#<br>Debuffs are negative status effects that render units weaker. Unless otherwise specified, debuffs can be dispelled.",
             "Params": [
                 [
                     1.0,
@@ -274,6 +274,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 100.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -285,11 +286,11 @@ var _avatarskill_ = {
     },
     "111004": {
         "Pre": {
-            "Name": "户外生存经验",
+            "Name": "Outdoor Survival Experience",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "回复",
-            "Desc": "施放战技或终结技时，使我方目标获得<b>#1[f]</b>回合的持续治疗效果，目标每回合开始时回复等同于玲可@<b>#2[p]</b>#生命上限+@<b>#3[f]</b>#的生命值。若该目标持有【求生反应】，则持续治疗效果额外回复等同于玲可@<b>#4[p]</b>#生命上限+@<b>#5[f]</b>#的生命值。",
+            "Type": "Talent",
+            "Tag": "Restore",
+            "Desc": "When using Lynx's Skill or Ultimate, applies continuous healing to the target ally for <b>#1[f]</b> turn(s), restoring the target ally's HP by an amount equal to @<b>#2[p]</b># of Lynx's Max HP plus @<b>#3[f]</b># at the start of each turn. If the target has \"Survival Response,\" the continuous healing effect additionally restores HP by an amount equal to @<b>#4[p]</b># of Lynx's Max HP plus @<b>#5[f]</b>#.",
             "Params": [
                 [
                     2.0,
@@ -409,11 +410,11 @@ var _avatarskill_ = {
     },
     "111006": {
         "Pre": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
-            "Tag": "单攻",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Type": "",
+            "Tag": "Single Target",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -430,11 +431,11 @@ var _avatarskill_ = {
     },
     "111007": {
         "Pre": {
-            "Name": "巧克力能量棒",
+            "Name": "Chocolate Energy Bar",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "回复",
-            "Desc": "使用秘技后，下一次战斗开始时为我方全体附加玲可天赋的持续治疗效果，持续<b>#1[f]</b>回合。",
+            "Type": "Technique",
+            "Tag": "Restore",
+            "Desc": "After Lynx uses her Technique, at the start of the next battle, all allies are granted her Talent's continuous healing effect, lasting for <b>#1[f]</b> turn(s).",
             "Params": [
                 [
                     2.0
@@ -462,18 +463,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "提前勘测",
-                "Desc": "当持有【求生反应】的目标受到攻击后，玲可立即恢复<b><color style='color:#f29e38'>2.0</color></b>点能量。",
+                "Name": "Advance Surveying",
+                "Desc": "After a target with \"Survival Response\" is hit, Lynx regenerates <b><color style='color:#f29e38'>2.0</color></b> Energy immediately.",
                 "Icon": "SkillIcon_1110_SkillTree1"
             },
             "Tree2": {
-                "Name": "探险技术",
-                "Desc": "抵抗控制类负面状态的概率提高<b><color style='color:#f29e38'>35.0%</color></b>。",
+                "Name": "Exploration Techniques",
+                "Desc": "Increases the chance to resist Crowd Control debuffs by <b><color style='color:#f29e38'>35.0%</color></b>.",
                 "Icon": "SkillIcon_1110_SkillTree2"
             },
             "Tree3": {
-                "Name": "极境求生",
-                "Desc": "天赋产生的持续回复效果延长<b><color style='color:#f29e38'>1.0</color></b>回合。",
+                "Name": "Survival in the Extreme",
+                "Desc": "Extends the duration of the continuous healing effect granted by Talent for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
                 "Icon": "SkillIcon_1110_SkillTree3"
             }
         }
@@ -484,48 +485,48 @@ var _avatarrank_ = {
     "111001": {
         "Pre": {
             "Rank": 1,
-            "Name": "远行雪杖的清晨",
-            "Desc": "为当前生命值百分比小于等于<b><color style='color:#f29e38'>50.0%</color></b>的我方目标提供治疗时，玲可的治疗量提高<b><color style='color:#f29e38'>20.0%</color></b>，该效果对持续治疗效果也会生效。",
+            "Name": "Morning of Snow Hike",
+            "Desc": "When healing allies with HP equal to or lower than <b><color style='color:#f29e38'>50.0%</color></b>, Lynx's Outgoing Healing increases by <b><color style='color:#f29e38'>20.0%</color></b>. This effect also works on continuous healing.",
             "Icon": "SkillIcon_1110_Rank1"
         }
     },
     "111002": {
         "Pre": {
             "Rank": 2,
-            "Name": "便携炉具的正午",
-            "Desc": "持有【求生反应】的目标被施加负面效果时可抵抗<b><color style='color:#f29e38'>1.0</color></b>次负面效果。",
+            "Name": "Noon of Portable Furnace",
+            "Desc": "A target with \"Survival Response\" can resist debuff application for <b><color style='color:#f29e38'>1.0</color></b> time(s).",
             "Icon": "SkillIcon_1110_Rank2"
         }
     },
     "111003": {
         "Pre": {
             "Rank": 3,
-            "Name": "雪崩信标的午后",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "Afternoon of Avalanche Beacon",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1110_BP"
         }
     },
     "111004": {
         "Pre": {
             "Rank": 4,
-            "Name": "露营篝火的薄暮",
-            "Desc": "获得【求生反应】时，使该目标攻击力提高，提高数值等同于玲可<b><color style='color:#f29e38'>3.0%</color></b>生命上限的攻击力，持续<b><color style='color:#f29e38'>1.0</color></b>回合。",
+            "Name": "Dusk of Warm Campfire",
+            "Desc": "When \"Survival Response\" is gained, increases the target's ATK by an amount equal to <b><color style='color:#f29e38'>3.0%</color></b> of Lynx's Max HP for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
             "Icon": "SkillIcon_1110_Rank4"
         }
     },
     "111005": {
         "Pre": {
             "Rank": 5,
-            "Name": "极光红茶的新夜",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "Night of Aurora Tea",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1110_Ultra"
         }
     },
     "111006": {
         "Pre": {
             "Rank": 6,
-            "Name": "测绘图纸的黎明",
-            "Desc": "【求生反应】的生命上限提高效果额外提高，提高数值等同于玲可<b><color style='color:#f29e38'>6.0%</color></b>的生命上限，并使其效果抵抗提高<b><color style='color:#f29e38'>30.0%</color></b>。",
+            "Name": "Dawn of Explorers' Chart",
+            "Desc": "Additionally boosts the Max HP increasing effect of \"Survival Response\" by an amount equal to <b><color style='color:#f29e38'>6.0%</color></b> of Lynx's Max HP and increases Effect RES by <b><color style='color:#f29e38'>30.0%</color></b>.",
             "Icon": "SkillIcon_1110_Rank6"
         }
     }

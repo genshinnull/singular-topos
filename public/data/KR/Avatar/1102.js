@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110201": {
         "Pre": {
-            "Name": "强袭",
+            "Name": "Thwack",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于希儿@<b>#1[p]</b>#攻击力的量子属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Seele's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110202": {
         "Pre": {
-            "Name": "归刃",
+            "Name": "Sheathed Blade",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "单攻",
-            "Desc": "使希儿的速度提高<b>#2[p]</b>，并对指定敌方单体造成等同于希儿@<b>#1[p]</b>#攻击力的量子属性伤害，速度提高效果持续<b>#3[f]</b>回合。",
+            "Type": "Skill",
+            "Tag": "Single Target",
+            "Desc": "Increases Seele's SPD by <b>#2[p]</b> for <b>#3[f]</b> turn(s) and deals Quantum DMG equal to @<b>#1[p]</b># of Seele's ATK to a single enemy.",
             "Params": [
                 [
                     1.1,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "110203": {
         "Pre": {
-            "Name": "乱蝶",
+            "Name": "Butterfly Flurry",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "单攻",
-            "Desc": "立即进入增幅状态，并对指定敌方单体造成等同于希儿@<b>#1[p]</b>#攻击力的量子属性伤害。",
+            "Type": "Ultimate",
+            "Tag": "Single Target",
+            "Desc": "Seele enters the buffed state and deals Quantum DMG equal to @<b>#1[p]</b># of her ATK to a single enemy.",
             "Params": [
                 [
                     2.55
@@ -199,6 +199,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 3.0,
@@ -210,11 +211,11 @@ var _avatarskill_ = {
     },
     "110204": {
         "Pre": {
-            "Name": "再现",
+            "Name": "Resurgence",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "强化",
-            "Desc": "施放普攻、战技、终结技消灭敌方目标时立即获得1个<u>额外回合</u>并进入增幅状态，增幅状态下希儿施放攻击造成的伤害提高@<b>#1[p]</b>#，持续<b>#2[f]</b>回合。<br>若希儿在因天赋【再现】获得的<u>额外回合</u>中消灭敌方目标，此天赋不会生效。<br><br>@<b>额外回合</b>#<br>获得1个不消耗回合数的额外回合，在此回合中无法插入施放终结技。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "Enters the buffed state upon defeating an enemy with Basic ATK, Skill, or Ultimate, and receives an <u>extra turn</u>. While in the buffed state, the DMG of Seele's attacks increases by @<b>#1[p]</b># for <b>#2[f]</b> turn(s).<br>Enemies defeated in the <u>extra turn</u> provided by \"Resurgence\" will not trigger another \"Resurgence.\"<br><br>@<b>Extra Turn</b>#<br>Gain 1 extra turn that won't expend your remaining turns when taking action. During this extra turn, no Ultimate can be used.",
             "Params": [
                 [
                     0.4,
@@ -289,11 +290,11 @@ var _avatarskill_ = {
     },
     "110206": {
         "Pre": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -310,11 +311,11 @@ var _avatarskill_ = {
     },
     "110207": {
         "Pre": {
-            "Name": "幻身",
+            "Name": "Phantom Illusion",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "强化",
-            "Desc": "使用秘技后进入持续<b>#1[f]</b>秒的隐身状态。隐身状态下不会被敌人发现，且主动攻击敌人进入战斗时，希儿立即进入增幅状态。",
+            "Type": "Technique",
+            "Tag": "Enhance",
+            "Desc": "After using her Technique, Seele gains Stealth for <b>#1[f]</b> second(s). While Stealth is active, Seele cannot be detected by enemies. And when entering battle by attacking enemies, Seele will immediately enter the buffed state.",
             "Params": [
                 [
                     20.0
@@ -342,18 +343,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "夜行",
-                "Desc": "若当前生命值百分比小于等于<b><color style='color:#f29e38'>50.0%</color></b>，则被敌方目标攻击的概率降低。",
+                "Name": "Nightshade",
+                "Desc": "When current HP percentage is <b><color style='color:#f29e38'>50.0%</color></b> or lower, reduces the chance of being attacked by enemies.",
                 "Icon": "SkillIcon_1102_SkillTree1"
             },
             "Tree2": {
-                "Name": "割裂",
-                "Desc": "增幅状态下希儿的量子属性抗性穿透提高<b><color style='color:#f29e38'>20.0%</color></b>。",
+                "Name": "Lacerate",
+                "Desc": "While Seele is in the buffed state, her Quantum RES PEN increases by <b><color style='color:#f29e38'>20.0%</color></b>.",
                 "Icon": "SkillIcon_1102_SkillTree2"
             },
             "Tree3": {
-                "Name": "涟漪",
-                "Desc": "施放普攻后，希儿的下一次行动提前<b><color style='color:#f29e38'>20.0%</color></b>。",
+                "Name": "Rippling Waves",
+                "Desc": "After using a Basic ATK, Seele's next action will be Advanced Forward by <b><color style='color:#f29e38'>20.0%</color></b>.",
                 "Icon": "SkillIcon_1102_SkillTree3"
             }
         }
@@ -364,48 +365,48 @@ var _avatarrank_ = {
     "110201": {
         "Pre": {
             "Rank": 1,
-            "Name": "斩尽",
-            "Desc": "对当前生命值百分比小于等于<b><color style='color:#f29e38'>80.0%</color></b>的敌方目标造成伤害时，暴击率提高<b><color style='color:#f29e38'>15.0%</color></b>。",
+            "Name": "Extirpating Slash",
+            "Desc": "When dealing DMG to an enemy whose HP percentage is <b><color style='color:#f29e38'>80.0%</color></b> or lower, CRIT Rate increases by <b><color style='color:#f29e38'>15.0%</color></b>.",
             "Icon": "SkillIcon_1102_Rank1"
         }
     },
     "110202": {
         "Pre": {
             "Rank": 2,
-            "Name": "蝶舞",
-            "Desc": "战技的加速效果可以叠加，最多叠加<b><color style='color:#f29e38'>2.0</color></b>层。",
+            "Name": "Dancing Butterfly",
+            "Desc": "The SPD Boost effect of Seele's Skill can stack up to <b><color style='color:#f29e38'>2.0</color></b> time(s).",
             "Icon": "SkillIcon_1102_Rank2"
         }
     },
     "110203": {
         "Pre": {
             "Rank": 3,
-            "Name": "缭乱",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "Dazzling Tumult",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1102_BP"
         }
     },
     "110204": {
         "Pre": {
             "Rank": 4,
-            "Name": "掠影",
-            "Desc": "希儿消灭敌方目标时，自身恢复<b><color style='color:#f29e38'>15.0</color></b>点能量。",
+            "Name": "Flitting Phantasm",
+            "Desc": "Seele regenerates <b><color style='color:#f29e38'>15.0</color></b> Energy when she defeats an enemy.",
             "Icon": "SkillIcon_1102_Rank4"
         }
     },
     "110205": {
         "Pre": {
             "Rank": 5,
-            "Name": "锋锐",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "Piercing Shards",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1102_Ultra"
         }
     },
     "110206": {
         "Pre": {
             "Rank": 6,
-            "Name": "离析",
-            "Desc": "施放终结技后使受到攻击的敌方单体陷入【乱蝶】状态，持续<b><color style='color:#f29e38'>1.0</color></b>回合。【乱蝶】状态下的敌方目标受到攻击后，额外受到1次等同于希儿终结技伤害<b><color style='color:#f29e38'>15.0%</color></b>的量子属性附加伤害。若该目标被我方其他目标触发【乱蝶】状态的附加伤害消灭，将不会触发希儿的天赋。<br>当希儿陷入无法战斗状态时，敌方目标的【乱蝶】状态被解除。",
+            "Name": "Shattering Shambles",
+            "Desc": "After Seele uses her Ultimate, inflict the target enemy with Butterfly Flurry for <b><color style='color:#f29e38'>1.0</color></b> turn(s). Enemies suffering from Butterfly Flurry will take Additional Quantum DMG equal to <b><color style='color:#f29e38'>15.0%</color></b> of Seele's Ultimate DMG every time they are attacked. If the target enemy is defeated by the Butterfly Flurry DMG triggered by other allies' attacks, Seele's Talent will not be triggered.<br>When Seele is knocked down, the Butterfly Flurry inflicted on the enemies will be removed.",
             "Icon": "SkillIcon_1102_Rank6"
         }
     }

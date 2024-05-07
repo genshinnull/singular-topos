@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "101301": {
         "Pre": {
-            "Name": "何見てるの？",
+            "Name": "What Are You Looking At?",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体にヘルタの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Ice DMG equal to @ <b>#1[p]</b> # of Herta's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "101302": {
         "Pre": {
-            "Name": "一度限りの取引",
+            "Name": "One-Time Offer",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "全体攻撃",
-            "Desc": "敵全体にヘルタの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。敵の残りHPが <b>#2[p]</b> 以上の場合、その敵に対して与ダメージ+ <b>#3[p]</b> 。",
+            "Type": "Skill",
+            "Tag": "AoE",
+            "Desc": "Deals Ice DMG equal to @ <b>#1[p]</b> # of Herta's ATK to all enemies. If the enemy's HP percentage is  <b>#2[p]</b>  or higher, DMG dealt to this target increases by  <b>#3[p]</b> .",
             "Params": [
                 [
                     0.5,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "101303": {
         "Pre": {
-            "Name": "私がかけた魔法だよ",
+            "Name": "It's Magic, I Added Some Magic",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "全体攻撃",
-            "Desc": "敵全体にヘルタの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Deals Ice DMG equal to @ <b>#1[p]</b> # of Herta's ATK to all enemies.",
             "Params": [
                 [
                     1.2
@@ -199,6 +199,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 110.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -210,11 +211,11 @@ var _avatarskill_ = {
     },
     "101304": {
         "Pre": {
-            "Name": "やっぱり私がやる",
+            "Name": "Fine, I'll Do It Myself",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "全体攻撃",
-            "Desc": "味方の攻撃が敵の残りHPを <b>#1[p]</b> 以下にした時、ヘルタは<u>追加攻撃</u>を発動し、敵全体にヘルタの攻撃力@ <b>#2[p]</b> #分の氷属性ダメージを与える。<br><br>@<b>追加攻撃</b>#<br>条件を満たした時に自動で発動し、さらにターゲットに攻撃を1回行う。",
+            "Type": "Talent",
+            "Tag": "AoE",
+            "Desc": "When an ally's attack causes an enemy's HP percentage to fall to  <b>#1[p]</b>  or lower, Herta will launch a <u>follow-up attack</u>, dealing Ice DMG equal to @ <b>#2[p]</b> # of Herta's ATK to all enemies.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
             "Params": [
                 [
                     0.5,
@@ -289,11 +290,11 @@ var _avatarskill_ = {
     },
     "101306": {
         "Pre": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -310,11 +311,11 @@ var _avatarskill_ = {
     },
     "101307": {
         "Pre": {
-            "Name": "改善すべきだよ",
+            "Name": "It Can Still Be Optimized",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "強化",
-            "Desc": "秘技を使用した後、次の戦闘開始時、ヘルタの攻撃力+ <b>#1[p]</b> 、 <b>#2[f]</b> ターン継続。",
+            "Type": "Technique",
+            "Tag": "Enhance",
+            "Desc": "After using her Technique, Herta's ATK increases by  <b>#1[p]</b>  for  <b>#2[f]</b>  turn(s) at the beginning of the next battle.",
             "Params": [
                 [
                     0.4,
@@ -343,18 +344,18 @@ var _avatarskilltree_ = {
                 "CriticalChanceBase": 0.067
             },
             "Tree1": {
-                "Name": "効率",
-                "Desc": "戦闘スキルを発動した時、さらに与ダメージ+ <b><color style='color:#f29e38'>25.0%</color></b> 。",
+                "Name": "Efficiency",
+                "Desc": "When Skill is used, the DMG Boost effect on target enemies increases by an extra  <b><color style='color:#f29e38'>25.0%</color></b> .",
                 "Icon": "SkillIcon_1013_SkillTree1"
             },
             "Tree2": {
-                "Name": "人形",
-                "Desc": "行動制限系デバフに抵抗する確率+ <b><color style='color:#f29e38'>35.0%</color></b> 。",
+                "Name": "Puppet",
+                "Desc": "The chance to resist Crowd Control Debuffs increases by  <b><color style='color:#f29e38'>35.0%</color></b> .",
                 "Icon": "SkillIcon_1013_SkillTree2"
             },
             "Tree3": {
-                "Name": "氷結",
-                "Desc": "必殺技を発動した時、凍結状態の敵に対する与ダメージ+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
+                "Name": "Icing",
+                "Desc": "When Ultimate is used, deals  <b><color style='color:#f29e38'>20.0%</color></b>  more DMG to Frozen enemies.",
                 "Icon": "SkillIcon_1013_SkillTree3"
             }
         }
@@ -365,48 +366,48 @@ var _avatarrank_ = {
     "101301": {
         "Pre": {
             "Rank": 1,
-            "Name": "弱みは付け込み",
-            "Desc": "通常攻撃を行った時、指定した敵単体の残りHPが <b><color style='color:#f29e38'>50.0%</color></b> 以下の場合、さらにヘルタの攻撃力 <b><color style='color:#f29e38'>40.0%</color></b> 分の氷属性付加ダメージを与える。",
+            "Name": "Kick You When You're Down",
+            "Desc": "If the enemy's HP percentage is at  <b><color style='color:#f29e38'>50.0%</color></b>  or less, Herta's Basic ATK deals Additional Ice DMG equal to  <b><color style='color:#f29e38'>40.0%</color></b>  of Herta's ATK.",
             "Icon": "SkillIcon_1013_Rank1"
         }
     },
     "101302": {
         "Pre": {
             "Rank": 2,
-            "Name": "勝てば追い打ち",
-            "Desc": "天賦が1回発動するごとに、自身の会心率+ <b><color style='color:#f29e38'>3.0%</color></b> 、この効果は最大で <b><color style='color:#f29e38'>5.0</color></b> 回累積できる。",
+            "Name": "Keep the Ball Rolling",
+            "Desc": "Every time Talent is triggered, this character's CRIT Rate increases by  <b><color style='color:#f29e38'>3.0%</color></b> . This effect can stack up to  <b><color style='color:#f29e38'>5.0</color></b>  time(s).",
             "Icon": "SkillIcon_1013_Rank2"
         }
     },
     "101303": {
         "Pre": {
             "Rank": 3,
-            "Name": "私はこういう女なの",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "That's the Kind of Girl I Am",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_1013_BP"
         }
     },
     "101304": {
         "Pre": {
             "Rank": 4,
-            "Name": "面子は徹底的に潰す",
-            "Desc": "天賦発動時の与ダメージ+ <b><color style='color:#f29e38'>10.0%</color></b> 。",
+            "Name": "Hit Where It Hurts",
+            "Desc": "When Talent is triggered, DMG increases by  <b><color style='color:#f29e38'>10.0%</color></b> .",
             "Icon": "SkillIcon_1013_Rank4"
         }
     },
     "101305": {
         "Pre": {
             "Rank": 5,
-            "Name": "欠点掴んで罵り倒す",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "Cuss Big or Cuss Nothing",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_1013_Ultra"
         }
     },
     "101306": {
         "Pre": {
             "Rank": 6,
-            "Name": "誰も私を裏切れない",
-            "Desc": "必殺技を発動した後、攻撃力+ <b><color style='color:#f29e38'>25.0%</color></b> 、 <b><color style='color:#f29e38'>1.0</color></b> ターン継続。",
+            "Name": "No One Can Betray Me",
+            "Desc": "After using Ultimate, this character's ATK increases by  <b><color style='color:#f29e38'>25.0%</color></b>  for  <b><color style='color:#f29e38'>1.0</color></b>  turn(s).",
             "Icon": "SkillIcon_1013_Rank6"
         }
     }

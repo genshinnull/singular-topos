@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121001": {
         "Pre": {
-            "Name": "劈头满堂彩",
+            "Name": "Standing Ovation",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于桂乃芬@<b>#1[p]</b>#攻击力的火属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Guinaifen's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121002": {
         "Pre": {
-            "Name": "迎面开门红",
+            "Name": "Blazing Welcome",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "扩散",
-            "Desc": "对指定敌方单体造成等同于桂乃芬@<b>#1[p]</b>#攻击力的火属性伤害，并对相邻目标造成等同于桂乃芬@<b>#2[p]</b>#攻击力的火属性伤害，有<b>#3[p]</b>的<u>基础概率</u>使目标与相邻目标陷入灼烧状态。灼烧状态下，敌方目标每回合开始时受到等同于桂乃芬@<b>#4[p]</b>#攻击力的火属性持续伤害，持续<b>#5[f]</b>回合。",
+            "Type": "Skill",
+            "Tag": "Blast",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Guinaifen's ATK to a single enemy and Fire DMG equal to @<b>#2[p]</b># of Guinaifen's ATK to any adjacent enemies, with a <b>#3[p]</b> <u>base chance</u> to Burn the target and adjacent targets. When Burned, enemies will take a Fire DoT equal to @<b>#4[p]</b># of Guinaifen's ATK at the beginning of each turn, lasting for <b>#5[f]</b> turn(s).",
             "Params": [
                 [
                     0.6,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "121003": {
         "Pre": {
-            "Name": "给您来段看家戏",
+            "Name": "Watch This Showstopper",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "群攻",
-            "Desc": "对敌方全体造成等同于桂乃芬@<b>#1[p]</b>#攻击力的火属性伤害，若目标处于灼烧状态，使其当前承受的灼烧状态立即产生相当于原伤害@<b>#2[p]</b>#的伤害。",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Guinaifen's ATK to all enemies. If the target enemy is currently inflicted with Burn, then their Burn status immediately produces DMG equal to @<b>#2[p]</b># of their original DMG.",
             "Params": [
                 [
                     0.72,
@@ -244,6 +244,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -255,11 +256,11 @@ var _avatarskill_ = {
     },
     "121004": {
         "Pre": {
-            "Name": "古来君子养艺人",
+            "Name": "PatrAeon Benefits",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "妨害",
-            "Desc": "桂乃芬在场时，敌方受到的灼烧状态触发伤害后，有<b>#1[p]</b>的<u>基础概率</u>陷入【吞火】状态，【吞火】状态下敌方目标受到的伤害提高@<b>#4[p]</b>#，持续<b>#5[f]</b>回合，最多叠加<b>#6[f]</b>层。",
+            "Type": "Talent",
+            "Tag": "Impair",
+            "Desc": "When Guinaifen is on the field, there is a <b>#1[p]</b> <u>base chance</u> to apply Firekiss to an enemy after their Burn status causes DMG. While inflicted with Firekiss, the enemy receives @<b>#4[p]</b># increased DMG, which lasts for <b>#5[f]</b> turn(s) and can stack up to <b>#6[f]</b> time(s).",
             "Params": [
                 [
                     1.0,
@@ -394,11 +395,11 @@ var _avatarskill_ = {
     },
     "121006": {
         "Pre": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -415,11 +416,11 @@ var _avatarskill_ = {
     },
     "121007": {
         "Pre": {
-            "Name": "耍耍把式卖卖艺",
+            "Name": "Skill Showcase",
             "MaxLevel": 1,
-            "Type": "秘技",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "立即攻击敌人，进入战斗后造成<b>#2[f]</b>次伤害，每次伤害对敌方随机单体造成等同于桂乃芬<b>#1[p]</b>攻击力的火属性伤害并有<b>#3[p]</b>的<u>基础概率</u>使目标陷入【吞火】状态。",
+            "Desc": "Immediately attacks the enemy. After entering battle, deals DMG for <b>#2[f]</b> time(s), dealing Fire DMG equal to <b>#1[p]</b> of Guinaifen's ATK to a random single enemy target each time, with a <b>#3[p]</b> <u>base chance</u> of inflicting Firekiss on them.",
             "Params": [
                 [
                     0.5,
@@ -449,18 +450,18 @@ var _avatarskilltree_ = {
                 "StatusProbabilityBase": 0.1
             },
             "Tree1": {
-                "Name": "缘竿",
-                "Desc": "普攻有<b><color style='color:#f29e38'>80.0%</color></b>的基础概率使敌方目标陷入与战技相同的灼烧状态。",
+                "Name": "High Poles",
+                "Desc": "Basic ATK has a <b><color style='color:#f29e38'>80.0%</color></b> base chance of inflicting an enemy with a Burn, equivalent to that of Skill.",
                 "Icon": "SkillIcon_1210_SkillTree1"
             },
             "Tree2": {
-                "Name": "投狭",
-                "Desc": "战斗开始时，桂乃芬的行动提前<b><color style='color:#f29e38'>25.0%</color></b>。",
+                "Name": "Bladed Hoop",
+                "Desc": "When the battle begins, Guinaifen's action is advanced forward by <b><color style='color:#f29e38'>25.0%</color></b>.",
                 "Icon": "SkillIcon_1210_SkillTree2"
             },
             "Tree3": {
-                "Name": "逾锋",
-                "Desc": "对陷入灼烧状态的敌方目标造成的伤害提高<b><color style='color:#f29e38'>20.0%</color></b>。",
+                "Name": "Walking on Knives",
+                "Desc": "Deals <b><color style='color:#f29e38'>20.0%</color></b> more DMG to Burned enemies.",
                 "Icon": "SkillIcon_1210_SkillTree3"
             }
         }
@@ -471,48 +472,48 @@ var _avatarrank_ = {
     "121001": {
         "Pre": {
             "Rank": 1,
-            "Name": "倒立吃面条",
-            "Desc": "施放战技时，有<b><color style='color:#f29e38'>100.0%</color></b>的基础概率使受到攻击的敌方目标效果抵抗降低<b><color style='color:#f29e38'>10.0%</color></b>，持续<b><color style='color:#f29e38'>2.0</color></b>回合。",
+            "Name": "Slurping Noodles During Handstand",
+            "Desc": "When Skill is used, there is a <b><color style='color:#f29e38'>100.0%</color></b> base chance to reduce the attacked target enemy's Effect RES by <b><color style='color:#f29e38'>10.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
             "Icon": "SkillIcon_1210_Rank1"
         }
     },
     "121002": {
         "Pre": {
             "Rank": 2,
-            "Name": "刷牙吹口哨",
-            "Desc": "当敌方目标处于灼烧状态时，桂乃芬的普攻与战技对其施加的灼烧状态的伤害倍率提升<b><color style='color:#f29e38'>40.0%</color></b>。",
+            "Name": "Brushing Teeth While Whistling",
+            "Desc": "When an enemy target is being Burned, the DMG multiplier of the Burn status applied by her Basic ATK or Skill increases by <b><color style='color:#f29e38'>40.0%</color></b>.",
             "Icon": "SkillIcon_1210_Rank2"
         }
     },
     "121003": {
         "Pre": {
             "Rank": 3,
-            "Name": "胸口碎大石",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级，普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "Smashing Boulder on Chest",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1210_BP"
         }
     },
     "121004": {
         "Pre": {
             "Rank": 4,
-            "Name": "金枪锁咽喉",
-            "Desc": "桂乃芬施加的灼烧状态每触发一次伤害，使自身恢复<b><color style='color:#f29e38'>2.0</color></b>点能量。",
+            "Name": "Blocking Pike with Neck",
+            "Desc": "Every time the Burn status inflicted by Guinaifen causes DMG, Guinaifen regenerates <b><color style='color:#f29e38'>2.0</color></b> Energy.",
             "Icon": "SkillIcon_1210_Rank4"
         }
     },
     "121005": {
         "Pre": {
             "Rank": 5,
-            "Name": "吞剑通脊背",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级，天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "Swallowing Sword to Stomach",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1210_Ultra"
         }
     },
     "121006": {
         "Pre": {
             "Rank": 6,
-            "Name": "徒手接子弹",
-            "Desc": "使【吞火】的可叠加层数增加<b><color style='color:#f29e38'>1.0</color></b>层。",
+            "Name": "Catching Bullet with Hands",
+            "Desc": "Increases the stackable Firekiss count by <b><color style='color:#f29e38'>1.0</color></b>.",
             "Icon": "SkillIcon_1210_Rank6"
         }
     }

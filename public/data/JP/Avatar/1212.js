@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121201": {
         "Pre": {
-            "Name": "流影穿",
+            "Name": "Lucent Moonglow",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体に鏡流の攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Ice DMG equal to @ <b>#1[p]</b> # of Jingliu's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121209": {
         "Pre": {
-            "Name": "寒川映月",
+            "Name": "Moon On Glacial River",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "拡散攻撃",
-            "Desc": "指定した敵単体に鏡流の攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与え、隣接する敵に鏡流の攻撃力@ <b>#3[p]</b> #分の氷属性ダメージを与える。「朔望」を <b>#2[f]</b> 層消費する。このスキルを使用してもSPは消費されない。",
+            "Type": "Skill",
+            "Tag": "Blast",
+            "Desc": "Deals Ice DMG equal to @ <b>#1[p]</b> # of Jingliu's ATK to a single enemy, and deals Ice DMG equal to @ <b>#3[p]</b> # of Jingliu's ATK to adjacent enemies. Consumes  <b>#2[f]</b>  stack(s) of Syzygy. Using this ability does not consume Skill Points.",
             "Params": [
                 [
                     1.25,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "121202": {
         "Pre": {
-            "Name": "無罅の飛光",
+            "Name": "Transcendent Flash",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体に鏡流の攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与え、「朔望」を <b>#2[f]</b> 層獲得する。",
+            "Type": "Skill",
+            "Tag": "Single Target",
+            "Desc": "Deals Ice DMG equal to @ <b>#1[p]</b> # of Jingliu's ATK to a single enemy and obtains  <b>#2[f]</b>  stack(s) of Syzygy.",
             "Params": [
                 [
                     1.0,
@@ -225,11 +225,11 @@ var _avatarskill_ = {
     },
     "121203": {
         "Pre": {
-            "Name": "曇華生滅、夢瀉す天河",
+            "Name": "Florephemeral Dreamflux",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "拡散攻撃",
-            "Desc": "指定した敵単体に鏡流の攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与え、隣接する敵に鏡流の攻撃力@ <b>#3[p]</b> #分の氷属性ダメージを与える。攻撃を行った後に「朔望」を <b>#2[f]</b> 層獲得する。",
+            "Type": "Ultimate",
+            "Tag": "Blast",
+            "Desc": "Deals Ice DMG equal to @ <b>#1[p]</b> # of Jingliu's ATK to a single enemy, and deals Ice DMG equal to @ <b>#3[p]</b> # of Jingliu's ATK to any adjacent enemies. Gains  <b>#2[f]</b>  stack(s) of Syzygy after attack ends.",
             "Params": [
                 [
                     1.8,
@@ -324,6 +324,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 140.0,
             "AttackType": "Ultra",
             "Stance": [
                 2.0,
@@ -335,11 +336,11 @@ var _avatarskill_ = {
     },
     "121204": {
         "Pre": {
-            "Name": "淡月転魄",
+            "Name": "Crescent Transmigration",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "強化",
-            "Desc": "「朔望」を <b>#5[f]</b> 層所持する時、鏡流は「転魄」状態に入り、会心率+@ <b>#7[p]</b> #。同時に行動順を <b>#6[p]</b> 早め、戦闘スキル「無罅の飛光」が「寒川映月」に強化される。「転魄」状態の鏡流はこの強化戦闘スキルのみを使用できる。「転魄」状態で攻撃を行った時、自身以外の味方のHPをそれぞれの最大HP <b>#2[p]</b> 分消費し（残りHPが足りない場合、攻撃を行った時、自身以外の味方の残りHPが1になる）、鏡流の攻撃力が、その回に消費したHP <b>#3[p]</b> 分アップする。攻撃力アップ量は鏡流の基礎攻撃力の@ <b>#4[p]</b> #を超えず、その回の攻撃が終了するまで継続。「転魄」状態が終了するまで、再度「転魄」状態に入ることはできない。「朔望」は最大で3層累積できる。「朔望」が0層になると、「転魄」状態が解除される。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "When Jingliu has  <b>#5[f]</b>  stack(s) of Syzygy, she enters the Spectral Transmigration state with her Action Advanced by  <b>#6[p]</b>  and her CRIT Rate increases by @ <b>#7[p]</b> #. Then, Jingliu's Skill \"Transcendent Flash\" is enhanced to \"Moon On Glacial River,\" and only this enhanced Skill is available for use in battle. When Jingliu uses an attack in the Spectral Transmigration state, she consumes HP from all other allies equal to  <b>#2[p]</b>  of their respective Max HP (this cannot reduce allies' HP to lower than 1). Jingliu's ATK increases by  <b>#3[p]</b>  of the total HP consumed from all allies in this attack, capped at @ <b>#4[p]</b> # of her base ATK, lasting until the current attack ends. Jingliu cannot enter the Spectral Transmigration state again until the current Spectral Transmigration state ends. Syzygy can stack up to 3 times. When Syzygy stacks become 0, Jingliu will exit the Spectral Transmigration state.",
             "Params": [
                 [
                     0.3,
@@ -489,11 +490,11 @@ var _avatarskill_ = {
     },
     "121206": {
         "Pre": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -510,11 +511,11 @@ var _avatarskill_ = {
     },
     "121207": {
         "Pre": {
-            "Name": "神識照らす月影",
+            "Name": "Shine of Truth",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "妨害",
-            "Desc": "秘技を使用した後、自身の周囲に <b>#3[f]</b> 秒間継続する特殊領域を作り出す。特殊領域内の敵は凍結状態になる。特殊領域内の敵と戦闘に入った後、自身のEPを <b>#6[f]</b> 回復し、「朔望」を <b>#1[f]</b> 層獲得して <b>#2[p]</b> の<u>基礎確率</u>で敵を凍結状態にする、 <b>#4[f]</b> ターン継続。凍結状態の敵は行動できず、ターンが回ってくるたびに鏡流の攻撃力 <b>#5[p]</b> 分の氷属性<u>付加ダメージ</u>を受ける。味方が作り出した領域は1つまで存在できる。<br><br>@<b>付加ダメージ</b>#<br>攻撃を受けたターゲットがさらにダメージを1回受ける。このダメージは攻撃とは見なされない。",
+            "Type": "Technique",
+            "Tag": "Impair",
+            "Desc": "After using this Technique, creates a special dimension around Jingliu that lasts for  <b>#3[f]</b>  seconds, and all enemies in this special dimension will become Frozen. After entering combat with enemies in the special dimension, Jingliu immediately regenerates  <b>#6[f]</b>  Energy and obtains  <b>#1[f]</b>  stack(s) of Syzygy, with a  <b>#2[p]</b>  <u>base chance</u> of Freezing enemy targets for  <b>#4[f]</b>  turn(s). While Frozen, enemy targets cannot take action, and receive Ice <u>Additional DMG</u> equal to  <b>#5[p]</b>  of Jingliu's ATK at the start of every turn. Only 1 dimension created by allies can exist at the same time.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     1.0,
@@ -547,18 +548,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "死境",
-                "Desc": "「転魄」状態の時、効果抵抗+ <b><color style='color:#f29e38'>35.0%</color></b> 。",
+                "Name": "Deathrealm",
+                "Desc": "While in the Spectral Transmigration state, increases Effect RES by  <b><color style='color:#f29e38'>35.0%</color></b> .",
                 "Icon": "SkillIcon_1212_SkillTree1"
             },
             "Tree2": {
-                "Name": "剣首",
-                "Desc": "「無罅の飛光」を発動した後、次の行動順が <b><color style='color:#f29e38'>10.0%</color></b> 早まる。",
+                "Name": "Sword Champion",
+                "Desc": "After using Transcendent Flash, the next action will be Advanced Forward by  <b><color style='color:#f29e38'>10.0%</color></b> .",
                 "Icon": "SkillIcon_1212_SkillTree2"
             },
             "Tree3": {
-                "Name": "霜魄",
-                "Desc": "「転魄」状態の時、必殺技の与ダメージ+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
+                "Name": "Frost Wraith",
+                "Desc": "While in the Spectral Transmigration state, increases Ultimate DMG by  <b><color style='color:#f29e38'>20.0%</color></b> .",
                 "Icon": "SkillIcon_1212_SkillTree3"
             }
         }
@@ -569,48 +570,48 @@ var _avatarrank_ = {
     "121201": {
         "Pre": {
             "Rank": 1,
-            "Name": "天関を犯す月",
-            "Desc": "必殺技または強化戦闘スキルを発動した時、鏡流の会心ダメージ+ <b><color style='color:#f29e38'>24.0%</color></b> 、 <b><color style='color:#f29e38'>1.0</color></b> ターン継続。敵1体のみを攻撃した場合、さらにその敵に鏡流の攻撃力 <b><color style='color:#f29e38'>100.0%</color></b> 分の氷属性ダメージを1回与える。",
+            "Name": "Moon Crashes Tianguan Gate",
+            "Desc": "When using her Ultimate or Enhanced Skill, Jingliu's CRIT DMG increases by  <b><color style='color:#f29e38'>24.0%</color></b>  for  <b><color style='color:#f29e38'>1.0</color></b>  turn(s). If only one enemy target is attacked, the target will additionally be dealt Ice DMG equal to  <b><color style='color:#f29e38'>100.0%</color></b>  of Jingliu's ATK.",
             "Icon": "SkillIcon_1212_Rank1"
         }
     },
     "121202": {
         "Pre": {
             "Rank": 2,
-            "Name": "月暈に七星",
-            "Desc": "必殺技を発動した後、次の強化戦闘スキルの与ダメージ+ <b><color style='color:#f29e38'>80.0%</color></b> 。",
+            "Name": "Crescent Shadows Qixing Dipper",
+            "Desc": "After using Ultimate, increases the DMG of the next Enhanced Skill by  <b><color style='color:#f29e38'>80.0%</color></b> .",
             "Icon": "SkillIcon_1212_Rank2"
         }
     },
     "121203": {
         "Pre": {
             "Rank": 3,
-            "Name": "望月に迫る半璧",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "Halfmoon Gapes Mercurial Haze",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_1212_Ultra"
         }
     },
     "121204": {
         "Pre": {
             "Rank": 4,
-            "Name": "掌の月光",
-            "Desc": "「転魄」状態で味方のHPを消費して獲得する攻撃力が、さらに味方全体が消費したHPの <b><color style='color:#f29e38'>90.0%</color></b> 分アップする。獲得できる攻撃力の上限+ <b><color style='color:#f29e38'>30.0%</color></b> 。",
+            "Name": "Lunarlance Shines Skyward Dome",
+            "Desc": "During the Spectral Transmigration state, the ATK gained from consuming allies' HP is additionally increased by  <b><color style='color:#f29e38'>90.0%</color></b>  of the total HP consumed from the entire team. The cap for ATK gained this way also increases by  <b><color style='color:#f29e38'>30.0%</color></b> .",
             "Icon": "SkillIcon_1212_Rank4"
         }
     },
     "121205": {
         "Pre": {
             "Rank": 5,
-            "Name": "三台を蝕む玉鏡",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "Night Shades Astral Radiance",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_1212_BP"
         }
     },
     "121206": {
         "Pre": {
             "Rank": 6,
-            "Name": "婁宿を蝕む氷輪",
-            "Desc": "鏡流が「転魄」状態に入った時、「朔望」の上限+1層、鏡流がさらに「朔望」を <b><color style='color:#f29e38'>1.0</color></b> 層獲得する。「転魄」状態の時、会心ダメージ+ <b><color style='color:#f29e38'>50.0%</color></b> 。",
+            "Name": "Eclipse Hollows Corporeal Husk",
+            "Desc": "When Jingliu enters the Spectral Transmigration state, the Syzygy stack limit increases by 1, and Jingliu obtains  <b><color style='color:#f29e38'>1.0</color></b>  stack(s) of Syzygy. While she is in the Spectral Transmigration state, her CRIT DMG increases by  <b><color style='color:#f29e38'>50.0%</color></b> .",
             "Icon": "SkillIcon_1212_Rank6"
         }
     }

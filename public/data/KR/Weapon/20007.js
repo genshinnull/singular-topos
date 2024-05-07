@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "20007": "自时光中凝取的稀薄力量。正是所有微不足道的刹那，编织成了壮绝的命运。<br><br><i>「战事已经开始，必须给箭矢找到下一个目标。」</i>"
+    "20007": "A drop of strength condensed from time itself. All the seemingly insignificant moments come together to form the magnificent choir of fate. <br><br><i>\"The battle has begun. Arrows are thirsty for blood.\"</i>"
 }
 
 var _weaponskill_ = {
     "20007": {
         "Live": {
-            "Name": "鸣角",
+            "Name": "War Cry",
             "Desc": [
-                "使装备者消灭敌方目标后，攻击力提高 <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color> ，持续<b>3.0</b>回合。"
+                "When the wearer defeats an enemy, increases ATK by <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>30.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color>  for <b>3.0</b> turn(s)."
             ]
         }
     }

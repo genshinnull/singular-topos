@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "111101": {
         "Pre": {
-            "Name": "直冲拳",
+            "Name": "Direct Punch",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于卢卡@<b>#1[p]</b>#攻击力的物理属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Luka's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "111108": {
         "Pre": {
-            "Name": "直冲碎天拳",
+            "Name": "Sky-Shatter Fist",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "消耗2层【斗志】，先使用【直冲拳】施放3段攻击，每段攻击对指定敌方单体造成等同于卢卡@<b>#1[p]</b>#攻击力的物理属性伤害。<br>再使用【碎天拳】施放1段攻击，对指定敌方单体造成等同于卢卡@<b>#2[p]</b>#攻击力的物理属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Consumes 2 stacks of Fighting Will. First, uses Direct Punch to deal 3 hits, with each hit dealing Physical DMG equal to @<b>#1[p]</b># of Luka's ATK to a single enemy target.<br>Then, uses Rising Uppercut to deal 1 hit, dealing Physical DMG equal to @<b>#2[p]</b># of Luka's ATK to the single enemy target.",
             "Params": [
                 [
                     0.1,
@@ -106,11 +106,11 @@ var _avatarskill_ = {
     },
     "111102": {
         "Pre": {
-            "Name": "裂伤拳",
+            "Name": "Lacerating Fist",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于卢卡@<b>#1[p]</b>#攻击力的物理属性伤害，随后有<b>#2[p]</b>的<u>基础概率</u>使目标陷入裂伤状态，持续<b>#5[f]</b>回合。<br>裂伤状态下，敌方目标每回合开始时受到等同于自身<b>#3[p]</b>生命上限的物理属性持续伤害，最多不超过卢卡攻击力的@<b>#4[p]</b>#。",
+            "Type": "Skill",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Luka's ATK to a single enemy target. In addition, there is a <b>#2[p]</b> <u>base chance</u> to inflict Bleed on them, lasting for <b>#5[f]</b> turn(s).<br>While Bleeding, the enemy will take <b>#3[p]</b> of their Max HP as Physical DoT at the start of each turn. This DMG will not exceed more than @<b>#4[p]</b># of Luka's ATK.",
             "Params": [
                 [
                     0.6,
@@ -231,11 +231,11 @@ var _avatarskill_ = {
     },
     "111103": {
         "Pre": {
-            "Name": "制胜一击",
+            "Name": "Coup de Grâce",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "单攻",
-            "Desc": "获得<b>#5[f]</b>层【斗志】，并有<b>#2[p]</b>的<u>基础概率</u>使指定敌方单体受到的伤害提高@<b>#3[p]</b>#，持续<b>#4[f]</b>回合，随后对该目标造成等同于卢卡@<b>#1[p]</b>#攻击力的物理属性伤害。",
+            "Type": "Ultimate",
+            "Tag": "Single Target",
+            "Desc": "Receives <b>#5[f]</b> stack(s) of Fighting Will, with a <b>#2[p]</b> <u>base chance</u> to increase a single enemy target's DMG received by @<b>#3[p]</b># for <b>#4[f]</b> turn(s). Then, deals Physical DMG equal to @<b>#1[p]</b># of Luka's ATK to the target.",
             "Params": [
                 [
                     1.98,
@@ -345,6 +345,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 130.0,
             "AttackType": "Ultra",
             "Stance": [
                 3.0,
@@ -356,11 +357,11 @@ var _avatarskill_ = {
     },
     "111104": {
         "Pre": {
-            "Name": "火花四溅",
+            "Name": "Flying Sparks",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "强化",
-            "Desc": "卢卡在施放普攻【直冲拳】和战技【裂伤拳】后，获得<b>#1[f]</b>层【斗志】，最多可持有4层【斗志】。当持有的【斗志】大于等于2层时，普攻【直冲拳】强化为【直冲碎天拳】。当强化普攻的【碎天拳】击中陷入裂伤状态下的敌方目标后，则使其当前承受的裂伤状态立即产生1次相当于原伤害@<b>#2[p]</b>#的伤害。战斗开始时，卢卡持有1层【斗志】。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "After Luka uses his Basic ATK \"Direct Punch\" or Skill \"Lacerating Fist,\" he receives <b>#1[f]</b> stack of Fighting Will, up to 4 stacks. When he has 2 or more stacks of Fighting Will, his Basic ATK \"Direct Punch\" is enhanced to \"Sky-Shatter Fist.\" After his Enhanced Basic ATK's \"Rising Uppercut\" hits a Bleeding enemy target, the Bleed status will immediately deal DMG for 1 time equal to @<b>#2[p]</b># of the original DMG to the target. At the start of battle, Luka will possess 1 stack of Fighting Will.",
             "Params": [
                 [
                     1.0,
@@ -435,11 +436,11 @@ var _avatarskill_ = {
     },
     "111106": {
         "Pre": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -456,11 +457,11 @@ var _avatarskill_ = {
     },
     "111107": {
         "Pre": {
-            "Name": "抢先者",
+            "Name": "Anticipator",
             "MaxLevel": 1,
-            "Type": "秘技",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "立即攻击敌人，进入战斗后对敌方随机单体造成等同于卢卡<b>#1[p]</b>攻击力的物理属性伤害，并有<b>#2[p]</b>的<u>基础概率</u>使目标陷入与战技相同的裂伤状态。随后卢卡额外获得1层【斗志】。",
+            "Desc": "Immediately attacks the enemy. Upon entering battle, Luka deals Physical DMG equal to <b>#1[p]</b> of his ATK to a random single enemy with a <b>#2[p]</b> <u>base chance</u> to inflict his Skill's Bleed effect on the target. Then, Luka gains 1 additional stack of Fighting Will.",
             "Params": [
                 [
                     0.5,
@@ -489,18 +490,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "动能过载",
-                "Desc": "施放战技时，立即解除敌方目标<b><color style='color:#f29e38'>1.0</color></b>个增益效果。",
+                "Name": "Kinetic Overload",
+                "Desc": "When the Skill is used, immediately dispels <b><color style='color:#f29e38'>1.0</color></b> buff from the enemy target.",
                 "Icon": "SkillIcon_1111_SkillTree1"
             },
             "Tree2": {
-                "Name": "循环制动",
-                "Desc": "每获得1层【斗志】，额外恢复<b><color style='color:#f29e38'>3.0</color></b>点能量。",
+                "Name": "Cycle Braking",
+                "Desc": "For every stack of Fighting Will obtained, additionally regenerates <b><color style='color:#f29e38'>3.0</color></b> Energy.",
                 "Icon": "SkillIcon_1111_SkillTree2"
             },
             "Tree3": {
-                "Name": "粉碎斗志",
-                "Desc": "施放强化普攻时，【直冲拳】的每1段攻击都有<b><color style='color:#f29e38'>50.0%</color></b>的固定概率使卢卡额外施放1段攻击。此效果对额外施放的攻击不会生效。",
+                "Name": "Crush Fighting Will",
+                "Desc": "When using Enhanced Basic ATK, every hit Direct Punch deals has a <b><color style='color:#f29e38'>50.0%</color></b> fixed chance for Luka to use 1 additional hit. This effect does not apply to additional hits generated in this way.",
                 "Icon": "SkillIcon_1111_SkillTree3"
             }
         }
@@ -511,48 +512,48 @@ var _avatarrank_ = {
     "111101": {
         "Pre": {
             "Rank": 1,
-            "Name": "争斗不休",
-            "Desc": "当卢卡行动时，若指定的敌方目标处于裂伤状态，卢卡造成的伤害提高<b><color style='color:#f29e38'>15.0%</color></b>，持续<b><color style='color:#f29e38'>2.0</color></b>回合。",
+            "Name": "Fighting Endlessly",
+            "Desc": "When Luka takes action, if the target enemy is Bleeding, increases DMG dealt by Luka by <b><color style='color:#f29e38'>15.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
             "Icon": "SkillIcon_1111_Rank1"
         }
     },
     "111102": {
         "Pre": {
             "Rank": 2,
-            "Name": "敌弱，我强",
-            "Desc": "若战技击中的敌方目标弱点为物理属性，获得<b><color style='color:#f29e38'>1.0</color></b>层【斗志】。",
+            "Name": "The Enemy is Weak, I am Strong",
+            "Desc": "If the Skill hits an enemy target with Physical Weakness, gain <b><color style='color:#f29e38'>1.0</color></b> stack(s) of Fighting Will.",
             "Icon": "SkillIcon_1111_Rank2"
         }
     },
     "111103": {
         "Pre": {
             "Rank": 3,
-            "Name": "为擂台而生",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "Born for the Ring",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1111_BP"
         }
     },
     "111104": {
         "Pre": {
             "Rank": 4,
-            "Name": "百折不回",
-            "Desc": "每获得1层【斗志】，攻击力提高<b><color style='color:#f29e38'>5.0%</color></b>，该效果最多叠加<b><color style='color:#f29e38'>4.0</color></b>层。",
+            "Name": "Never Turning Back",
+            "Desc": "For every stack of Fighting Will obtained, increases ATK by <b><color style='color:#f29e38'>5.0%</color></b>, stacking up to <b><color style='color:#f29e38'>4.0</color></b> time(s).",
             "Icon": "SkillIcon_1111_Rank4"
         }
     },
     "111105": {
         "Pre": {
             "Rank": 5,
-            "Name": "地火之魂",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "The Spirit of Wildfire",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1111_Ultra"
         }
     },
     "111106": {
         "Pre": {
             "Rank": 6,
-            "Name": "冠军应得的喝彩",
-            "Desc": "施放强化普攻的【碎天拳】击中陷入裂伤状态下的敌方目标后，本次强化普攻使用的【直冲拳】每施放过1段攻击，则额外使其当前承受的裂伤状态立即产生1次相当于原伤害<b><color style='color:#f29e38'>8.0%</color></b>的伤害。",
+            "Name": "A Champion's Applause",
+            "Desc": "After the Enhanced Basic ATK's \"Rising Uppercut\" hits a Bleeding enemy target, the Bleed status will immediately deal DMG 1 time equal to <b><color style='color:#f29e38'>8.0%</color></b> of the original DMG for every hit of Direct Punch already unleashed during the current Enhanced Basic ATK.",
             "Icon": "SkillIcon_1111_Rank6"
         }
     }

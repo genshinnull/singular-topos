@@ -1,7 +1,7 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "23026": "岁月从镜中流过，青涩的少女已蜕变为游刃有余的歌者。<br>她打量着镜中的自己，时间改变了一切，唯有那绿色的眼睛依然如同湖泊般宁静，仿佛在诉说着不渝的信念。<br><br><i> 「今天看起来兴致很高呢。」</i><br><i>「是啊…毕竟有很重要的『演出』。」</i><br><i>「嗯，谐乐大典的彩排就要开始了，请您移步准备室。」</i><br>……<br><br>她走出化妆室，和身后灯火辉煌的剧院渐行渐远。<br><i>「我的舞台不在此处。」</i><br>她闭上双眼，任凭夜色吞没她的影子。<br><i>「从过去，到现在，我的歌声都只是为了……」</i><br><i>「为了那些失去希望的人们。」</i>"
+    "23026": "Time flows through the mirror, metamorphosing the once inexperienced little girl into a seasoned songstress.<br>She studies her reflection in the mirror. Time has altered all but her green eyes, which still remain as serene as a lake, as if recounting an unshakable faith.<br><br><i>\"You seem in high spirits today.\"</i><br><i>\"Yes... after all, there's a very important 'performance'.\"</i><br><i>\"Indeed. The Charmony Festival's rehearsal is about to start. Please head to the preparation room.\"</i><br>...<br><br>She steps out from the dressing room, leaving behind the brilliant lights of the theater, fading into the distance.<br><i>\"My stage lies not here.\"</i><br>She closes her eyes, letting the night swallow her silhouette.<br><i>\"From the past to the present, my song has always been for...\"</i><br><i>\"For those who have lost hope.\"</i>"
 }
 
 var _weaponskill_ = {

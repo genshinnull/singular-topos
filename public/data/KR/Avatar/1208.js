@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120801": {
         "Pre": {
-            "Name": "始击岁星",
+            "Name": "Novaburst",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于符玄@<b>#1[p]</b>#生命上限的量子属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Fu Xuan's Max HP to a single enemy.",
             "Params": [
                 [
                     0.25
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120802": {
         "Pre": {
-            "Name": "太微行棋，灵台示影",
+            "Name": "Known by Stars, Shown by Hearts",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "防御",
-            "Desc": "开启【穷观阵】，使符玄队友所承受的未受护盾抵挡之前的伤害的<b>#1[p]</b><u>分摊</u>给符玄，持续<b>#3[f]</b>回合。<br>处于【穷观阵】的我方全体获得【鉴知】。【鉴知】状态下的我方目标生命上限提高，提高数值等同于符玄生命上限的@<b>#4[p]</b>#，暴击率提高@<b>#5[p]</b>#。<br>当符玄陷入<u>无法战斗状态</u>时，【穷观阵】也会被解除。<br><br>@<b>分摊</b>#<br>在伤害结算之前将攻击方的一部分伤害分给其他单个或多个目标，受击方承担剩余部分。分摊给其他目标的伤害无法再次被分摊。<br><br>@<b>无法战斗状态</b>#<br>当我方目标的当前生命值被削减至0时进入的特殊状态，处于该状态的目标无法继续战斗。",
+            "Type": "Skill",
+            "Tag": "Defense",
+            "Desc": "Activates Matrix of Prescience, via which other team members will <u>Distribute</u> <b>#1[p]</b> of the DMG they receive (before this DMG is mitigated by any Shields) to Fu Xuan for <b>#3[f]</b> turn(s).<br>While affected by Matrix of Prescience, all team members gain the Knowledge effect, which increases their respective Max HP by @<b>#4[p]</b># of Fu Xuan's Max HP, and increases CRIT Rate by @<b>#5[p]</b>#.<br>When Fu Xuan is <u>knocked down</u>, the Matrix of Prescience will be dispelled.<br><br>@<b>Distribute</b>#<br>Before DMG is calculated, distribute a part of the attacking unit's DMG to another target (or multiple other targets), with the target hit by the attack taking the rest of the DMG. DMG distributed to other targets cannot be distributed again.<br><br>@<b>Downed State</b>#<br>An ally will be incapacitated once their HP is reduced to 0.",
             "Params": [
                 [
                     0.65,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "120803": {
         "Pre": {
-            "Name": "天律大衍，历劫归一",
+            "Name": "Woes of Many Morphed to One",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "群攻",
-            "Desc": "对敌方全体造成等同于符玄@<b>#1[p]</b>#生命上限的量子属性伤害，并获得1次符玄天赋生命回复的触发次数。",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Fu Xuan's Max HP to all enemies and obtains 1 trigger count for the HP Restore effect granted by Fu Xuan's Talent.",
             "Params": [
                 [
                     0.6
@@ -229,6 +229,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 135.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -240,11 +241,11 @@ var _avatarskill_ = {
     },
     "120804": {
         "Pre": {
-            "Name": "乾清坤夷，否极泰来",
+            "Name": "Bleak Breeds Bliss",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "回复",
-            "Desc": "当符玄处于可战斗状态时，为我方全体附加【避厄】。【避厄】状态下的我方目标受到的伤害降低@<b>#1[p]</b>#。<br>当符玄当前生命值百分比小于等于<b>#2[p]</b>时触发生命回复，使自身回复等同于已损失生命值@<b>#3[p]</b>#的生命值，受到致命攻击时无法触发该效果。该效果初始拥有1次触发次数，最多可拥有2次触发次数。",
+            "Type": "Talent",
+            "Tag": "Restore",
+            "Desc": "While Fu Xuan is still active in battle, Misfortune Avoidance is applied to the entire team. With Misfortune Avoidance, allies take @<b>#1[p]</b># less DMG.<br>When Fu Xuan's current HP falls to <b>#2[p]</b> of her Max HP or less, HP Restore will be triggered for Fu Xuan, restoring her HP by @<b>#3[p]</b># of the amount of HP she is currently missing. This effect cannot be triggered if she receives a killing blow. This effect has 1 trigger count by default and can hold up to a maximum of 2 trigger counts.",
             "Params": [
                 [
                     0.1,
@@ -334,11 +335,11 @@ var _avatarskill_ = {
     },
     "120806": {
         "Pre": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -355,11 +356,11 @@ var _avatarskill_ = {
     },
     "120807": {
         "Pre": {
-            "Name": "岁记否泰，固守四郭",
+            "Name": "Of Fortune Comes Fate",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "防御",
-            "Desc": "使用秘技后，我方全体获得持续<b>#1[f]</b>秒的屏障。该屏障可抵挡敌人的所有攻击，不会进入战斗。屏障持续期间进入战斗时符玄自动开启【穷观阵】，持续<b>#2[f]</b>回合。",
+            "Type": "Technique",
+            "Tag": "Defense",
+            "Desc": "After the Technique is used, all team members receive a Barrier, lasting for <b>#1[f]</b> seconds. This Barrier can block all enemy attacks, and the team will not enter battle when attacked. Entering battle while the Barrier is active will have Fu Xuan automatically activate Matrix of Prescience at the start of the battle, lasting for <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     20.0,
@@ -388,18 +389,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "太乙式盘",
-                "Desc": "【穷观阵】开启时，符玄施放战技将额外恢复<b><color style='color:#f29e38'>20.0</color></b>点能量。",
+                "Name": "Taiyi, the Macrocosmic",
+                "Desc": "When Matrix of Prescience is active, Fu Xuan will regenerate <b><color style='color:#f29e38'>20.0</color></b> extra Energy when she uses her Skill.",
                 "Icon": "SkillIcon_1208_SkillTree1"
             },
             "Tree2": {
-                "Name": "遁甲星舆",
-                "Desc": "施放终结技时为我方其他目标回复等同于符玄<b><color style='color:#f29e38'>5.0%</color></b>生命上限+<b><color style='color:#f29e38'>133.0</color></b>的生命值。",
+                "Name": "Dunjia, the Metamystic",
+                "Desc": "When Fu Xuan's Ultimate is used, heals all other allies by an amount equal to <b><color style='color:#f29e38'>5.0%</color></b> of Fu Xuan's Max HP plus <b><color style='color:#f29e38'>133.0</color></b>.",
                 "Icon": "SkillIcon_1208_SkillTree2"
             },
             "Tree3": {
-                "Name": "六壬兆堪",
-                "Desc": "【穷观阵】开启时，若敌方目标对我方施加了控制类负面状态，则我方全体抵抗本次行动中敌方目标施加的所有控制类负面状态。该效果可以触发1次。再次开启【穷观阵】后将刷新效果可触发次数。",
+                "Name": "Liuren, the Sexagenary",
+                "Desc": "If a target enemy applies Crowd Control debuffs to allies while the Matrix of Prescience is active, all allies will resist all Crowd Control debuffs applied by the enemy target during the current action. This effect can only be triggered once. When Matrix of Prescience is activated again, the number of times this effect can be triggered will reset.",
                 "Icon": "SkillIcon_1208_SkillTree3"
             }
         }
@@ -410,48 +411,48 @@ var _avatarrank_ = {
     "120801": {
         "Pre": {
             "Rank": 1,
-            "Name": "司危",
-            "Desc": "【鉴知】使暴击伤害提高<b><color style='color:#f29e38'>30.0%</color></b>。",
+            "Name": "Dominus Pacis",
+            "Desc": "The Knowledge effect increases CRIT DMG by <b><color style='color:#f29e38'>30.0%</color></b>.",
             "Icon": "SkillIcon_1208_Rank1"
         }
     },
     "120802": {
         "Pre": {
             "Rank": 2,
-            "Name": "柔兆",
-            "Desc": "【穷观阵】开启时，若我方目标受到致命伤害，则本次行动中所有受到致命伤害的我方目标都不会陷入无法战斗状态，并立即回复等同于其自身生命上限<b><color style='color:#f29e38'>70.0%</color></b>的生命值。该效果单场战斗中可以触发1次。",
+            "Name": "Optimus Felix",
+            "Desc": "If any team member is struck by a killing blow while Matrix of Prescience is active, then all allies who were struck by a killing blow during this action will not be knocked down, and <b><color style='color:#f29e38'>70.0%</color></b> of their Max HP is immediately restored. This effect can trigger 1 time per battle.",
             "Icon": "SkillIcon_1208_Rank2"
         }
     },
     "120803": {
         "Pre": {
             "Rank": 3,
-            "Name": "直符",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "Apex Nexus",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1208_BP"
         }
     },
     "120804": {
         "Pre": {
             "Rank": 4,
-            "Name": "格泽",
-            "Desc": "当处于【穷观阵】的我方其他目标受到攻击后，符玄恢复<b><color style='color:#f29e38'>5.0</color></b>点能量。",
+            "Name": "Fortuna Stellaris",
+            "Desc": "When other allies under Matrix of Prescience are attacked, Fu Xuan regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy.",
             "Icon": "SkillIcon_1208_Rank4"
         }
     },
     "120805": {
         "Pre": {
             "Rank": 5,
-            "Name": "计神",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "Arbiter Primus",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1208_Ultra"
         }
     },
     "120806": {
         "Pre": {
             "Rank": 6,
-            "Name": "种陵",
-            "Desc": "【穷观阵】开启时，会累计我方全体本场战斗中的已损失生命值。符玄施放终结技造成的伤害提高，提高数值等同于本场战斗中累计已损失生命值的<b><color style='color:#f29e38'>200.0%</color></b>。<br>本场战斗中累计已损失生命值最高不超过符玄生命上限的<b><color style='color:#f29e38'>120.0%</color></b>，施放终结技后会清空并进行重新累计。",
+            "Name": "Omnia Vita",
+            "Desc": "Once Matrix of Prescience is activated, it will keep a tally of the total HP lost by all team members in the current battle. Fu Xuan's Ultimate DMG will increase by <b><color style='color:#f29e38'>200.0%</color></b> of this tally of HP loss.<br>This tally is also capped at <b><color style='color:#f29e38'>120.0%</color></b> of Fu Xuan's Max HP and the tally value will reset and re-accumulate after Fu Xuan's Ultimate is used.",
             "Icon": "SkillIcon_1208_Rank6"
         }
     }

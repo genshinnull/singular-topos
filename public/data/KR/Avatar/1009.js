@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100901": {
         "Pre": {
-            "Name": "光谱射线",
+            "Name": "Spectrum Beam",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于艾丝妲@<b>#1[p]</b>#攻击力的火属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Asta's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100902": {
         "Pre": {
-            "Name": "流星群落",
+            "Name": "Meteor Storm",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "弹射",
-            "Desc": "对指定敌方单体造成等同于艾丝妲@<b>#1[p]</b>#攻击力的火属性伤害，并额外造成4次伤害。每次伤害对随机敌方单体造成等同于艾丝妲@<b>#1[p]</b>#攻击力的火属性伤害。",
+            "Type": "Skill",
+            "Tag": "Bounce",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Asta's ATK to a single enemy and further deals DMG for 4 extra times, with each time dealing Fire DMG equal to @<b>#1[p]</b># of Asta's ATK to a random enemy.",
             "Params": [
                 [
                     0.25
@@ -115,11 +115,11 @@ var _avatarskill_ = {
     },
     "100903": {
         "Pre": {
-            "Name": "星空祝言",
+            "Name": "Astral Blessing",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "辅助",
-            "Desc": "使我方全体速度提高@<b>#1[f]</b>#点，持续<b>#2[f]</b>回合。",
+            "Type": "Ultimate",
+            "Tag": "Support",
+            "Desc": "Increases SPD of all allies by @<b>#1[f]</b># for <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     36.0,
@@ -184,6 +184,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -195,11 +196,11 @@ var _avatarskill_ = {
     },
     "100904": {
         "Pre": {
-            "Name": "天象学",
+            "Name": "Astrometry",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "辅助",
-            "Desc": "每击中1名不同的敌方目标获得1层蓄能，若受到攻击的敌方目标弱点为火属性，则额外获得1层蓄能。<br>艾丝妲每拥有1层蓄能，会使我方全体攻击力提高@<b>#1[p]</b>#，该效果最多叠加<b>#2[f]</b>层。<br>从自身的第2回合开始，艾丝妲每回合开始时蓄能层数减少<b>#3[f]</b>层。",
+            "Type": "Talent",
+            "Tag": "Support",
+            "Desc": "Gains 1 stack of Charging for every different enemy hit by Asta plus an extra stack if the enemy hit has Fire Weakness.<br>For every stack of Charging Asta has, all allies' ATK increases by @<b>#1[p]</b>#, up to <b>#2[f]</b> time(s).<br>Starting from her second turn, Asta's Charging stack count is reduced by <b>#3[f]</b> at the beginning of every turn.",
             "Params": [
                 [
                     0.07,
@@ -289,11 +290,11 @@ var _avatarskill_ = {
     },
     "100906": {
         "Pre": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -310,11 +311,11 @@ var _avatarskill_ = {
     },
     "100907": {
         "Pre": {
-            "Name": "灵光一现",
+            "Name": "Miracle Flash",
             "MaxLevel": 1,
-            "Type": "秘技",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "立即攻击敌人，进入战斗后对敌方全体目标造成等同于艾丝妲<b>#1[p]</b>攻击力的火属性伤害。",
+            "Desc": "Immediately attacks the enemy. After entering battle, deals Fire DMG equal to <b>#1[p]</b> of Asta's ATK to all enemies.",
             "Params": [
                 [
                     0.5
@@ -342,18 +343,18 @@ var _avatarskilltree_ = {
                 "CriticalChanceBase": 0.067
             },
             "Tree1": {
-                "Name": "火花",
-                "Desc": "施放普攻时，有<b><color style='color:#f29e38'>80.0%</color></b>的基础概率使敌方目标陷入灼烧状态，持续<b><color style='color:#f29e38'>3.0</color></b>回合。<br>灼烧状态下，敌方目标每回合开始时受到等同于艾丝妲普攻<b><color style='color:#f29e38'>50.0%</color></b>的火属性持续伤害。",
+                "Name": "Sparks",
+                "Desc": "Asta's Basic ATK has a <b><color style='color:#f29e38'>80.0%</color></b> base chance to Burn an enemy target for <b><color style='color:#f29e38'>3.0</color></b> turn(s).<br>Burned enemies take Fire DoT equal to <b><color style='color:#f29e38'>50.0%</color></b> of DMG dealt by Asta's Basic ATK at the start of each turn.",
                 "Icon": "SkillIcon_1009_SkillTree1"
             },
             "Tree2": {
-                "Name": "点燃",
-                "Desc": "艾丝妲在场时，我方全体的火属性伤害提高<b><color style='color:#f29e38'>18.0%</color></b>。",
+                "Name": "Ignite",
+                "Desc": "When Asta is on the field, all allies' Fire DMG increases by <b><color style='color:#f29e38'>18.0%</color></b>.",
                 "Icon": "SkillIcon_1009_SkillTree2"
             },
             "Tree3": {
-                "Name": "星座",
-                "Desc": "艾丝妲每拥有1层蓄能，自身防御力提高<b><color style='color:#f29e38'>6.0%</color></b>。",
+                "Name": "Constellation",
+                "Desc": "Asta's DEF increases by <b><color style='color:#f29e38'>6.0%</color></b> for every current Charging stack she possesses.",
                 "Icon": "SkillIcon_1009_SkillTree3"
             }
         }
@@ -364,48 +365,48 @@ var _avatarrank_ = {
     "100901": {
         "Pre": {
             "Rank": 1,
-            "Name": "星有无言之歌",
-            "Desc": "施放战技时，对敌方随机单体额外造成1次伤害。",
+            "Name": "Star Sings Sans Verses or Vocals",
+            "Desc": "When using Skill, deals DMG for 1 extra time to a random enemy.",
             "Icon": "SkillIcon_1009_Rank1"
         }
     },
     "100902": {
         "Pre": {
             "Rank": 2,
-            "Name": "月见圆缺之意",
-            "Desc": "施放终结技时，艾丝妲下回合不会减少蓄能层数。",
+            "Name": "Moon Speaks in Wax and Wane",
+            "Desc": "After using her Ultimate, Asta's Charging stacks will not be reduced in the next turn.",
             "Icon": "SkillIcon_1009_Rank2"
         }
     },
     "100903": {
         "Pre": {
             "Rank": 3,
-            "Name": "黄道陨石之变",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "Meteor Showers for Wish and Want",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1009_BP"
         }
     },
     "100904": {
         "Pre": {
             "Rank": 4,
-            "Name": "极光显现之时",
-            "Desc": "天赋的蓄能层数大于等于<b><color style='color:#f29e38'>2.0</color></b>时，艾丝妲的能量恢复效率提高<b><color style='color:#f29e38'>15.0%</color></b>。",
+            "Name": "Aurora Basks in Beauty and Bliss",
+            "Desc": "Asta's Energy Regeneration Rate increases by <b><color style='color:#f29e38'>15.0%</color></b> when she has <b><color style='color:#f29e38'>2.0</color></b> or more Charging stacks.",
             "Icon": "SkillIcon_1009_Rank4"
         }
     },
     "100905": {
         "Pre": {
             "Rank": 5,
-            "Name": "深空天体之谜",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "Nebula Secludes in Runes and Riddles",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1009_Ultra"
         }
     },
     "100906": {
         "Pre": {
             "Rank": 6,
-            "Name": "眠于银河之下",
-            "Desc": "天赋每回合减少的蓄能层数降低<b><color style='color:#f29e38'>1.0</color></b>。",
+            "Name": "Cosmos Dreams in Calm and Comfort",
+            "Desc": "Charging stack(s) lost in each turn is reduced by <b><color style='color:#f29e38'>1.0</color></b>.",
             "Icon": "SkillIcon_1009_Rank6"
         }
     }

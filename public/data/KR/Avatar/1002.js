@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100201": {
         "Pre": {
-            "Name": "云骑枪术•朔风",
+            "Name": "Cloudlancer Art: North Wind",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于丹恒@<b>#1[p]</b>#攻击力的风属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Wind DMG equal to @<b>#1[p]</b># of Dan Heng's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100202": {
         "Pre": {
-            "Name": "云骑枪术•疾雨",
+            "Name": "Cloudlancer Art: Torrent",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于丹恒@<b>#1[p]</b>#攻击力的风属性伤害。<br>战技造成的伤害触发暴击时，有<b>#4[p]</b>的<u>基础概率</u>使受到攻击的敌方目标速度降低<b>#2[p]</b>，持续<b>#3[f]</b>回合。",
+            "Type": "Skill",
+            "Tag": "Single Target",
+            "Desc": "Deals Wind DMG equal to @<b>#1[p]</b># of Dan Heng's ATK to a single enemy.<br>On a CRIT Hit, there is a <b>#4[p]</b> <u>base chance</u> to reduce the target's SPD by <b>#2[p]</b> for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     1.3,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "100203": {
         "Pre": {
-            "Name": "洞天幻化，长梦一觉",
+            "Name": "Ethereal Dream",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于丹恒@<b>#1[p]</b>#攻击力的风属性伤害。当受到攻击的敌方目标处于减速状态时，终结技造成的伤害倍率提高@<b>#2[p]</b>#。",
+            "Type": "Ultimate",
+            "Tag": "Single Target",
+            "Desc": "Deals Wind DMG equal to @<b>#1[p]</b># of Dan Heng's ATK to a single enemy. If the enemy is Slowed, the Ultimate's DMG multiplier increases by @<b>#2[p]</b>#.",
             "Params": [
                 [
                     2.4,
@@ -229,6 +229,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 100.0,
             "AttackType": "Ultra",
             "Stance": [
                 3.0,
@@ -240,11 +241,11 @@ var _avatarskill_ = {
     },
     "100204": {
         "Pre": {
-            "Name": "寸长寸强",
+            "Name": "Superiority of Reach",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "强化",
-            "Desc": "当丹恒成为我方技能的施放目标时，下一次攻击的风属性<u>抗性穿透</u>提高@<b>#1[p]</b>#。该效果在<b>#2[f]</b>回合后可再次触发。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "When Dan Heng is the target of an ally's ability, his next attack's Wind <u>RES PEN</u> increases by @<b>#1[p]</b>#. This effect can be triggered again after <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     0.18,
@@ -319,11 +320,11 @@ var _avatarskill_ = {
     },
     "100206": {
         "Pre": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -340,11 +341,11 @@ var _avatarskill_ = {
     },
     "100207": {
         "Pre": {
-            "Name": "破敌锋芒",
+            "Name": "Splitting Spearhead",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "强化",
-            "Desc": "使用秘技后，下一次战斗开始时丹恒攻击力提高<b>#1[p]</b>，持续<b>#2[f]</b>回合。",
+            "Type": "Technique",
+            "Tag": "Enhance",
+            "Desc": "After Dan Heng uses his Technique, his ATK increases by <b>#1[p]</b> at the start of the next battle for <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     0.4,
@@ -373,18 +374,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "潜龙",
-                "Desc": "若当前生命值百分比小于等于<b><color style='color:#f29e38'>50.0%</color></b>，则被敌方目标攻击的概率降低。",
+                "Name": "Hidden Dragon",
+                "Desc": "When current HP percentage is <b><color style='color:#f29e38'>50.0%</color></b> or lower, reduces the chance of being attacked by enemies.",
                 "Icon": "SkillIcon_1002_SkillTree1"
             },
             "Tree2": {
-                "Name": "绝影",
-                "Desc": "施放攻击后有<b><color style='color:#f29e38'>50.0%</color></b>的固定概率使自身速度提高<b><color style='color:#f29e38'>20.0%</color></b>，持续<b><color style='color:#f29e38'>2.0</color></b>回合。",
+                "Name": "Faster Than Light",
+                "Desc": "After launching an attack, there is a <b><color style='color:#f29e38'>50.0%</color></b> fixed chance to increase own SPD by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
                 "Icon": "SkillIcon_1002_SkillTree2"
             },
             "Tree3": {
-                "Name": "罡风",
-                "Desc": "普攻对减速状态下的敌方目标造成的伤害提高<b><color style='color:#f29e38'>40.0%</color></b>。",
+                "Name": "High Gale",
+                "Desc": "Basic ATK deals <b><color style='color:#f29e38'>40.0%</color></b> more DMG to Slowed enemies.",
                 "Icon": "SkillIcon_1002_SkillTree3"
             }
         }
@@ -395,48 +396,48 @@ var _avatarrank_ = {
     "100201": {
         "Pre": {
             "Rank": 1,
-            "Name": "穷高极天，亢盈难久",
-            "Desc": "当击中的敌方目标当前生命值百分比大于等于<b><color style='color:#f29e38'>50.0%</color></b>时，暴击率提高<b><color style='color:#f29e38'>12.0%</color></b>。",
+            "Name": "The Higher You Fly, the Harder You Fall",
+            "Desc": "When the target enemy's current HP percentage is greater than or equal to <b><color style='color:#f29e38'>50.0%</color></b>, CRIT Rate increases by <b><color style='color:#f29e38'>12.0%</color></b>.",
             "Icon": "SkillIcon_1002_Rank1"
         }
     },
     "100202": {
         "Pre": {
             "Rank": 2,
-            "Name": "威制八毒，灭却炎烟",
-            "Desc": "天赋的冷却时间减少1回合。",
+            "Name": "Quell the Venom Octet, Quench the Vice O'Flame",
+            "Desc": "Reduces Talent cooldown by 1 turn.",
             "Icon": "SkillIcon_1002_Rank2"
         }
     },
     "100203": {
         "Pre": {
             "Rank": 3,
-            "Name": "幽明变化，自在蟠跃",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "Seen and Unseen",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1002_BP"
         }
     },
     "100204": {
         "Pre": {
             "Rank": 4,
-            "Name": "奋迅三昧，如日空居",
-            "Desc": "施放终结技消灭敌方目标时，丹恒立即行动。",
+            "Name": "Roaring Dragon and Soaring Sun",
+            "Desc": "When Dan Heng uses his Ultimate to defeat an enemy, he will immediately take action again.",
             "Icon": "SkillIcon_1002_Rank4"
         }
     },
     "100205": {
         "Pre": {
             "Rank": 5,
-            "Name": "一渧天水，六虚洪流",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "A Drop of Rain Feeds a Torrent",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1002_Ultra"
         }
     },
     "100206": {
         "Pre": {
             "Rank": 6,
-            "Name": "须绳缚身，沉潜勿用",
-            "Desc": "战技触发的减速状态使目标的速度额外降低<b><color style='color:#f29e38'>8.0%</color></b>。",
+            "Name": "The Troubled Soul Lies in Wait",
+            "Desc": "The Slow state triggered by Skill reduces the enemy's SPD by an extra <b><color style='color:#f29e38'>8.0%</color></b>.",
             "Icon": "SkillIcon_1002_Rank6"
         }
     }

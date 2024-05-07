@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "21011": "上路时，她仍然对这趟远行一无所知。<br>只知道终于能告别家中的百舌之声，躲避无处不在的明枪暗箭。<br>直到她望向窗外时，她终于明白了那首诗的意味。<br><i>「在某个时刻之后，我们不再行走，而是飞翔。」</i><br><br>而她眼中闪动的亮光，正是行星的倒影。"
+    "21011": "She had no idea what to expect when she first started out on this journey.<br>All she knew was that she could at long last be rid of the judgmental eyes and petty bickering of her family.<br>She felt she finally understood what the poet was trying to say.<br><i>\"One day, we would grow wings and forget what it was like to walk.\"</i><br><br>The light in her eyes became the glittering stars."
 }
 
 var _weaponskill_ = {
     "21011": {
         "Live": {
-            "Name": "启程",
+            "Name": "Departure",
             "Desc": [
-                "进入战斗后，当我方目标造成与装备者相同属性的伤害时，造成的伤害提高 <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> 。"
+                "After entering battle, if an ally deals the same DMG Type as the wearer, DMG dealt increases by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> ."
             ]
         }
     }

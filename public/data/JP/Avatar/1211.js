@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121101": {
         "Pre": {
-            "Name": "望・聞・問…蹴！",
+            "Name": "Diagnostic Kick",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体に白露の攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Lightning DMG equal to @ <b>#1[p]</b> # of Bailu's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121102": {
         "Pre": {
-            "Name": "雲吟乍然、零れる珠露",
+            "Name": "Singing Among Clouds",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "回復",
-            "Desc": "指定した味方単体のHPを白露の最大HP@ <b>#1[p]</b> #+@ <b>#2[f]</b> #回復し、さらに <b>#4[f]</b> 回、ランダムに味方単体を治癒する。治癒するたびに、次の治癒で回復するHP- <b>#3[p]</b> 。",
+            "Type": "Skill",
+            "Tag": "Restore",
+            "Desc": "Heals a single ally for @ <b>#1[p]</b> # of Bailu's Max HP plus @ <b>#2[f]</b> #. Bailu then heals random allies  <b>#4[f]</b>  time(s). After each healing, HP restored from the next healing is reduced by  <b>#3[p]</b> .",
             "Params": [
                 [
                     0.078,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "121103": {
         "Pre": {
-            "Name": "雷鳴率いる躍渊の蛟龍",
+            "Name": "Felicitous Thunderleap",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "回復",
-            "Desc": "味方全体のHPを白露の最大HP@ <b>#1[p]</b> #+@ <b>#2[f]</b> #回復する。<br>「生生」が付与されていない味方に「生生」を付与する。「生生」が付与されている味方の「生生」の継続時間+1ターン。<br>「生生」は <b>#3[f]</b> ターン継続でき、効果は累積できない。",
+            "Type": "Ultimate",
+            "Tag": "Restore",
+            "Desc": "Heals all allies for @ <b>#1[p]</b> # of Bailu's Max HP plus @ <b>#2[f]</b> #.<br>Bailu applies Invigoration to allies that are not already Invigorated. For those already Invigorated, Bailu extends the duration of their Invigoration by 1 turn.<br>The effect of Invigoration can last for  <b>#3[f]</b>  turn(s). This effect cannot stack.",
             "Params": [
                 [
                     0.09,
@@ -244,6 +244,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 100.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -255,11 +256,11 @@ var _avatarskill_ = {
     },
     "121104": {
         "Pre": {
-            "Name": "懸壺済世",
+            "Name": "Gourdful of Elixir",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "回復",
-            "Desc": "「生生」を持つ味方が攻撃を受けた後、HPを白露の最大HP@ <b>#1[p]</b> #+@ <b>#2[f]</b> #回復する、この効果は <b>#5[f]</b> 回発動できる。<br>白露以外の味方は、HPが0になる攻撃を受けても<u>戦闘不能状態</u>にならず、白露がその味方を治癒し、白露の最大HP@ <b>#3[p]</b> #+@ <b>#4[f]</b> #のHPを回復させる。この効果は一度の戦闘で1回発動できる。<br><br>@<b>戦闘不能状態</b>#<br>味方の残りHPが0になるとこの特殊状態に入る。この状態のキャラは戦闘を続けることができない。",
+            "Type": "Talent",
+            "Tag": "Restore",
+            "Desc": "After an ally with Invigoration is hit, restores the ally's HP for @ <b>#1[p]</b> # of Bailu's Max HP plus @ <b>#2[f]</b> #. This effect can trigger  <b>#5[f]</b>  time(s).<br>When an ally receives a killing blow, they will not be <u>knocked down</u>. Bailu immediately heals the ally for @ <b>#3[p]</b> # of Bailu's Max HP plus @ <b>#4[f]</b> # HP. This effect can be triggered 1 time per battle.<br><br>@<b>Downed State</b>#<br>An ally will be incapacitated once their HP is reduced to 0.",
             "Params": [
                 [
                     0.036,
@@ -379,11 +380,11 @@ var _avatarskill_ = {
     },
     "121106": {
         "Pre": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -400,11 +401,11 @@ var _avatarskill_ = {
     },
     "121107": {
         "Pre": {
-            "Name": "恙病を払拭せし、徜徉する霊澤",
+            "Name": "Saunter in the Rain",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "回復",
-            "Desc": "秘技を使用した後、次の戦闘開始時、味方全体に「生生」を付与、 <b>#1[f]</b> ターン継続。",
+            "Type": "Technique",
+            "Tag": "Restore",
+            "Desc": "After Technique is used, at the start of the next battle, all allies are granted Invigoration for  <b>#1[f]</b>  turn(s).",
             "Params": [
                 [
                     2.0
@@ -432,18 +433,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "岐黄精義",
-                "Desc": "白露が味方に最大HPを超える治癒を行った時、その味方の最大HP+ <b><color style='color:#f29e38'>10.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
+                "Name": "Qihuang Analects",
+                "Desc": "When Bailu heals a target ally above their normal Max HP, the target's Max HP increases by  <b><color style='color:#f29e38'>10.0%</color></b>  for  <b><color style='color:#f29e38'>2.0</color></b>  turns.",
                 "Icon": "SkillIcon_1211_SkillTree1"
             },
             "Tree2": {
-                "Name": "持明の龍脈",
-                "Desc": "「生生」効果の発動可能回数+ <b><color style='color:#f29e38'>1.0</color></b> 。",
+                "Name": "Vidyadhara Ichor Lines",
+                "Desc": "Invigoration can trigger  <b><color style='color:#f29e38'>1.0</color></b>  more time(s).",
                 "Icon": "SkillIcon_1211_SkillTree2"
             },
             "Tree3": {
-                "Name": "鱗淵の恩沢",
-                "Desc": "「生生」を付与されたキャラの被ダメージ- <b><color style='color:#f29e38'>10.0%</color></b> 。",
+                "Name": "Aquatic Benediction",
+                "Desc": "Characters with Invigoration receive  <b><color style='color:#f29e38'>10.0%</color></b>  less DMG.",
                 "Icon": "SkillIcon_1211_SkillTree3"
             }
         }
@@ -454,48 +455,48 @@ var _avatarrank_ = {
     "121101": {
         "Pre": {
             "Rank": 1,
-            "Name": "百脈静める甘露",
-            "Desc": "「生生」効果が終了する時、味方のHPが満タンの場合、さらにEPを <b><color style='color:#f29e38'>8.0</color></b> 回復させる。",
+            "Name": "Ambrosial Aqua",
+            "Desc": "If the target ally's current HP is equal to their Max HP when Invigoration ends, regenerates  <b><color style='color:#f29e38'>8.0</color></b>  extra Energy for this target.",
             "Icon": "SkillIcon_1211_Rank1"
         }
     },
     "121102": {
         "Pre": {
             "Rank": 2,
-            "Name": "壺中の天には雲龍眠る",
-            "Desc": "必殺技を発動した後、白露の治癒量+ <b><color style='color:#f29e38'>15.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
+            "Name": "Sylphic Slumber",
+            "Desc": "After using her Ultimate, Bailu's Outgoing Healing increases by an additional  <b><color style='color:#f29e38'>15.0%</color></b>  for  <b><color style='color:#f29e38'>2.0</color></b>  turn(s).",
             "Icon": "SkillIcon_1211_Rank2"
         }
     },
     "121103": {
         "Pre": {
             "Rank": 3,
-            "Name": "心地安らぐ回春の妙手",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "Omniscient Opulence",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_1211_BP"
         }
     },
     "121104": {
         "Pre": {
             "Rank": 4,
-            "Name": "外傷癒す肘後の備急",
-            "Desc": "戦闘スキルによる治癒を受けるたび、その味方の与ダメージ+ <b><color style='color:#f29e38'>10.0%</color></b> 、最大で <b><color style='color:#f29e38'>3.0</color></b> 層累積できる、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
+            "Name": "Evil Excision",
+            "Desc": "Every healing provided by the Skill makes the recipient deal  <b><color style='color:#f29e38'>10.0%</color></b>  more DMG for  <b><color style='color:#f29e38'>2.0</color></b>  turn(s). This effect can stack up to  <b><color style='color:#f29e38'>3.0</color></b>  time(s).",
             "Icon": "SkillIcon_1211_Rank4"
         }
     },
     "121105": {
         "Pre": {
             "Rank": 5,
-            "Name": "俗塵濯ぐ慈雨",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "Waning Worries",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_1211_Ultra"
         }
     },
     "121106": {
         "Pre": {
             "Rank": 6,
-            "Name": "龍涎仙薬、金丹に勝る",
-            "Desc": "一度の戦闘で、白露がHPが0になる攻撃を受けた味方を治癒する効果の発動可能回数+ <b><color style='color:#f29e38'>1.0</color></b> 。",
+            "Name": "Drooling Drop of Draconic Divinity",
+            "Desc": "Bailu can heal allies who received a killing blow  <b><color style='color:#f29e38'>1.0</color></b>  more time(s) in a single battle.",
             "Icon": "SkillIcon_1211_Rank6"
         }
     }

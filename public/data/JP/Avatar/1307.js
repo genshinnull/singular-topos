@@ -66,11 +66,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1307_Normal"
         },
         "Live": {
-            "Name": "洞察、緘黙の黎明",
+            "Name": "Percipience, Silent Dawn",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体にブラックスワンの攻撃力@ <b>#1[p]</b> #分の風属性ダメージを与え、@ <b>#2[p]</b> #の<u>基礎確率</u>で「<u>アルカナ</u>」を1層付与する。風化、裂創、燃焼、または感電状態の敵に攻撃を行った後、それぞれ@ <b>#3[p]</b> #の<u>基礎確率</u>でさらに「<u>アルカナ</u>」を1層付与する。<br><br>@<b>アルカナ</b>#<br>「アルカナ」は一種の持続ダメージ系デバフ。このデバフは解除されない。<br>「アルカナ」状態の敵は風化状態にあると見なされる。「アルカナ」状態の敵はターンが回ってくるたびに風属性持続ダメージを受ける。<br>「アルカナ」を付与する時、ターゲットの風化抵抗、裂創抵抗、燃焼抵抗、感電抵抗を無視する。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Wind DMG equal to @ <b>#1[p]</b> # of Black Swan's ATK to a single target enemy, with a @ <b>#2[p]</b> # <u>base chance</u> of inflicting 1 stack of <u>Arcana</u> on the target. Additionally, when attacking a target that suffers Wind Shear, Bleed, Burn, or Shock, there is respectively a @ <b>#3[p]</b> # <u>base chance</u> of inflicting 1 extra stack of <u>Arcana</u> on the target.<br><br>@<b>Arcana</b>#<br>Arcana is a debuff that deals DMG over time. This debuff cannot be dispelled.<br>While in the Arcana state, the unit is also considered to be in the Wind Shear state and takes Wind DoT at the start of each turn.<br>The infliction of Arcana ignores the target's Wind Shear RES, Bleed RES, Burn RES, and Shock RES.",
             "Params": [
                 [
                     0.3,
@@ -254,11 +254,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1307_BP"
         },
         "Live": {
-            "Name": "失墜、偽神の黄昏",
+            "Name": "Decadence, False Twilight",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "拡散攻撃",
-            "Desc": "指定した敵単体、および隣接する敵にブラックスワンの攻撃力@ <b>#1[p]</b> #分の風属性ダメージを与え、 <b>#2[p]</b> の<u>基礎確率</u>でターゲット、および隣接する敵に「<u>アルカナ</u>」を1層付与する。さらに、 <b>#3[p]</b> の<u>基礎確率</u>でターゲット、および隣接する敵の防御力-@ <b>#4[p]</b> #、 <b>#5[f]</b> ターン継続。",
+            "Type": "Skill",
+            "Tag": "Blast",
+            "Desc": "Deals Wind DMG equal to @ <b>#1[p]</b> # of Black Swan's ATK to a single target enemy and any adjacent targets. At the same time, there is a  <b>#2[p]</b>  <u>base chance</u> of inflicting 1 stack of <u>Arcana</u> on the target enemy and the adjacent targets. Additionally, there is a  <b>#3[p]</b>  <u>base chance</u> of reducing the DEF of the target enemy and the adjacent targets by @ <b>#4[p]</b> #, lasting for  <b>#5[f]</b>  turn(s).",
             "Params": [
                 [
                     0.45,
@@ -488,11 +488,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1307_Ultra"
         },
         "Live": {
-            "Name": "彼方の抱擁に酔いしれて",
+            "Name": "Bliss of Otherworld's Embrace",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "全体攻撃",
-            "Desc": "敵全体に「開示」状態を付与する、 <b>#2[f]</b> ターン継続。<br>「開示」状態の敵は、自身のターンの被ダメージ+@ <b>#3[p]</b> #。また同時に「<u>アルカナ</u>」状態にある場合、風化、裂創、燃焼、感電をすべて付与されていると見なされ、「<u>アルカナ</u>」がターン開始時にダメージを発生した後、層数がリセットされなくなる。「<u>アルカナ</u>」の層数をリセットしない効果は、「開示」状態の継続時間内に <b>#4[f]</b> 回まで発動できる。再度「開示」状態を付与すると、発動可能回数がリセットされる。<br>敵全体にブラックスワンの攻撃力@ <b>#1[p]</b> #分の風属性ダメージを与える。",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Inflicts Epiphany on all enemies for  <b>#2[f]</b>  turn(s).<br>While afflicted with Epiphany, enemies take @ <b>#3[p]</b> # increased DMG in their turn. Additionally, if enemies are also inflicted with <u>Arcana</u>, they are considered to be simultaneously afflicted with Wind Shear, Bleed, Burn, and Shock. After <u>Arcana</u> causes DMG at the start of each turn, its stacks are not reset. This non-reset effect of <u>Arcana</u> stacks can be triggered up to  <b>#4[f]</b>  time(s) for the duration of Epiphany. And the trigger count resets when Epiphany is applied again.<br>Deals Wind DMG equal to @ <b>#1[p]</b> # of Black Swan's ATK to all enemies.",
             "Params": [
                 [
                     0.72,
@@ -587,6 +587,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -765,11 +766,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1307_Passive"
         },
         "Live": {
-            "Name": "果てなき運命の機織り",
+            "Name": "Loom of Fate's Caprice",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "妨害",
-            "Desc": "敵のターンが回ってきた時、その敵は持続ダメージを1回受けるたびに、@ <b>#2[p]</b> #の<u>基礎確率</u>で「<u>アルカナ</u>」を1層付与される。<br>「<u>アルカナ</u>」状態の敵はターンが回ってくるたびにブラックスワンの攻撃力@ <b>#1[p]</b> #分の風属性持続ダメージを受ける、「<u>アルカナ</u>」1層につき、ダメージ倍率+@ <b>#3[p]</b> #。持続ダメージが発生した後、「<u>アルカナ</u>」は1層にリセットされる。「<u>アルカナ</u>」は最大で <b>#8[f]</b> 層累積できる。<br>敵のターンが回って「<u>アルカナ</u>」がダメージを発生した時にのみ、ブラックスワンはその敵が持つ「<u>アルカナ</u>」層数に応じて追加効果を発動する：<br> <b>#4[f]</b> 層以上：隣接する敵にブラックスワンの攻撃力@ <b>#5[p]</b> #分の風属性持続ダメージを与え、@ <b>#2[p]</b> #の<u>基礎確率</u>で「<u>アルカナ</u>」を1層付与する。<br> <b>#6[f]</b> 層以上：今回発生する持続ダメージが、ターゲットおよび隣接する敵の防御力を <b>#7[p]</b> 無視する。",
+            "Type": "Talent",
+            "Tag": "Impair",
+            "Desc": "Every time an enemy target receives DoT at the start of each turn, there is a @ <b>#2[p]</b> # <u>base chance</u> for it to be inflicted with 1 stack of <u>Arcana</u>.<br>While afflicted with <u>Arcana</u>, enemy targets receive Wind DoT equal to @ <b>#1[p]</b> # of Black Swan's ATK at the start of each turn. Each stack of <u>Arcana</u> increases this DMG multiplier by @ <b>#3[p]</b> #. Then <u>Arcana</u> resets to 1 stack. <u>Arcana</u> can stack up to  <b>#8[f]</b>  times.<br>Only when <u>Arcana</u> causes DMG at the start of an enemy target's turn, Black Swan triggers additional effects based on the number of <u>Arcana</u> stacks inflicted on the target:<br>When there are  <b>#4[f]</b>  or more <u>Arcana</u> stacks, deals Wind DoT equal to @ <b>#5[p]</b> # of Black Swan's ATK to adjacent targets, with a @ <b>#2[p]</b> # <u>base chance</u> of inflicting 1 stack of <u>Arcana</u> on adjacent targets.<br>When there are  <b>#6[f]</b>  or more <u>Arcana</u> stacks, enables the current DoT dealt this time to ignore  <b>#7[p]</b>  of the target's and adjacent targets' DEF.",
             "Params": [
                 [
                     0.96,
@@ -953,11 +954,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1307_Normal"
         },
         "Live": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -996,11 +997,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1307_Maze"
         },
         "Live": {
-            "Name": "真相を取り、表象を捨てる",
+            "Name": "From Façade to Vérité",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "強化",
-            "Desc": "秘技を使用した後、次の戦闘開始時、 <b>#1[p]</b> の<u>基礎確率</u>で敵それぞれに「<u>アルカナ</u>」を1層付与する。また、「<u>アルカナ</u>」の付与が成功した敵に、さらに「<u>アルカナ</u>」を1層付与する。その敵への「<u>アルカナ</u>」の付与は、失敗するまで繰り返される。付与が成功するたび、次に「<u>アルカナ</u>」を付与する<u>基礎確率</u>が前回の <b>#2[p]</b> になる（敵それぞれで分けて計算される）。",
+            "Type": "Technique",
+            "Tag": "Enhance",
+            "Desc": "After this Technique is used, there is a  <b>#1[p]</b>  <u>base chance</u> for each enemy to be inflicted with 1 stack of <u>Arcana</u> at the start of the next battle. For each successful application of <u>Arcana</u> on a target, inflicts another stack of <u>Arcana</u> on the same target. This process repeats until <u>Arcana</u> fails to be inflicted on this target. For each successive application of <u>Arcana</u> on a target, its <u>base chance</u> of success is equal to  <b>#2[p]</b>  of the <u>base chance</u> of the previous successful infliction of <u>Arcana</u> on that target.",
             "Params": [
                 [
                     1.5,
@@ -1051,18 +1052,18 @@ var _avatarskilltree_ = {
                 "StatusProbabilityBase": 0.1
             },
             "Tree1": {
-                "Name": "蠢く内臓",
-                "Desc": "風化、裂創、燃焼、または感電状態の敵単体に戦闘スキルを発動した後、それぞれ <b><color style='color:#f29e38'>65.0%</color></b> の基礎確率でさらに「アルカナ」を1層付与する。",
+                "Name": "Viscera's Disquiet",
+                "Desc": "After using the Skill to attack a single target enemy that has Wind Shear, Bleed, Burn, or Shock, each of these debuffs respectively has a  <b><color style='color:#f29e38'>65.0%</color></b>  base chance of inflicting 1 extra stack of Arcana.",
                 "Icon": "SkillIcon_1307_SkillTree1"
             },
             "Tree2": {
-                "Name": "チャリスの底の顛末",
-                "Desc": "戦闘に入る時、 <b><color style='color:#f29e38'>65.0%</color></b> の基礎確率で敵に「アルカナ」を1層付与する。<br>敵が味方単体の攻撃中に持続ダメージを1回受けるたびに、 <b><color style='color:#f29e38'>65.0%</color></b> の基礎確率で「アルカナ」が1層付与される。1回の攻撃で最大で <b><color style='color:#f29e38'>3.0</color></b> 層付与される。",
+                "Name": "Goblet's Dredges",
+                "Desc": "When an enemy target enters battle, there is a  <b><color style='color:#f29e38'>65.0%</color></b>  base chance for it to be inflicted with 1 stack of Arcana.<br>Every time an enemy target receives DoT during a single attack by an ally, there is a  <b><color style='color:#f29e38'>65.0%</color></b>  base chance for the target to be inflicted with 1 stack of Arcana. The maximum number of stacks that can be inflicted during 1 single attack is  <b><color style='color:#f29e38'>3.0</color></b> .",
                 "Icon": "SkillIcon_1307_SkillTree2"
             },
             "Tree3": {
-                "Name": "ロウソクの影が示す予兆",
-                "Desc": "自身の与ダメージが、効果命中の <b><color style='color:#f29e38'>60.0%</color></b> 分アップする。最大で与ダメージ+ <b><color style='color:#f29e38'>72.0%</color></b> 。",
+                "Name": "Candleflame's Portent",
+                "Desc": "Increases this unit's DMG by an amount equal to  <b><color style='color:#f29e38'>60.0%</color></b>  of Effect Hit Rate, up to a maximum DMG increase of  <b><color style='color:#f29e38'>72.0%</color></b> .",
                 "Icon": "SkillIcon_1307_SkillTree3"
             }
         }
@@ -1079,8 +1080,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 1,
-            "Name": "知恵の七柱",
-            "Desc": "ブラックスワンが戦闘可能状態の時、風化、裂創、燃焼、感電状態の敵の対応する風、物理、炎、雷属性の耐性がそれぞれ <b><color style='color:#f29e38'>25.0%</color></b> ダウンする。",
+            "Name": "Seven Pillars of Wisdom",
+            "Desc": "While Black Swan is active in battle, enemies afflicted with Wind Shear, Bleed, Burn, or Shock will have their corresponding Wind, Physical, Fire, or Lightning RES respectively reduced by  <b><color style='color:#f29e38'>25.0%</color></b> .",
             "Icon": "SkillIcon_1307_Rank1"
         }
     },
@@ -1093,8 +1094,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 2,
-            "Name": "子羊よ、<br>私のために泣くなかれ",
-            "Desc": "「アルカナ」状態の敵が倒された時、 <b><color style='color:#f29e38'>100.0%</color></b> の基礎確率で隣接する敵に「アルカナ」を <b><color style='color:#f29e38'>6.0</color></b> 層付与する。",
+            "Name": "Weep Not For Me, My Lamb",
+            "Desc": "When an enemy target afflicted with Arcana is defeated, there is a  <b><color style='color:#f29e38'>100.0%</color></b>  base chance of inflicting  <b><color style='color:#f29e38'>6.0</color></b>  stack(s) of Arcana on adjacent targets.",
             "Icon": "SkillIcon_1307_Rank2"
         }
     },
@@ -1107,8 +1108,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 3,
-            "Name": "下界は上界に倣う",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "As Above, So Below",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_1307_BP"
         }
     },
@@ -1121,8 +1122,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 4,
-            "Name": "涙もまた贈り物",
-            "Desc": "「開示」状態の敵の効果抵抗- <b><color style='color:#f29e38'>10.0%</color></b> 。「開示」状態の敵のターンが回ってきた時、または倒された時、ブラックスワンのEPを <b><color style='color:#f29e38'>8.0</color></b> 回復する。EP回復効果は「開示」状態の継続時間内に1回まで発動できる。再度「開示」状態を付与すると、発動可能回数がリセットされる。",
+            "Name": "In Tears We Gift",
+            "Desc": "While in the Epiphany state, enemy targets have their Effect RES reduced by  <b><color style='color:#f29e38'>10.0%</color></b>  and Black Swan regenerates  <b><color style='color:#f29e38'>8.0</color></b>  Energy at the start of these targets' turns or when they are defeated. This Energy Regeneration effect can only trigger up to 1 time while Epiphany lasts. The trigger count is reset when Epiphany is applied again.",
             "Icon": "SkillIcon_1307_Rank4"
         }
     },
@@ -1135,8 +1136,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 5,
-            "Name": "渡り鳥の道",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "Linnutee Flyway",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_1307_Ultra"
         }
     },
@@ -1149,8 +1150,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 6,
-            "Name": "神は善、<br>苦役者は未だ知らず",
-            "Desc": "ブラックスワン以外の味方が敵に攻撃を行った後、ブラックスワンは <b><color style='color:#f29e38'>65.0%</color></b> の基礎確率で敵に「アルカナ」を1層付与する。<br>ブラックスワンが敵に「アルカナ」を付与する時、 <b><color style='color:#f29e38'>50.0%</color></b> の固定確率でその回に付与する「アルカナ」の層数+ <b><color style='color:#f29e38'>1.0</color></b> 層。",
+            "Name": "Pantheon Merciful, Masses Pitiful",
+            "Desc": "When an enemy target gets attacked by Black Swan's allies, Black Swan has a  <b><color style='color:#f29e38'>65.0%</color></b>  base chance of inflicting 1 stack of Arcana on the target.<br>Every time Black Swan inflicts Arcana on an enemy target, there is a  <b><color style='color:#f29e38'>50.0%</color></b>  fixed chance to additionally increase the number of Arcana stacked this time by  <b><color style='color:#f29e38'>1.0</color></b> .",
             "Icon": "SkillIcon_1307_Rank6"
         }
     }

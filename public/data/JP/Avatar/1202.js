@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120201": {
         "Pre": {
-            "Name": "逐客令",
+            "Name": "Dislodged",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体に停雲の攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Tingyun deals Lightning DMG equal to @ <b>#1[p]</b> # of her ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120202": {
         "Pre": {
-            "Name": "祥音和韻",
+            "Name": "Soothing Melody",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "サポート",
-            "Desc": "指定した味方単体に「賜福」を付与し、その味方の攻撃力+@ <b>#2[p]</b> #、攻撃力アップ量は停雲の現在の攻撃力の@ <b>#4[p]</b> #を超えない。<br>「賜福」を付与された味方が攻撃を行った後、敵にその味方の攻撃力@ <b>#1[p]</b> #分の雷属性<u>付加ダメージ</u>を1回与える。<br>「賜福」は <b>#3[f]</b> ターン継続し、停雲の戦闘スキルの最後のターゲットにのみ効果を発揮する。<br><br>@<b>付加ダメージ</b>#<br>攻撃を受けたターゲットがさらにダメージを1回受ける。このダメージは攻撃とは見なされない。",
+            "Type": "Skill",
+            "Tag": "Support",
+            "Desc": "Grants a single ally with Benediction to increase their ATK by @ <b>#2[p]</b> #, up to @ <b>#4[p]</b> # of Tingyun's current ATK.<br>When the ally with Benediction attacks, they will deal <u>Additional</u> Lightning DMG equal to @ <b>#1[p]</b> # of that ally's ATK for 1 time.<br>Benediction lasts for  <b>#3[f]</b>  turn(s) and is only effective on the most recent receiver of Tingyun's Skill.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     0.2,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "120203": {
         "Pre": {
-            "Name": "慶雲光覆儀祷",
+            "Name": "Amidst the Rejoicing Clouds",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "サポート",
-            "Desc": "指定した味方単体のEPを <b>#1[f]</b> 回復し、その味方の与ダメージ+@ <b>#3[p]</b> #、 <b>#2[f]</b> ターン継続。",
+            "Type": "Ultimate",
+            "Tag": "Support",
+            "Desc": "Regenerates  <b>#1[f]</b>  Energy for a single ally and increases the target's DMG by @ <b>#3[p]</b> # for  <b>#2[f]</b>  turn(s).",
             "Params": [
                 [
                     50.0,
@@ -244,6 +244,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 130.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -255,11 +256,11 @@ var _avatarskill_ = {
     },
     "120204": {
         "Pre": {
-            "Name": "揺れる紫電",
+            "Name": "Violet Sparknado",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "強化",
-            "Desc": "敵が停雲の攻撃を受けた後、「賜福」を付与された味方が、その敵に自身の攻撃力@ <b>#1[p]</b> #分の雷属性<u>付加ダメージ</u>を与える。<br><br>@<b>付加ダメージ</b>#<br>攻撃を受けたターゲットがさらにダメージを1回受ける。このダメージは攻撃とは見なされない。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "When an enemy is attacked by Tingyun, the ally with Benediction immediately deals <u>Additional</u> Lightning DMG equal to @ <b>#1[p]</b> # of that ally's ATK to the same enemy.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     0.3
@@ -319,11 +320,11 @@ var _avatarskill_ = {
     },
     "120206": {
         "Pre": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -340,11 +341,11 @@ var _avatarskill_ = {
     },
     "120207": {
         "Pre": {
-            "Name": "恵風和暢",
+            "Name": "Gentle Breeze",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "サポート",
-            "Desc": "秘技を使用した後、自身のEPを <b>#1[f]</b> 回復する。",
+            "Type": "Technique",
+            "Tag": "Support",
+            "Desc": "Tingyun immediately regenerates  <b>#1[f]</b>  Energy upon using her Technique.",
             "Params": [
                 [
                     50.0
@@ -372,18 +373,18 @@ var _avatarskilltree_ = {
                 "ThunderAddedRatio": 0.08
             },
             "Tree1": {
-                "Name": "留晴",
-                "Desc": "戦闘スキルを発動した時、停雲の速度+ <b><color style='color:#f29e38'>20.0%</color></b> 、1ターン継続。",
+                "Name": "Nourished Joviality",
+                "Desc": "Tingyun's SPD increases by  <b><color style='color:#f29e38'>20.0%</color></b>  for 1 turn after using Skill.",
                 "Icon": "SkillIcon_1202_SkillTree1"
             },
             "Tree3": {
-                "Name": "亨通",
-                "Desc": "停雲は自身のターンが回ってきた時、EPを <b><color style='color:#f29e38'>5.0</color></b> 回復する。",
+                "Name": "Jubilant Passage",
+                "Desc": "Tingyun immediately regenerates  <b><color style='color:#f29e38'>5.0</color></b>  Energy at the start of her turn.",
                 "Icon": "SkillIcon_1202_SkillTree3"
             },
             "Tree2": {
-                "Name": "除災",
-                "Desc": "通常攻撃の与ダメージ+ <b><color style='color:#f29e38'>40.0%</color></b> 。",
+                "Name": "Knell Subdual",
+                "Desc": "Increases Basic ATK DMG by  <b><color style='color:#f29e38'>40.0%</color></b> .",
                 "Icon": "SkillIcon_1202_SkillTree2"
             }
         }
@@ -394,48 +395,48 @@ var _avatarrank_ = {
     "120201": {
         "Pre": {
             "Rank": 1,
-            "Name": "春風吹きて時運巡る",
-            "Desc": "「賜福」を与えられた味方単体は、必殺技を発動した後に速度+ <b><color style='color:#f29e38'>20.0%</color></b> 、1ターン継続。",
+            "Name": "Windfall of Lucky Springs",
+            "Desc": "After using their Ultimate, the ally with Benediction gains a  <b><color style='color:#f29e38'>20.0%</color></b>  increase in SPD for 1 turn.",
             "Icon": "SkillIcon_1202_Rank1"
         }
     },
     "120202": {
         "Pre": {
             "Rank": 2,
-            "Name": "君子の恩恵<br>微笑みを以て承るべき",
-            "Desc": "「賜福」を与えられた味方単体は、敵を倒した時にEPを <b><color style='color:#f29e38'>5.0</color></b> 回復する、この効果はターンが回ってくるたびに1回まで発動できる。",
+            "Name": "Gainfully Gives, Givingly Gains",
+            "Desc": "The ally with Benediction regenerates  <b><color style='color:#f29e38'>5.0</color></b>  Energy after defeating an enemy. This effect can only be triggered once per turn.",
             "Icon": "SkillIcon_1202_Rank2"
         }
     },
     "120203": {
         "Pre": {
             "Rank": 3,
-            "Name": "青丘の遺恩",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "Halcyon Bequest",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_1202_Ultra"
         }
     },
     "120204": {
         "Pre": {
             "Rank": 4,
-            "Name": "情勢を読み<br>変化せし鳴火",
-            "Desc": "「賜福」の付加ダメージ倍率+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
+            "Name": "Jovial Versatility",
+            "Desc": "The DMG multiplier provided by Benediction increases by  <b><color style='color:#f29e38'>20.0%</color></b> .",
             "Icon": "SkillIcon_1202_Rank4"
         }
     },
     "120205": {
         "Pre": {
             "Rank": 5,
-            "Name": "綏んずる狐魅",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "Sauntering Coquette",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_1202_BP"
         }
     },
     "120206": {
         "Pre": {
             "Rank": 6,
-            "Name": "和気生財",
-            "Desc": "必殺技で味方のEPをさらに <b><color style='color:#f29e38'>10.0</color></b> 回復する。",
+            "Name": "Peace Brings Wealth to All",
+            "Desc": "Ultimate regenerates  <b><color style='color:#f29e38'>10.0</color></b>  more Energy for the target ally.",
             "Icon": "SkillIcon_1202_Rank6"
         }
     }

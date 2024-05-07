@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120401": {
         "Pre": {
-            "Name": "石火流光",
+            "Name": "Glistening Light",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于景元@<b>#1[p]</b>#攻击力的雷属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Jing Yuan deals Lightning DMG equal to @<b>#1[p]</b># of his ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120402": {
         "Pre": {
-            "Name": "紫霄震曜",
+            "Name": "Rifting Zenith",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "群攻",
-            "Desc": "对敌方全体造成等同于景元@<b>#1[p]</b>#攻击力的雷属性伤害，同时增加<b>#2[f]</b>段【神君】下回合的攻击段数。",
+            "Type": "Skill",
+            "Tag": "AoE",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Jing Yuan's ATK to all enemies and increases Lightning-Lord's Hits Per Action by <b>#2[f]</b> for the next turn.",
             "Params": [
                 [
                     0.5,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "120403": {
         "Pre": {
-            "Name": "吾身光明",
+            "Name": "Lightbringer",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "群攻",
-            "Desc": "对敌方全体造成等同于景元@<b>#1[p]</b>#攻击力的雷属性伤害。同时增加<b>#2[f]</b>段【神君】下回合的攻击段数。",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Jing Yuan's ATK to all enemies and increases Lightning-Lord's Hits Per Action by <b>#2[f]</b> for the next turn.",
             "Params": [
                 [
                     1.2,
@@ -199,6 +199,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 130.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -210,11 +211,11 @@ var _avatarskill_ = {
     },
     "120404": {
         "Pre": {
-            "Name": "斩勘神形",
+            "Name": "Prana Extirpated",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "弹射",
-            "Desc": "战斗开始时召唤【神君】。【神君】初始拥有<b>#1[f]</b>点速度以及<b>#4[f]</b>段攻击段数，行动时发动<u>追加攻击</u>，每段攻击对随机敌方单体造成等同于景元攻击力@<b>#2[p]</b>#的雷属性伤害，同时对其相邻目标造成等同于主目标<b>#5[p]</b>的雷属性伤害。<br>【神君】最多累计<b>#6[f]</b>段攻击段数且每增加1段攻击段数，速度提高<b>#3[f]</b>点，行动结束后速度和攻击段数恢复至初始状态。<br>当景元陷入<u>无法战斗状态</u>时【神君】消失。<br>当景元受到<u>控制类负面状态</u>影响时【神君】也无法行动。<br><br>@<b>追加攻击</b>#<br>满足条件时自动触发的效果，对目标施放1次额外的攻击。<br><br>@<b>无法战斗状态</b>#<br>当我方目标的当前生命值被削减至0时进入的特殊状态，处于该状态的目标无法继续战斗。<br><br>@<b>控制类负面状态</b>#<br>冻结，纠缠，禁锢，支配，怒噪，强烈震荡，异梦。",
+            "Type": "Talent",
+            "Tag": "Bounce",
+            "Desc": "Summons Lightning-Lord at the start of the battle. Lightning-Lord has <b>#1[f]</b> base SPD and <b>#4[f]</b> base Hits Per Action. When the Lightning-Lord takes action, its hits are considered as <u>follow-up attacks</u>, with each hit dealing Lightning DMG equal to @<b>#2[p]</b># of Jing Yuan's ATK to a random single enemy, and enemies adjacent to it also receive Lightning DMG equal to <b>#5[p]</b> of the DMG dealt to the target enemy.<br>The Lightning-Lord's Hits Per Action can reach a max of <b>#6[f]</b>. Every time Lightning-Lord's Hits Per Action increases by 1, its SPD increases by <b>#3[f]</b>. After the Lightning-Lord's action ends, its SPD and Hits Per Action return to their base values.<br>When Jing Yuan is <u>knocked down</u>, the Lightning-Lord will disappear.<br>When Jing Yuan is affected by <u>Crowd Control debuff</u>, the Lightning-Lord is unable to take action.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.<br><br>@<b>Downed State</b>#<br>An ally will be incapacitated once their HP is reduced to 0.<br><br>@<b>Crowd Control debuff</b>#<br>Freeze, Entanglement, Imprisonment, Dominated, Outrage, Strong Reverberation, and Alien Dream.",
             "Params": [
                 [
                     60.0,
@@ -349,11 +350,11 @@ var _avatarskill_ = {
     },
     "120406": {
         "Pre": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -370,11 +371,11 @@ var _avatarskill_ = {
     },
     "120407": {
         "Pre": {
-            "Name": "摄召威灵",
+            "Name": "Spirit Invocation",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "强化",
-            "Desc": "使用秘技后，下一次战斗开始时【神君】第1回合的攻击段数增加<b>#1[f]</b>段。",
+            "Type": "Technique",
+            "Tag": "Enhance",
+            "Desc": "After the Technique is used, the Lightning-Lord's Hits Per Action in the first turn increases by <b>#1[f]</b> at the start of the next battle.",
             "Params": [
                 [
                     3.0
@@ -402,18 +403,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "破阵",
-                "Desc": "若【神君】下回合的攻击段数大于等于<b><color style='color:#f29e38'>6.0</color></b>段，则其下回合的暴击伤害提高<b><color style='color:#f29e38'>25.0%</color></b>。",
+                "Name": "Battalia Crush",
+                "Desc": "If the Lightning-Lord's Hits Per Action is greater or equal to <b><color style='color:#f29e38'>6.0</color></b> in the next turn, its CRIT DMG increases by <b><color style='color:#f29e38'>25.0%</color></b> for the next turn.",
                 "Icon": "SkillIcon_1204_SkillTree1"
             },
             "Tree2": {
-                "Name": "绸缪",
-                "Desc": "战斗开始时，立即恢复<b><color style='color:#f29e38'>15.0</color></b>点能量。",
+                "Name": "Savant Providence",
+                "Desc": "At the start of the battle, immediately regenerates <b><color style='color:#f29e38'>15.0</color></b> Energy.",
                 "Icon": "SkillIcon_1204_SkillTree2"
             },
             "Tree3": {
-                "Name": "遣将",
-                "Desc": "施放战技后，暴击率提升<b><color style='color:#f29e38'>10.0%</color></b>，持续<b><color style='color:#f29e38'>2.0</color></b>回合。",
+                "Name": "War Marshal",
+                "Desc": "After the Skill is used, the CRIT Rate increases by <b><color style='color:#f29e38'>10.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
                 "Icon": "SkillIcon_1204_SkillTree3"
             }
         }
@@ -424,48 +425,48 @@ var _avatarrank_ = {
     "120401": {
         "Pre": {
             "Rank": 1,
-            "Name": "星流霆击碎昆冈",
-            "Desc": "【神君】施放攻击时，对指定敌方单体的相邻目标造成的伤害倍率额外提高，提高数值等同于对主目标伤害倍率的<b><color style='color:#f29e38'>25.0%</color></b>。",
+            "Name": "Slash, Seas Split",
+            "Desc": "When Lightning-Lord attacks, the DMG multiplier on enemies adjacent to the target enemy increases by an extra amount equal to <b><color style='color:#f29e38'>25.0%</color></b> of the DMG multiplier against the target enemy.",
             "Icon": "SkillIcon_1204_Rank1"
         }
     },
     "120402": {
         "Pre": {
             "Rank": 2,
-            "Name": "戎戈动地开天阵",
-            "Desc": "【神君】行动后，景元的普攻、战技、终结技造成的伤害提高<b><color style='color:#f29e38'>20.0%</color></b>，持续<b><color style='color:#f29e38'>2.0</color></b>回合。",
+            "Name": "Swing, Skies Squashed",
+            "Desc": "After Lightning-Lord takes action, DMG caused by Jing Yuan's Basic ATK, Skill, and Ultimate increases by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
             "Icon": "SkillIcon_1204_Rank2"
         }
     },
     "120403": {
         "Pre": {
             "Rank": 3,
-            "Name": "移锋惊电冲霄汉",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "Strike, Suns Subdued",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1204_Ultra"
         }
     },
     "120404": {
         "Pre": {
             "Rank": 4,
-            "Name": "刃卷横云落玉沙",
-            "Desc": "【神君】每段攻击后，景元恢复<b><color style='color:#f29e38'>2.0</color></b>点能量。",
+            "Name": "Spin, Stars Sieged",
+            "Desc": "For each hit performed by the Lightning-Lord when it takes action, Jing Yuan regenerates <b><color style='color:#f29e38'>2.0</color></b> Energy.",
             "Icon": "SkillIcon_1204_Rank4"
         }
     },
     "120405": {
         "Pre": {
             "Rank": 5,
-            "Name": "百战弃躯轻死生",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "Stride, Spoils Seized",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1204_BP"
         }
     },
     "120406": {
         "Pre": {
             "Rank": 6,
-            "Name": "威灵有应破敌雠",
-            "Desc": "【神君】每段攻击后会使指定敌方目标额外陷入易伤状态。<br>易伤状态下的敌方目标受到的伤害提高<b><color style='color:#f29e38'>12.0%</color></b>，持续至【神君】本次攻击结束，该效果最多叠加<b><color style='color:#f29e38'>3.0</color></b>层。",
+            "Name": "Sweep, Souls Slain",
+            "Desc": "Each hit performed by the Lightning-Lord when it takes action will make the target enemy Vulnerable.<br>While Vulnerable, enemies receive <b><color style='color:#f29e38'>12.0%</color></b> more DMG until the end of the Lightning-Lord's current turn, stacking up to <b><color style='color:#f29e38'>3.0</color></b> time(s).",
             "Icon": "SkillIcon_1204_Rank6"
         }
     }

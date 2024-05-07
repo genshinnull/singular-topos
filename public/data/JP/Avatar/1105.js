@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110501": {
         "Pre": {
-            "Name": "慈心の裏側",
+            "Name": "Behind the Kindness",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体にナターシャの攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to @ <b>#1[p]</b> # of Natasha's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110502": {
         "Pre": {
-            "Name": "愛、救済と選択",
+            "Name": "Love, Heal, and Choose",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "回復",
-            "Desc": "指定した味方単体のHPをナターシャの最大HP@ <b>#1[p]</b> #+@ <b>#4[f]</b> #回復し、その味方のターンが回ってくるたびに、ナターシャの最大HP@ <b>#2[p]</b> #+@ <b>#5[f]</b> #のHPを回復させる、 <b>#3[f]</b> ターン継続。",
+            "Type": "Skill",
+            "Tag": "Restore",
+            "Desc": "Restores a single ally for @ <b>#1[p]</b> # of Natasha's Max HP plus @ <b>#4[f]</b> #. Restores the ally for another @ <b>#2[p]</b> # of Natasha's Max HP plus @ <b>#5[f]</b> # at the beginning of each turn for  <b>#3[f]</b>  turn(s).",
             "Params": [
                 [
                     0.07,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "110503": {
         "Pre": {
-            "Name": "新生の礼",
+            "Name": "Gift of Rebirth",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "回復",
-            "Desc": "味方全体のHPをナターシャの最大HP@ <b>#1[p]</b> #+@ <b>#2[f]</b> #回復する。",
+            "Type": "Ultimate",
+            "Tag": "Restore",
+            "Desc": "Heals all allies for @ <b>#1[p]</b> # of Natasha's Max HP plus @ <b>#2[f]</b> #.",
             "Params": [
                 [
                     0.092,
@@ -244,6 +244,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 90.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -255,11 +256,11 @@ var _avatarskill_ = {
     },
     "110504": {
         "Pre": {
-            "Name": "生命の輝き",
+            "Name": "Innervation",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "強化",
-            "Desc": "残りHPが <b>#1[p]</b> 以下の味方に治癒を行う時、ナターシャの治癒量+@ <b>#2[p]</b> #、この効果は持続治癒効果にも有効。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "When healing allies with HP percentage at  <b>#1[p]</b>  or lower, increases Natasha's Outgoing Healing by @ <b>#2[p]</b> #. This effect also works on continuous healing.",
             "Params": [
                 [
                     0.3,
@@ -334,11 +335,11 @@ var _avatarskill_ = {
     },
     "110506": {
         "Pre": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -355,11 +356,11 @@ var _avatarskill_ = {
     },
     "110507": {
         "Pre": {
-            "Name": "催眠研究",
+            "Name": "Hypnosis Research",
             "MaxLevel": 1,
-            "Type": "秘技",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、ランダムな敵単体にナターシャの攻撃力 <b>#4[p]</b> 分の物理ダメージを与え、 <b>#1[p]</b> の<u>基礎確率</u>で敵単体それぞれを虚弱状態にする。<br>虚弱状態の敵の、味方への与ダメージ- <b>#2[p]</b> 、 <b>#3[f]</b> ターン継続。",
+            "Desc": "Immediately attacks the enemy. After entering battle, deals Physical DMG equal to  <b>#4[p]</b>  of Natasha's ATK to a random enemy, with a  <b>#1[p]</b>  <u>base chance</u> to Weaken all enemies.<br>While Weakened, enemies deal  <b>#2[p]</b>  less DMG to allies for  <b>#3[f]</b>  turn(s).",
             "Params": [
                 [
                     1.0,
@@ -390,18 +391,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "舒緩",
-                "Desc": "戦闘スキルを発動した時、指定した味方単体のデバフを <b><color style='color:#f29e38'>1.0</color></b> つ解除する。",
+                "Name": "Soothe",
+                "Desc": "The Skill removes  <b><color style='color:#f29e38'>1.0</color></b>  debuff(s) from a target ally.",
                 "Icon": "SkillIcon_1105_SkillTree1"
             },
             "Tree2": {
-                "Name": "医者",
-                "Desc": "ナターシャの治癒量+ <b><color style='color:#f29e38'>10.0%</color></b> 。",
+                "Name": "Healer",
+                "Desc": "Natasha's Outgoing Healing increases by  <b><color style='color:#f29e38'>10.0%</color></b> .",
                 "Icon": "SkillIcon_1105_SkillTree2"
             },
             "Tree3": {
-                "Name": "摂生",
-                "Desc": "戦闘スキルの持続回復効果の継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。",
+                "Name": "Recuperation",
+                "Desc": "Increases the duration of Skill's continuous healing effect for  <b><color style='color:#f29e38'>1.0</color></b>  turn(s).",
                 "Icon": "SkillIcon_1105_SkillTree3"
             }
         }
@@ -412,48 +413,48 @@ var _avatarrank_ = {
     "110501": {
         "Pre": {
             "Rank": 1,
-            "Name": "薬理遍識",
-            "Desc": "攻撃を受けた後、残りHPが <b><color style='color:#f29e38'>30.0%</color></b> 以下の場合、自身に治癒を1回行い、自身の最大HP <b><color style='color:#f29e38'>15.0%</color></b> + <b><color style='color:#f29e38'>400.0</color></b> のHPを回復する。この効果は一度の戦闘で1回まで発動できる。",
+            "Name": "Pharmacology Expertise",
+            "Desc": "After being attacked, if the current HP percentage is  <b><color style='color:#f29e38'>30.0%</color></b>  or lower, heals self for 1 time to restore HP by an amount equal to  <b><color style='color:#f29e38'>15.0%</color></b>  of Max HP plus  <b><color style='color:#f29e38'>400.0</color></b> . This effect can only be triggered 1 time per battle.",
             "Icon": "SkillIcon_1105_Rank1"
         }
     },
     "110502": {
         "Pre": {
             "Rank": 2,
-            "Name": "臨床研学",
-            "Desc": "必殺技を発動した時、残りHPが <b><color style='color:#f29e38'>30.0%</color></b> 以下の味方に <b><color style='color:#f29e38'>1.0</color></b> ターン継続する持続治癒効果を付与する。その味方のターンが回ってきた時、ナターシャの最大HP <b><color style='color:#f29e38'>6.0%</color></b> + <b><color style='color:#f29e38'>160.0</color></b> のHPを回復する。",
+            "Name": "Clinical Research",
+            "Desc": "When Natasha uses her Ultimate, grant continuous healing for  <b><color style='color:#f29e38'>1.0</color></b>  turn(s) to allies whose HP is at  <b><color style='color:#f29e38'>30.0%</color></b>  or lower. And at the beginning of their turn, their HP is restored by an amount equal to  <b><color style='color:#f29e38'>6.0%</color></b>  of Natasha's Max HP plus  <b><color style='color:#f29e38'>160.0</color></b> .",
             "Icon": "SkillIcon_1105_Rank2"
         }
     },
     "110503": {
         "Pre": {
             "Rank": 3,
-            "Name": "因病投薬",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "The Right Cure",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_1105_BP"
         }
     },
     "110504": {
         "Pre": {
             "Rank": 4,
-            "Name": "妙手回春",
-            "Desc": "攻撃を受けた後、さらにEPを <b><color style='color:#f29e38'>5.0</color></b> 回復する。",
+            "Name": "Miracle Cure",
+            "Desc": "After being attacked, regenerates  <b><color style='color:#f29e38'>5.0</color></b>  extra Energy.",
             "Icon": "SkillIcon_1105_Rank4"
         }
     },
     "110505": {
         "Pre": {
             "Rank": 5,
-            "Name": "未病療治",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "Preventive Treatment",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_1105_Ultra"
         }
     },
     "110506": {
         "Pre": {
             "Rank": 6,
-            "Name": "医者仁心",
-            "Desc": "通常攻撃を行った時、さらにナターシャの最大HP <b><color style='color:#f29e38'>40.0%</color></b> 分の物理ダメージを与える。",
+            "Name": "Doctor's Grace",
+            "Desc": "Natasha's Basic ATK additionally deals Physical DMG equal to  <b><color style='color:#f29e38'>40.0%</color></b>  of her Max HP.",
             "Icon": "SkillIcon_1105_Rank6"
         }
     }

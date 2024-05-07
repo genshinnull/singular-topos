@@ -1,7 +1,7 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "23027": "他仿佛落入深海，一切都离他而去，只余空洞的思维在跳跃与挣扎。<br><br>恐惧、不安、孤独、黑暗、愤怒…那些感受没有随着肉身消散，反而以另一种方式保留在机械的躯壳之中，愈发沉重。<br><br>他听到逝者的呼唤，闻到烧焦的气味，电机的嗡鸣在他的耳边盘旋，蓝色的血液流向他饥渴的心脏…一些残忍的记忆再次浮现，刻骨的仇恨化作黑暗中的微光，他循着光亮朝尽头走去，用尽力气浮出了水面。<br><br>他睁开眼，一簇火花闪过，他听到来自医者的祝贺——<br><i>「欢迎再次来到这个世界。」 </i><br>他握紧双手，如今它们是钢铁的，冰冷的……<br>他将不再为自己而活。"
+    "23027": "He felt as if he had fallen into a deep sea. Everything was departing from him, leaving only his hollow thoughts writhing and struggling all alone.<br><br>Terror, anxiety, loneliness, darkness, rage — these feelings didn't dissipate with his physical body, but remained within the mechanical shell in a different manner — and they were even heavier than before.<br><br>He heard the call of the dead, smelled the scent of something being charred, the whirl of machinery buzzed around his ears, and the new blue blood flew towards his thirsty heart... Some cruel memories resurfaced as the unforgettable hatred turned into a weak light in the darkness. He followed the light to walk toward the end of it all, exerting every ounce of his strength to rise once again to the surface.<br><br>He opened his eyes and a flash of fireworks darted past before hearing the doctor's congratulations — <br><i>\"Welcome to this world, once again.\"</i><br>He balled his hands into fists — hands that were now made of cold iron...<br>He would no longer live for himself."
 }
 
 var _weaponskill_ = {

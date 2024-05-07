@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "131001": {
         "v1": {
-            "Name": "指令-闪燃推进",
+            "Name": "Order: Flare Propulsion",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于装甲「萨姆」@<b>#1[p]</b>#攻击力的火属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of SAM's ATK to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "131002": {
         "v1": {
-            "Name": "指令-天火轰击",
+            "Name": "Order: Aerial Bombardment",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "单攻",
-            "Desc": "消耗等同于自身生命上限<b>#2[p]</b>的生命值固定恢复等同于自身<b>#2[p]</b>能量上限的能量，对指定敌方单体造成等同于装甲「萨姆」@<b>#1[p]</b>#攻击力的火属性伤害。若当前生命值不足，施放战技时装甲「萨姆」的当前生命值降至1点。",
+            "Type": "Skill",
+            "Tag": "Single Target",
+            "Desc": "Consumes SAM's HP equal to <b>#2[p]</b> of SAM's Max HP and regenerates a fixed amount of Energy equal to <b>#2[p]</b> of SAM's Max Energy. Deals Fire DMG equal to @<b>#1[p]</b># of SAM's ATK to a single target enemy. If the current HP is not sufficient, then SAM's HP is reduced to 1 when using this Skill.",
             "Params": [
                 [
                     1.25,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "131003": {
         "v1": {
-            "Name": "火萤Ⅳ型-完全燃烧",
+            "Name": "Firefly Type-IV: Complete Combustion",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "强化",
-            "Desc": "进入「完全燃烧」状态，自身行动提前<b>100%</b>并获得强化普攻和强化战技。「完全燃烧」状态下速度提高@<b>#3[f]</b>#点，且施放强化普攻、强化战技时对处于<u>弱点击破状态</u>下的敌方目标造成的伤害提高@<b>#1[p]</b>#、自身弱点击破效率提高<b>#2[p]</b>，持续至本次攻击结束。<br>行动序列上出现「完全燃烧」倒计时，倒计时回合开始时装甲「萨姆」解除「完全燃烧」状态，倒计时固定拥有<b>#4[f]</b>速度。<br>「完全燃烧」状态下装甲「萨姆」无法施放终结技。<br><br>@<b>弱点击破状态</b>#<br>当敌方目标的韧性被削减至0时进入的特殊状态，进入该状态的目标行动会被延后。",
+            "Type": "Ultimate",
+            "Tag": "Enhance",
+            "Desc": "Upon entering the Complete Combustion state, Advances SAM's Action by <b>100%</b> and gains Enhanced Basic ATK and Enhanced Skill. While in Complete Combustion, increases SPD by @<b>#3[f]</b>#, and when using the Enhanced Basic ATK or Enhanced Skill, increases SAM's Weakness Break efficiency by <b>#2[p]</b>, increases the DMG the <u>Weakness Broken</u> enemy target receives by @<b>#1[p]</b>#, lasting until the current attack ends.<br>A countdown timer for the Complete Combustion state appears on the Action Order. When the countdown turn starts, SAM exits the Complete Combustion state. The countdown has a fixed SPD of <b>#4[f]</b>.<br>SAM cannot use Ultimate while in Complete Combustion.<br><br>@<b>Weakness Break State</b>#<br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.",
             "Params": [
                 [
                     0.072,
@@ -229,6 +229,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 240.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -240,11 +241,11 @@ var _avatarskill_ = {
     },
     "131004": {
         "v1": {
-            "Name": "茧式源火中枢",
+            "Name": "Chrysalid Pyronexus",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "天赋",
-            "Desc": "生命值越低受到的伤害越低，生命值小于等于<b>#3[p]</b>时减伤效果达到最大值，最多降低@<b>#1[p]</b>#。「完全燃烧」状态下减伤效果维持最大值，效果抵抗提高@<b>#4[p]</b>#。<br>战斗开始时若能量不足<b>#2[p]</b>则使其恢复至<b>#2[p]</b>。当能量恢复至上限时解除自身所有<u>负面效果</u>。<br><br>@<b>负面效果</b>#<br>对战斗有负面效果的所有持续状态，若无特殊说明则可以被解除。",
+            "Type": "Talent",
+            "Tag": "Talent",
+            "Desc": "The lower the HP, the lower the DMG received. When HP is <b>#3[p]</b> or lower, the DMG Reduction reaches its maximum effect, reducing up to a maximum of @<b>#1[p]</b>#. During the Complete Combustion, the DMG Reduction remains at its maximum effect, and the Effect RES increases by @<b>#4[p]</b>#.<br>If Energy is lower than <b>#2[p]</b> when the battle starts, regenerates Energy to <b>#2[p]</b>. Once Energy is regenerated to its maximum, dispels all <u>debuffs</u> on SAM.<br><br>@<b>Debuff</b>#<br>Debuffs are negative status effects that render units weaker. Unless otherwise specified, debuffs can be dispelled.",
             "Params": [
                 [
                     0.2,
@@ -349,11 +350,11 @@ var _avatarskill_ = {
     },
     "131006": {
         "v1": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -370,11 +371,11 @@ var _avatarskill_ = {
     },
     "131007": {
         "v1": {
-            "Name": "Δ指令-焦土陨击",
+            "Name": "Δ Order: Meteoric Incineration",
             "MaxLevel": 1,
-            "Type": "秘技",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "跳跃至空中并进行自由移动，持续<b>#1[f]</b>秒，此时施放普攻可以提前结束持续时间。持续时间结束后，下落并立即攻击一定范围内的所有敌人，每个波次开始时为没有火属性弱点的敌方目标添加火属性弱点，持续<b>#3[f]</b>回合，此后对敌方全体造成等同于装甲「萨姆」<b>#2[p]</b>攻击力的火属性伤害。",
+            "Desc": "Leaps into the air and moves without restrictions for <b>#1[f]</b> seconds, which can be ended early by launching a Plunging Attack. When this duration ends, SAM descends and immediately attacks all enemies within a set area. At the start of each wave, applies a Fire Weakness to enemies without one, lasting for <b>#3[f]</b> turn(s). Then, deals Fire DMG equal to <b>#2[p]</b> of SAM's ATK to all enemies.",
             "Params": [
                 [
                     5.0,
@@ -395,11 +396,11 @@ var _avatarskill_ = {
     },
     "131009": {
         "v1": {
-            "Name": "火萤Ⅳ型-死星过载",
+            "Name": "Firefly Type-IV: Deathstar Overload",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "扩散",
-            "Desc": "回复等同于自身<b>#3[p]</b>生命上限的生命值。当指定敌方单体没有火属性弱点时为其添加火属性弱点，持续<b>#4[f]</b>回合。对该目标造成等同于装甲「萨姆」（<b>#5[f]</b>*击破特攻+@<b>#1[p]</b>#）攻击力的火属性伤害。同时对其相邻目标造成等同于装甲「萨姆」（<b>#6[f]</b>*击破特攻+@<b>#2[p]</b>#）攻击力的火属性伤害。最多计算<b>#7[p]</b>击破特攻。",
+            "Type": "Skill",
+            "Tag": "Blast",
+            "Desc": "Restores HP by an amount equal to <b>#3[p]</b> of this unit's Max HP. Applies Fire Weakness to a single target enemy if it does not already have one, lasting for <b>#4[f]</b> turn(s). Deals Fire DMG equal to <b>#5[f]</b> × Break Effect + @<b>#1[p]</b># of SAM's ATK to the target enemy. At the same time, deals Fire DMG equal to <b>#6[f]</b> × Break Effect + @<b>#2[p]</b># of SAM's ATK to adjacent targets. The Break Effect taken into the calculation is capped at <b>#7[p]</b>.",
             "Params": [
                 [
                     2.4,
@@ -550,11 +551,11 @@ var _avatarskill_ = {
     },
     "131008": {
         "v1": {
-            "Name": "火萤Ⅳ型-底火斩击",
+            "Name": "Firefly Type-IV: Pyrogenic Decimation",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "回复等同于自身<b>#2[p]</b>生命上限的生命值。对指定敌方单体造成等同于装甲「萨姆」@<b>#1[p]</b>#攻击力的火属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Restores HP by an amount equal to <b>#2[p]</b> of this unit's Max HP. Deals Fire DMG equal to @<b>#1[p]</b># of SAM's ATK to a single target enemy.",
             "Params": [
                 [
                     1.5,
@@ -615,18 +616,18 @@ var _avatarskilltree_ = {
                 "SpeedDelta": 5.0
             },
             "Tree1": {
-                "Name": "α模组-偏时迸发",
-                "Desc": "「完全燃烧」状态下，攻击没有火属性弱点的敌人也能削减韧性，效果等同于原技能削韧值的<b><color style='color:#f29e38'>55.0%</color></b>。",
+                "Name": "Module α: Antilag Outburst",
+                "Desc": "While in Complete Combustion, attacking enemies without Fire Weakness can also reduce Toughness by an amount equal to <b><color style='color:#f29e38'>55.0%</color></b> of the original ability's Toughness Reduction.",
                 "Icon": "SkillIcon_1310_SkillTree1"
             },
             "Tree2": {
-                "Name": "β模组-自限装甲",
-                "Desc": "若装甲「萨姆」的攻击力高于<b><color style='color:#f29e38'>2400.0</color></b>点，每超过<b><color style='color:#f29e38'>100.0</color></b>点攻击力可使自身击破特攻提高<b><color style='color:#f29e38'>6.0%</color></b>，最多提高<b><color style='color:#f29e38'>60.0%</color></b>。",
+                "Name": "Module β: Autoreactive Armor",
+                "Desc": "For every <b><color style='color:#f29e38'>100.0</color></b> of SAM's ATK that exceeds <b><color style='color:#f29e38'>2400.0</color></b>, increases SAM's Break Effect by <b><color style='color:#f29e38'>6.0%</color></b>, up to a maximum increase of <b><color style='color:#f29e38'>60.0%</color></b>.",
                 "Icon": "SkillIcon_1310_SkillTree2"
             },
             "Tree3": {
-                "Name": "γ模组-过载核心",
-                "Desc": "「完全燃烧」状态下，当装甲「萨姆」的击破特攻大于等于<b><color style='color:#f29e38'>250.0%</color></b>/<b><color style='color:#f29e38'>360.0%</color></b>时，攻击时额外无视目标<b><color style='color:#f29e38'>30.0%</color></b>/<b><color style='color:#f29e38'>40.0%</color></b>防御。",
+                "Name": "Module γ: Core Overload",
+                "Desc": "If SAM is in Complete Combustion with a Break Effect that is <b><color style='color:#f29e38'>250.0%</color></b>/<b><color style='color:#f29e38'>360.0%</color></b> or higher, additionally ignores <b><color style='color:#f29e38'>30.0%</color></b>/<b><color style='color:#f29e38'>40.0%</color></b> of the target's DEF when attacking.",
                 "Icon": "SkillIcon_1310_SkillTree3"
             }
         }
@@ -637,48 +638,48 @@ var _avatarrank_ = {
     "131001": {
         "v1": {
             "Rank": 1,
-            "Name": "我曾安眠，赤染之茧",
-            "Desc": "施放强化战技时无视目标<b><color style='color:#f29e38'>15.0%</color></b>的防御，且强化战技不消耗战技点。",
+            "Name": "In Reddened Chrysalis, I Once Rest",
+            "Desc": "When using the Enhanced Skill, ignores <b><color style='color:#f29e38'>15.0%</color></b> of the target's DEF. And the Enhanced Skill does not consume Skill Points.",
             "Icon": "SkillIcon_1310_Rank1"
         }
     },
     "131002": {
         "v1": {
             "Rank": 2,
-            "Name": "自破碎的天空坠落",
-            "Desc": "「完全燃烧」状态下施放强化普攻、强化战技消灭敌方目标或使目标陷入弱点击破状态时，装甲「萨姆」立即获得1个额外回合。该效果在<b><color style='color:#f29e38'>1.0</color></b>回合后可再次触发。",
+            "Name": "From Shattered Sky, I Free Fall",
+            "Desc": "When using the Enhanced Basic ATK or the Enhanced Skill in Complete Combustion state to defeat an enemy target or cause them to be Weakness Broken, SAM immediately gains 1 extra turn. This effect can trigger again after <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
             "Icon": "SkillIcon_1310_Rank2"
         }
     },
     "131003": {
         "v1": {
             "Rank": 3,
-            "Name": "沉睡在静默的星河",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级，普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "Amidst Silenced Stars, I Deep Sleep",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1310_BP"
         }
     },
     "131004": {
         "v1": {
             "Rank": 4,
-            "Name": "我会看见，飞萤之火",
-            "Desc": "「完全燃烧」状态下，装甲「萨姆」免疫控制类负面状态。该效果在每次「完全燃烧」期间只能触发<b><color style='color:#f29e38'>2.0</color></b>次。",
+            "Name": "Upon Lighted Firefly, I Soon Gaze",
+            "Desc": "While in Complete Combustion, SAM is immune to Crowd Control debuffs. This effect can only trigger <b><color style='color:#f29e38'>2.0</color></b> time(s) during each Complete Combustion.",
             "Icon": "SkillIcon_1310_Rank4"
         }
     },
     "131005": {
         "v1": {
             "Rank": 5,
-            "Name": "自无梦的长夜亮起",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级，天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "From Undreamt Night, I Thence Shine",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1310_Ultra"
         }
     },
     "131006": {
         "v1": {
             "Rank": 6,
-            "Name": "绽放在终竟的明天",
-            "Desc": "「完全燃烧」状态下装甲「萨姆」的火属性抗性穿透提高<b><color style='color:#f29e38'>12.0%</color></b>。施放强化普攻、强化战技时弱点击破效率提高<b><color style='color:#f29e38'>50.0%</color></b>。",
+            "Name": "In Finalized Morrow, I Full Bloom",
+            "Desc": "While in Complete Combustion, increases SAM's Fire RES PEN by <b><color style='color:#f29e38'>12.0%</color></b>. When using the Enhanced Basic ATK or Enhanced Skill, increases the Weakness Break efficiency by <b><color style='color:#f29e38'>50.0%</color></b>.",
             "Icon": "SkillIcon_1310_Rank6"
         }
     }

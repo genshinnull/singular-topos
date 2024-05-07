@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110301": {
         "Pre": {
-            "Name": "雷鸣音阶",
+            "Name": "Roaring Thunderclap",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于希露瓦@<b>#1[p]</b>#攻击力的雷属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Serval's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110302": {
         "Pre": {
-            "Name": "电光石火间",
+            "Name": "Lightning Flash",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "扩散",
-            "Desc": "对指定敌方单体造成等同于希露瓦@<b>#1[p]</b>#攻击力的雷属性伤害，同时对其相邻目标造成等同于希露瓦@<b>#2[p]</b>#攻击力的雷属性伤害，此外有<b>#3[p]</b>的<u>基础概率</u>使受到攻击的敌方目标陷入触电状态，持续<b>#4[f]</b>回合。<br>触电状态下，敌方目标每回合开始时受到等同于希露瓦@<b>#5[p]</b>#攻击力的雷属性持续伤害。",
+            "Type": "Skill",
+            "Tag": "Blast",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Serval's ATK to a single enemy and Lightning DMG equal to @<b>#2[p]</b># of Serval's ATK to enemies adjacent to it, with a <b>#3[p]</b> <u>base chance</u> for enemies hit to become Shocked for <b>#4[f]</b> turn(s).<br>While Shocked, enemies take Lightning DoT equal to @<b>#5[p]</b># of Serval's ATK at the beginning of each turn.",
             "Params": [
                 [
                     0.7,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "110303": {
         "Pre": {
-            "Name": "机械热潮登场！",
+            "Name": "Here Comes the Mechanical Fever",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "群攻",
-            "Desc": "对敌方全体造成等同于希露瓦@<b>#1[p]</b>#攻击力的雷属性伤害，并使触电状态下的敌方目标延长<b>#2[f]</b>回合的触电状态。",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Serval's ATK to all enemies. Enemies already Shocked will extend the duration of their Shock state by <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     1.08,
@@ -244,6 +244,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 100.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -255,11 +256,11 @@ var _avatarskill_ = {
     },
     "110304": {
         "Pre": {
-            "Name": "燃情和弦",
+            "Name": "Galvanic Chords",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "强化",
-            "Desc": "施放攻击后，对所有触电状态下的敌方目标造成等同于希露瓦@<b>#1[p]</b>#攻击力的雷属性<u>附加伤害</u>。<br><br>@<b>附加伤害</b>#<br>使受击者额外受到1次伤害，本次伤害不视为造成了1次攻击。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "After Serval attacks, deals <u>Additional</u> Lightning DMG equal to @<b>#1[p]</b># of Serval's ATK to all Shocked enemies.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     0.36
@@ -319,11 +320,11 @@ var _avatarskill_ = {
     },
     "110306": {
         "Pre": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -340,11 +341,11 @@ var _avatarskill_ = {
     },
     "110307": {
         "Pre": {
-            "Name": "晚安，贝洛伯格",
+            "Name": "Good Night, Belobog",
             "MaxLevel": 1,
-            "Type": "秘技",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "立即攻击敌人，进入战斗后对敌方随机单体造成等同于希露瓦<b>#4[p]</b>攻击力的雷属性伤害，同时有<b>#1[p]</b>的<u>基础概率</u>使敌方每个单体目标陷入触电状态，持续<b>#3[f]</b>回合。<br>触电状态下，敌方目标每回合开始时受到等同于希露瓦<b>#2[p]</b>攻击力的雷属性持续伤害。",
+            "Desc": "Immediately attacks the enemy. After entering battle, deals Lightning DMG equal to <b>#4[p]</b> of Serval's ATK to a random enemy, with a <b>#1[p]</b> <u>base chance</u> for all enemies to become Shocked for <b>#3[f]</b> turn(s).<br>While Shocked, enemies will take Lightning DoT equal to <b>#2[p]</b> of Serval's ATK at the beginning of each turn.",
             "Params": [
                 [
                     1.0,
@@ -375,18 +376,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "摇滚",
-                "Desc": "施放战技时，使受到攻击的敌方目标陷入触电状态的基础概率提高<b><color style='color:#f29e38'>20.0%</color></b>。",
+                "Name": "Rock 'n' Roll",
+                "Desc": "Skill has a <b><color style='color:#f29e38'>20.0%</color></b> increased base chance to Shock enemies.",
                 "Icon": "SkillIcon_1103_SkillTree1"
             },
             "Tree2": {
-                "Name": "电音",
-                "Desc": "战斗开始时，立即恢复<b><color style='color:#f29e38'>15.0</color></b>点能量。",
+                "Name": "String Vibration",
+                "Desc": "At the start of the battle, immediately regenerates <b><color style='color:#f29e38'>15.0</color></b> Energy.",
                 "Icon": "SkillIcon_1103_SkillTree2"
             },
             "Tree3": {
-                "Name": "狂热",
-                "Desc": "消灭敌方目标后，攻击力提高<b><color style='color:#f29e38'>20.0%</color></b>，持续<b><color style='color:#f29e38'>2.0</color></b>回合。",
+                "Name": "Mania",
+                "Desc": "Upon defeating an enemy, ATK is increased by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
                 "Icon": "SkillIcon_1103_SkillTree3"
             }
         }
@@ -397,48 +398,48 @@ var _avatarrank_ = {
     "110301": {
         "Pre": {
             "Rank": 1,
-            "Name": "余音绕梁",
-            "Desc": "普攻对指定敌方目标的1个随机相邻目标造成等同于普攻伤害<b><color style='color:#f29e38'>60.0%</color></b>的雷属性伤害。",
+            "Name": "Echo Chamber",
+            "Desc": "Basic ATK deals Lightning DMG equal to <b><color style='color:#f29e38'>60.0%</color></b> of the Basic ATK's DMG to a random enemy adjacent to the target of the Basic ATK.",
             "Icon": "SkillIcon_1103_Rank1"
         }
     },
     "110302": {
         "Pre": {
             "Rank": 2,
-            "Name": "安可！",
-            "Desc": "每触发1次天赋的附加伤害，希露瓦恢复<b><color style='color:#f29e38'>4.0</color></b>点能量。",
+            "Name": "Encore!",
+            "Desc": "Every time Serval's Talent is triggered to deal Additional DMG, she regenerates <b><color style='color:#f29e38'>4.0</color></b> Energy.",
             "Icon": "SkillIcon_1103_Rank2"
         }
     },
     "110303": {
         "Pre": {
             "Rank": 3,
-            "Name": "听，齿轮的心跳",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "Listen, the Heartbeat of the Gears",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1103_BP"
         }
     },
     "110304": {
         "Pre": {
             "Rank": 4,
-            "Name": "制造噪音吧！",
-            "Desc": "施放终结技时，有<b><color style='color:#f29e38'>100.0%</color></b>基础概率使非触电状态下的敌方目标状态陷入与战技相同的触电状态。",
+            "Name": "Make Some Noise!",
+            "Desc": "Ultimate has a <b><color style='color:#f29e38'>100.0%</color></b> base chance to apply Shock to any enemies not currently Shocked. This Shock has the same effects as the one applied by Skill.",
             "Icon": "SkillIcon_1103_Rank4"
         }
     },
     "110305": {
         "Pre": {
             "Rank": 5,
-            "Name": "贝洛伯格最强音！",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "Belobog's Loudest Roar!",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1103_Ultra"
         }
     },
     "110306": {
         "Pre": {
             "Rank": 6,
-            "Name": "这一曲，贯穿天穹！",
-            "Desc": "希露瓦对触电状态下的敌方目标造成的伤害提高<b><color style='color:#f29e38'>30.0%</color></b>。",
+            "Name": "This Song Rocks to Heaven!",
+            "Desc": "Serval deals <b><color style='color:#f29e38'>30.0%</color></b> more DMG to Shocked enemies.",
             "Icon": "SkillIcon_1103_Rank6"
         }
     }

@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110801": {
         "Pre": {
-            "Name": "酷炫的刀花",
+            "Name": "Dazzling Blades",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于桑博@<b>#1[p]</b>#攻击力的风属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Wind DMG equal to @<b>#1[p]</b># of Sampo's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110802": {
         "Pre": {
-            "Name": "反复横跳的爱",
+            "Name": "Ricochet Love",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "弹射",
-            "Desc": "对指定敌方单体造成等同于桑博@<b>#2[p]</b>#攻击力的风属性伤害，并额外造成<b>#1[f]</b>次伤害，每次伤害对敌方随机单体造成等同于桑博@<b>#2[p]</b>#攻击力的风属性伤害。",
+            "Type": "Skill",
+            "Tag": "Bounce",
+            "Desc": "Deals Wind DMG equal to @<b>#2[p]</b># of Sampo's ATK to a single enemy, and further deals DMG for <b>#1[f]</b> extra time(s), with each time dealing Wind DMG equal to @<b>#2[p]</b># of Sampo's ATK to a random enemy.",
             "Params": [
                 [
                     4.0,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "110803": {
         "Pre": {
-            "Name": "惊喜礼盒",
+            "Name": "Surprise Present",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "群攻",
-            "Desc": "对敌方全体造成等同于桑博@<b>#1[p]</b>#攻击力的风属性伤害，同时有<b>#4[p]</b>的<u>基础概率</u>使被攻击的敌方目标受到的持续伤害提高@<b>#2[p]</b>#，持续<b>#3[f]</b>回合。",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Deals Wind DMG equal to @<b>#1[p]</b># of Sampo's ATK to all enemies, with a <b>#4[p]</b> <u>base chance</u> to increase the targets' DoT taken by @<b>#2[p]</b># for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     0.96,
@@ -229,6 +229,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -240,11 +241,11 @@ var _avatarskill_ = {
     },
     "110804": {
         "Pre": {
-            "Name": "撕风的匕首",
+            "Name": "Windtorn Dagger",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "强化",
-            "Desc": "桑博击中敌方目标后有<b>#1[p]</b>的<u>基础概率</u>使目标陷入风化状态，持续<b>#3[f]</b>回合。<br>风化状态下，敌方目标每回合开始时受到等同于桑博@<b>#2[p]</b>#攻击力的风属性持续伤害。风化状态最多叠加<b>#4[f]</b>层。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "Sampo's attacks have a <b>#1[p]</b> <u>base chance</u> to inflict Wind Shear for <b>#3[f]</b> turn(s).<br>Enemies inflicted with Wind Shear will take Wind DoT equal to @<b>#2[p]</b># of Sampo's ATK at the beginning of each turn. Wind Shear can stack up to <b>#4[f]</b> time(s).",
             "Params": [
                 [
                     0.65,
@@ -349,11 +350,11 @@ var _avatarskill_ = {
     },
     "110806": {
         "Pre": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -370,11 +371,11 @@ var _avatarskill_ = {
     },
     "110807": {
         "Pre": {
-            "Name": "你最闪亮",
+            "Name": "Shining Bright",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "妨害",
-            "Desc": "使用秘技后使一定区域内的敌人陷入<b>#1[f]</b>秒的目盲状态，目盲状态下的敌人无法发现我方目标。<br>若主动攻击陷入目盲状态的敌人，进入战斗时有<b>#2[p]</b><u>固定概率</u>使敌方每个单体目标行动延后<b>#3[p]</b>。",
+            "Type": "Technique",
+            "Tag": "Impair",
+            "Desc": "After Sampo uses his Technique, enemies in a set area are inflicted with Blind for <b>#1[f]</b> second(s). Blinded enemies cannot detect your team.<br>When initiating combat against a Blinded enemy, there is a <b>#2[p]</b> <u>fixed chance</u> to delay all enemies' action by <b>#3[p]</b>.",
             "Params": [
                 [
                     10.0,
@@ -404,18 +405,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree2": {
-                "Name": "后手",
-                "Desc": "施放终结技时，额外恢复<b><color style='color:#f29e38'>10.0</color></b>点能量。",
+                "Name": "Defensive Position",
+                "Desc": "Using Ultimate additionally regenerates <b><color style='color:#f29e38'>10.0</color></b> Energy.",
                 "Icon": "SkillIcon_1108_SkillTree2"
             },
             "Tree3": {
-                "Name": "加料",
-                "Desc": "风化状态下的敌方目标对桑博造成的伤害降低<b><color style='color:#f29e38'>15.0%</color></b>。",
+                "Name": "Spice Up",
+                "Desc": "Enemies with Wind Shear effect deal <b><color style='color:#f29e38'>15.0%</color></b> less DMG to Sampo.",
                 "Icon": "SkillIcon_1108_SkillTree3"
             },
             "Tree1": {
-                "Name": "圈套",
-                "Desc": "天赋使敌方陷入风化状态的持续时间延长<b><color style='color:#f29e38'>1.0</color></b>回合。",
+                "Name": "Trap",
+                "Desc": "Extends the duration of Wind Shear caused by Talent by <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
                 "Icon": "SkillIcon_1108_SkillTree1"
             }
         }
@@ -426,48 +427,48 @@ var _avatarrank_ = {
     "110801": {
         "Pre": {
             "Rank": 1,
-            "Name": "加码的爱",
-            "Desc": "施放战技时，对敌方随机单体额外造成<b><color style='color:#f29e38'>1.0</color></b>次伤害。",
+            "Name": "Rising Love",
+            "Desc": "When using Skill, deals DMG for <b><color style='color:#f29e38'>1.0</color></b> extra time(s) to a random enemy.",
             "Icon": "SkillIcon_1108_Rank1"
         }
     },
     "110802": {
         "Pre": {
             "Rank": 2,
-            "Name": "热情会传染",
-            "Desc": "风化状态下的敌方目标被消灭时，使敌方全体有<b><color style='color:#f29e38'>100.0%</color></b>的基础概率叠加<b><color style='color:#f29e38'>1.0</color></b>层等同于天赋的风化状态。",
+            "Name": "Infectious Enthusiasm",
+            "Desc": "Defeating an enemy with Wind Shear has a <b><color style='color:#f29e38'>100.0%</color></b> base chance to inflict all enemies with <b><color style='color:#f29e38'>1.0</color></b> stack(s) of Wind Shear, equivalent to the Talent's Wind Shear.",
             "Icon": "SkillIcon_1108_Rank2"
         }
     },
     "110803": {
         "Pre": {
             "Rank": 3,
-            "Name": "大数字！",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "Big Money!",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1108_BP"
         }
     },
     "110804": {
         "Pre": {
             "Rank": 4,
-            "Name": "爱之深，恨之切",
-            "Desc": "战技击中风化状态大于等于<b><color style='color:#f29e38'>5.0</color></b>层的敌方目标时，使其当前承受的风化状态立即产生相当于原伤害<b><color style='color:#f29e38'>8.0%</color></b>的伤害。",
+            "Name": "The Deeper the Love, the Stronger the Hate",
+            "Desc": "When Skill hits an enemy with <b><color style='color:#f29e38'>5.0</color></b> or more stack(s) of Wind Shear, the enemy immediately takes <b><color style='color:#f29e38'>8.0%</color></b> of current Wind Shear DMG.",
             "Icon": "SkillIcon_1108_Rank4"
         }
     },
     "110805": {
         "Pre": {
             "Rank": 5,
-            "Name": "超大数字！",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "Huuuuge Money!",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1108_Ultra"
         }
     },
     "110806": {
         "Pre": {
             "Rank": 6,
-            "Name": "消费升级",
-            "Desc": "天赋施加的风化状态的伤害倍率提高<b><color style='color:#f29e38'>15.0%</color></b>。",
+            "Name": "Increased Spending",
+            "Desc": "Talent's Wind Shear DMG multiplier increases by <b><color style='color:#f29e38'>15.0%</color></b>.",
             "Icon": "SkillIcon_1108_Rank6"
         }
     }

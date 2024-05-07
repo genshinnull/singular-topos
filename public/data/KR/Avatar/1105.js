@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110501": {
         "Pre": {
-            "Name": "仁慈的背面",
+            "Name": "Behind the Kindness",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于娜塔莎@<b>#1[p]</b>#攻击力的物理属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Natasha's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110502": {
         "Pre": {
-            "Name": "爱，救护与抉择",
+            "Name": "Love, Heal, and Choose",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "回复",
-            "Desc": "立即为指定我方单体回复等同于娜塔莎@<b>#1[p]</b>#生命上限+@<b>#4[f]</b>#的生命值，同时目标每回合开始时为其回复等同于娜塔莎@<b>#2[p]</b>#生命上限+@<b>#5[f]</b>#的生命值，持续<b>#3[f]</b>回合。",
+            "Type": "Skill",
+            "Tag": "Restore",
+            "Desc": "Restores a single ally for @<b>#1[p]</b># of Natasha's Max HP plus @<b>#4[f]</b>#. Restores the ally for another @<b>#2[p]</b># of Natasha's Max HP plus @<b>#5[f]</b># at the beginning of each turn for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     0.07,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "110503": {
         "Pre": {
-            "Name": "新生之礼",
+            "Name": "Gift of Rebirth",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "回复",
-            "Desc": "立即为我方全体回复等同于娜塔莎@<b>#1[p]</b>#生命上限+@<b>#2[f]</b>#的生命值。",
+            "Type": "Ultimate",
+            "Tag": "Restore",
+            "Desc": "Heals all allies for @<b>#1[p]</b># of Natasha's Max HP plus @<b>#2[f]</b>#.",
             "Params": [
                 [
                     0.092,
@@ -244,6 +244,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 90.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -255,11 +256,11 @@ var _avatarskill_ = {
     },
     "110504": {
         "Pre": {
-            "Name": "生机焕发",
+            "Name": "Innervation",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "强化",
-            "Desc": "为当前生命值百分比小于等于<b>#1[p]</b>的我方目标提供治疗时，娜塔莎的治疗量提高@<b>#2[p]</b>#，该效果对持续治疗效果也会生效。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "When healing allies with HP percentage at <b>#1[p]</b> or lower, increases Natasha's Outgoing Healing by @<b>#2[p]</b>#. This effect also works on continuous healing.",
             "Params": [
                 [
                     0.3,
@@ -334,11 +335,11 @@ var _avatarskill_ = {
     },
     "110506": {
         "Pre": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -355,11 +356,11 @@ var _avatarskill_ = {
     },
     "110507": {
         "Pre": {
-            "Name": "催眠研习",
+            "Name": "Hypnosis Research",
             "MaxLevel": 1,
-            "Type": "秘技",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "立即攻击敌人，进入战斗后对敌方随机单体造成等同于娜塔莎<b>#4[p]</b>攻击力的物理属性伤害，并有<b>#1[p]</b>的<u>基础概率</u>使敌方每个单体目标陷入虚弱状态。<br>虚弱状态下的敌方目标对我方造成的伤害降低<b>#2[p]</b>，持续<b>#3[f]</b>回合。",
+            "Desc": "Immediately attacks the enemy. After entering battle, deals Physical DMG equal to <b>#4[p]</b> of Natasha's ATK to a random enemy, with a <b>#1[p]</b> <u>base chance</u> to Weaken all enemies.<br>While Weakened, enemies deal <b>#2[p]</b> less DMG to allies for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     1.0,
@@ -390,18 +391,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "舒缓",
-                "Desc": "施放战技时，解除指定我方单体的<b><color style='color:#f29e38'>1.0</color></b>个负面效果。",
+                "Name": "Soothe",
+                "Desc": "The Skill removes <b><color style='color:#f29e38'>1.0</color></b> debuff(s) from a target ally.",
                 "Icon": "SkillIcon_1105_SkillTree1"
             },
             "Tree2": {
-                "Name": "医者",
-                "Desc": "娜塔莎提供的治疗量提高<b><color style='color:#f29e38'>10.0%</color></b>。",
+                "Name": "Healer",
+                "Desc": "Natasha's Outgoing Healing increases by <b><color style='color:#f29e38'>10.0%</color></b>.",
                 "Icon": "SkillIcon_1105_SkillTree2"
             },
             "Tree3": {
-                "Name": "调理",
-                "Desc": "施放战技产生的持续回复效果延长<b><color style='color:#f29e38'>1.0</color></b>回合。",
+                "Name": "Recuperation",
+                "Desc": "Increases the duration of Skill's continuous healing effect for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
                 "Icon": "SkillIcon_1105_SkillTree3"
             }
         }
@@ -412,48 +413,48 @@ var _avatarrank_ = {
     "110501": {
         "Pre": {
             "Rank": 1,
-            "Name": "遍识药理",
-            "Desc": "受到攻击后，若当前生命值百分比小于等于<b><color style='color:#f29e38'>30.0%</color></b>，对自身施放1次治疗，回复等同于自身<b><color style='color:#f29e38'>15.0%</color></b>生命上限+<b><color style='color:#f29e38'>400.0</color></b>的生命值。该效果单场战斗中只能触发1次。",
+            "Name": "Pharmacology Expertise",
+            "Desc": "After being attacked, if the current HP percentage is <b><color style='color:#f29e38'>30.0%</color></b> or lower, heals self for 1 time to restore HP by an amount equal to <b><color style='color:#f29e38'>15.0%</color></b> of Max HP plus <b><color style='color:#f29e38'>400.0</color></b>. This effect can only be triggered 1 time per battle.",
             "Icon": "SkillIcon_1105_Rank1"
         }
     },
     "110502": {
         "Pre": {
             "Rank": 2,
-            "Name": "临床研学",
-            "Desc": "施放终结技时，对当前生命值百分比小于等于<b><color style='color:#f29e38'>30.0%</color></b>的我方目标附加<b><color style='color:#f29e38'>1.0</color></b>回合的持续治疗效果，目标回合开始时为其回复等同于娜塔莎<b><color style='color:#f29e38'>6.0%</color></b>生命上限+<b><color style='color:#f29e38'>160.0</color></b>的生命值。",
+            "Name": "Clinical Research",
+            "Desc": "When Natasha uses her Ultimate, grant continuous healing for <b><color style='color:#f29e38'>1.0</color></b> turn(s) to allies whose HP is at <b><color style='color:#f29e38'>30.0%</color></b> or lower. And at the beginning of their turn, their HP is restored by an amount equal to <b><color style='color:#f29e38'>6.0%</color></b> of Natasha's Max HP plus <b><color style='color:#f29e38'>160.0</color></b>.",
             "Icon": "SkillIcon_1105_Rank2"
         }
     },
     "110503": {
         "Pre": {
             "Rank": 3,
-            "Name": "对症下药",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "The Right Cure",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1105_BP"
         }
     },
     "110504": {
         "Pre": {
             "Rank": 4,
-            "Name": "妙手回春",
-            "Desc": "受到攻击后，额外恢复<b><color style='color:#f29e38'>5.0</color></b>点能量。",
+            "Name": "Miracle Cure",
+            "Desc": "After being attacked, regenerates <b><color style='color:#f29e38'>5.0</color></b> extra Energy.",
             "Icon": "SkillIcon_1105_Rank4"
         }
     },
     "110505": {
         "Pre": {
             "Rank": 5,
-            "Name": "医治未病",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "Preventive Treatment",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1105_Ultra"
         }
     },
     "110506": {
         "Pre": {
             "Rank": 6,
-            "Name": "医者仁心",
-            "Desc": "施放普攻时，额外造成等同于娜塔莎生命上限<b><color style='color:#f29e38'>40.0%</color></b>的物理属性伤害。",
+            "Name": "Doctor's Grace",
+            "Desc": "Natasha's Basic ATK additionally deals Physical DMG equal to <b><color style='color:#f29e38'>40.0%</color></b> of her Max HP.",
             "Icon": "SkillIcon_1105_Rank6"
         }
     }

@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100801": {
         "Pre": {
-            "Name": "如雷疾行",
+            "Name": "Lightning Rush",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于阿兰@<b>#1[p]</b>#攻击力的雷属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Arlan's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100802": {
         "Pre": {
-            "Name": "禁锢解除",
+            "Name": "Shackle Breaker",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "单攻",
-            "Desc": "消耗等同于阿兰生命上限<b>#1[p]</b>的生命值对指定敌方单体造成等同于阿兰@<b>#2[p]</b>#攻击力的雷属性伤害。若当前生命值不足，施放战技时阿兰的当前生命值降至1点。",
+            "Type": "Skill",
+            "Tag": "Single Target",
+            "Desc": "Consumes Arlan's HP equal to <b>#1[p]</b> of his Max HP to deal Lightning DMG equal to @<b>#2[p]</b># of Arlan's ATK to a single enemy. If Arlan does not have sufficient HP, his HP will be reduced to 1 after using his Skill.",
             "Params": [
                 [
                     0.15,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "100803": {
         "Pre": {
-            "Name": "狂者制裁",
+            "Name": "Frenzied Punishment",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "扩散",
-            "Desc": "对指定敌方单体造成等同于阿兰@<b>#1[p]</b>#攻击力的雷属性伤害，同时对其相邻目标造成等同于阿兰@<b>#2[p]</b>#攻击力的雷属性伤害。",
+            "Type": "Ultimate",
+            "Tag": "Blast",
+            "Desc": "Deals Lightning DMG equal to @<b>#1[p]</b># of Arlan's ATK to a single enemy and Lightning DMG equal to @<b>#2[p]</b># of Arlan's ATK to enemies adjacent to it.",
             "Params": [
                 [
                     1.92,
@@ -199,6 +199,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 110.0,
             "AttackType": "Ultra",
             "Stance": [
                 2.0,
@@ -210,11 +211,11 @@ var _avatarskill_ = {
     },
     "100804": {
         "Pre": {
-            "Name": "至痛至怒",
+            "Name": "Pain and Anger",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "强化",
-            "Desc": "根据阿兰当前损失的生命值百分比获得伤害加成，最多使阿兰造成的伤害提高@<b>#1[p]</b>#。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "Increases Arlan's DMG for every percent of HP below his Max HP, up to a max of @<b>#1[p]</b># more DMG.",
             "Params": [
                 [
                     0.36
@@ -274,11 +275,11 @@ var _avatarskill_ = {
     },
     "100806": {
         "Pre": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -295,11 +296,11 @@ var _avatarskill_ = {
     },
     "100807": {
         "Pre": {
-            "Name": "极速收割",
+            "Name": "Swift Harvest",
             "MaxLevel": 1,
-            "Type": "秘技",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "立即攻击敌人，进入战斗后对敌方全体造成等同于阿兰<b>#1[p]</b>攻击力的雷属性伤害。",
+            "Desc": "Immediately attacks the enemy. After entering battle, deals Lightning DMG equal to <b>#1[p]</b> of Arlan's ATK to all enemies.",
             "Params": [
                 [
                     0.8
@@ -327,18 +328,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "苏生",
-                "Desc": "消灭敌方目标时，若当前生命值百分比小于等于<b><color style='color:#f29e38'>30.0%</color></b>，则立即回复等同于自身生命上限<b><color style='color:#f29e38'>20.0%</color></b>的生命值。",
+                "Name": "Revival",
+                "Desc": "If the current HP percentage is <b><color style='color:#f29e38'>30.0%</color></b> or lower when defeating an enemy, immediately restores HP equal to <b><color style='color:#f29e38'>20.0%</color></b> of Max HP.",
                 "Icon": "SkillIcon_1008_SkillTree1"
             },
             "Tree2": {
-                "Name": "坚忍",
-                "Desc": "抵抗持续伤害类负面状态的概率提高<b><color style='color:#f29e38'>50.0%</color></b>。",
+                "Name": "Endurance",
+                "Desc": "The chance to resist DoT Debuffs increases by <b><color style='color:#f29e38'>50.0%</color></b>.",
                 "Icon": "SkillIcon_1008_SkillTree2"
             },
             "Tree3": {
-                "Name": "抗御",
-                "Desc": "进入战斗时，若当前生命值百分比小于等于<b><color style='color:#f29e38'>50.0%</color></b>，阿兰可以抵抗除持续伤害外的所有伤害。当阿兰受到攻击后，该效果解除。",
+                "Name": "Repel",
+                "Desc": "Upon entering battle, if Arlan's HP is less than or equal to <b><color style='color:#f29e38'>50.0%</color></b>, he can nullify all DMG received except for DoTs until he is attacked.",
                 "Icon": "SkillIcon_1008_SkillTree3"
             }
         }
@@ -349,48 +350,48 @@ var _avatarrank_ = {
     "100801": {
         "Pre": {
             "Rank": 1,
-            "Name": "万死不辞",
-            "Desc": "当前生命值百分比小于等于<b><color style='color:#f29e38'>50%</color></b>时，战技造成的伤害提高<b><color style='color:#f29e38'>10.0%</color></b>。",
+            "Name": "To the Bitter End",
+            "Desc": "When HP is lower than or equal to <b><color style='color:#f29e38'>50%</color></b> of Max HP, increases Skill's DMG by <b><color style='color:#f29e38'>10.0%</color></b>.",
             "Icon": "SkillIcon_1008_Rank1"
         }
     },
     "100802": {
         "Pre": {
             "Rank": 2,
-            "Name": "除制去缚",
-            "Desc": "施放战技、终结技时，解除自身的1个负面效果。",
+            "Name": "Breaking Free",
+            "Desc": "Using Skill or Ultimate removes 1 debuff from oneself.",
             "Icon": "SkillIcon_1008_Rank2"
         }
     },
     "100803": {
         "Pre": {
             "Rank": 3,
-            "Name": "重剑强攻",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "Power Through",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1008_BP"
         }
     },
     "100804": {
         "Pre": {
             "Rank": 4,
-            "Name": "绝处反击",
-            "Desc": "进入战斗后，受到致命攻击时阿兰不会陷入无法战斗状态，并立即回复至自身生命上限的<b><color style='color:#f29e38'>25.0%</color></b>。该效果在触发1次后或持续<b><color style='color:#f29e38'>2.0</color></b>回合后自动解除。",
+            "Name": "Turn the Tables",
+            "Desc": "When struck by a killing blow after entering battle, instead of becoming knocked down, Arlan immediately restores his HP to <b><color style='color:#f29e38'>25.0%</color></b> of his Max HP. This effect is automatically removed after it is triggered once or after <b><color style='color:#f29e38'>2.0</color></b> turn(s) have elapsed.",
             "Icon": "SkillIcon_1008_Rank4"
         }
     },
     "100805": {
         "Pre": {
             "Rank": 5,
-            "Name": "全力倾注",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "Hammer and Tongs",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1008_Ultra"
         }
     },
     "100806": {
         "Pre": {
             "Rank": 6,
-            "Name": "以身作引",
-            "Desc": "当前生命值百分比小于等于<b><color style='color:#f29e38'>50%</color></b>时，终结技造成的伤害提高<b><color style='color:#f29e38'>20.0%</color></b>，且对相邻目标的伤害倍率提高到与主目标相同的伤害倍率。",
+            "Name": "Self-Sacrifice",
+            "Desc": "When HP drops to <b><color style='color:#f29e38'>50%</color></b> or below, Ultimate deals <b><color style='color:#f29e38'>20.0%</color></b> more DMG. The DMG multiplier of DMG taken by the target enemy now applies to adjacent enemies as well.",
             "Icon": "SkillIcon_1008_Rank6"
         }
     }

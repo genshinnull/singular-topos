@@ -183,11 +183,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_Normal"
         },
         "Live": {
-            "Name": "开瓶费",
+            "Name": "Corkage Fee",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于加拉赫@<b>#1[p]</b>#攻击力的火属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -482,11 +482,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_Normal02"
         },
         "Live": {
-            "Name": "酒花奔涌",
+            "Name": "Nectar Blitz",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于加拉赫@<b>#1[p]</b>#攻击力的火属性伤害。并使目标攻击力降低@<b>#2[p]</b>#，持续<b>#3[f]</b>回合。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to a single target enemy. Reduces the target's ATK by @<b>#2[p]</b>#, lasting for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     1.25,
@@ -799,11 +799,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_BP"
         },
         "Live": {
-            "Name": "罐装特调",
+            "Name": "Special Brew",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "回复",
-            "Desc": "立即为指定我方单体回复@<b>#1[f]</b>#点生命值。",
+            "Type": "Skill",
+            "Tag": "Restore",
+            "Desc": "Immediately heals a target ally for @<b>#1[f]</b># HP.",
             "Params": [
                 [
                     200.0
@@ -1180,11 +1180,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_Ultra"
         },
         "Live": {
-            "Name": "香槟仪礼",
+            "Name": "Champagne Etiquette",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "群攻",
-            "Desc": "使敌方全体陷入【酩酊】状态，持续<b>#2[f]</b>回合，同时对敌方全体造成等同于加拉赫@<b>#1[p]</b>#攻击力的火属性伤害，并将下一次普攻强化为【酒花奔涌】。",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Inflicts Besotted on all enemies, lasting for <b>#2[f]</b> turn(s). At the same time, deals Fire DMG equal to @<b>#1[p]</b># of Gallagher's ATK to all enemies, and enhances his next Basic ATK to Nectar Blitz.",
             "Params": [
                 [
                     0.75,
@@ -1249,6 +1249,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 110.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -1568,11 +1569,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_Passive"
         },
         "Live": {
-            "Name": "鏖战正酣",
+            "Name": "Tipsy Tussle",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "回复",
-            "Desc": "【酩酊】使目标受到的<u>击破伤害</u>提高@<b>#1[p]</b>#。陷入【酩酊】状态的目标每次受到我方角色攻击后，会回复攻击者@<b>#2[f]</b>#点生命值。<br><br>@<b>击破伤害</b>#<br>击破特攻、目标韧性上限、角色等级越高，造成的击破伤害越高。<br>击破伤害无法暴击，不受伤害提高类效果所影响。",
+            "Type": "Talent",
+            "Tag": "Restore",
+            "Desc": "The Besotted state makes targets receive @<b>#1[p]</b># more <u>Break DMG</u>. Every time a Besotted target gets attacked by an ally, the attacking ally's HP is restored by @<b>#2[f]</b>#.<br><br>@<b>Break DMG</b>#<br>Break DMG increases with higher Break Effect, higher target max Toughness, and higher character levels.<br>Break DMG cannot CRIT Hit and is not affected by DMG Boost effects.",
             "Params": [
                 [
                     0.06,
@@ -1723,11 +1724,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_Normal"
         },
         "Live": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -1832,11 +1833,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_Maze"
         },
         "Live": {
-            "Name": "亲启佳酿",
+            "Name": "Artisan Elixir",
             "MaxLevel": 1,
-            "Type": "秘技",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "立即攻击敌人，进入战斗后使敌方全体陷入【酩酊】状态，持续<b>#1[f]</b>回合，并对敌方全体造成等同于加拉赫<b>#2[p]</b>攻击力的火属性伤害。",
+            "Desc": "Immediately attacks the enemy. Upon entering battle, inflicts Besotted on all enemies, lasting for <b>#1[f]</b> turn(s). And deals Fire DMG equal to <b>#2[p]</b> of Gallagher's ATK to all enemies.",
             "Params": [
                 [
                     2.0,
@@ -1953,18 +1954,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.18
             },
             "Tree1": {
-                "Name": "崭新配方",
-                "Desc": "使自身提供的治疗量提高，提高数值等同于击破特攻的<b><color style='color:#f29e38'>50.0%</color></b>，最多使提供的治疗量提高<b><color style='color:#f29e38'>75.0%</color></b>。",
+                "Name": "Novel Concoction",
+                "Desc": "Increases this unit's Outgoing Healing by an amount equal to <b><color style='color:#f29e38'>50.0%</color></b> of Break Effect, up to a maximum Outgoing Healing increase of <b><color style='color:#f29e38'>75.0%</color></b>.",
                 "Icon": "SkillIcon_1301_SkillTree1"
             },
             "Tree2": {
-                "Name": "天然酵母",
-                "Desc": "施放终结技后，立刻使自己行动提前<b><color style='color:#f29e38'>100%</color></b>。",
+                "Name": "Organic Yeast",
+                "Desc": "After using the Ultimate, immediately Advances Forward this unit's Action by <b><color style='color:#f29e38'>100%</color></b>.",
                 "Icon": "SkillIcon_1301_SkillTree2"
             },
             "Tree3": {
-                "Name": "敬请干杯",
-                "Desc": "加拉赫施放【酒花奔涌】攻击陷入【酩酊】状态的目标时，使此次天赋提供的生命回复效果对我方队友也会生效。",
+                "Name": "Bottoms Up",
+                "Desc": "When Gallagher uses Nectar Blitz to attack Besotted enemies, the HP Restore effect of his Talent will also apply to other allies for this time.",
                 "Icon": "SkillIcon_1301_SkillTree3"
             }
         }
@@ -1999,8 +2000,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 1,
-            "Name": "盐与犬",
-            "Desc": "加拉赫进入战斗后会恢复<b><color style='color:#f29e38'>20.0</color></b>点能量，效果抵抗提高<b><color style='color:#f29e38'>50.0%</color></b>。",
+            "Name": "Salty Dog",
+            "Desc": "When entering the battle, Gallagher regenerates <b><color style='color:#f29e38'>20.0</color></b> Energy and increases Effect RES by <b><color style='color:#f29e38'>50.0%</color></b>.",
             "Icon": "SkillIcon_1301_Rank1"
         }
     },
@@ -2031,8 +2032,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 2,
-            "Name": "狮子之尾",
-            "Desc": "施放战技时，解除指定我方单体的<b><color style='color:#f29e38'>1.0</color></b>个负面效果，同时使其效果抵抗提高<b><color style='color:#f29e38'>30.0%</color></b>，持续<b><color style='color:#f29e38'>2.0</color></b>回合。",
+            "Name": "Lion's Tail",
+            "Desc": "When using the Skill, removes <b><color style='color:#f29e38'>1.0</color></b> debuff(s) from the target ally. At the same time, increases their Effect RES by <b><color style='color:#f29e38'>30.0%</color></b>, lasting for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
             "Icon": "SkillIcon_1301_Rank2"
         }
     },
@@ -2063,8 +2064,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 3,
-            "Name": "逝者的新生",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级，普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "Corpse Reviver",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1301_BP"
         }
     },
@@ -2095,8 +2096,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 4,
-            "Name": "临终的轻语",
-            "Desc": "加拉赫终结技造成的【酩酊】状态持续时间延长<b><color style='color:#f29e38'>1.0</color></b>回合。",
+            "Name": "Last Word",
+            "Desc": "Extends the duration of the Besotted state inflicted by Gallagher's Ultimate by <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
             "Icon": "SkillIcon_1301_Rank4"
         }
     },
@@ -2127,8 +2128,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 5,
-            "Name": "午后之死",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级，天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "Death in the Afternoon",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1301_Ultra"
         }
     },
@@ -2159,8 +2160,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 6,
-            "Name": "血与沙",
-            "Desc": "加拉赫的击破特攻提高<b><color style='color:#f29e38'>20.0%</color></b>，弱点击破效率提高<b><color style='color:#f29e38'>20.0%</color></b>。",
+            "Name": "Blood and Sand",
+            "Desc": "Increases Gallagher's Break Effect by <b><color style='color:#f29e38'>20.0%</color></b> and Weakness Break Efficiency by <b><color style='color:#f29e38'>20.0%</color></b>.",
             "Icon": "SkillIcon_1301_Rank6"
         }
     }

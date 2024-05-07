@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "800401": {
         "Pre": {
-            "Name": "穿彻坚冰的烈芒",
+            "Name": "Ice-Breaking Light",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于开拓者@<b>#1[p]</b>#攻击力的火属性伤害并叠加1层【灼热意志】。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of the Trailblazer's ATK to a single enemy and gains 1 stack of Magma Will.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "800408": {
         "Pre": {
-            "Name": "穿彻坚冰的烈芒",
+            "Name": "Ice-Breaking Light",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "扩散",
-            "Desc": "消耗4层【灼热意志】，强化普攻。对指定敌方单体造成等同于开拓者@<b>#1[p]</b>#攻击力的火属性伤害，同时对其相邻目标造成等同于开拓者@<b>#2[p]</b>#攻击力的火属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Blast",
+            "Desc": "Consumes 4 stacks of Magma Will to enhance Basic ATK, dealing Fire DMG equal to @<b>#1[p]</b># of the Trailblazer's ATK to a single enemy and Fire DMG to equal to @<b>#2[p]</b># of the Trailblazer's ATK to enemies adjacent to it.",
             "Params": [
                 [
                     0.9,
@@ -106,11 +106,11 @@ var _avatarskill_ = {
     },
     "800402": {
         "Pre": {
-            "Name": "炽燃不灭的琥珀",
+            "Name": "Ever-Burning Amber",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "防御",
-            "Desc": "施放战技后，开拓者受到的伤害降低@<b>#1[p]</b>#并叠加1层【灼热意志】，此外有<b>#2[p]</b><u>基础概率</u>使敌方全体陷入嘲讽状态，持续<b>#3[f]</b>回合。",
+            "Type": "Skill",
+            "Tag": "Defense",
+            "Desc": "Increases the Trailblazer's DMG Reduction by @<b>#1[p]</b># and gains 1 stack of Magma Will, with a <b>#2[p]</b> <u>base chance</u> to Taunt all enemies for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     0.4,
@@ -201,11 +201,11 @@ var _avatarskill_ = {
     },
     "800403": {
         "Pre": {
-            "Name": "陷阵无回的炎枪",
+            "Name": "War-Flaming Lance",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "群攻",
-            "Desc": "对敌方全体造成等同于开拓者@<b>#1[p]</b>#攻击力+@<b>#2[p]</b>#防御力的火属性伤害。下一次施放普攻时，自动获得强化且不消耗【灼热意志】。",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of the Trailblazer's ATK plus @<b>#2[p]</b># of the Trailblazer's DEF to all enemies. The next Basic ATK will be automatically enhanced and does not cost Magma Will.",
             "Params": [
                 [
                     0.5,
@@ -270,6 +270,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -281,11 +282,11 @@ var _avatarskill_ = {
     },
     "800404": {
         "Pre": {
-            "Name": "筑城者遗宝",
+            "Name": "Treasure of the Architects",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "强化",
-            "Desc": "每受到1次攻击，叠加1层【灼热意志】，最多可叠加<b>#3[f]</b>层。<br>【灼热意志】层数不低于4时，普攻将获得强化，对指定敌方单体及其相邻目标同时造成伤害。<br>开拓者施放普攻、战技、终结技后，为我方全体提供能够抵消等同于开拓者@<b>#1[p]</b>#防御力+@<b>#4[f]</b>#伤害的护盾，持续<b>#2[f]</b>回合。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "Each time the Trailblazer is hit, they gain 1 stack of Magma Will for a max of <b>#3[f]</b> stack(s).<br>When Magma Will has no fewer than 4 stacks, the Trailblazer's Basic ATK becomes enhanced, dealing DMG to a single enemy and enemies adjacent to it.<br>When the Trailblazer uses Basic ATK, Skill, or Ultimate, apply a Shield to all allies that absorbs DMG equal to @<b>#1[p]</b># of the Trailblazer's DEF plus @<b>#4[f]</b>#. The Shield lasts for <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     0.04,
@@ -390,11 +391,11 @@ var _avatarskill_ = {
     },
     "800406": {
         "Pre": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -411,11 +412,11 @@ var _avatarskill_ = {
     },
     "800407": {
         "Pre": {
-            "Name": "守护者召令",
+            "Name": "Call of the Guardian",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "防御",
-            "Desc": "使用秘技后，下一次战斗开始时给自身提供能够抵消等同于开拓者<b>#1[p]</b>防御力+<b>#2[f]</b>伤害的护盾，持续<b>#3[f]</b>回合。",
+            "Type": "Technique",
+            "Tag": "Defense",
+            "Desc": "After using Technique, at the start of the next battle, gains a Shield that absorbs DMG equal to <b>#1[p]</b> of the Trailblazer's DEF plus <b>#2[f]</b> for <b>#3[f]</b> turn(s).",
             "Params": [
                 [
                     0.3,
@@ -445,18 +446,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "强援弱",
-                "Desc": "施放战技后，我方全体受到的伤害降低<b><color style='color:#f29e38'>15.0%</color></b>，持续<b><color style='color:#f29e38'>1.0</color></b>回合。",
+                "Name": "The Strong Defend the Weak",
+                "Desc": "After using the Skill, the DMG taken by all allies reduces by <b><color style='color:#f29e38'>15.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
                 "Icon": "SkillIcon_8003_SkillTree1"
             },
             "Tree2": {
-                "Name": "生先死",
-                "Desc": "开拓者施放强化普攻后，回复等同于自身生命上限<b><color style='color:#f29e38'>5.0%</color></b>的生命值。",
+                "Name": "Unwavering Gallantry",
+                "Desc": "Using Enhanced Basic ATK restores the Trailblazer's HP by <b><color style='color:#f29e38'>5.0%</color></b> of their Max HP.",
                 "Icon": "SkillIcon_8003_SkillTree2"
             },
             "Tree3": {
-                "Name": "行胜思",
-                "Desc": "回合开始时，若开拓者持有护盾保护，则攻击力提高<b><color style='color:#f29e38'>15.0%</color></b>并恢复<b><color style='color:#f29e38'>5.0</color></b>点能量，持续到行动结束。",
+                "Name": "Action Beats Overthinking",
+                "Desc": "When the Trailblazer is protected by a Shield at the beginning of the turn, increases their ATK by <b><color style='color:#f29e38'>15.0%</color></b> and regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy until the action is over.",
                 "Icon": "SkillIcon_8003_SkillTree3"
             }
         }
@@ -467,48 +468,48 @@ var _avatarrank_ = {
     "800401": {
         "Pre": {
             "Rank": 1,
-            "Name": "大地芯髓的鸣动",
-            "Desc": "施放普攻时，额外造成等同于开拓者<b><color style='color:#f29e38'>25.0%</color></b>防御力的火属性伤害；施放强化普攻时，额外造成等同于开拓者<b><color style='color:#f29e38'>50.0%</color></b>防御力的火属性伤害。",
+            "Name": "Earth-Shaking Resonance",
+            "Desc": "When the Trailblazer uses their Basic ATK, additionally deals Fire DMG equal to <b><color style='color:#f29e38'>25.0%</color></b> of the Trailblazer's DEF. When the Trailblazer uses their enhanced Basic ATK, additionally deals Fire DMG equal to <b><color style='color:#f29e38'>50.0%</color></b> of the Trailblazer's DEF.",
             "Icon": "SkillIcon_8003_Rank1"
         }
     },
     "800402": {
         "Pre": {
             "Rank": 2,
-            "Name": "古老寒铁的坚守",
-            "Desc": "触发天赋时，为我方全体提供的护盾能够额外抵消等同于开拓者防御力<b><color style='color:#f29e38'>2.0%</color></b>+<b><color style='color:#f29e38'>27.0</color></b>的伤害。",
+            "Name": "Time-Defying Tenacity",
+            "Desc": "The Shield applied to all allies from the Trailblazer's Talent will block extra DMG equal to <b><color style='color:#f29e38'>2.0%</color></b> of the Trailblazer's DEF plus <b><color style='color:#f29e38'>27.0</color></b>.",
             "Icon": "SkillIcon_8003_Rank2"
         }
     },
     "800403": {
         "Pre": {
             "Rank": 3,
-            "Name": "砌造未来的蓝图",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "Trail-Blazing Blueprint",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_8003_BP"
         }
     },
     "800404": {
         "Pre": {
             "Rank": 4,
-            "Name": "驻留文明的誓言",
-            "Desc": "战斗开始时，立即获得<b><color style='color:#f29e38'>4.0</color></b>层【灼热意志】。",
+            "Name": "Nation-Building Oath",
+            "Desc": "At the start of the battle, immediately gains <b><color style='color:#f29e38'>4.0</color></b> stack(s) of Magma Will.",
             "Icon": "SkillIcon_8003_Rank4"
         }
     },
     "800405": {
         "Pre": {
             "Rank": 5,
-            "Name": "点燃光焰的勇气",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "Spirit-Warming Flame",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_8003_Ultra"
         }
     },
     "800406": {
         "Pre": {
             "Rank": 6,
-            "Name": "永屹城垣的壁垒",
-            "Desc": "施放强化普攻或终结技后，开拓者的防御力提高<b><color style='color:#f29e38'>10.0%</color></b>，最多叠加<b><color style='color:#f29e38'>3.0</color></b>层。",
+            "Name": "City-Forging Bulwarks",
+            "Desc": "After the Trailblazer uses enhanced Basic ATK or Ultimate, their DEF increases by <b><color style='color:#f29e38'>10.0%</color></b>. Stacks up to <b><color style='color:#f29e38'>3.0</color></b> time(s).",
             "Icon": "SkillIcon_8003_Rank6"
         }
     }

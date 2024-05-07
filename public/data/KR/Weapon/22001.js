@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "22001": "三位少女行走于黑夜之中，周遭的景物在此刻增加了几分鬼魅的气息。<br>「藿藿你动作快点，不然我们不等你啦！」<br>她举着手机往前大步迈进，似乎并未被灵异的氛围所影响。<br>「我…我在这里！」<br>站在前方的少女怯生生地回应着。<br>「诶？原来你在前面啊，那我和裳裳背后的是……」<br><br>此情此景最圆满的句号，一定就是少女的尖叫。"
+    "22001": "Three girls stroll in the darkness, and the surroundings seem to gain a hint of eeriness.<br>\"Huohuo, hurry up, or we won't wait for you!\"<br>She steps forward confidently with her phone clutched in her hand, seemingly unaffected by the paranormal ambiance.<br>\"I—I'm over here!\"<br>The girl standing ahead responds timidly.<br>\"Huh? So you were in the front all along, then who is following Shangshang and me...\"<br><br>The perfect end for this scene would definitely be a girlish scream."
 }
 
 var _weaponskill_ = {
     "22001": {
         "Live": {
-            "Name": "不怕不怕啦",
+            "Name": "I'm Not Afraid!",
             "Desc": [
-                "使装备者的生命上限提高 <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> 。当装备者施放战技时，治疗量提高 <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color> ，持续<b>2.0</b>回合。"
+                "Increases the wearer's Max HP by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> . When the wearer uses their Skill, increases Outgoing Healing by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color> , lasting for <b>2.0</b> turn(s)."
             ]
         }
     }

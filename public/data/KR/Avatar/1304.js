@@ -183,11 +183,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1304_Normal"
         },
         "Live": {
-            "Name": "直观投注",
+            "Name": "Straight Bet",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于砂金@<b>#1[p]</b>#防御力的虚数属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Aventurine's DEF to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -692,11 +692,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1304_BP"
         },
         "Live": {
-            "Name": "繁荣基石",
+            "Name": "Cornerstone Deluxe",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "防御",
-            "Desc": "为我方全体提供能够抵消等同于砂金@<b>#1[p]</b>#防御力+@<b>#2[f]</b>#伤害的护盾【坚垣筹码】，持续<b>#3[f]</b>回合。重复获得【坚垣筹码】时，护盾量可以叠加，最高不超过当前战技提供的护盾量的<b>#4[p]</b>。",
+            "Type": "Skill",
+            "Tag": "Defense",
+            "Desc": "Provides all allies with a Fortified Wager shield that can block DMG equal to @<b>#1[p]</b># of Aventurine's DEF plus @<b>#2[f]</b>#, lasting for <b>#3[f]</b> turn(s). When Fortified Wager is gained repeatedly, the Shield effect can stack, up to <b>#4[p]</b> of the current Shield effect provided by the Skill.",
             "Params": [
                 [
                     0.16,
@@ -1238,11 +1238,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1304_Ultra"
         },
         "Live": {
-            "Name": "轮盘勋爵",
+            "Name": "Roulette Shark",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "单攻",
-            "Desc": "随机获得1到<b>#1[f]</b>点【盲注】，随后使指定敌方单体陷入【惊惶】状态，持续<b>#4[f]</b>回合，并对指定敌方单体造成等同于砂金@<b>#2[p]</b>#防御力的虚数属性伤害。我方目标击中【惊惶】状态下的敌方目标时，造成的暴击伤害提高@<b>#3[p]</b>#。",
+            "Type": "Ultimate",
+            "Tag": "Single Target",
+            "Desc": "Randomly gains 1 to <b>#1[f]</b> points of Blind Bet. Then, inflicts Unnerved on a single target enemy for <b>#4[f]</b> turn(s) and deals Imaginary DMG equal to @<b>#2[p]</b># of Aventurine's DEF to the single target enemy. When an ally hits an Unnerved enemy target, the CRIT DMG dealt increases by @<b>#3[p]</b>#.",
             "Params": [
                 [
                     7.0,
@@ -1337,6 +1337,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 110.0,
             "AttackType": "Ultra",
             "Stance": [
                 3.0,
@@ -1836,11 +1837,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1304_Passive"
         },
         "Live": {
-            "Name": "枪口以右",
+            "Name": "Shot Loaded Right",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "弹射",
-            "Desc": "持有【坚垣筹码】的我方单体效果抵抗提高@<b>#4[p]</b>#，并在受到攻击后，使砂金获得1点【盲注】，砂金持有【坚垣筹码】时能抵抗<u>控制类负面状态</u>，该效果在<b>#5[f]</b>回合后可再次触发，并在受到攻击后额外获得<b>#1[f]</b>点【盲注】。【盲注】达到7点后，砂金消耗7点充能发动<b>#2[f]</b>段<u>追加攻击</u>，每段攻击对随机敌方单体造成等同于砂金@<b>#3[p]</b>#防御力的虚数属性伤害，【盲注】上限<b>10</b>点。<br><br>@<b>追加攻击</b>#<br>满足条件时自动触发的效果，对目标施放1次额外的攻击。<br><br>@<b>控制类负面状态</b>#<br>冻结，纠缠，禁锢，支配，怒噪，强烈震荡，异梦。",
+            "Type": "Talent",
+            "Tag": "Bounce",
+            "Desc": "For any single ally with Fortified Wager, their Effect RES increases by @<b>#4[p]</b>#, and when they get attacked, Aventurine gains 1 point of Blind Bet. When Aventurine has Fortified Wager, he can resist <u>Crowd Control debuffs</u>. This effect can trigger again after <b>#5[f]</b> turn(s). Aventurine additionally gains <b>#1[f]</b> point(s) of Blind Bet after getting attacked. Upon reaching 7 points of Blind Bet, Aventurine consumes the 7 points to launch a <b>#2[f]</b>-hit <u>follow-up attack</u>, with each hit dealing Imaginary DMG equal to @<b>#3[p]</b># of Aventurine's DEF to a single random enemy. Blind Bet is capped at <b>10</b> points.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.<br><br>@<b>Crowd Control debuff</b>#<br>Freeze, Entanglement, Imprisonment, Dominated, Outrage, Strong Reverberation, and Alien Dream.",
             "Params": [
                 [
                     1.0,
@@ -2036,11 +2037,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1304_Normal"
         },
         "Live": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -2153,11 +2154,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1304_Maze"
         },
         "Live": {
-            "Name": "红黑之间",
+            "Name": "The Red or the Black",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "防御",
-            "Desc": "使用秘技后获得以下1种效果：<br>一定概率获得防御力提高<b>#1[p]</b>；<br>大概率获得防御力提高<b>#2[p]</b>；<br>小概率获得防御力提高<b>#3[p]</b>。<br>重复使用时保留数值最高的效果。<br>下一次战斗开始时，使我方全体提高对应数值的防御力，持续<b>#4[f]</b>回合。",
+            "Type": "Technique",
+            "Tag": "Defense",
+            "Desc": "After using the Technique, 1 of the following effects will be granted:<br>There is a chance for DEF to increase by <b>#1[p]</b>.<br>There is a high chance for DEF to increase by <b>#2[p]</b>.<br>There is a small chance for DEF to increase by <b>#3[p]</b>.<br><br>When this Technique is used repeatedly, the acquired effect with the highest buff value is retained.<br>When the next battle starts, increases all allies' DEF by the corresponding value, lasting for <b>#4[f]</b> turn(s).",
             "Params": [
                 [
                     0.24,
@@ -2276,18 +2277,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "杠杆",
-                "Desc": "若砂金的防御力高于<b><color style='color:#f29e38'>1600.0</color></b>点，每超过<b><color style='color:#f29e38'>100</color></b>点防御力可使自身暴击率提高<b><color style='color:#f29e38'>2.0%</color></b>，最多提高<b><color style='color:#f29e38'>48.0%</color></b>。",
+                "Name": "Leverage",
+                "Desc": "For every <b><color style='color:#f29e38'>100</color></b> of Aventurine's DEF that exceeds <b><color style='color:#f29e38'>1600.0</color></b>, increases his own CRIT Rate by <b><color style='color:#f29e38'>2.0%</color></b>, up to a maximum increase of <b><color style='color:#f29e38'>48.0%</color></b>.",
                 "Icon": "SkillIcon_1304_SkillTree1"
             },
             "Tree2": {
-                "Name": "热手",
-                "Desc": "战斗开始时，为我方全体提供护盾【坚垣筹码】，护盾量等同于战技提供的护盾量的<b><color style='color:#f29e38'>100.0%</color></b>，持续<b><color style='color:#f29e38'>3.0</color></b>回合。",
+                "Name": "Hot Hand",
+                "Desc": "When battle starts, grants all allies a Fortified Wager shield, whose Shield effect is equal to <b><color style='color:#f29e38'>100.0%</color></b> of the one provided by the Skill, lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
                 "Icon": "SkillIcon_1304_SkillTree2"
             },
             "Tree3": {
-                "Name": "宾果！",
-                "Desc": "持有【坚垣筹码】的队友发动追加攻击后，为砂金积攒1点【盲注】，该效果最多触发<b><color style='color:#f29e38'>3.0</color></b>次，当砂金回合开始时，重置该效果触发次数。砂金在发动天赋的追加攻击后，为我方全体提供能够抵消等同于砂金<b><color style='color:#f29e38'>7.2%</color></b>防御力+<b><color style='color:#f29e38'>96.0</color></b>伤害的【坚垣筹码】，并为护盾值最低的我方目标额外提供能够抵消等同于砂金<b><color style='color:#f29e38'>7.2%</color></b>防御力+<b><color style='color:#f29e38'>96.0</color></b>伤害的【坚垣筹码】，持续3回合。",
+                "Name": "Bingo!",
+                "Desc": "After an ally with Fortified Wager launches a follow-up attack, Aventurine accumulates 1 Blind Bet point. This effect can trigger up to <b><color style='color:#f29e38'>3.0</color></b> time(s). And its trigger count resets at the start of Aventurine's turn. After Aventurine launches his Talent's follow-up attack, provides all allies with a Fortified Wager that can block DMG equal to <b><color style='color:#f29e38'>7.2%</color></b> of Aventurine's DEF plus <b><color style='color:#f29e38'>96.0</color></b>, and additionally grants a Fortified Wager that can block DMG equal to <b><color style='color:#f29e38'>7.2%</color></b> of Aventurine's DEF plus <b><color style='color:#f29e38'>96.0</color></b> to the ally with the lowest Shield effect, lasting for 3 turns.",
                 "Icon": "SkillIcon_1304_SkillTree3"
             }
         }
@@ -2322,8 +2323,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 1,
-            "Name": "囚徒博弈",
-            "Desc": "持有【坚垣筹码】的我方目标暴击伤害提高<b><color style='color:#f29e38'>20.0%</color></b>。施放终结技后，为我方全体提供护盾【坚垣筹码】，护盾量等同于战技提供的护盾量的<b><color style='color:#f29e38'>100.0%</color></b>，持续<b><color style='color:#f29e38'>3.0</color></b>回合。",
+            "Name": "Prisoner's Dilemma",
+            "Desc": "Increases CRIT DMG by <b><color style='color:#f29e38'>20.0%</color></b> for allies with Fortified Wager. After using the Ultimate, provides all allies with a Fortified Wager shield, whose Shield effect is equal to <b><color style='color:#f29e38'>100.0%</color></b> of the one provided by the Skill, lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
             "Icon": "SkillIcon_1304_Rank1"
         }
     },
@@ -2354,8 +2355,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 2,
-            "Name": "有限理性",
-            "Desc": "施放普攻时使目标的全属性抗性降低<b><color style='color:#f29e38'>12.0%</color></b>，持续<b><color style='color:#f29e38'>3.0</color></b>回合。",
+            "Name": "Bounded Rationality",
+            "Desc": "When using the Basic ATK, reduces the target's All-Type RES by <b><color style='color:#f29e38'>12.0%</color></b> for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
             "Icon": "SkillIcon_1304_Rank2"
         }
     },
@@ -2386,8 +2387,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 3,
-            "Name": "最高倍率",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "Droprate Maxing",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1304_Ultra"
         }
     },
@@ -2418,8 +2419,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 4,
-            "Name": "意外绞刑",
-            "Desc": "触发天赋的追加攻击时，会先使砂金防御力提高<b><color style='color:#f29e38'>40.0%</color></b>，持续<b><color style='color:#f29e38'>2.0</color></b>回合，并使天赋的追加攻击额外增加<b><color style='color:#f29e38'>3.0</color></b>段攻击段数。",
+            "Name": "Unexpected Hanging Paradox",
+            "Desc": "When triggering his Talent's follow-up attack, first increases Aventurine's DEF by <b><color style='color:#f29e38'>40.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s), and additionally increases the Hits Per Action for his talent's follow-up attack by <b><color style='color:#f29e38'>3.0</color></b>.",
             "Icon": "SkillIcon_1304_Rank4"
         }
     },
@@ -2450,8 +2451,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 5,
-            "Name": "模糊厌恶",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "Ambiguity Aversion",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1304_BP"
         }
     },
@@ -2482,8 +2483,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 6,
-            "Name": "猎鹿游戏",
-            "Desc": "每有1个队友持有护盾，砂金造成的伤害提高<b><color style='color:#f29e38'>50.0%</color></b>，最高不超过<b><color style='color:#f29e38'>150.0%</color></b>。",
+            "Name": "Stag Hunt Game",
+            "Desc": "For every ally that holds a Shield, the DMG dealt by Aventurine increases by <b><color style='color:#f29e38'>50.0%</color></b>, up to a maximum of <b><color style='color:#f29e38'>150.0%</color></b>.",
             "Icon": "SkillIcon_1304_Rank6"
         }
     }

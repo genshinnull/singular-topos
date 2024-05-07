@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121501": {
         "Pre": {
-            "Name": "冥兆天筆",
+            "Name": "Oracle Brush",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体に寒鴉の攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to @ <b>#1[p]</b> # of Hanya's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121502": {
         "Pre": {
-            "Name": "生滅捕縛",
+            "Name": "Samsara, Locked",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "単体攻撃",
-            "Desc": "敵単体に「承負」状態を付与して、寒鴉の攻撃力@ <b>#1[p]</b> #分の物理ダメージを与える。<br>味方が「承負」状態の敵に通常攻撃、戦闘スキル、または必殺技のうち任意のスキルを合わせて2回発動するたびに、SPを1回復する。「承負」は最後に付与されたターゲットにのみ効果を発揮し、SP回復効果が <b>#2[f]</b> 回発動した後に自動で解除される。",
+            "Type": "Skill",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to @ <b>#1[p]</b> # of Hanya's ATK to a single target enemy, then applies Burden to them.<br>For every 2 Basic ATKs, Skills, or Ultimates allies use on an enemy with Burden, allies will immediately recover 1 Skill Point. Burden is only active on the latest target it is applied to, and will be dispelled automatically after the Skill Point recovery effect has been triggered  <b>#2[f]</b>  times.",
             "Params": [
                 [
                     1.2,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "121503": {
         "Pre": {
-            "Name": "十王の勅令、遍く遵行せよ",
+            "Name": "Ten-Lords' Decree, All Shall Obey",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "強化",
-            "Desc": "指定した味方の速度を、寒鴉の速度の@ <b>#3[p]</b> #分アップし、その味方の攻撃力+@ <b>#1[p]</b> #、 <b>#2[f]</b> ターン継続。",
+            "Type": "Ultimate",
+            "Tag": "Enhance",
+            "Desc": "Increases the SPD of a target ally by @ <b>#3[p]</b> # of Hanya's SPD and increases the same target ally's ATK by @ <b>#1[p]</b> #, lasting for  <b>#2[f]</b>  turn(s).",
             "Params": [
                 [
                     0.36,
@@ -214,6 +214,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 140.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -225,11 +226,11 @@ var _avatarskill_ = {
     },
     "121504": {
         "Pre": {
-            "Name": "懲悪",
+            "Name": "Sanction",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "サポート",
-            "Desc": "味方が「承負」状態の敵に通常攻撃、戦闘スキル、または必殺技を発動した時、与ダメージ+@ <b>#1[p]</b> #、 <b>#2[f]</b> ターン継続。",
+            "Type": "Talent",
+            "Tag": "Support",
+            "Desc": "When an ally uses a Basic ATK, Skill, or Ultimate on an enemy inflicted with Burden, the DMG dealt increases by @ <b>#1[p]</b> #, lasting for  <b>#2[f]</b>  turn(s).",
             "Params": [
                 [
                     0.15,
@@ -304,11 +305,11 @@ var _avatarskill_ = {
     },
     "121506": {
         "Pre": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -325,11 +326,11 @@ var _avatarskill_ = {
     },
     "121507": {
         "Pre": {
-            "Name": "判冥",
+            "Name": "Netherworld Judgment",
             "MaxLevel": 1,
-            "Type": "秘技",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、ランダムな敵単体に戦闘スキルが与えるものと同じ「承負」状態を付与する。",
+            "Desc": "Immediately attacks the enemy. After entering battle, applies Burden equivalent to that applied by the Skill to a random enemy.",
             "Params": [
                 []
             ],
@@ -355,18 +356,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "録事",
-                "Desc": "「承負」によるSP回復効果を発動させた味方の攻撃力+ <b><color style='color:#f29e38'>10.0%</color></b> 、 <b><color style='color:#f29e38'>1.0</color></b> ターン継続。",
+                "Name": "Scrivener",
+                "Desc": "Allies triggering Burden's Skill Point recovery effect have their ATK increased by  <b><color style='color:#f29e38'>10.0%</color></b>  for  <b><color style='color:#f29e38'>1.0</color></b>  turn(s).",
                 "Icon": "SkillIcon_1215_SkillTree1"
             },
             "Tree2": {
-                "Name": "幽府",
-                "Desc": "「承負」を持つ敵が倒された時、その敵が持つ「承負」によるSP回復効果の発動回数が <b><color style='color:#f29e38'>1.0</color></b> 回以下の場合、さらにSPを <b><color style='color:#f29e38'>1.0</color></b> 回復する。",
+                "Name": "Netherworld",
+                "Desc": "If the trigger count for the Burden's Skill Point recovery effect is  <b><color style='color:#f29e38'>1.0</color></b>  or lower when an enemy with Burden is defeated, then additionally recovers  <b><color style='color:#f29e38'>1.0</color></b>  Skill Point(s).",
                 "Icon": "SkillIcon_1215_SkillTree2"
             },
             "Tree3": {
-                "Name": "還陽",
-                "Desc": "「承負」によるSP回復効果が発動された時、自身のEPを <b><color style='color:#f29e38'>2.0</color></b> 回復する。",
+                "Name": "Reanimated",
+                "Desc": "When Burden's Skill Point recovery effect is triggered, this character regenerates  <b><color style='color:#f29e38'>2.0</color></b>  Energy.",
                 "Icon": "SkillIcon_1215_SkillTree3"
             }
         }
@@ -377,48 +378,48 @@ var _avatarrank_ = {
     "121501": {
         "Pre": {
             "Rank": 1,
-            "Name": "一心",
-            "Desc": "寒鴉の必殺技のバフを持つ味方が敵を倒した時、寒鴉の行動順が <b><color style='color:#f29e38'>15.0%</color></b> 早まる。この効果はターンが回ってくるたびに <b><color style='color:#f29e38'>1.0</color></b> 回まで発動できる。",
+            "Name": "One Heart",
+            "Desc": "When an ally with Hanya's Ultimate's effect defeats an enemy, Hanya's action is Advanced Forward by  <b><color style='color:#f29e38'>15.0%</color></b> . This effect can only be triggered  <b><color style='color:#f29e38'>1.0</color></b>  time(s) per turn.",
             "Icon": "SkillIcon_1215_Rank1"
         }
     },
     "121502": {
         "Pre": {
             "Rank": 2,
-            "Name": "二観",
-            "Desc": "戦闘スキルを発動した後、速度+ <b><color style='color:#f29e38'>20.0%</color></b> 、 <b><color style='color:#f29e38'>1.0</color></b> ターン継続。",
+            "Name": "Two Views",
+            "Desc": "After using the Skill, this character's SPD increases by  <b><color style='color:#f29e38'>20.0%</color></b>  for  <b><color style='color:#f29e38'>1.0</color></b>  turn(s).",
             "Icon": "SkillIcon_1215_Rank2"
         }
     },
     "121503": {
         "Pre": {
             "Rank": 3,
-            "Name": "三塵",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "Three Temptations",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_1215_BP"
         }
     },
     "121504": {
         "Pre": {
             "Rank": 4,
-            "Name": "四諦",
-            "Desc": "必殺技の継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。",
+            "Name": "Four Truths",
+            "Desc": "The Ultimate's duration is additionally extended for  <b><color style='color:#f29e38'>1.0</color></b>  turn(s).",
             "Icon": "SkillIcon_1215_Rank4"
         }
     },
     "121505": {
         "Pre": {
             "Rank": 5,
-            "Name": "五陰",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "Five Skandhas",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_1215_Ultra"
         }
     },
     "121506": {
         "Pre": {
             "Rank": 6,
-            "Name": "六正",
-            "Desc": "天賦のダメージアップ効果がさらに <b><color style='color:#f29e38'>10.0%</color></b> アップ。",
+            "Name": "Six Reverences",
+            "Desc": "Increase the DMG Boost effect of the Talent by an additional  <b><color style='color:#f29e38'>10.0%</color></b> .",
             "Icon": "SkillIcon_1215_Rank6"
         }
     }

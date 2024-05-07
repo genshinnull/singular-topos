@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121301": {
         "Pre": {
-            "Name": "泽芝",
+            "Name": "Beneficent Lotus",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "施放2段攻击对指定敌方单体造成等同于丹恒•饮月@<b>#1[p]</b>#攻击力的虚数属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Uses a 2-hit attack and deals Imaginary DMG equal to @<b>#1[p]</b># of Dan Heng • Imbibitor Lunae's ATK to a single enemy target.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121308": {
         "Pre": {
-            "Name": "瞬华",
+            "Name": "Transcendence",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "施放3段攻击对指定敌方单体造成等同于丹恒•饮月@<b>#1[p]</b>#攻击力的虚数属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Uses a 3-hit attack and deals Imaginary DMG equal to @<b>#1[p]</b># of Dan Heng • Imbibitor Lunae's ATK to a single enemy target.",
             "Params": [
                 [
                     1.3
@@ -97,11 +97,11 @@ var _avatarskill_ = {
     },
     "121310": {
         "Pre": {
-            "Name": "天矢阴",
+            "Name": "Divine Spear",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "扩散",
-            "Desc": "施放5段攻击对指定敌方单体造成等同于丹恒•饮月@<b>#1[p]</b>#攻击力的虚数属性伤害。从第4段攻击开始同时对其相邻目标造成等同于丹恒•饮月@<b>#2[p]</b>#攻击力的虚数属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Blast",
+            "Desc": "Uses a 5-hit attack and deals Imaginary DMG equal to @<b>#1[p]</b># of Dan Heng • Imbibitor Lunae's ATK to a single enemy target. From the fourth hit onward, simultaneously deals Imaginary DMG equal to @<b>#2[p]</b># of Dan Heng • Imbibitor Lunae's ATK to adjacent targets.",
             "Params": [
                 [
                     1.9,
@@ -153,11 +153,11 @@ var _avatarskill_ = {
     },
     "121312": {
         "Pre": {
-            "Name": "盘拏耀跃",
+            "Name": "Fulgurant Leap",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "扩散",
-            "Desc": "施放7段攻击对指定敌方单体造成等同于丹恒•饮月@<b>#1[p]</b>#攻击力的虚数属性伤害。从第4段攻击开始同时对其相邻目标造成等同于丹恒•饮月@<b>#2[p]</b>#攻击力的虚数属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Blast",
+            "Desc": "Uses a 7-hit attack and deals Imaginary DMG equal to @<b>#1[p]</b># of Dan Heng • Imbibitor Lunae's ATK to a single enemy target. From the fourth hit onward, simultaneously deal Imaginary DMG equal to @<b>#2[p]</b># of Dan Heng • Imbibitor Lunae's ATK to adjacent targets.",
             "Params": [
                 [
                     2.5,
@@ -209,11 +209,11 @@ var _avatarskill_ = {
     },
     "121302": {
         "Pre": {
-            "Name": "龙力自在",
+            "Name": "Dracore Libre",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "强化",
-            "Desc": "使普攻的效果得到强化，最多可连续强化3次，施放本技能不消耗战技点且不视为使用战技。<br>强化1次，【泽芝】变为【瞬华】。<br>强化2次，【泽芝】变为【天矢阴】。<br>强化3次，【泽芝】变为【盘拏耀跃】。<br>施放【天矢阴】或【盘拏耀跃】时，从第4段攻击开始每段攻击前获得1层【叱咤】，使丹恒•饮月的暴击伤害提高@<b>#1[p]</b>#，该效果最多叠加<b>#2[f]</b>层，持续至自身回合结束。",
+            "Type": "Skill",
+            "Tag": "Enhance",
+            "Desc": "Enhances Basic ATK. Enhancements may be applied up to 3 times consecutively. Using this ability does not consume Skill Points and is not considered as using a Skill.<br>Enhanced once, Beneficent Lotus becomes Transcendence.<br>Enhanced twice, Beneficent Lotus becomes Divine Spear.<br>Enhanced thrice, Beneficent Lotus becomes Fulgurant Leap.<br>When using Divine Spear or Fulgurant Leap, starting from the fourth hit, 1 stack of Outroar is gained before every hit. Each stack of Outroar increases Dan Heng • Imbibitor Lunae's CRIT DMG by @<b>#1[p]</b>#, for a max of <b>#2[f]</b> stacks. These stacks last until the end of his turn.",
             "Params": [
                 [
                     0.06,
@@ -289,11 +289,11 @@ var _avatarskill_ = {
     },
     "121303": {
         "Pre": {
-            "Name": "苍龙傲睨，劫水濯世",
+            "Name": "Azure's Aqua Ablutes All",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "扩散",
-            "Desc": "施放3段攻击对指定敌方单体造成等同于丹恒•饮月@<b>#1[p]</b>#攻击力的虚数属性伤害，同时对其相邻目标造成等同于丹恒•饮月@<b>#2[p]</b>#攻击力的虚数属性伤害。并使自身获得<b>#3[f]</b>个【逆鳞】。<br>【逆鳞】最多持有<b>#4[f]</b>个，可用来抵扣丹恒•饮月的战技点消耗。消耗【逆鳞】视为消耗战技点。",
+            "Type": "Ultimate",
+            "Tag": "Blast",
+            "Desc": "Uses a 3-hit attack and deals Imaginary DMG equal to @<b>#1[p]</b># of Dan Heng • Imbibitor Lunae's ATK to a single enemy target. At the same time, deals Imaginary DMG equal to @<b>#2[p]</b># of Dan Heng • Imbibitor Lunae's ATK to adjacent targets. Then, obtains <b>#3[f]</b> Squama Sacrosancta.<br>It's possible to hold up to <b>#4[f]</b> Squama Sacrosancta, which can be used to offset Dan Heng • Imbibitor Lunae's consumption of skill points. Consuming Squama Sacrosancta is considered equivalent to consuming skill points.",
             "Params": [
                 [
                     1.8,
@@ -388,6 +388,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 140.0,
             "AttackType": "Ultra",
             "Stance": [
                 2.0,
@@ -399,11 +400,11 @@ var _avatarskill_ = {
     },
     "121304": {
         "Pre": {
-            "Name": "亢心",
+            "Name": "Righteous Heart",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "强化",
-            "Desc": "丹恒•饮月施放每段攻击后获得1层【亢心】，使自身造成的伤害提高@<b>#1[p]</b>#，该效果可以叠加<b>#2[f]</b>层，持续至自身回合结束。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "After each hit dealt during an attack, Dan Heng • Imbibitor Lunae gains 1 stack of Righteous Heart, increasing his DMG by @<b>#1[p]</b>#. This effect can stack up to <b>#2[f]</b> time(s), lasting until the end of his turn.",
             "Params": [
                 [
                     0.05,
@@ -478,11 +479,11 @@ var _avatarskill_ = {
     },
     "121306": {
         "Pre": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -499,11 +500,11 @@ var _avatarskill_ = {
     },
     "121307": {
         "Pre": {
-            "Name": "掣空如虹",
+            "Name": "Heaven-Quelling Prismadrakon",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "强化",
-            "Desc": "使用秘技后进入持续<b>#2[f]</b>秒的【蟠跃】状态。【蟠跃】状态下使用攻击会快速向前移动一段距离并攻击接触到的敌人，在快速移动的过程中可抵挡敌人的所有攻击。【蟠跃】状态下主动攻击敌人进入战斗后，对敌方全体造成等同于丹恒•饮月<b>#3[p]</b>攻击力的虚数属性伤害，并使自身获得<b>#1[f]</b>个【逆鳞】。",
+            "Type": "Technique",
+            "Tag": "Enhance",
+            "Desc": "After using his Technique, Dan Heng • Imbibitor Lunae enters the Leaping Dragon state for <b>#2[f]</b> seconds. While in the Leaping Dragon state, using his attack enables him to move forward rapidly for a set distance, attacking all enemies he touches and blocking all incoming attacks. After entering combat via attacking enemies in the Leaping Dragon state, Dan Heng • Imbibitor Lunae deals Imaginary DMG equal to <b>#3[p]</b> of his ATK to all enemies, and gains <b>#1[f]</b> Squama Sacrosancta.",
             "Params": [
                 [
                     1.0,
@@ -524,11 +525,11 @@ var _avatarskill_ = {
     },
     "121309": {
         "Pre": {
-            "Name": "取消",
+            "Name": "Cancel",
             "MaxLevel": 1,
-            "Type": "战技",
-            "Tag": "取消",
-            "Desc": "取消强化。",
+            "Type": "Skill",
+            "Tag": "Cancel",
+            "Desc": "Cancel Enhancement",
             "Params": [
                 []
             ],
@@ -554,18 +555,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "伏辰",
-                "Desc": "战斗开始时，立即恢复<b><color style='color:#f29e38'>15.0</color></b>点能量。",
+                "Name": "Star Veil",
+                "Desc": "At the start of the battle, immediately regenerates <b><color style='color:#f29e38'>15.0</color></b> Energy.",
                 "Icon": "SkillIcon_1213_SkillTree1"
             },
             "Tree2": {
-                "Name": "修禹",
-                "Desc": "抵抗控制类负面状态的概率提高<b><color style='color:#f29e38'>35.0%</color></b>。",
+                "Name": "Aqua Reign",
+                "Desc": "Increases the chance to resist Crowd Control debuffs by <b><color style='color:#f29e38'>35.0%</color></b>.",
                 "Icon": "SkillIcon_1213_SkillTree2"
             },
             "Tree3": {
-                "Name": "起蛰",
-                "Desc": "对拥有虚数属性弱点的敌方目标造成伤害时，暴击伤害提高<b><color style='color:#f29e38'>24.0%</color></b>。",
+                "Name": "Jolt Anew",
+                "Desc": "When dealing DMG to enemy targets with Imaginary Weakness, CRIT DMG increases by <b><color style='color:#f29e38'>24.0%</color></b>.",
                 "Icon": "SkillIcon_1213_SkillTree3"
             }
         }
@@ -576,48 +577,48 @@ var _avatarrank_ = {
     "121301": {
         "Pre": {
             "Rank": 1,
-            "Name": "萦天",
-            "Desc": "使【亢心】的可叠加层数增加<b><color style='color:#f29e38'>4.0</color></b>层。且每段攻击额外获得1层【亢心】。",
+            "Name": "Tethered to Sky",
+            "Desc": "Increases the stackable Righteous Heart count by <b><color style='color:#f29e38'>4.0</color></b>, and gains 1 extra stack of Righteous Heart for each hit during an attack.",
             "Icon": "SkillIcon_1213_Rank1"
         }
     },
     "121302": {
         "Pre": {
             "Rank": 2,
-            "Name": "九斿",
-            "Desc": "施放终结技后丹恒•饮月行动提前<b><color style='color:#f29e38'>100%</color></b>，并且会额外获得1个【逆鳞】。",
+            "Name": "Imperium On Cloud Nine",
+            "Desc": "After using his Ultimate, Dan Heng • Imbibitor Lunae's action is Advanced Forward by <b><color style='color:#f29e38'>100%</color></b> and gains 1 extra Squama Sacrosancta.",
             "Icon": "SkillIcon_1213_Rank2"
         }
     },
     "121303": {
         "Pre": {
             "Rank": 3,
-            "Name": "云旂",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "Clothed in Clouds",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1213_BP"
         }
     },
     "121304": {
         "Pre": {
             "Rank": 4,
-            "Name": "嘲风",
-            "Desc": "【叱咤】的增益效果会持续到下一个自身回合结束。",
+            "Name": "Zephyr's Bliss",
+            "Desc": "The buff effect granted by Outroar lasts until the end of this character's next turn.",
             "Icon": "SkillIcon_1213_Rank4"
         }
     },
     "121305": {
         "Pre": {
             "Rank": 5,
-            "Name": "偃蹇",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "Fall is the Pride",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1213_Ultra"
         }
     },
     "121306": {
         "Pre": {
             "Rank": 6,
-            "Name": "见谯",
-            "Desc": "我方其他角色施放终结技后，丹恒•饮月下一次施放【盘拏耀跃】时虚数属性抗性穿透提高<b><color style='color:#f29e38'>20.0%</color></b>，该效果最多叠加<b><color style='color:#f29e38'>3.0</color></b>层。",
+            "Name": "Reign, Returned",
+            "Desc": "After any other ally uses their Ultimate, the Imaginary RES PEN of Dan Heng • Imbibitor Lunae's next Fulgurant Leap attack increases by <b><color style='color:#f29e38'>20.0%</color></b>. This effect can stack up to <b><color style='color:#f29e38'>3.0</color></b> time(s).",
             "Icon": "SkillIcon_1213_Rank6"
         }
     }

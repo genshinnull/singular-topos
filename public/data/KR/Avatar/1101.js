@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110101": {
         "Pre": {
-            "Name": "驭风的子弹",
+            "Name": "Windrider Bullet",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于布洛妮娅@<b>#1[p]</b>#攻击力的风属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Wind DMG equal to @<b>#1[p]</b># of Bronya's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110102": {
         "Pre": {
-            "Name": "作战再部署",
+            "Name": "Combat Redeployment",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "辅助",
-            "Desc": "解除指定我方单体的1个<u>负面效果</u>，并使该目标立即行动，造成的伤害提高@<b>#1[p]</b>#，持续<b>#3[f]</b>回合。<br>当对自身施放该技能时，无法触发立即行动效果。<br><br>@<b>负面效果</b>#<br>对战斗有负面效果的所有持续状态，若无特殊说明则可以被解除。",
+            "Type": "Skill",
+            "Tag": "Support",
+            "Desc": "Dispels a <u>debuff</u> from a single ally, allows them to immediately take action, and increases their DMG by @<b>#1[p]</b># for <b>#3[f]</b> turn(s).<br>When this Skill is used on Bronya herself, she cannot immediately take action again.<br><br>@<b>Debuff</b>#<br>Debuffs are negative status effects that render units weaker. Unless otherwise specified, debuffs can be dispelled.",
             "Params": [
                 [
                     0.33,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "110103": {
         "Pre": {
-            "Name": "贝洛伯格进行曲",
+            "Name": "The Belobog March",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "辅助",
-            "Desc": "使我方全体攻击力提高@<b>#1[p]</b>#，同时提高等同于布洛妮娅@<b>#2[p]</b>#暴击伤害+@<b>#3[p]</b>#的暴击伤害，持续<b>#4[f]</b>回合。",
+            "Type": "Ultimate",
+            "Tag": "Support",
+            "Desc": "Increases the ATK of all allies by @<b>#1[p]</b>#, and increases their CRIT DMG equal to @<b>#2[p]</b># of Bronya's CRIT DMG plus @<b>#3[p]</b># for <b>#4[f]</b> turn(s).",
             "Params": [
                 [
                     0.33,
@@ -259,6 +259,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -270,11 +271,11 @@ var _avatarskill_ = {
     },
     "110104": {
         "Pre": {
-            "Name": "先人一步",
+            "Name": "Leading the Way",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "强化",
-            "Desc": "施放普攻后，布洛妮娅的下一次<u>行动提前</u>@<b>#1[p]</b>#。<br><br>@<b>行动提前</b>#<br>使目标在下次行动前的等待间隔缩短。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "After using her Basic ATK, Bronya's next action will be <u>Advanced Forward</u> by @<b>#1[p]</b>#.<br><br>@<b>Action advanced</b>#<br>Reduces the target's waiting interval before the next action.",
             "Params": [
                 [
                     0.15
@@ -334,11 +335,11 @@ var _avatarskill_ = {
     },
     "110106": {
         "Pre": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -355,11 +356,11 @@ var _avatarskill_ = {
     },
     "110107": {
         "Pre": {
-            "Name": "在旗帜下",
+            "Name": "Banner of Command",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "辅助",
-            "Desc": "使用秘技后，下一次战斗开始时使我方全体攻击力提高<b>#1[p]</b>，持续<b>#2[f]</b>回合。",
+            "Type": "Technique",
+            "Tag": "Support",
+            "Desc": "After using Bronya's Technique, at the start of the next battle, all allies' ATK increases by <b>#1[p]</b> for <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     0.15,
@@ -388,18 +389,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "号令",
-                "Desc": "普攻的暴击率提高至<b><color style='color:#f29e38'>100%</color></b>。",
+                "Name": "Command",
+                "Desc": "The CRIT Rate for Basic ATK increases to <b><color style='color:#f29e38'>100%</color></b>.",
                 "Icon": "SkillIcon_1101_SkillTree1"
             },
             "Tree2": {
-                "Name": "阵地",
-                "Desc": "战斗开始时，我方全体的防御力提高<b><color style='color:#f29e38'>20.0%</color></b>，持续<b><color style='color:#f29e38'>2.0</color></b>回合。",
+                "Name": "Battlefield",
+                "Desc": "At the start of the battle, all allies' DEF increases by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
                 "Icon": "SkillIcon_1101_SkillTree2"
             },
             "Tree3": {
-                "Name": "军势",
-                "Desc": "布洛妮娅在场时，我方全体造成的伤害提高<b><color style='color:#f29e38'>10.0%</color></b>。",
+                "Name": "Military Might",
+                "Desc": "When Bronya is on the field, all allies deal <b><color style='color:#f29e38'>10.0%</color></b> more DMG.",
                 "Icon": "SkillIcon_1101_SkillTree3"
             }
         }
@@ -410,48 +411,48 @@ var _avatarrank_ = {
     "110101": {
         "Pre": {
             "Rank": 1,
-            "Name": "养精蓄锐",
-            "Desc": "施放战技时，有<b><color style='color:#f29e38'>50.0%</color></b>固定概率恢复1个战技点，该效果有1回合的触发冷却。",
+            "Name": "Hone Your Strength",
+            "Desc": "When using Skill, there is a <b><color style='color:#f29e38'>50.0%</color></b> fixed chance of recovering 1 Skill Point. This effect has a 1-turn cooldown.",
             "Icon": "SkillIcon_1101_Rank1"
         }
     },
     "110102": {
         "Pre": {
             "Rank": 2,
-            "Name": "快速行军",
-            "Desc": "施放战技时，被指定的我方目标在行动后速度提高<b><color style='color:#f29e38'>30.0%</color></b>，持续1回合。",
+            "Name": "Quick March",
+            "Desc": "When using Skill, the target ally's SPD increases by <b><color style='color:#f29e38'>30.0%</color></b> after taking action, lasting for 1 turn.",
             "Icon": "SkillIcon_1101_Rank2"
         }
     },
     "110103": {
         "Pre": {
             "Rank": 3,
-            "Name": "鼓炮齐鸣",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "Bombardment",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1101_Ultra"
         }
     },
     "110104": {
         "Pre": {
             "Rank": 4,
-            "Name": "攻其不备",
-            "Desc": "我方其他角色对弱点为风属性的敌方目标施放普攻后，布洛妮娅立即进行1次追加攻击，对该目标造成等同于普攻伤害<b><color style='color:#f29e38'>80.0%</color></b>的风属性伤害，该效果每回合可触发1次。",
+            "Name": "Take by Surprise",
+            "Desc": "After an ally other than Bronya uses Basic ATK on an enemy with Wind Weakness, Bronya immediately launches a follow-up attack on the target, dealing Wind DMG equal to <b><color style='color:#f29e38'>80.0%</color></b> of Bronya's Basic ATK DMG. This effect can only be triggered 1 time per turn.",
             "Icon": "SkillIcon_1101_Rank4"
         }
     },
     "110105": {
         "Pre": {
             "Rank": 5,
-            "Name": "所向克捷",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "Unstoppable",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1101_BP"
         }
     },
     "110106": {
         "Pre": {
             "Rank": 6,
-            "Name": "气贯长虹",
-            "Desc": "战技对指定我方目标造成的伤害提高效果的持续时间增加<b><color style='color:#f29e38'>1.0</color></b>回合。",
+            "Name": "Piercing Rainbow",
+            "Desc": "The duration of the DMG Boost effect placed by the Skill on the target ally increases by <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
             "Icon": "SkillIcon_1101_Rank6"
         }
     }

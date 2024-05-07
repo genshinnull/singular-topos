@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120601": {
         "Pre": {
-            "Name": "云骑剑经 • 素霓",
+            "Name": "Cloudfencer Art: Starshine",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于素裳@<b>#1[p]</b>#攻击力的物理属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Sushang's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120602": {
         "Pre": {
-            "Name": "云骑剑经 • 山倾",
+            "Name": "Cloudfencer Art: Mountainfall",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于素裳@<b>#1[p]</b>#攻击力的物理属性伤害。同时最后一击后有<b>#3[p]</b>概率发动【剑势】，对目标造成等同于素裳@<b>#2[p]</b>#攻击力的物理属性<u>附加伤害</u>。<br>若该目标处于<u>弱点击破状态</u>，则【剑势】必定发动。<br><br>@<b>附加伤害</b>#<br>使受击者额外受到1次伤害，本次伤害不视为造成了1次攻击。<br><br>@<b>弱点击破状态</b>#<br>当敌方目标的韧性被削减至0时进入的特殊状态，进入该状态的目标行动会被延后。",
+            "Type": "Skill",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Sushang's ATK to a single enemy. In addition, there is a <b>#3[p]</b> chance to trigger Sword Stance on the final hit, dealing <u>Additional</u> Physical DMG equal to @<b>#2[p]</b># of Sushang's ATK to the enemy.<br>If the enemy is inflicted with <u>Weakness Break</u>, Sword Stance is guaranteed to trigger.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.<br><br>@<b>Weakness Break State</b>#<br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.",
             "Params": [
                 [
                     1.05,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "120603": {
         "Pre": {
-            "Name": "太虚形蕴 • 烛夜",
+            "Name": "Shape of Taixu: Dawn Herald",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于素裳@<b>#1[p]</b>#攻击力的物理属性伤害，并使素裳立即行动。同时使其攻击力提高@<b>#4[p]</b>#，且施放战技时额外增加2次【剑势】的发动判定，持续<b>#2[f]</b>回合。<br>通过额外判定发动的【剑势】伤害为原伤害的<b>#3[p]</b>。",
+            "Type": "Ultimate",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Sushang's ATK to a single enemy target, and she immediately takes action again. In addition, Sushang's ATK increases by @<b>#4[p]</b># and using her Skill has 2 extra chances to trigger Sword Stance for <b>#2[f]</b> turn(s).<br>Sword Stance triggered from the extra chances deals <b>#3[p]</b> of the original DMG.",
             "Params": [
                 [
                     1.92,
@@ -244,6 +244,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 3.0,
@@ -255,11 +256,11 @@ var _avatarskill_ = {
     },
     "120604": {
         "Pre": {
-            "Name": "游刃若水",
+            "Name": "Dancing Blade",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "强化",
-            "Desc": "当场上有敌方目标的弱点被击破，素裳的速度提高@<b>#1[p]</b>#，持续<b>#2[f]</b>回合。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "When an enemy has their Weakness Broken on the field, Sushang's SPD increases by @<b>#1[p]</b># for <b>#2[f]</b> turn(s).",
             "Params": [
                 [
                     0.15,
@@ -334,11 +335,11 @@ var _avatarskill_ = {
     },
     "120606": {
         "Pre": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -355,11 +356,11 @@ var _avatarskill_ = {
     },
     "120607": {
         "Pre": {
-            "Name": "云骑剑经 • 叩阵",
+            "Name": "Cloudfencer Art: Warcry",
             "MaxLevel": 1,
-            "Type": "秘技",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "立即攻击敌人，进入战斗后对敌方全体造成等同于素裳<b>#1[p]</b>攻击力的物理属性伤害。",
+            "Desc": "Immediately attacks the enemy. Upon entering battle, Sushang deals Physical DMG equal to <b>#1[p]</b> of her ATK to all enemies.",
             "Params": [
                 [
                     0.8
@@ -387,18 +388,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "赤子",
-                "Desc": "若当前生命值百分比小于等于<b><color style='color:#f29e38'>50.0%</color></b>，则被敌方目标攻击的概率降低。",
+                "Name": "Guileless",
+                "Desc": "When current HP percentage is <b><color style='color:#f29e38'>50.0%</color></b> or lower, reduces the chance of being attacked by enemies.",
                 "Icon": "SkillIcon_1206_SkillTree1"
             },
             "Tree2": {
-                "Name": "逐寇",
-                "Desc": "每发动1次【剑势】，【剑势】造成的伤害提高<b><color style='color:#f29e38'>2.5%</color></b>，该效果最多叠加<b><color style='color:#f29e38'>10.0</color></b>层。",
+                "Name": "Riposte",
+                "Desc": "For every Sword Stance triggered, the DMG dealt by Sword Stance increases by <b><color style='color:#f29e38'>2.5%</color></b>. Stacks up to <b><color style='color:#f29e38'>10.0</color></b> time(s).",
                 "Icon": "SkillIcon_1206_SkillTree2"
             },
             "Tree3": {
-                "Name": "破敌",
-                "Desc": "施放普攻或战技后，若场上有敌方目标处于弱点击破状态，则素裳的行动提前<b><color style='color:#f29e38'>15.0%</color></b>。",
+                "Name": "Vanquisher",
+                "Desc": "After using Basic ATK or Skill, if there are enemies on the field with Weakness Break, Sushang's action is Advanced Forward by <b><color style='color:#f29e38'>15.0%</color></b>.",
                 "Icon": "SkillIcon_1206_SkillTree3"
             }
         }
@@ -409,48 +410,48 @@ var _avatarrank_ = {
     "120601": {
         "Pre": {
             "Rank": 1,
-            "Name": "游刃有余",
-            "Desc": "对陷入弱点击破状态的敌方目标施放战技后，恢复1个战技点。",
+            "Name": "Cut With Ease",
+            "Desc": "After using Skill against a Weakness Broken enemy, regenerates 1 Skill Point.",
             "Icon": "SkillIcon_1206_Rank1"
         }
     },
     "120602": {
         "Pre": {
             "Rank": 2,
-            "Name": "其身百炼",
-            "Desc": "触发【剑势】后，素裳受到的伤害降低<b><color style='color:#f29e38'>20.0%</color></b>，持续1回合。",
+            "Name": "Refine in Toil",
+            "Desc": "After Sword Stance is triggered, the DMG taken by Sushang is reduced by <b><color style='color:#f29e38'>20.0%</color></b> for 1 turn.",
             "Icon": "SkillIcon_1206_Rank2"
         }
     },
     "120603": {
         "Pre": {
             "Rank": 3,
-            "Name": "传古剑流",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "Rise From Fame",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1206_Ultra"
         }
     },
     "120604": {
         "Pre": {
             "Rank": 4,
-            "Name": "其心百辟",
-            "Desc": "素裳的击破特攻提高<b><color style='color:#f29e38'>40.0%</color></b>。",
+            "Name": "Cleave With Heart",
+            "Desc": "Sushang's Break Effect increases by <b><color style='color:#f29e38'>40.0%</color></b>.",
             "Icon": "SkillIcon_1206_Rank4"
         }
     },
     "120605": {
         "Pre": {
             "Rank": 5,
-            "Name": "太虚神意",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "Prevail via Taixu",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1206_BP"
         }
     },
     "120606": {
         "Pre": {
             "Rank": 6,
-            "Name": "上善若水",
-            "Desc": "天赋的加速效果可以叠加，最多叠加2层，且进入战斗后素裳立即获得1层天赋的加速效果。",
+            "Name": "Dwell Like Water",
+            "Desc": "Talent's SPD Boost is stackable and can stack up to 2 times. Additionally, after entering battle, Sushang immediately gains 1 stack of her Talent's SPD Boost.",
             "Icon": "SkillIcon_1206_Rank6"
         }
     }

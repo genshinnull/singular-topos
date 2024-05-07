@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110901": {
         "Pre": {
-            "Name": "喂！小心火烛",
+            "Name": "Hehe! Don't Get Burned!",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于虎克@<b>#1[p]</b>#攻击力的火属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Hook's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110902": {
         "Pre": {
-            "Name": "嘿！记得虎克吗",
+            "Name": "Hey! Remember Hook?",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于虎克@<b>#1[p]</b>#攻击力的火属性伤害，同时有<b>#2[p]</b>的<u>基础概率</u>使其陷入灼烧状态，持续<b>#3[f]</b>回合。<br>灼烧状态下，敌方目标每回合开始时受到等同于虎克@<b>#4[p]</b>#攻击力的火属性持续伤害。",
+            "Type": "Skill",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Hook's ATK to a single enemy. In addition, there is a <b>#2[p]</b> <u>base chance</u> to inflict Burn for <b>#3[f]</b> turn(s).<br>When afflicted with Burn, enemies will take Fire DoT equal to @<b>#4[p]</b># of Hook's ATK at the beginning of each turn.",
             "Params": [
                 [
                     1.2,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "110903": {
         "Pre": {
-            "Name": "轰！飞来焰火",
+            "Name": "Boom! Here Comes the Fire!",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于虎克@<b>#1[p]</b>#攻击力的火属性伤害。<br>施放终结技后，下一次施放的战技得到强化，强化后的战技能够同时对指定敌方单体及其相邻目标造成伤害。",
+            "Type": "Ultimate",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Hook's ATK to a single enemy.<br>After using Ultimate, the next Skill to be used is Enhanced, which deals DMG to a single enemy and enemies adjacent to it.",
             "Params": [
                 [
                     2.4
@@ -214,6 +214,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 3.0,
@@ -225,11 +226,11 @@ var _avatarskill_ = {
     },
     "110904": {
         "Pre": {
-            "Name": "哈！火上浇油",
+            "Name": "Ha! Oil to the Flames!",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "强化",
-            "Desc": "攻击处于灼烧状态的敌方目标时，追加1次等同于虎克@<b>#1[p]</b>#攻击力的火属性<u>附加伤害</u>，并额外恢复<b>#2[f]</b>点能量。<br><br>@<b>附加伤害</b>#<br>使受击者额外受到1次伤害，本次伤害不视为造成了1次攻击。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "When attacking a target afflicted with Burn, deals <u>Additional</u> Fire DMG equal to @<b>#1[p]</b># of Hook's ATK and regenerates <b>#2[f]</b> extra Energy.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
             "Params": [
                 [
                     0.5,
@@ -304,11 +305,11 @@ var _avatarskill_ = {
     },
     "110906": {
         "Pre": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -325,11 +326,11 @@ var _avatarskill_ = {
     },
     "110907": {
         "Pre": {
-            "Name": "哎！瞧这一团糟",
+            "Name": "Ack! Look at This Mess!",
             "MaxLevel": 1,
-            "Type": "秘技",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "立即攻击敌人，进入战斗后对敌方随机单体造成等同于虎克<b>#4[p]</b>攻击力的火属性伤害，同时有<b>#1[p]</b>的<u>基础概率</u>使敌方每个单体目标陷入灼烧状态，持续<b>#3[f]</b>回合。<br>灼烧状态下，敌方目标每回合开始时受到等同于虎克<b>#2[p]</b>攻击力的火属性持续伤害。",
+            "Desc": "Immediately attacks the enemy. Upon entering battle, Hook deals Fire DMG equal to <b>#4[p]</b> of her ATK to a random enemy. In addition, there is a <b>#1[p]</b> <u>base chance</u> to inflict Burn on every enemy for <b>#3[f]</b> turn(s).<br>When afflicted with Burn, enemies will take Fire DoT equal to <b>#2[p]</b> of Hook's ATK at the beginning of each turn.",
             "Params": [
                 [
                     1.0,
@@ -351,11 +352,11 @@ var _avatarskill_ = {
     },
     "110909": {
         "Pre": {
-            "Name": "嘿！记得虎克吗",
+            "Name": "Hey! Remember Hook?",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "扩散",
-            "Desc": "对指定敌方单体造成等同于虎克@<b>#1[p]</b>#攻击力的火属性伤害，同时有<b>#2[p]</b>的<u>基础概率</u>使其陷入灼烧状态，持续<b>#3[f]</b>回合。此外对其相邻目标造成等同于虎克@<b>#5[p]</b>#攻击力的火属性伤害。<br>灼烧状态下，敌方目标每回合开始时受到等同于虎克@<b>#4[p]</b>#攻击力的火属性持续伤害。",
+            "Type": "Skill",
+            "Tag": "Blast",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Hook's ATK to a single enemy, with a <b>#2[p]</b> <u>base chance</u> to Burn them for <b>#3[f]</b> turn(s). Additionally, deals Fire DMG equal to @<b>#5[p]</b># of Hook's ATK to enemies adjacent to it.<br>When afflicted with Burn, enemies will take Fire DoT equal to @<b>#4[p]</b># of Hook's ATK at the beginning of each turn.",
             "Params": [
                 [
                     1.4,
@@ -485,18 +486,18 @@ var _avatarskilltree_ = {
                 "CriticalDamageBase": 0.133
             },
             "Tree1": {
-                "Name": "童真",
-                "Desc": "触发天赋时，回复等同于虎克生命上限<b><color style='color:#f29e38'>5.0%</color></b>的生命值。",
+                "Name": "Innocence",
+                "Desc": "Hook restores HP equal to <b><color style='color:#f29e38'>5.0%</color></b> of her Max HP whenever her Talent is triggered.",
                 "Icon": "SkillIcon_1109_SkillTree1"
             },
             "Tree2": {
-                "Name": "无邪",
-                "Desc": "抵抗控制类负面状态的概率提高<b><color style='color:#f29e38'>35.0%</color></b>。",
+                "Name": "Naivete",
+                "Desc": "The chance to resist Crowd Control Debuffs increases by <b><color style='color:#f29e38'>35.0%</color></b>.",
                 "Icon": "SkillIcon_1109_SkillTree2"
             },
             "Tree3": {
-                "Name": "玩火",
-                "Desc": "施放终结技后，虎克的行动提前<b><color style='color:#f29e38'>20.0%</color></b>并额外恢复<b><color style='color:#f29e38'>5.0</color></b>点能量。",
+                "Name": "Playing With Fire",
+                "Desc": "When using her Ultimate, Hook has her action Advanced Forward by <b><color style='color:#f29e38'>20.0%</color></b> and Hook additionally regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy.",
                 "Icon": "SkillIcon_1109_SkillTree3"
             }
         }
@@ -507,48 +508,48 @@ var _avatarrank_ = {
     "110901": {
         "Pre": {
             "Rank": 1,
-            "Name": "早睡早起很健康",
-            "Desc": "战技强化后造成的伤害提高<b><color style='color:#f29e38'>20.0%</color></b>。",
+            "Name": "Early to Bed, Early to Rise",
+            "Desc": "Enhanced Skill deals <b><color style='color:#f29e38'>20.0%</color></b> increased DMG.",
             "Icon": "SkillIcon_1109_Rank1"
         }
     },
     "110902": {
         "Pre": {
             "Rank": 2,
-            "Name": "吃好喝好长身体",
-            "Desc": "战技使敌方目标陷入的灼烧状态持续时间增加<b><color style='color:#f29e38'>1.0</color></b>回合。",
+            "Name": "Happy Tummy, Happy Body",
+            "Desc": "Extends the duration of Burn caused by Skill by <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
             "Icon": "SkillIcon_1109_Rank2"
         }
     },
     "110903": {
         "Pre": {
             "Rank": 3,
-            "Name": "不挑不选全都要",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "Don't Be Picky, Nothing's Icky",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1109_BP"
         }
     },
     "110904": {
         "Pre": {
             "Rank": 4,
-            "Name": "稀里糊涂没关系",
-            "Desc": "触发天赋时，有<b><color style='color:#f29e38'>100.0%</color></b>基础概率使指定敌方目标的相邻目标也陷入等同于战技的灼烧状态。",
+            "Name": "It's Okay to Not Know",
+            "Desc": "When Talent is triggered, there is a <b><color style='color:#f29e38'>100.0%</color></b> base chance to Burn enemies adjacent to the target enemy, equivalent to that of Skill.",
             "Icon": "SkillIcon_1109_Rank4"
         }
     },
     "110905": {
         "Pre": {
             "Rank": 5,
-            "Name": "好事留名鼹鼠党",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "Let the Moles' Deeds Be Known",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1109_Ultra"
         }
     },
     "110906": {
         "Pre": {
             "Rank": 6,
-            "Name": "随时准备打坏人",
-            "Desc": "虎克对灼烧状态下的敌方目标造成的伤害提高<b><color style='color:#f29e38'>20.0%</color></b>。",
+            "Name": "Always Ready to Punch and Kick",
+            "Desc": "Hook deals <b><color style='color:#f29e38'>20.0%</color></b> more DMG to enemies afflicted with Burn.",
             "Icon": "SkillIcon_1109_Rank6"
         }
     }

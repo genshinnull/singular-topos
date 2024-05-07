@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "800201": {
         "Pre": {
-            "Name": "再见安打",
+            "Name": "Farewell Hit",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于开拓者@<b>#1[p]</b>#攻击力的物理属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of the Trailblazer's ATK to a single enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "800202": {
         "Pre": {
-            "Name": "安息全垒打",
+            "Name": "RIP Home Run",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "扩散",
-            "Desc": "对指定敌方单体及其相邻目标造成等同于开拓者@<b>#1[p]</b>#攻击力的物理属性伤害。",
+            "Type": "Skill",
+            "Tag": "Blast",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of the Trailblazer's ATK to a single enemy and enemies adjacent to it.",
             "Params": [
                 [
                     0.625
@@ -115,11 +115,11 @@ var _avatarskill_ = {
     },
     "800203": {
         "Pre": {
-            "Name": "星尘王牌",
+            "Name": "Stardust Ace",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "强化",
-            "Desc": "在两种攻击模式中选择其一挥出全力一击。<br>【全胜•再见安打】：对指定敌方单体造成等同于开拓者@<b>#1[p]</b>#攻击力的物理属性伤害。<br>【全胜•安息全垒打】：对指定敌方单体造成等同于开拓者@<b>#2[p]</b>#攻击力的物理属性伤害，并对其相邻目标造成等同于开拓者@<b>#3[p]</b>#攻击力的物理属性伤害。",
+            "Type": "Ultimate",
+            "Tag": "Enhance",
+            "Desc": "Choose between two attack modes to deliver a full strike.<br>Blowout: Farewell Hit deals Physical DMG equal to @<b>#1[p]</b># of the Trailblazer's ATK to a single enemy.<br>Blowout: RIP Home Run deals Physical DMG equal to @<b>#2[p]</b># of the Trailblazer's ATK to a single enemy, and Physical DMG equal to @<b>#3[p]</b># of the Trailblazer's ATK to enemies adjacent to it.",
             "Params": [
                 [
                     3.0,
@@ -199,6 +199,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -210,11 +211,11 @@ var _avatarskill_ = {
     },
     "800204": {
         "Pre": {
-            "Name": "牵制盗垒",
+            "Name": "Perfect Pickoff",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "强化",
-            "Desc": "每次击破敌方目标的弱点后，攻击力提高@<b>#1[p]</b>#，该效果最多叠加<b>#2[f]</b>层。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "Each time after this character inflicts Weakness Break on an enemy, ATK increases by @<b>#1[p]</b>#. This effect stacks up to <b>#2[f]</b> time(s).",
             "Params": [
                 [
                     0.1,
@@ -289,11 +290,11 @@ var _avatarskill_ = {
     },
     "800206": {
         "Pre": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -310,11 +311,11 @@ var _avatarskill_ = {
     },
     "800207": {
         "Pre": {
-            "Name": "不灭三振",
+            "Name": "Immortal Third Strike",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "回复",
-            "Desc": "使用秘技后立即为我方全体回复等同于各自生命上限<b>#1[p]</b>的生命值。",
+            "Type": "Technique",
+            "Tag": "Restore",
+            "Desc": "Immediately heals all allies for <b>#1[p]</b> of their respective Max HP after using this Technique.",
             "Params": [
                 [
                     0.15
@@ -333,11 +334,11 @@ var _avatarskill_ = {
     },
     "800208": {
         "Pre": {
-            "Name": "全胜•再见安打",
+            "Name": "Blowout: Farewell Hit",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于开拓者@<b>#1[p]</b>#攻击力的物理属性伤害。",
+            "Type": "Ultimate",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of the Trailblazer's ATK to a single enemy.",
             "Params": [
                 [
                     3.0
@@ -387,6 +388,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 3.0,
@@ -398,11 +400,11 @@ var _avatarskill_ = {
     },
     "800209": {
         "Pre": {
-            "Name": "全胜•安息全垒打",
+            "Name": "Blowout: RIP Home Run",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "扩散",
-            "Desc": "对指定敌方单体造成等同于开拓者@<b>#1[p]</b>#攻击力的物理属性伤害，同时对其相邻目标造成等同于开拓者@<b>#2[p]</b>#攻击力的物理属性伤害。",
+            "Type": "Ultimate",
+            "Tag": "Blast",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Trailblazer's ATK to a single enemy and Physical DMG equal to @<b>#2[p]</b># of Trailblazer's ATK to enemies adjacent to it.",
             "Params": [
                 [
                     1.8,
@@ -467,6 +469,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 120.0,
             "AttackType": "Ultra",
             "Stance": [
                 2.0,
@@ -487,18 +490,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "蓄势",
-                "Desc": "战斗开始时，立刻恢复<b><color style='color:#f29e38'>15.0</color></b>点能量。",
+                "Name": "Ready for Battle",
+                "Desc": "At the start of the battle, immediately regenerates <b><color style='color:#f29e38'>15.0</color></b> Energy.",
                 "Icon": "SkillIcon_8001_SkillTree1"
             },
             "Tree2": {
-                "Name": "坚韧",
-                "Desc": "天赋的效果每层同时使开拓者的防御力提高<b><color style='color:#f29e38'>10.0%</color></b>。",
+                "Name": "Perseverance",
+                "Desc": "Each Talent stack increases the Trailblazer's DEF by <b><color style='color:#f29e38'>10.0%</color></b>.",
                 "Icon": "SkillIcon_8001_SkillTree2"
             },
             "Tree3": {
-                "Name": "斗志",
-                "Desc": "施放战技或终结技【全胜•安息全垒打】时，对指定敌方目标造成的伤害提高<b><color style='color:#f29e38'>25.0%</color></b>。",
+                "Name": "Fighting Will",
+                "Desc": "When using Skill or Ultimate \"Blowout: RIP Home Run,\" DMG dealt to the target enemy is increased by <b><color style='color:#f29e38'>25.0%</color></b>.",
                 "Icon": "SkillIcon_8001_SkillTree3"
             }
         }
@@ -509,48 +512,48 @@ var _avatarrank_ = {
     "800201": {
         "Pre": {
             "Rank": 1,
-            "Name": "坠临万界的星芒",
-            "Desc": "施放终结技消灭敌方目标时，开拓者额外恢复<b><color style='color:#f29e38'>10.0</color></b>点能量，该效果每次攻击只能触发1次。",
+            "Name": "A Falling Star",
+            "Desc": "When enemies are defeated due to the Trailblazer's Ultimate, the Trailblazer regenerates <b><color style='color:#f29e38'>10.0</color></b> extra Energy. This effect can only be triggered once per attack.",
             "Icon": "SkillIcon_8001_Rank1"
         }
     },
     "800202": {
         "Pre": {
             "Rank": 2,
-            "Name": "因缘假合的人身",
-            "Desc": "施放攻击后，若击中的敌方目标弱点为物理属性，则回复等同于开拓者<b><color style='color:#f29e38'>5.0%</color></b>攻击力的生命值。",
+            "Name": "An Unwilling Host",
+            "Desc": "Attacking enemies with Physical Weakness restores the Trailblazer's HP equal to <b><color style='color:#f29e38'>5.0%</color></b> of the Trailblazer's ATK.",
             "Icon": "SkillIcon_8001_Rank2"
         }
     },
     "800203": {
         "Pre": {
             "Rank": 3,
-            "Name": "揭示前路的言灵",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "A Leading Whisper",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_8001_BP"
         }
     },
     "800204": {
         "Pre": {
             "Rank": 4,
-            "Name": "凝眸毁灭的瞬间",
-            "Desc": "击中处于弱点击破状态的敌方目标时，暴击率提高<b><color style='color:#f29e38'>25.0%</color></b>。",
+            "Name": "A Destructing Glance",
+            "Desc": "When attacking an enemy with Weakness Break, CRIT Rate is increased by <b><color style='color:#f29e38'>25.0%</color></b>.",
             "Icon": "SkillIcon_8001_Rank4"
         }
     },
     "800205": {
         "Pre": {
             "Rank": 5,
-            "Name": "劫余重生的希望",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "A Surviving Hope",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_8001_Ultra"
         }
     },
     "800206": {
         "Pre": {
             "Rank": 6,
-            "Name": "拓宇行天的意志",
-            "Desc": "开拓者消灭敌方目标时，也会触发天赋。",
+            "Name": "A Trailblazing Will",
+            "Desc": "The Trailblazer's Talent is also triggered when they defeat an enemy.",
             "Icon": "SkillIcon_8001_Rank6"
         }
     }

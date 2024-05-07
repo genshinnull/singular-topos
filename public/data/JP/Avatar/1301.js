@@ -183,11 +183,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_Normal"
         },
         "Live": {
-            "Name": "持ち込み料",
+            "Name": "Corkage Fee",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体にギャラガーの攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与える。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to @ <b>#1[p]</b> # of Gallagher's ATK to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -482,11 +482,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_Normal02"
         },
         "Live": {
-            "Name": "極上の泡立ち",
+            "Name": "Nectar Blitz",
             "MaxLevel": 9,
-            "Type": "通常攻撃",
-            "Tag": "単体攻撃",
-            "Desc": "指定した敵単体にギャラガーの攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与える。その敵の攻撃力-@ <b>#2[p]</b> #、 <b>#3[f]</b> ターン継続。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to @ <b>#1[p]</b> # of Gallagher's ATK to a single target enemy. Reduces the target's ATK by @ <b>#2[p]</b> #, lasting for  <b>#3[f]</b>  turn(s).",
             "Params": [
                 [
                     1.25,
@@ -799,11 +799,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_BP"
         },
         "Live": {
-            "Name": "特製ドリンク",
+            "Name": "Special Brew",
             "MaxLevel": 15,
-            "Type": "戦闘スキル",
-            "Tag": "回復",
-            "Desc": "指定した味方単体のHPを@ <b>#1[f]</b> #回復する。",
+            "Type": "Skill",
+            "Tag": "Restore",
+            "Desc": "Immediately heals a target ally for @ <b>#1[f]</b> # HP.",
             "Params": [
                 [
                     200.0
@@ -1180,11 +1180,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_Ultra"
         },
         "Live": {
-            "Name": "シャンパン・マナー",
+            "Name": "Champagne Etiquette",
             "MaxLevel": 15,
-            "Type": "必殺技",
-            "Tag": "全体攻撃",
-            "Desc": "敵全体を「酩酊」状態にする、 <b>#2[f]</b> ターン継続。敵全体にギャラガーの攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与え、次の通常攻撃を「極上の泡立ち」に強化する。",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Inflicts Besotted on all enemies, lasting for  <b>#2[f]</b>  turn(s). At the same time, deals Fire DMG equal to @ <b>#1[p]</b> # of Gallagher's ATK to all enemies, and enhances his next Basic ATK to Nectar Blitz.",
             "Params": [
                 [
                     0.75,
@@ -1249,6 +1249,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 110.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -1568,11 +1569,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_Passive"
         },
         "Live": {
-            "Name": "飲み比べ",
+            "Name": "Tipsy Tussle",
             "MaxLevel": 15,
-            "Type": "天賦",
-            "Tag": "回復",
-            "Desc": "「酩酊」状態の敵が受ける<u>弱点撃破ダメージ</u>+@ <b>#1[p]</b> #。「酩酊」状態の敵が味方の攻撃を受けるたびに、攻撃者のHPを@ <b>#2[f]</b> #回復する。<br><br>@<b>弱点撃破ダメージ</b>#<br>撃破特効、ターゲットの最大靭性またはキャラクターのレベルが高いほど、与える弱点撃破ダメージがアップする。<br>弱点撃破ダメージは会心が発生せず、ダメージアップ系効果の影響を受けない。",
+            "Type": "Talent",
+            "Tag": "Restore",
+            "Desc": "The Besotted state makes targets receive @ <b>#1[p]</b> # more <u>Break DMG</u>. Every time a Besotted target gets attacked by an ally, the attacking ally's HP is restored by @ <b>#2[f]</b> #.<br><br>@<b>Break DMG</b>#<br>Break DMG increases with higher Break Effect, higher target max Toughness, and higher character levels.<br>Break DMG cannot CRIT Hit and is not affected by DMG Boost effects.",
             "Params": [
                 [
                     0.06,
@@ -1723,11 +1724,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_Normal"
         },
         "Live": {
-            "Name": "攻撃",
+            "Name": "Attack",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -1832,11 +1833,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1301_Maze"
         },
         "Live": {
-            "Name": "ヴィンテージ開封",
+            "Name": "Artisan Elixir",
             "MaxLevel": 1,
-            "Type": "秘技",
+            "Type": "Technique",
             "Tag": "",
-            "Desc": "敵を攻撃。戦闘に入った後、敵全体を「酩酊」状態にする、 <b>#1[f]</b> ターン継続。敵全体にギャラガーの攻撃力 <b>#2[p]</b> 分の炎属性ダメージを与える。",
+            "Desc": "Immediately attacks the enemy. Upon entering battle, inflicts Besotted on all enemies, lasting for  <b>#1[f]</b>  turn(s). And deals Fire DMG equal to  <b>#2[p]</b>  of Gallagher's ATK to all enemies.",
             "Params": [
                 [
                     2.0,
@@ -1953,18 +1954,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.18
             },
             "Tree1": {
-                "Name": "新レシピ",
-                "Desc": "自身の治癒量が、撃破特効 <b><color style='color:#f29e38'>50.0%</color></b> 分アップする。最大で治癒量+ <b><color style='color:#f29e38'>75.0%</color></b> 。",
+                "Name": "Novel Concoction",
+                "Desc": "Increases this unit's Outgoing Healing by an amount equal to  <b><color style='color:#f29e38'>50.0%</color></b>  of Break Effect, up to a maximum Outgoing Healing increase of  <b><color style='color:#f29e38'>75.0%</color></b> .",
                 "Icon": "SkillIcon_1301_SkillTree1"
             },
             "Tree2": {
-                "Name": "天然酵母",
-                "Desc": "必殺技を発動した後、自身の行動順を <b><color style='color:#f29e38'>100%</color></b> 早める。",
+                "Name": "Organic Yeast",
+                "Desc": "After using the Ultimate, immediately Advances Forward this unit's Action by  <b><color style='color:#f29e38'>100%</color></b> .",
                 "Icon": "SkillIcon_1301_SkillTree2"
             },
             "Tree3": {
-                "Name": "乾杯！",
-                "Desc": "ギャラガーが「極上の泡立ち」で「酩酊」状態の敵を攻撃する時、その回の天賦によるHP回復効果は自身以外の味方にも有効になる。",
+                "Name": "Bottoms Up",
+                "Desc": "When Gallagher uses Nectar Blitz to attack Besotted enemies, the HP Restore effect of his Talent will also apply to other allies for this time.",
                 "Icon": "SkillIcon_1301_SkillTree3"
             }
         }
@@ -1999,8 +2000,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 1,
-            "Name": "ソルティ・ドッグ",
-            "Desc": "戦闘に入った後、ギャラガーはEPを <b><color style='color:#f29e38'>20.0</color></b> 回復する。同時にギャラガーの効果抵抗+ <b><color style='color:#f29e38'>50.0%</color></b> 。",
+            "Name": "Salty Dog",
+            "Desc": "When entering the battle, Gallagher regenerates  <b><color style='color:#f29e38'>20.0</color></b>  Energy and increases Effect RES by  <b><color style='color:#f29e38'>50.0%</color></b> .",
             "Icon": "SkillIcon_1301_Rank1"
         }
     },
@@ -2031,8 +2032,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 2,
-            "Name": "レオ・ザ・ライオン",
-            "Desc": "戦闘スキルを発動した時、指定した味方単体のデバフを <b><color style='color:#f29e38'>1.0</color></b> つ解除し、その味方の効果抵抗+ <b><color style='color:#f29e38'>30.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
+            "Name": "Lion's Tail",
+            "Desc": "When using the Skill, removes  <b><color style='color:#f29e38'>1.0</color></b>  debuff(s) from the target ally. At the same time, increases their Effect RES by  <b><color style='color:#f29e38'>30.0%</color></b> , lasting for  <b><color style='color:#f29e38'>2.0</color></b>  turn(s).",
             "Icon": "SkillIcon_1301_Rank2"
         }
     },
@@ -2063,8 +2064,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 3,
-            "Name": "コープス・リバイバー",
-            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
+            "Name": "Corpse Reviver",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
             "Icon": "SkillIcon_1301_BP"
         }
     },
@@ -2095,8 +2096,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 4,
-            "Name": "ラスト・ワード",
-            "Desc": "ギャラガーの必殺技が付与する「酩酊」状態の継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。",
+            "Name": "Last Word",
+            "Desc": "Extends the duration of the Besotted state inflicted by Gallagher's Ultimate by  <b><color style='color:#f29e38'>1.0</color></b>  turn(s).",
             "Icon": "SkillIcon_1301_Rank4"
         }
     },
@@ -2127,8 +2128,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 5,
-            "Name": "デス・イン・ジ・<br>アフタヌーン",
-            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
+            "Name": "Death in the Afternoon",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
             "Icon": "SkillIcon_1301_Ultra"
         }
     },
@@ -2159,8 +2160,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 6,
-            "Name": "ブラッド・アンド・<br>サンド",
-            "Desc": "ギャラガーの撃破特効+ <b><color style='color:#f29e38'>20.0%</color></b> 、弱点撃破効率+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
+            "Name": "Blood and Sand",
+            "Desc": "Increases Gallagher's Break Effect by  <b><color style='color:#f29e38'>20.0%</color></b>  and Weakness Break Efficiency by  <b><color style='color:#f29e38'>20.0%</color></b> .",
             "Icon": "SkillIcon_1301_Rank6"
         }
     }

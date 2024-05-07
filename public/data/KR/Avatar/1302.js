@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "130201": {
         "Pre": {
-            "Name": "芬芳一现",
+            "Name": "Fleeting Fragrance",
             "MaxLevel": 9,
-            "Type": "普攻",
-            "Tag": "单攻",
-            "Desc": "对指定敌方单体造成等同于银枝@<b>#1[p]</b>#攻击力的物理属性伤害。",
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Argenti's ATK to a single target enemy.",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "130202": {
         "Pre": {
-            "Name": "公正，此处盛放",
+            "Name": "Justice, Hereby Blooms",
             "MaxLevel": 15,
-            "Type": "战技",
-            "Tag": "群攻",
-            "Desc": "对敌方全体造成等同于银枝@<b>#1[p]</b>#攻击力的物理属性伤害。",
+            "Type": "Skill",
+            "Tag": "AoE",
+            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Argenti's ATK to all enemies.",
             "Params": [
                 [
                     0.6
@@ -115,11 +115,11 @@ var _avatarskill_ = {
     },
     "130203": {
         "Pre": {
-            "Name": "驻于花庭，赐与尽美",
+            "Name": "For In This Garden, Supreme Beauty Bestows",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "群攻",
-            "Desc": "消耗<b>#2[f]</b>点能量，对敌方全体造成等同于银枝@<b>#1[p]</b>#攻击力的物理属性伤害。",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Consumes <b>#2[f]</b> Energy and deals Physical DMG equal to @<b>#1[p]</b># of Argenti's ATK to all enemies.",
             "Params": [
                 [
                     0.96,
@@ -184,6 +184,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 90.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -195,11 +196,11 @@ var _avatarskill_ = {
     },
     "130204": {
         "Pre": {
-            "Name": "崇高的客体",
+            "Name": "Sublime Object",
             "MaxLevel": 15,
-            "Type": "天赋",
-            "Tag": "强化",
-            "Desc": "施放普攻、战技、终结技时，每击中1个敌方目标，为银枝恢复<b>#1[f]</b>点能量并获得1层【升格】，使银枝暴击率提高@<b>#2[p]</b>#，该效果最多叠加<b>#3[f]</b>层。",
+            "Type": "Talent",
+            "Tag": "Enhance",
+            "Desc": "For every enemy hit when Argenti uses his Basic Attack, Skill, or Ultimate, regenerates Argenti's Energy by <b>#1[f]</b>, and grants him a stack of Apotheosis, increasing his CRIT Rate by @<b>#2[p]</b>#. This effect can stack up to <b>#3[f]</b> time(s).",
             "Params": [
                 [
                     3.0,
@@ -289,11 +290,11 @@ var _avatarskill_ = {
     },
     "130206": {
         "Pre": {
-            "Name": "攻击",
+            "Name": "Attack",
             "MaxLevel": 1,
-            "Type": "dev_连携",
+            "Type": "",
             "Tag": "",
-            "Desc": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
             "Params": [
                 []
             ],
@@ -310,11 +311,11 @@ var _avatarskill_ = {
     },
     "130207": {
         "Pre": {
-            "Name": "纯粹高洁宣言",
+            "Name": "Manifesto of Purest Virtue",
             "MaxLevel": 1,
-            "Type": "秘技",
-            "Tag": "妨害",
-            "Desc": "使用秘技后使一定区域内的敌人陷入<b>#1[f]</b>秒的晕眩状态，晕眩状态下敌人不会主动攻击我方目标。<br>若主动攻击陷入晕眩状态的敌人，进入战斗时，对敌方全体造成等同于银枝<b>#2[p]</b>攻击力的物理属性伤害，并使银枝恢复<b>#3[f]</b>点能量。",
+            "Type": "Technique",
+            "Tag": "Impair",
+            "Desc": "After using the Technique, enemies in a set area are inflicted with Daze for <b>#1[f]</b> second(s). Dazed enemies will not actively attack the team.<br>When attacking a Dazed enemy to enter combat, deals Physical DMG to all enemies equal to <b>#2[p]</b> of Argenti's ATK and regenerates his Energy by <b>#3[f]</b>.",
             "Params": [
                 [
                     10.0,
@@ -335,11 +336,11 @@ var _avatarskill_ = {
     },
     "130214": {
         "Pre": {
-            "Name": "驻「我」华庭，授予至勋",
+            "Name": "Merit Bestowed in \"My\" Garden",
             "MaxLevel": 15,
-            "Type": "终结技",
-            "Tag": "群攻",
-            "Desc": "消耗<b>#4[f]</b>点能量，对敌方全体造成等同于银枝@<b>#1[p]</b>#攻击力的物理属性伤害，并额外造成<b>#2[f]</b>次伤害，每次伤害对敌方随机单体造成等同于银枝@<b>#3[p]</b>#攻击力的物理属性伤害。",
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Consumes <b>#4[f]</b> Energy and deals Physical DMG equal to @<b>#1[p]</b># of Argenti's ATK to all enemies. And further deals DMG for <b>#2[f]</b> extra time(s), with each time dealing Physical DMG equal to @<b>#3[p]</b># of Argenti's ATK to a random enemy.",
             "Params": [
                 [
                     1.68,
@@ -434,6 +435,7 @@ var _avatarskill_ = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 180.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.5,
@@ -454,18 +456,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "虔诚",
-                "Desc": "回合开始时，立即获得<b><color style='color:#f29e38'>1.0</color></b>层【升格】。",
+                "Name": "Piety",
+                "Desc": "At the start of a turn, immediately gains <b><color style='color:#f29e38'>1.0</color></b> stack(s) of Apotheosis.",
                 "Icon": "SkillIcon_1302_SkillTree1"
             },
             "Tree2": {
-                "Name": "慷慨",
-                "Desc": "在敌方目标进入战斗时，自身立即恢复<b><color style='color:#f29e38'>2.0</color></b>点能量。",
+                "Name": "Generosity",
+                "Desc": "When enemy targets enter battle, immediately regenerates <b><color style='color:#f29e38'>2.0</color></b> Energy for self.",
                 "Icon": "SkillIcon_1302_SkillTree2"
             },
             "Tree3": {
-                "Name": "勇气",
-                "Desc": "对当前生命值百分比小于等于<b><color style='color:#f29e38'>50.0%</color></b>的敌方目标造成的伤害提高<b><color style='color:#f29e38'>15.0%</color></b>。",
+                "Name": "Courage",
+                "Desc": "Deals <b><color style='color:#f29e38'>15.0%</color></b> more DMG to enemies whose HP percentage is <b><color style='color:#f29e38'>50.0%</color></b> or less.",
                 "Icon": "SkillIcon_1302_SkillTree3"
             }
         }
@@ -476,48 +478,48 @@ var _avatarrank_ = {
     "130201": {
         "Pre": {
             "Rank": 1,
-            "Name": "审美王国的缺口",
-            "Desc": "每层【升格】额外使暴击伤害提高<b><color style='color:#f29e38'>4.0%</color></b>。",
+            "Name": "A Lacuna in Kingdom of Aesthetics",
+            "Desc": "Each stack of Apotheosis additionally increases CRIT DMG by <b><color style='color:#f29e38'>4.0%</color></b>.",
             "Icon": "SkillIcon_1302_Rank1"
         }
     },
     "130202": {
         "Pre": {
             "Rank": 2,
-            "Name": "玛瑙石的谦卑",
-            "Desc": "施放终结技时，若敌方目标数量大于等于<b><color style='color:#f29e38'>3.0</color></b>个时，攻击力提高<b><color style='color:#f29e38'>40.0%</color></b>，持续<b><color style='color:#f29e38'>1.0</color></b>回合。",
+            "Name": "Agate's Humility",
+            "Desc": "If the number of enemies on the field equals to <b><color style='color:#f29e38'>3.0</color></b> or more when the Ultimate is used, ATK increases by <b><color style='color:#f29e38'>40.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
             "Icon": "SkillIcon_1302_Rank2"
         }
     },
     "130203": {
         "Pre": {
             "Rank": 3,
-            "Name": "荆棘路的荣光",
-            "Desc": "战技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；天赋等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级。",
+            "Name": "Thorny Road's Glory",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1302_BP"
         }
     },
     "130204": {
         "Pre": {
             "Rank": 4,
-            "Name": "号角的奉献",
-            "Desc": "战斗开始时，获得<b><color style='color:#f29e38'>2.0</color></b>层【升格】，并使天赋的效果可叠加上限提高<b><color style='color:#f29e38'>2.0</color></b>层。",
+            "Name": "Trumpet's Dedication",
+            "Desc": "At the start of battle, gains <b><color style='color:#f29e38'>2.0</color></b> stack(s) of Apotheosis and increases the maximum stack limit of the Talent's effect by <b><color style='color:#f29e38'>2.0</color></b>.",
             "Icon": "SkillIcon_1302_Rank4"
         }
     },
     "130205": {
         "Pre": {
             "Rank": 5,
-            "Name": "宇宙某处的雪",
-            "Desc": "终结技等级+2，最多不超过<b><color style='color:#f29e38'>15</color></b>级；普攻等级+1，最多不超过<b><color style='color:#f29e38'>10</color></b>级。",
+            "Name": "Snow, From Somewhere in Cosmos",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1302_Ultra"
         }
     },
     "130206": {
         "Pre": {
             "Rank": 6,
-            "Name": "「你」的光芒",
-            "Desc": "施放终结技时，无视敌方目标<b><color style='color:#f29e38'>30.0%</color></b>的防御力。",
+            "Name": "\"Your\" Resplendence",
+            "Desc": "When using Ultimate, ignores <b><color style='color:#f29e38'>30.0%</color></b> of enemy targets' DEF.",
             "Icon": "SkillIcon_1302_Rank6"
         }
     }

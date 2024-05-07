@@ -6701,6 +6701,7 @@ var _avatarskill = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 240.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,
@@ -7328,6 +7329,7 @@ var _avatarskill = {
             ],
             "BP": 0,
             "SPAdd": 5.0,
+            "SPNeed": 140.0,
             "AttackType": "Ultra",
             "Stance": [
                 0.0,

@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "23021": "如同瞬变的烟火，一分钟她也能变幻数十种颜色。<br><br>烟花表演即将结束之时，她坐在高处，无聊地俯视着脚下熙熙攘攘的人群。<br>一个个念头游动又消失，狡黠的光在万花筒般的眼眸中流转。<br><i>「想好了，今天就这样玩！」</i><br><br>她蹦蹦跳跳，在人群中穿梭，金红的尾摆忽隐忽现。<br><i> 「别跟丢啦，最美的烟花，才刚刚开始！」</i>"
+    "23021": "Just as fireworks can flicker, she too can shift between ten different colors in a minute.<br><br>When the light show nears its end, she sits high above, regarding the bustling masses beneath her feet with boredom.<br>Thoughts flow and vanish, and slyness circulates across myriad eyes like a dancing kaleidoscope.<br><i>\"I've made my decision. This is how we're going to have fun today!\"</i><br><br>Bouncing and hopping, she glides through the crowds, her golden-red tail flitting in and out of sight.<br><i>\"Keep up! The brightest fireworks are just about to begin!\"</i>"
 }
 
 var _weaponskill_ = {
     "23021": {
         "Live": {
-            "Name": "善变",
+            "Name": "Capriciousness",
             "Desc": [
-                "使装备者的暴击伤害提高 <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>39.0%</color> / <color style='color:#f29e38;'>46.0%</color> / <color style='color:#f29e38;'>53.0%</color> / <color style='color:#f29e38;'>60.0%</color> 。战斗开始时，使装备者获得【假面】，持续<b>3.0</b>回合。当装备者持有【假面】时，装备者的队友暴击率提高 <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>13.0%</color> / <color style='color:#f29e38;'>14.0%</color> ，暴击伤害提高 <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>49.0%</color> / <color style='color:#f29e38;'>56.0%</color> 。装备者每恢复1个战技点，获得1层【彩焰】，恢复时溢出的战技点也会被计算在内。当【彩焰】达到<b>4.0</b>层后，移除所有【彩焰】并获得【假面】，持续<b>4.0</b>回合。"
+                "Increases the wearer's CRIT DMG by <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>39.0%</color> / <color style='color:#f29e38;'>46.0%</color> / <color style='color:#f29e38;'>53.0%</color> / <color style='color:#f29e38;'>60.0%</color> . At the start of the battle, the wearer gains Mask, lasting for <b>3.0</b> turn(s). While the wearer has Mask, the wearer's allies have their CRIT Rate increased by <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>13.0%</color> / <color style='color:#f29e38;'>14.0%</color>  and their CRIT DMG increased by <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>49.0%</color> / <color style='color:#f29e38;'>56.0%</color> . For every 1 Skill Point the wearer recovers (including Skill Points that exceed the limit), they gain 1 stack of Radiant Flame. And when the wearer has <b>4.0</b> stacks of Radiant Flame, all the stacks are removed, and they gain Mask, lasting for <b>4.0</b> turn(s)."
             ]
         }
     }
