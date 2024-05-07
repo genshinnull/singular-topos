@@ -213,9 +213,9 @@ $(function () {
                                             return imgpre + 'images/Element/' + k.data + '.png'
                                         },
                                         style: {
-                                            width: '17%',
-                                            'min-width': '22px',
-                                            margin: '0px 3px',
+                                            width: '13%',
+                                            'min-width': '19px',
+                                            margin: '0px 2px',
                                         },
                                         data: t.Weak
                                     },
@@ -223,7 +223,7 @@ $(function () {
                                         span: '<b><color style="color:#99ffff;">' + (t.Stats ? t.Stats.Stance.toFixed(0) : '') + '</color></b>',
                                         class: 'avatar-stat',
                                         style: {
-                                            'margin': '0px 8px',
+                                            'margin': '0 0 0 8px',
                                             'line-height': '1',
                                             'display': 'flex',
                                             'flex-direction': 'column',
@@ -235,8 +235,7 @@ $(function () {
                                     display: 'flex',
                                     'justify-content': 'center',
                                     'flex-wrap': 'wrap',
-                                    'margin-top': '10px',
-                                    'margin-bottom': '0px'
+                                    'margin': '10px -10px 0px',
                                 },
                             },
                             {

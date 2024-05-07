@@ -364,6 +364,46 @@ var _monster = {
         "Icon": "mostericon/Monster_1002011.png",
         "Figure": "monsterfigure/Monster_1002012.png"
     },
+    "100201605": {
+        "_id": 100201605,
+        "Key": "Monster_W1_CocoliaP1_00_Weapon02_Config_RL",
+        "Name": "冰锋",
+        "Desc": "守护者创造的巨大冰矛，能释放出席卷全场的刺骨霜风。",
+        "Stats": {
+            "HP": 3.3,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 3.0
+        },
+        "StatsExtra": {
+            "Stance": 1.0
+        },
+        "Weak": [
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "Frozen": 1.0
+        },
+        "Skills": [
+            100201601,
+            100201602
+        ],
+        "Rank": "MinionLv2",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1002011.png",
+        "Figure": "monsterfigure/Monster_1002012.png",
+        "New": true
+    },
     "1002017": {
         "_id": 1002017,
         "Key": "Monster_W1_CocoliaP2_04_Config",
@@ -966,8 +1006,8 @@ var _monster = {
         "Figure": "monsterfigure/Monster_1004010.png",
         "IsIllusion": 1
     },
-    "100401401": {
-        "_id": 100401401,
+    "100401404": {
+        "_id": 100401404,
         "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
         "Name": "无望冽风的幻灭者",
         "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>无望冽风的幻灭者秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
@@ -977,9 +1017,6 @@ var _monster = {
             "DEF": 1.0,
             "SPD": 144.0,
             "Stance": 10.0
-        },
-        "StatsExtra": {
-            "Stance": -4.0
         },
         "Weak": [
             "Fire",
@@ -1320,6 +1357,45 @@ var _monster = {
     },
     "1004026": {
         "_id": 1004026,
+        "Key": "Monster_W1_Gepard_00_IF_04_Config",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会为士兵提供抵挡攻击伤害的护盾。",
+        "Stats": {
+            "HP": 30.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 125.0,
+            "Stance": 20.0
+        },
+        "Weak": [
+            "Elec",
+            "Quantum",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Fire": 0.2,
+            "Ice": 0.2,
+            "Wind": 0.2
+        },
+        "StatusRESBase": 0.2,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "Skills": [
+            100402601,
+            100402602,
+            100402603,
+            100402608,
+            100402607
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1003020.png",
+        "Figure": "monsterfigure/Monster_1004020.png"
+    },
+    "100402604": {
+        "_id": 100402604,
         "Key": "Monster_W1_Gepard_00_IF_04_Config",
         "Name": "杰帕德",
         "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会为士兵提供抵挡攻击伤害的护盾。",
@@ -1726,8 +1802,8 @@ var _monster = {
         "Figure": "monsterfigure/Monster_1005010.png",
         "IsIllusion": 1
     },
-    "100501401": {
-        "_id": 100501401,
+    "100501404": {
+        "_id": 100501404,
         "Key": "Monster_W1_CocoliaP2_00_IF_02_Config",
         "Name": "无望冽风的幻灭者 · 虚妄之母",
         "Desc": "受「星核」漫溢的裂界能量同化之后，大守护者幻化为操控虚数能量的歌者，亦是祂所承诺的「新世界」的代言人。",
@@ -1737,9 +1813,6 @@ var _monster = {
             "DEF": 1.0,
             "SPD": 125.0,
             "Stance": 10.0
-        },
-        "StatsExtra": {
-            "Stance": -4.0
         },
         "Weak": [
             "Fire",
@@ -5434,6 +5507,7 @@ var _monster = {
         "Rank": "MinionLv2",
         "Camp": 0,
         "Icon": "mostericon/Monster_3002052.png",
+        "Figure": "monsterfigure/Monster_3002052.png",
         "New": true
     },
     "3002089": {
@@ -6855,7 +6929,8 @@ var _monster = {
         "Rank": "Minion",
         "Camp": 0,
         "Icon": "mostericon/Monster_3021020.png",
-        "Figure": "monsterfigure/Monster_3021020.png"
+        "Figure": "monsterfigure/Monster_3021020.png",
+        "New": true
     },
     "3021030": {
         "_id": 3021030,
@@ -6954,7 +7029,8 @@ var _monster = {
         "Rank": "Minion",
         "Camp": 0,
         "Icon": "mostericon/Monster_3021030.png",
-        "Figure": "monsterfigure/Monster_3021030.png"
+        "Figure": "monsterfigure/Monster_3021030.png",
+        "New": true
     },
     "3021040": {
         "_id": 3021040,
@@ -7056,7 +7132,8 @@ var _monster = {
         "Rank": "Minion",
         "Camp": 0,
         "Icon": "mostericon/Monster_3021040.png",
-        "Figure": "monsterfigure/Monster_3021040.png"
+        "Figure": "monsterfigure/Monster_3021040.png",
+        "New": true
     },
     "3022010": {
         "_id": 3022010,
@@ -7223,6 +7300,66 @@ var _monster = {
     },
     "3024013": {
         "_id": 3024013,
+        "Key": "Monster_W2_Argenti_00_Config_IF",
+        "Name": "芒寒色正的银骑士",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
+        "Stats": {
+            "HP": 62.5,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 105.0,
+            "Stance": 28.0
+        },
+        "Weak": [
+            "Phys",
+            "Fire",
+            "Ice",
+            "Imaginary"
+        ],
+        "RESBase": {
+            "Elec": 0.2,
+            "Wind": 0.2,
+            "Quantum": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            302401301,
+            302401302,
+            302401305,
+            302401311,
+            302401312,
+            302401313,
+            302401314,
+            302401315,
+            302401316,
+            302401317,
+            302401319,
+            302401303,
+            302401304,
+            302401306,
+            302401307,
+            302401308,
+            302401310,
+            302401318,
+            302401320,
+            302401321,
+            302401322,
+            302401323,
+            302401324,
+            302401325,
+            302401326
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_3024010.png",
+        "Figure": "monsterfigure/Monster_3024010.png"
+    },
+    "302401304": {
+        "_id": 302401304,
         "Key": "Monster_W2_Argenti_00_Config_IF",
         "Name": "芒寒色正的银骑士",
         "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
@@ -10990,10 +11127,14 @@ var _monster = {
 }
 
 var _monsterlist = [
-    3024013,
-    100401401,
-    100501401,
-    1004026,
+    302401304,
+    100401404,
+    100501404,
+    100402604,
+    100201605,
+    3021022,
+    3021032,
+    3021042,
     3024023,
     8034011,
     3004011,
@@ -11022,7 +11163,6 @@ var _monsterlist = [
     100201602,
     100201603,
     100201604,
-    100201605,
     1002017,
     100201702,
     100201703,
@@ -11189,9 +11329,9 @@ var _monsterlist = [
     1004011,
     1004012,
     1004013,
+    100401401,
     100401402,
     100401403,
-    100401404,
     1004020,
     100402001,
     100402002,
@@ -11209,10 +11349,10 @@ var _monsterlist = [
     1004023,
     1004024,
     1004025,
+    1004026,
     100402601,
     100402602,
     100402603,
-    100402604,
     1004027,
     100402701,
     100402702,
@@ -11231,9 +11371,9 @@ var _monsterlist = [
     1005011,
     1005012,
     1005013,
+    100501401,
     100501402,
     100501403,
-    100501404,
     1012010,
     101201001,
     101201002,
@@ -11765,17 +11905,14 @@ var _monsterlist = [
     302102001,
     302102002,
     3021021,
-    3021022,
     3021030,
     302103001,
     302103002,
     3021031,
-    3021032,
     3021040,
     302104001,
     302104002,
     3021041,
-    3021042,
     3022010,
     3024010,
     302401001,
@@ -11792,10 +11929,10 @@ var _monsterlist = [
     302401201,
     302401202,
     302401203,
+    3024013,
     302401301,
     302401302,
     302401303,
-    302401304,
     3024020,
     302402001,
     302402002,

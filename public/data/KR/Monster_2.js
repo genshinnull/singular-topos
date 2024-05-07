@@ -4,8 +4,8 @@ var _monster_2 = {
     "100201101": {
         "_id": 100201101,
         "Key": "Monster_W1_CocoliaP1_01_Config",
-        "Name": "Ice Edge",
-        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the field.",
+        "Name": "冰锋",
+        "Desc": "守护者创造的巨大冰矛，能释放出席卷全场的刺骨霜风。",
         "Stats": {
             "HP": 0.2,
             "ATK": 18.0,
@@ -40,8 +40,8 @@ var _monster_2 = {
     "100201201": {
         "_id": 100201201,
         "Key": "Monster_W1_CocoliaP1_02_Config",
-        "Name": "Ice Edge",
-        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the field.",
+        "Name": "冰锋",
+        "Desc": "守护者创造的巨大冰矛，能释放出席卷全场的刺骨霜风。",
         "Stats": {
             "HP": 0.2,
             "ATK": 18.0,
@@ -76,8 +76,8 @@ var _monster_2 = {
     "100201501": {
         "_id": 100201501,
         "Key": "Monster_W1_CocoliaP1_00_Weapon01_Config_RL",
-        "Name": "Ice Edge (Illusion)",
-        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the entire field. This entity is a phantom borne from your memories.",
+        "Name": "冰锋（幻象）",
+        "Desc": "守护者创造的巨大冰矛，能释放出席卷全场的刺骨霜风。出现于此的是基于你的记忆模拟出的幻影。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -113,8 +113,8 @@ var _monster_2 = {
     "100201502": {
         "_id": 100201502,
         "Key": "Monster_W1_CocoliaP1_00_Weapon01_Config_RL",
-        "Name": "Ice Edge",
-        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the field.",
+        "Name": "冰锋",
+        "Desc": "守护者创造的巨大冰矛，能释放出席卷全场的刺骨霜风。",
         "Stats": {
             "HP": 3.3,
             "ATK": 18.0,
@@ -152,8 +152,8 @@ var _monster_2 = {
     "100201503": {
         "_id": 100201503,
         "Key": "Monster_W1_CocoliaP1_00_Weapon01_Config_RL",
-        "Name": "Ice Edge",
-        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the field.",
+        "Name": "冰锋",
+        "Desc": "守护者创造的巨大冰矛，能释放出席卷全场的刺骨霜风。",
         "Stats": {
             "HP": 3.3,
             "ATK": 18.0,
@@ -191,8 +191,8 @@ var _monster_2 = {
     "100201504": {
         "_id": 100201504,
         "Key": "Monster_W1_CocoliaP1_00_Weapon01_Config_RL",
-        "Name": "Ice Edge",
-        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the field.",
+        "Name": "冰锋",
+        "Desc": "守护者创造的巨大冰矛，能释放出席卷全场的刺骨霜风。",
         "Stats": {
             "HP": 3.3,
             "ATK": 18.0,
@@ -230,8 +230,8 @@ var _monster_2 = {
     "100201505": {
         "_id": 100201505,
         "Key": "Monster_W1_CocoliaP1_00_Weapon01_Config_RL",
-        "Name": "Ice Edge",
-        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the field.",
+        "Name": "冰锋",
+        "Desc": "守护者创造的巨大冰矛，能释放出席卷全场的刺骨霜风。",
         "Stats": {
             "HP": 3.3,
             "ATK": 18.0,
@@ -269,8 +269,8 @@ var _monster_2 = {
     "100201601": {
         "_id": 100201601,
         "Key": "Monster_W1_CocoliaP1_00_Weapon02_Config_RL",
-        "Name": "Ice Edge (Illusion)",
-        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the entire field. This entity is a phantom borne from your memories.",
+        "Name": "冰锋（幻象）",
+        "Desc": "守护者创造的巨大冰矛，能释放出席卷全场的刺骨霜风。出现于此的是基于你的记忆模拟出的幻影。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -306,8 +306,8 @@ var _monster_2 = {
     "100201602": {
         "_id": 100201602,
         "Key": "Monster_W1_CocoliaP1_00_Weapon02_Config_RL",
-        "Name": "Ice Edge",
-        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the field.",
+        "Name": "冰锋",
+        "Desc": "守护者创造的巨大冰矛，能释放出席卷全场的刺骨霜风。",
         "Stats": {
             "HP": 3.3,
             "ATK": 18.0,
@@ -345,8 +345,8 @@ var _monster_2 = {
     "100201603": {
         "_id": 100201603,
         "Key": "Monster_W1_CocoliaP1_00_Weapon02_Config_RL",
-        "Name": "Ice Edge",
-        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the field.",
+        "Name": "冰锋",
+        "Desc": "守护者创造的巨大冰矛，能释放出席卷全场的刺骨霜风。",
         "Stats": {
             "HP": 3.3,
             "ATK": 18.0,
@@ -384,47 +384,8 @@ var _monster_2 = {
     "100201604": {
         "_id": 100201604,
         "Key": "Monster_W1_CocoliaP1_00_Weapon02_Config_RL",
-        "Name": "Ice Edge",
-        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the field.",
-        "Stats": {
-            "HP": 3.3,
-            "ATK": 18.0,
-            "DEF": 1.0,
-            "SPD": 144.0,
-            "Stance": 3.0
-        },
-        "StatsExtra": {
-            "Stance": 1.0
-        },
-        "Weak": [
-            "Wind",
-            "Quantum"
-        ],
-        "RESBase": {
-            "Phys": 0.2,
-            "Ice": 0.2,
-            "Elec": 0.2,
-            "Wind": 0.2,
-            "Imaginary": 0.2
-        },
-        "StatusRESBase": 0.2,
-        "DebuffRES": {
-            "Frozen": 1.0
-        },
-        "Skills": [
-            100201601,
-            100201602
-        ],
-        "Rank": "MinionLv2",
-        "Camp": 0,
-        "Icon": "mostericon/Monster_1002011.png",
-        "Figure": "monsterfigure/Monster_1002012.png"
-    },
-    "100201605": {
-        "_id": 100201605,
-        "Key": "Monster_W1_CocoliaP1_00_Weapon02_Config_RL",
-        "Name": "Ice Edge",
-        "Desc": "A giant lance of ice created by the guardian. It can unleash a piercing frost wind that sweeps across the field.",
+        "Name": "冰锋",
+        "Desc": "守护者创造的巨大冰矛，能释放出席卷全场的刺骨霜风。",
         "Stats": {
             "HP": 3.3,
             "ATK": 18.0,
@@ -462,8 +423,8 @@ var _monster_2 = {
     "100201702": {
         "_id": 100201702,
         "Key": "Monster_W1_CocoliaP2_04_Config",
-        "Name": "Lance of the Eternal Freeze (Illusion)",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade. This entity is a phantom borne from your memories.",
+        "Name": "无尽寒冬之槊（幻象）",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。出现于此的是基于你的记忆模拟出的幻影。",
         "Stats": {
             "HP": 2.25,
             "ATK": 18.0,
@@ -500,8 +461,8 @@ var _monster_2 = {
     "100201703": {
         "_id": 100201703,
         "Key": "Monster_W1_CocoliaP2_04_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 3.75,
             "ATK": 11.25,
@@ -537,8 +498,8 @@ var _monster_2 = {
     "100201704": {
         "_id": 100201704,
         "Key": "Monster_W1_CocoliaP2_04_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 3.75,
             "ATK": 11.25,
@@ -574,8 +535,8 @@ var _monster_2 = {
     "100201705": {
         "_id": 100201705,
         "Key": "Monster_W1_CocoliaP2_04_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 3.75,
             "ATK": 11.25,
@@ -611,8 +572,8 @@ var _monster_2 = {
     "100201706": {
         "_id": 100201706,
         "Key": "Monster_W1_CocoliaP2_04_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 3.75,
             "ATK": 11.25,
@@ -648,8 +609,8 @@ var _monster_2 = {
     "100201802": {
         "_id": 100201802,
         "Key": "Monster_W1_CocoliaP2_05_Config",
-        "Name": "Lance of the Eternal Freeze (Illusion)",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade. This entity is a phantom borne from your memories.",
+        "Name": "无尽寒冬之槊（幻象）",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。出现于此的是基于你的记忆模拟出的幻影。",
         "Stats": {
             "HP": 2.25,
             "ATK": 18.0,
@@ -686,8 +647,8 @@ var _monster_2 = {
     "100201803": {
         "_id": 100201803,
         "Key": "Monster_W1_CocoliaP2_05_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 3.75,
             "ATK": 11.25,
@@ -723,8 +684,8 @@ var _monster_2 = {
     "100201804": {
         "_id": 100201804,
         "Key": "Monster_W1_CocoliaP2_05_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 3.75,
             "ATK": 11.25,
@@ -760,8 +721,8 @@ var _monster_2 = {
     "100201805": {
         "_id": 100201805,
         "Key": "Monster_W1_CocoliaP2_05_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 3.75,
             "ATK": 11.25,
@@ -797,8 +758,8 @@ var _monster_2 = {
     "100201806": {
         "_id": 100201806,
         "Key": "Monster_W1_CocoliaP2_05_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 3.75,
             "ATK": 11.25,
@@ -834,8 +795,8 @@ var _monster_2 = {
     "100202001": {
         "_id": 100202001,
         "Key": "Monster_W1_Soldier01_03_Config",
-        "Name": "Vagrant",
-        "Desc": "In order to survive, some Underworlders are desperate enough to venture deep into the Fragmentum in search of anything salvageable. Ancient machinery that they dug up has become their best helper.",
+        "Name": "流浪者",
+        "Desc": "困居于下层区的人们为了生存，往往会不惜铤而走险深入裂界寻找任何可用的物资，其中被他们掘出的古代机器成了他们最好的帮手。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -871,8 +832,8 @@ var _monster_2 = {
     "100202002": {
         "_id": 100202002,
         "Key": "Monster_W1_Soldier01_03_Config",
-        "Name": "Vagrant",
-        "Desc": "In order to survive, some Underworlders are desperate enough to venture deep into the Fragmentum in search of anything salvageable. Ancient machinery that they dug up has become their best helper.",
+        "Name": "流浪者",
+        "Desc": "困居于下层区的人们为了生存，往往会不惜铤而走险深入裂界寻找任何可用的物资，其中被他们掘出的古代机器成了他们最好的帮手。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -908,8 +869,8 @@ var _monster_2 = {
     "100202003": {
         "_id": 100202003,
         "Key": "Monster_W1_Soldier01_03_Config",
-        "Name": "Vagrant",
-        "Desc": "In order to survive, some Underworlders are desperate enough to venture deep into the Fragmentum in search of anything salvageable. Ancient machinery that they dug up has become their best helper.",
+        "Name": "流浪者",
+        "Desc": "困居于下层区的人们为了生存，往往会不惜铤而走险深入裂界寻找任何可用的物资，其中被他们掘出的古代机器成了他们最好的帮手。",
         "Stats": {
             "HP": 2.55,
             "ATK": 14.4,
@@ -945,8 +906,8 @@ var _monster_2 = {
     "100202004": {
         "_id": 100202004,
         "Key": "Monster_W1_Soldier01_03_Config",
-        "Name": "Ash",
-        "Desc": "In order to survive, some Underworlders are desperate enough to venture deep into the Fragmentum in search of anything salvageable. Ancient machinery that they dug up has become their best helper.",
+        "Name": "阿修",
+        "Desc": "困居于下层区的人们为了生存，往往会不惜铤而走险深入裂界寻找任何可用的物资，其中被他们掘出的古代机器成了他们最好的帮手。",
         "Stats": {
             "HP": 3.0,
             "ATK": 18.0,
@@ -982,8 +943,8 @@ var _monster_2 = {
     "100202005": {
         "_id": 100202005,
         "Key": "Monster_W1_Soldier01_03_Config",
-        "Name": "Mechanical Fighting Style: Domon",
-        "Desc": "In order to survive, some Underworlders are desperate enough to venture deep into the Fragmentum in search of anything salvageable. Ancient machinery that they dug up has become their best helper.",
+        "Name": "「机械格斗流」多蒙",
+        "Desc": "困居于下层区的人们为了生存，往往会不惜铤而走险深入裂界寻找任何可用的物资，其中被他们掘出的古代机器成了他们最好的帮手。",
         "Stats": {
             "HP": 3.0,
             "ATK": 18.0,
@@ -1022,8 +983,8 @@ var _monster_2 = {
     "100202006": {
         "_id": 100202006,
         "Key": "Monster_W1_Soldier01_03_Config",
-        "Name": "Vagrant",
-        "Desc": "In order to survive, some Underworlders are desperate enough to venture deep into the Fragmentum in search of anything salvageable. Ancient machinery that they dug up has become their best helper.",
+        "Name": "流浪者",
+        "Desc": "困居于下层区的人们为了生存，往往会不惜铤而走险深入裂界寻找任何可用的物资，其中被他们掘出的古代机器成了他们最好的帮手。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -1059,8 +1020,8 @@ var _monster_2 = {
     "100202007": {
         "_id": 100202007,
         "Key": "Monster_W1_Soldier01_03_Config",
-        "Name": "Vagrant",
-        "Desc": "In order to survive, some Underworlders are desperate enough to venture deep into the Fragmentum in search of anything salvageable. Ancient machinery that they dug up has become their best helper.",
+        "Name": "流浪者",
+        "Desc": "困居于下层区的人们为了生存，往往会不惜铤而走险深入裂界寻找任何可用的物资，其中被他们掘出的古代机器成了他们最好的帮手。",
         "Stats": {
             "HP": 1.5,
             "ATK": 30.00006,
@@ -1096,8 +1057,8 @@ var _monster_2 = {
     "100202008": {
         "_id": 100202008,
         "Key": "Monster_W1_Soldier01_03_Config",
-        "Name": "Vagrant",
-        "Desc": "In order to survive, some Underworlders are desperate enough to venture deep into the Fragmentum in search of anything salvageable. Ancient machinery that they dug up has become their best helper.",
+        "Name": "流浪者",
+        "Desc": "困居于下层区的人们为了生存，往往会不惜铤而走险深入裂界寻找任何可用的物资，其中被他们掘出的古代机器成了他们最好的帮手。",
         "Stats": {
             "HP": 2.5,
             "ATK": 30.00006,
@@ -1133,8 +1094,8 @@ var _monster_2 = {
     "100202009": {
         "_id": 100202009,
         "Key": "Monster_W1_Soldier01_03_Config",
-        "Name": "Vagrant",
-        "Desc": "In order to survive, some Underworlders are desperate enough to venture deep into the Fragmentum in search of anything salvageable. Ancient machinery that they dug up has become their best helper.",
+        "Name": "流浪者",
+        "Desc": "困居于下层区的人们为了生存，往往会不惜铤而走险深入裂界寻找任何可用的物资，其中被他们掘出的古代机器成了他们最好的帮手。",
         "Stats": {
             "HP": 1.5,
             "ATK": 9.0,
@@ -1170,8 +1131,8 @@ var _monster_2 = {
     "100202010": {
         "_id": 100202010,
         "Key": "Monster_W1_Soldier01_03_Config",
-        "Name": "Vagrant",
-        "Desc": "In order to survive, some Underworlders are desperate enough to venture deep into the Fragmentum in search of anything salvageable. Ancient machinery that they dug up has become their best helper.",
+        "Name": "流浪者",
+        "Desc": "困居于下层区的人们为了生存，往往会不惜铤而走险深入裂界寻找任何可用的物资，其中被他们掘出的古代机器成了他们最好的帮手。",
         "Stats": {
             "HP": 2.0,
             "ATK": 19.99998,
@@ -1210,8 +1171,8 @@ var _monster_2 = {
     "100202011": {
         "_id": 100202011,
         "Key": "Monster_W1_Soldier01_03_Config",
-        "Name": "Vagrant",
-        "Desc": "In order to survive, some Underworlders are desperate enough to venture deep into the Fragmentum in search of anything salvageable. Ancient machinery that they dug up has become their best helper.",
+        "Name": "流浪者",
+        "Desc": "困居于下层区的人们为了生存，往往会不惜铤而走险深入裂界寻找任何可用的物资，其中被他们掘出的古代机器成了他们最好的帮手。",
         "Stats": {
             "HP": 1.5,
             "ATK": 9.0,
@@ -1247,8 +1208,8 @@ var _monster_2 = {
     "100202012": {
         "_id": 100202012,
         "Key": "Monster_W1_Soldier01_03_Config",
-        "Name": "Vagrant",
-        "Desc": "In order to survive, some Underworlders are desperate enough to venture deep into the Fragmentum in search of anything salvageable. Ancient machinery that they dug up has become their best helper.",
+        "Name": "流浪者",
+        "Desc": "困居于下层区的人们为了生存，往往会不惜铤而走险深入裂界寻找任何可用的物资，其中被他们掘出的古代机器成了他们最好的帮手。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -1284,8 +1245,8 @@ var _monster_2 = {
     "100202013": {
         "_id": 100202013,
         "Key": "Monster_W1_Soldier01_03_Config",
-        "Name": "Vagrant",
-        "Desc": "In order to survive, some Underworlders are desperate enough to venture deep into the Fragmentum in search of anything salvageable. Ancient machinery that they dug up has become their best helper.",
+        "Name": "流浪者",
+        "Desc": "困居于下层区的人们为了生存，往往会不惜铤而走险深入裂界寻找任何可用的物资，其中被他们掘出的古代机器成了他们最好的帮手。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -1321,8 +1282,8 @@ var _monster_2 = {
     "100202014": {
         "_id": 100202014,
         "Key": "Monster_W1_Soldier01_03_Config",
-        "Name": "Vagrant",
-        "Desc": "In order to survive, some Underworlders are desperate enough to venture deep into the Fragmentum in search of anything salvageable. Ancient machinery that they dug up has become their best helper.",
+        "Name": "流浪者",
+        "Desc": "困居于下层区的人们为了生存，往往会不惜铤而走险深入裂界寻找任何可用的物资，其中被他们掘出的古代机器成了他们最好的帮手。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -1361,8 +1322,8 @@ var _monster_2 = {
     "100202015": {
         "_id": 100202015,
         "Key": "Monster_W1_Soldier01_03_Config",
-        "Name": "Vagrant",
-        "Desc": "In order to survive, some Underworlders are desperate enough to venture deep into the Fragmentum in search of anything salvageable. Ancient machinery that they dug up has become their best helper.",
+        "Name": "流浪者",
+        "Desc": "困居于下层区的人们为了生存，往往会不惜铤而走险深入裂界寻找任何可用的物资，其中被他们掘出的古代机器成了他们最好的帮手。",
         "Stats": {
             "HP": 1.5,
             "ATK": 8.18172,
@@ -1398,8 +1359,8 @@ var _monster_2 = {
     "100202016": {
         "_id": 100202016,
         "Key": "Monster_W1_Soldier01_03_Config",
-        "Name": "Vagrant",
-        "Desc": "In order to survive, some Underworlders are desperate enough to venture deep into the Fragmentum in search of anything salvageable. Ancient machinery that they dug up has become their best helper.",
+        "Name": "流浪者",
+        "Desc": "困居于下层区的人们为了生存，往往会不惜铤而走险深入裂界寻找任何可用的物资，其中被他们掘出的古代机器成了他们最好的帮手。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -1435,8 +1396,8 @@ var _monster_2 = {
     "100202017": {
         "_id": 100202017,
         "Key": "Monster_W1_Soldier01_03_Config",
-        "Name": "Vagrant",
-        "Desc": "In order to survive, some Underworlders are desperate enough to venture deep into the Fragmentum in search of anything salvageable. Ancient machinery that they dug up has become their best helper.",
+        "Name": "流浪者",
+        "Desc": "困居于下层区的人们为了生存，往往会不惜铤而走险深入裂界寻找任何可用的物资，其中被他们掘出的古代机器成了他们最好的帮手。",
         "Stats": {
             "HP": 2.0,
             "ATK": 22.5,
@@ -1475,8 +1436,8 @@ var _monster_2 = {
     "100202019": {
         "_id": 100202019,
         "Key": "Monster_W1_Soldier01_03_Config",
-        "Name": "Vagrant",
-        "Desc": "In order to survive, some Underworlders are desperate enough to venture deep into the Fragmentum in search of anything salvageable. Ancient machinery that they dug up has become their best helper.",
+        "Name": "流浪者",
+        "Desc": "困居于下层区的人们为了生存，往往会不惜铤而走险深入裂界寻找任何可用的物资，其中被他们掘出的古代机器成了他们最好的帮手。",
         "Stats": {
             "HP": 4.0,
             "ATK": 18.0,
@@ -1515,8 +1476,8 @@ var _monster_2 = {
     "100202020": {
         "_id": 100202020,
         "Key": "Monster_W1_Soldier01_03_Config",
-        "Name": "Vagrant",
-        "Desc": "In order to survive, some Underworlders are desperate enough to venture deep into the Fragmentum in search of anything salvageable. Ancient machinery that they dug up has become their best helper.",
+        "Name": "流浪者",
+        "Desc": "困居于下层区的人们为了生存，往往会不惜铤而走险深入裂界寻找任何可用的物资，其中被他们掘出的古代机器成了他们最好的帮手。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -1552,8 +1513,8 @@ var _monster_2 = {
     "100202101": {
         "_id": 100202101,
         "Key": "Monster_W1_Soldier01_03_Config",
-        "Name": "Vagrant",
-        "Desc": "In order to survive, some Underworlders are desperate enough to venture deep into the Fragmentum in search of anything salvageable. Ancient machinery that they dug up has become their best helper.",
+        "Name": "流浪者",
+        "Desc": "困居于下层区的人们为了生存，往往会不惜铤而走险深入裂界寻找任何可用的物资，其中被他们掘出的古代机器成了他们最好的帮手。",
         "Stats": {
             "HP": 0.65,
             "ATK": 3.6,
@@ -1588,8 +1549,8 @@ var _monster_2 = {
     "100203001": {
         "_id": 100203001,
         "Key": "Monster_W1_Soldier04_00_Config",
-        "Name": "Silvermane Cannoneer",
-        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies.",
+        "Name": "银鬃炮手",
+        "Desc": "银鬃铁卫中的炮手，使用便携的手炮进行战斗。<br> 在战斗中，银鬃炮手会和其它目标发动猛烈的连携攻击。",
         "Stats": {
             "HP": 2.1,
             "ATK": 19.99998,
@@ -1627,8 +1588,8 @@ var _monster_2 = {
     "100203002": {
         "_id": 100203002,
         "Key": "Monster_W1_Soldier04_00_Config",
-        "Name": "Silvermane Cannoneer",
-        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies.",
+        "Name": "银鬃炮手",
+        "Desc": "银鬃铁卫中的炮手，使用便携的手炮进行战斗。<br> 在战斗中，银鬃炮手会和其它目标发动猛烈的连携攻击。",
         "Stats": {
             "HP": 2.1,
             "ATK": 19.99998,
@@ -1666,8 +1627,8 @@ var _monster_2 = {
     "100203003": {
         "_id": 100203003,
         "Key": "Monster_W1_Soldier04_00_Config",
-        "Name": "Silvermane Cannoneer",
-        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies.",
+        "Name": "银鬃炮手",
+        "Desc": "银鬃铁卫中的炮手，使用便携的手炮进行战斗。<br> 在战斗中，银鬃炮手会和其它目标发动猛烈的连携攻击。",
         "Stats": {
             "HP": 2.1,
             "ATK": 12.00006,
@@ -1705,8 +1666,8 @@ var _monster_2 = {
     "100203004": {
         "_id": 100203004,
         "Key": "Monster_W1_Soldier04_00_Config",
-        "Name": "Silvermane Cannoneer",
-        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies.",
+        "Name": "银鬃炮手",
+        "Desc": "银鬃铁卫中的炮手，使用便携的手炮进行战斗。<br> 在战斗中，银鬃炮手会和其它目标发动猛烈的连携攻击。",
         "Stats": {
             "HP": 1.0,
             "ATK": 14.99994,
@@ -1747,8 +1708,8 @@ var _monster_2 = {
     "100203005": {
         "_id": 100203005,
         "Key": "Monster_W1_Soldier04_00_Config",
-        "Name": "Silvermane Cannoneer",
-        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies.",
+        "Name": "银鬃炮手",
+        "Desc": "银鬃铁卫中的炮手，使用便携的手炮进行战斗。<br> 在战斗中，银鬃炮手会和其它目标发动猛烈的连携攻击。",
         "Stats": {
             "HP": 1.4,
             "ATK": 30.00006,
@@ -1786,8 +1747,8 @@ var _monster_2 = {
     "100203006": {
         "_id": 100203006,
         "Key": "Monster_W1_Soldier04_00_Config",
-        "Name": "Silvermane Cannoneer",
-        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies.",
+        "Name": "银鬃炮手",
+        "Desc": "银鬃铁卫中的炮手，使用便携的手炮进行战斗。<br> 在战斗中，银鬃炮手会和其它目标发动猛烈的连携攻击。",
         "Stats": {
             "HP": 2.1,
             "ATK": 30.00006,
@@ -1825,8 +1786,8 @@ var _monster_2 = {
     "100203007": {
         "_id": 100203007,
         "Key": "Monster_W1_Soldier04_00_Config",
-        "Name": "Silvermane Cannoneer",
-        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies.",
+        "Name": "银鬃炮手",
+        "Desc": "银鬃铁卫中的炮手，使用便携的手炮进行战斗。<br> 在战斗中，银鬃炮手会和其它目标发动猛烈的连携攻击。",
         "Stats": {
             "HP": 0.55,
             "ATK": 14.99994,
@@ -1867,8 +1828,8 @@ var _monster_2 = {
     "100203008": {
         "_id": 100203008,
         "Key": "Monster_W1_Soldier04_00_Config",
-        "Name": "Silvermane Cannoneer",
-        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies.",
+        "Name": "银鬃炮手",
+        "Desc": "银鬃铁卫中的炮手，使用便携的手炮进行战斗。<br> 在战斗中，银鬃炮手会和其它目标发动猛烈的连携攻击。",
         "Stats": {
             "HP": 2.5,
             "ATK": 9.0,
@@ -1906,8 +1867,8 @@ var _monster_2 = {
     "100203009": {
         "_id": 100203009,
         "Key": "Monster_W1_Soldier04_00_Config",
-        "Name": "Silvermane Cannoneer",
-        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies.",
+        "Name": "银鬃炮手",
+        "Desc": "银鬃铁卫中的炮手，使用便携的手炮进行战斗。<br> 在战斗中，银鬃炮手会和其它目标发动猛烈的连携攻击。",
         "Stats": {
             "HP": 2.1,
             "ATK": 18.0,
@@ -1948,8 +1909,8 @@ var _monster_2 = {
     "100203010": {
         "_id": 100203010,
         "Key": "Monster_W1_Soldier04_00_Config",
-        "Name": "Silvermane Cannoneer",
-        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies.",
+        "Name": "银鬃炮手",
+        "Desc": "银鬃铁卫中的炮手，使用便携的手炮进行战斗。<br> 在战斗中，银鬃炮手会和其它目标发动猛烈的连携攻击。",
         "Stats": {
             "HP": 6.0,
             "ATK": 100.00008,
@@ -1990,8 +1951,8 @@ var _monster_2 = {
     "100203011": {
         "_id": 100203011,
         "Key": "Monster_W1_Soldier04_00_Config",
-        "Name": "Silvermane Cannoneer",
-        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies.",
+        "Name": "银鬃炮手",
+        "Desc": "银鬃铁卫中的炮手，使用便携的手炮进行战斗。<br> 在战斗中，银鬃炮手会和其它目标发动猛烈的连携攻击。",
         "Stats": {
             "HP": 6.0,
             "ATK": 100.00008,
@@ -2032,8 +1993,8 @@ var _monster_2 = {
     "100203012": {
         "_id": 100203012,
         "Key": "Monster_W1_Soldier04_00_Config",
-        "Name": "Silvermane Cannoneer (Illusion)",
-        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies. This entity is a phantom borne from your memories.",
+        "Name": "银鬃炮手（幻象）",
+        "Desc": "银鬃铁卫中的炮手，使用便携的手炮进行战斗。<br> 在战斗中，银鬃炮手会和其它目标发动猛烈的连携攻击。出现于此的是基于你的记忆模拟出的幻影。",
         "Stats": {
             "HP": 2.1,
             "ATK": 18.0,
@@ -2072,8 +2033,8 @@ var _monster_2 = {
     "100203013": {
         "_id": 100203013,
         "Key": "Monster_W1_Soldier04_00_Config",
-        "Name": "Silvermane Cannoneer",
-        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies.",
+        "Name": "银鬃炮手",
+        "Desc": "银鬃铁卫中的炮手，使用便携的手炮进行战斗。<br> 在战斗中，银鬃炮手会和其它目标发动猛烈的连携攻击。",
         "Stats": {
             "HP": 0.66,
             "ATK": 18.0,
@@ -2114,8 +2075,8 @@ var _monster_2 = {
     "100203016": {
         "_id": 100203016,
         "Key": "Monster_W1_Soldier04_00_Config",
-        "Name": "Silvermane Cannoneer",
-        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies.",
+        "Name": "银鬃炮手",
+        "Desc": "银鬃铁卫中的炮手，使用便携的手炮进行战斗。<br> 在战斗中，银鬃炮手会和其它目标发动猛烈的连携攻击。",
         "Stats": {
             "HP": 2.1,
             "ATK": 18.0,
@@ -2153,8 +2114,8 @@ var _monster_2 = {
     "100203017": {
         "_id": 100203017,
         "Key": "Monster_W1_Soldier04_00_Config",
-        "Name": "Silvermane Cannoneer",
-        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies.",
+        "Name": "银鬃炮手",
+        "Desc": "银鬃铁卫中的炮手，使用便携的手炮进行战斗。<br> 在战斗中，银鬃炮手会和其它目标发动猛烈的连携攻击。",
         "Stats": {
             "HP": 2.75,
             "ATK": 18.0,
@@ -2195,8 +2156,8 @@ var _monster_2 = {
     "100203018": {
         "_id": 100203018,
         "Key": "Monster_W1_Soldier04_00_Config",
-        "Name": "Silvermane Cannoneer",
-        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies.",
+        "Name": "银鬃炮手",
+        "Desc": "银鬃铁卫中的炮手，使用便携的手炮进行战斗。<br> 在战斗中，银鬃炮手会和其它目标发动猛烈的连携攻击。",
         "Stats": {
             "HP": 2.1,
             "ATK": 18.0,
@@ -2234,8 +2195,8 @@ var _monster_2 = {
     "100203019": {
         "_id": 100203019,
         "Key": "Monster_W1_Soldier04_00_Config",
-        "Name": "Silvermane Cannoneer",
-        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies.",
+        "Name": "银鬃炮手",
+        "Desc": "银鬃铁卫中的炮手，使用便携的手炮进行战斗。<br> 在战斗中，银鬃炮手会和其它目标发动猛烈的连携攻击。",
         "Stats": {
             "HP": 2.1,
             "ATK": 18.0,
@@ -2272,8 +2233,8 @@ var _monster_2 = {
     "100203020": {
         "_id": 100203020,
         "Key": "Monster_W1_Soldier04_00_Config",
-        "Name": "Silvermane Cannoneer",
-        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies.",
+        "Name": "银鬃炮手",
+        "Desc": "银鬃铁卫中的炮手，使用便携的手炮进行战斗。<br> 在战斗中，银鬃炮手会和其它目标发动猛烈的连携攻击。",
         "Stats": {
             "HP": 4.0,
             "ATK": 12.00006,
@@ -2310,8 +2271,8 @@ var _monster_2 = {
     "100203021": {
         "_id": 100203021,
         "Key": "Monster_W1_Soldier04_00_Config",
-        "Name": "Silvermane Cannoneer",
-        "Desc": "A cannoneer of the Silvermane Guards who wields a portable hand cannon into battle.<br>During combat, Silvermane Cannoneers will launch brutal chain attacks with their allies.",
+        "Name": "银鬃炮手",
+        "Desc": "银鬃铁卫中的炮手，使用便携的手炮进行战斗。<br> 在战斗中，银鬃炮手会和其它目标发动猛烈的连携攻击。",
         "Stats": {
             "HP": 2.1,
             "ATK": 18.0,
@@ -2349,8 +2310,8 @@ var _monster_2 = {
     "100204001": {
         "_id": 100204001,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 1.3,
             "ATK": 18.0,
@@ -2388,8 +2349,8 @@ var _monster_2 = {
     "100204002": {
         "_id": 100204002,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 0.35,
             "ATK": 9.0,
@@ -2424,8 +2385,8 @@ var _monster_2 = {
     "100204003": {
         "_id": 100204003,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier - Sampi",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫「桑皮」",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 1.3,
             "ATK": 18.0,
@@ -2460,8 +2421,8 @@ var _monster_2 = {
     "100204004": {
         "_id": 100204004,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "dev_眩晕怪",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 1.3,
             "ATK": 18.0,
@@ -2496,8 +2457,8 @@ var _monster_2 = {
     "100204005": {
         "_id": 100204005,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 1.3,
             "ATK": 18.0,
@@ -2532,8 +2493,8 @@ var _monster_2 = {
     "100204006": {
         "_id": 100204006,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 1.3,
             "ATK": 18.0,
@@ -2568,8 +2529,8 @@ var _monster_2 = {
     "100204007": {
         "_id": 100204007,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 2.21,
             "ATK": 14.4,
@@ -2604,8 +2565,8 @@ var _monster_2 = {
     "100204008": {
         "_id": 100204008,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 1.3,
             "ATK": 12.00006,
@@ -2634,8 +2595,8 @@ var _monster_2 = {
     "100204009": {
         "_id": 100204009,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 2.25,
             "ATK": 5.9999400000000005,
@@ -2667,8 +2628,8 @@ var _monster_2 = {
     "100204010": {
         "_id": 100204010,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 1.4,
             "ATK": 4.5,
@@ -2700,8 +2661,8 @@ var _monster_2 = {
     "100204011": {
         "_id": 100204011,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 1.3,
             "ATK": 23.99994,
@@ -2730,8 +2691,8 @@ var _monster_2 = {
     "100204012": {
         "_id": 100204012,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 0.8,
             "ATK": 14.99994,
@@ -2769,8 +2730,8 @@ var _monster_2 = {
     "100204013": {
         "_id": 100204013,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 1.5,
             "ATK": 30.00006,
@@ -2805,8 +2766,8 @@ var _monster_2 = {
     "100204014": {
         "_id": 100204014,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 1.8,
             "ATK": 30.00006,
@@ -2841,8 +2802,8 @@ var _monster_2 = {
     "100204015": {
         "_id": 100204015,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 0.5,
             "ATK": 14.99994,
@@ -2880,8 +2841,8 @@ var _monster_2 = {
     "100204016": {
         "_id": 100204016,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 2.25,
             "ATK": 5.9999400000000005,
@@ -2910,8 +2871,8 @@ var _monster_2 = {
     "100204017": {
         "_id": 100204017,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 2.7,
             "ATK": 5.9999400000000005,
@@ -2976,8 +2937,8 @@ var _monster_2 = {
     "100204019": {
         "_id": 100204019,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 0.5,
             "ATK": 14.99994,
@@ -3015,8 +2976,8 @@ var _monster_2 = {
     "100204020": {
         "_id": 100204020,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 1.3,
             "ATK": 18.0,
@@ -3054,8 +3015,8 @@ var _monster_2 = {
     "100204021": {
         "_id": 100204021,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 1.3,
             "ATK": 12.00006,
@@ -3084,8 +3045,8 @@ var _monster_2 = {
     "100204022": {
         "_id": 100204022,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 2.1,
             "ATK": 12.00006,
@@ -3117,8 +3078,8 @@ var _monster_2 = {
     "100204023": {
         "_id": 100204023,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 1.3,
             "ATK": 18.0,
@@ -3153,8 +3114,8 @@ var _monster_2 = {
     "100204024": {
         "_id": 100204024,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -3189,8 +3150,8 @@ var _monster_2 = {
     "100204025": {
         "_id": 100204025,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 1.3,
             "ATK": 18.0,
@@ -3225,8 +3186,8 @@ var _monster_2 = {
     "100204026": {
         "_id": 100204026,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 1.3,
             "ATK": 18.0,
@@ -3261,8 +3222,8 @@ var _monster_2 = {
     "100204027": {
         "_id": 100204027,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 2.0,
             "ATK": 12.00006,
@@ -3297,8 +3258,8 @@ var _monster_2 = {
     "100204101": {
         "_id": 100204101,
         "Key": "Monster_W1_Soldier01_00_Config",
-        "Name": "Silvermane Soldier",
-        "Desc": "A member of Belobog's Silvermane Guards, tasked with leading the charge into enemy lines.<br>Silvermane Soldiers' attacks will reduce their enemies' defense during combat.",
+        "Name": "银鬃近卫",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的近卫战士，负责冲锋陷阵。<br>战斗中，银鬃近卫的攻击会降低我方的防御力。",
         "Stats": {
             "HP": 2.0,
             "ATK": 13.84614,
@@ -3332,8 +3293,8 @@ var _monster_2 = {
     "100205001": {
         "_id": 100205001,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 1.1,
             "ATK": 18.0,
@@ -3368,8 +3329,8 @@ var _monster_2 = {
     "100205002": {
         "_id": 100205002,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 1.1,
             "ATK": 18.0,
@@ -3404,8 +3365,8 @@ var _monster_2 = {
     "100205003": {
         "_id": 100205003,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 0.35,
             "ATK": 9.0,
@@ -3440,8 +3401,8 @@ var _monster_2 = {
     "100205004": {
         "_id": 100205004,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 1.1,
             "ATK": 18.0,
@@ -3476,8 +3437,8 @@ var _monster_2 = {
     "100205005": {
         "_id": 100205005,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 1.1,
             "ATK": 18.0,
@@ -3512,8 +3473,8 @@ var _monster_2 = {
     "100205006": {
         "_id": 100205006,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 1.87,
             "ATK": 14.4,
@@ -3548,8 +3509,8 @@ var _monster_2 = {
     "100205007": {
         "_id": 100205007,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 1.75,
             "ATK": 7.2,
@@ -3578,8 +3539,8 @@ var _monster_2 = {
     "100205008": {
         "_id": 100205008,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 1.1,
             "ATK": 12.00006,
@@ -3608,8 +3569,8 @@ var _monster_2 = {
     "100205009": {
         "_id": 100205009,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 0.8,
             "ATK": 14.99994,
@@ -3647,8 +3608,8 @@ var _monster_2 = {
     "100205010": {
         "_id": 100205010,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 1.3,
             "ATK": 30.00006,
@@ -3683,8 +3644,8 @@ var _monster_2 = {
     "100205011": {
         "_id": 100205011,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 1.65,
             "ATK": 30.00006,
@@ -3719,8 +3680,8 @@ var _monster_2 = {
     "100205012": {
         "_id": 100205012,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 0.45,
             "ATK": 14.99994,
@@ -3758,8 +3719,8 @@ var _monster_2 = {
     "100205013": {
         "_id": 100205013,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 499.5,
             "ATK": 9.0,
@@ -3833,8 +3794,8 @@ var _monster_2 = {
     "100205015": {
         "_id": 100205015,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 0.45,
             "ATK": 14.99994,
@@ -3872,8 +3833,8 @@ var _monster_2 = {
     "100205016": {
         "_id": 100205016,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 1.1,
             "ATK": 18.0,
@@ -3911,8 +3872,8 @@ var _monster_2 = {
     "100205017": {
         "_id": 100205017,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 0.75,
             "ATK": 12.00006,
@@ -3947,8 +3908,8 @@ var _monster_2 = {
     "100205018": {
         "_id": 100205018,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 1.1,
             "ATK": 12.00006,
@@ -3983,8 +3944,8 @@ var _monster_2 = {
     "100205019": {
         "_id": 100205019,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 1.0,
             "ATK": 18.0,
@@ -4019,8 +3980,8 @@ var _monster_2 = {
     "100205020": {
         "_id": 100205020,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 0.5,
             "ATK": 18.0,
@@ -4058,8 +4019,8 @@ var _monster_2 = {
     "100205021": {
         "_id": 100205021,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 3.0,
             "ATK": 18.0,
@@ -4094,8 +4055,8 @@ var _monster_2 = {
     "100205022": {
         "_id": 100205022,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 1.1,
             "ATK": 18.0,
@@ -4130,8 +4091,8 @@ var _monster_2 = {
     "100205023": {
         "_id": 100205023,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 1.1,
             "ATK": 18.0,
@@ -4166,8 +4127,8 @@ var _monster_2 = {
     "100205024": {
         "_id": 100205024,
         "Key": "Monster_W1_Soldier02_00_Config",
-        "Name": "Silvermane Gunner",
-        "Desc": "A gunner of Belobog's Silvermane Guards, tasked with sniping at enemies.<br>Silvermane Gunners' shots will inflict Bleed on their enemies during combat.",
+        "Name": "银鬃射手",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」中的射手，负责狙击敌人。<br>战斗中，银鬃射手的射击会对我方造成裂伤。",
         "Stats": {
             "HP": 1.0,
             "ATK": 12.00006,
@@ -4202,8 +4163,8 @@ var _monster_2 = {
     "100206001": {
         "_id": 100206001,
         "Key": "Monster_W1_CocoliaP2_04_IF_01_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 4.0,
             "ATK": 11.25,
@@ -4236,8 +4197,8 @@ var _monster_2 = {
     "100206002": {
         "_id": 100206002,
         "Key": "Monster_W1_CocoliaP2_04_IF_01_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 4.0,
             "ATK": 11.25,
@@ -4270,8 +4231,8 @@ var _monster_2 = {
     "100206003": {
         "_id": 100206003,
         "Key": "Monster_W1_CocoliaP2_04_IF_01_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 4.0,
             "ATK": 11.25,
@@ -4304,8 +4265,8 @@ var _monster_2 = {
     "100206004": {
         "_id": 100206004,
         "Key": "Monster_W1_CocoliaP2_04_IF_01_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 4.0,
             "ATK": 11.25,
@@ -4338,8 +4299,8 @@ var _monster_2 = {
     "100206101": {
         "_id": 100206101,
         "Key": "Monster_W1_CocoliaP2_04_IF_02_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 4.0,
             "ATK": 11.25,
@@ -4372,8 +4333,8 @@ var _monster_2 = {
     "100206102": {
         "_id": 100206102,
         "Key": "Monster_W1_CocoliaP2_04_IF_02_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 4.0,
             "ATK": 11.25,
@@ -4406,8 +4367,8 @@ var _monster_2 = {
     "100206103": {
         "_id": 100206103,
         "Key": "Monster_W1_CocoliaP2_04_IF_02_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 4.0,
             "ATK": 11.25,
@@ -4440,8 +4401,8 @@ var _monster_2 = {
     "100206104": {
         "_id": 100206104,
         "Key": "Monster_W1_CocoliaP2_04_IF_02_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 4.0,
             "ATK": 11.25,
@@ -4474,8 +4435,8 @@ var _monster_2 = {
     "100206201": {
         "_id": 100206201,
         "Key": "Monster_W1_CocoliaP2_05_IF_01_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 4.0,
             "ATK": 11.25,
@@ -4508,8 +4469,8 @@ var _monster_2 = {
     "100206202": {
         "_id": 100206202,
         "Key": "Monster_W1_CocoliaP2_05_IF_01_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 4.0,
             "ATK": 11.25,
@@ -4542,8 +4503,8 @@ var _monster_2 = {
     "100206203": {
         "_id": 100206203,
         "Key": "Monster_W1_CocoliaP2_05_IF_01_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 4.0,
             "ATK": 11.25,
@@ -4576,8 +4537,8 @@ var _monster_2 = {
     "100206204": {
         "_id": 100206204,
         "Key": "Monster_W1_CocoliaP2_05_IF_01_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 4.0,
             "ATK": 11.25,
@@ -4610,8 +4571,8 @@ var _monster_2 = {
     "100206301": {
         "_id": 100206301,
         "Key": "Monster_W1_CocoliaP2_05_IF_02_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 4.0,
             "ATK": 11.25,
@@ -4644,8 +4605,8 @@ var _monster_2 = {
     "100206302": {
         "_id": 100206302,
         "Key": "Monster_W1_CocoliaP2_05_IF_02_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 4.0,
             "ATK": 11.25,
@@ -4678,8 +4639,8 @@ var _monster_2 = {
     "100206303": {
         "_id": 100206303,
         "Key": "Monster_W1_CocoliaP2_05_IF_02_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 4.0,
             "ATK": 11.25,
@@ -4712,8 +4673,8 @@ var _monster_2 = {
     "100206304": {
         "_id": 100206304,
         "Key": "Monster_W1_CocoliaP2_05_IF_02_Config",
-        "Name": "Lance of the Eternal Freeze",
-        "Desc": "A giant lance of ice summon by Cocolia. It's surrounded by an icy cold current that can tear through flesh like a blade.",
+        "Name": "无尽寒冬之槊",
+        "Desc": "可可利亚召唤出的巨大冰矛，环绕着能如刀刃般撕裂肉身的极寒气流。",
         "Stats": {
             "HP": 4.0,
             "ATK": 11.25,
@@ -4746,8 +4707,8 @@ var _monster_2 = {
     "100301001": {
         "_id": 100301001,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Officer Dunn",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官邓恩",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 9.0,
             "ATK": 18.0,
@@ -4785,8 +4746,8 @@ var _monster_2 = {
     "100301002": {
         "_id": 100301002,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Officer Dunn",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官邓恩",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 6.0,
             "ATK": 18.0,
@@ -4824,8 +4785,8 @@ var _monster_2 = {
     "100301003": {
         "_id": 100301003,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -4863,8 +4824,8 @@ var _monster_2 = {
     "100301004": {
         "_id": 100301004,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 40.0,
             "ATK": 18.0,
@@ -4905,8 +4866,8 @@ var _monster_2 = {
     "100301005": {
         "_id": 100301005,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 4.0,
             "ATK": 14.99994,
@@ -4948,8 +4909,8 @@ var _monster_2 = {
     "100301006": {
         "_id": 100301006,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 1.6,
             "ATK": 30.00006,
@@ -4990,8 +4951,8 @@ var _monster_2 = {
     "100301007": {
         "_id": 100301007,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 6.5,
             "ATK": 30.00006,
@@ -5029,8 +4990,8 @@ var _monster_2 = {
     "100301008": {
         "_id": 100301008,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -5068,8 +5029,8 @@ var _monster_2 = {
     "100301009": {
         "_id": 100301009,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 4.1,
             "ATK": 12.85722,
@@ -5111,8 +5072,8 @@ var _monster_2 = {
     "100301010": {
         "_id": 100301010,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -5153,8 +5114,8 @@ var _monster_2 = {
     "100301011": {
         "_id": 100301011,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -5195,8 +5156,8 @@ var _monster_2 = {
     "100301012": {
         "_id": 100301012,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -5237,8 +5198,8 @@ var _monster_2 = {
     "100301013": {
         "_id": 100301013,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 6.0,
             "ATK": 12.00006,
@@ -5279,8 +5240,8 @@ var _monster_2 = {
     "100301014": {
         "_id": 100301014,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 10.0,
             "ATK": 11.25,
@@ -5322,8 +5283,8 @@ var _monster_2 = {
     "100301015": {
         "_id": 100301015,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 7.0,
             "ATK": 18.0,
@@ -5364,8 +5325,8 @@ var _monster_2 = {
     "100301016": {
         "_id": 100301016,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -5403,8 +5364,8 @@ var _monster_2 = {
     "100301017": {
         "_id": 100301017,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -5442,8 +5403,8 @@ var _monster_2 = {
     "100301018": {
         "_id": 100301018,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -5484,8 +5445,8 @@ var _monster_2 = {
     "100301019": {
         "_id": 100301019,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 5.5,
             "ATK": 18.0,
@@ -5526,8 +5487,8 @@ var _monster_2 = {
     "100301020": {
         "_id": 100301020,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 10.0,
             "ATK": 13.84614,
@@ -5569,8 +5530,8 @@ var _monster_2 = {
     "100301021": {
         "_id": 100301021,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -5608,8 +5569,8 @@ var _monster_2 = {
     "100301022": {
         "_id": 100301022,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -5650,8 +5611,8 @@ var _monster_2 = {
     "100301023": {
         "_id": 100301023,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 17.5,
             "ATK": 9.0,
@@ -5689,8 +5650,8 @@ var _monster_2 = {
     "100301024": {
         "_id": 100301024,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -5731,8 +5692,8 @@ var _monster_2 = {
     "100301025": {
         "_id": 100301025,
         "Key": "Monster_W1_Soldier03_00_Config",
-        "Name": "Silvermane Lieutenant",
-        "Desc": "The leader of a squad of Belobog's Silvermane Guards.<br>Silvermane Lieutenants can raise a giant shield during combat and Enhance themselves. Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce Counter.",
+        "Name": "银鬃尉官",
+        "Desc": "贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，银鬃尉官会架起巨盾并强化自身。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 5.0,
             "ATK": 18.0,
@@ -5770,8 +5731,8 @@ var _monster_2 = {
     "100301101": {
         "_id": 100301101,
         "Key": "Monster_W1_Soldier03_00_Config_A",
-        "Name": "Silvermane Lieutenant (Bug)",
-        "Desc": "A false projection produced by compromised codes. The original reference entity is the leader of a squad of Belobog's Silvermane Guards.<br>As long as there are remaining friendly units, Silvermane Lieutenants will persistently raise a giant shield during combat. Attacking a Silvermane Lieutenant with their shield raised will result in a fierce counterattack.",
+        "Name": "银鬃尉官（错误）",
+        "Desc": "代码受到影响后的错误投影。参照本体为贝洛伯格的戍卫部队「银鬃铁卫」分队的领导者。<br>战斗中，只要敌方还有队友存在，银鬃尉官会一直架起巨盾。攻击架盾状态下的银鬃尉官，会立即遭到强力的反击。",
         "Stats": {
             "HP": 16.0,
             "ATK": 18.0,
@@ -5814,8 +5775,8 @@ var _monster_2 = {
     "100401001": {
         "_id": 100401001,
         "Key": "Monster_W1_CocoliaP1_00_Config",
-        "Name": "Cocolia",
-        "Desc": "The Guardian of Belobog, and the indisputable ruler of the Towering Citadel, Belobog.<br>Cocolia possesses the divine authority passed down through the generations of Guardians, giving her command over ice and snow to freeze her enemies in battle.",
+        "Name": "可可利亚",
+        "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>可可利亚秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
         "Stats": {
             "HP": 13.5,
             "ATK": 14.99994,
@@ -5863,8 +5824,8 @@ var _monster_2 = {
     "100401002": {
         "_id": 100401002,
         "Key": "Monster_W1_CocoliaP1_00_Config",
-        "Name": "Cocolia",
-        "Desc": "The Guardian of Belobog, and the indisputable ruler of the Towering Citadel, Belobog.<br>Cocolia possesses the divine authority passed down through the generations of Guardians, giving her command over ice and snow to freeze her enemies in battle.",
+        "Name": "可可利亚",
+        "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>可可利亚秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
         "Stats": {
             "HP": 87.5,
             "ATK": 18.0,
@@ -5912,8 +5873,8 @@ var _monster_2 = {
     "100401003": {
         "_id": 100401003,
         "Key": "Monster_W1_CocoliaP1_00_Config",
-        "Name": "Cocolia",
-        "Desc": "The Guardian of Belobog, and the indisputable ruler of the Towering Citadel, Belobog.<br>Cocolia possesses the divine authority passed down through the generations of Guardians, giving her command over ice and snow to freeze her enemies in battle.",
+        "Name": "可可利亚",
+        "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>可可利亚秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
         "Stats": {
             "HP": 40.0,
             "ATK": 18.0,
@@ -5958,8 +5919,8 @@ var _monster_2 = {
     "100401004": {
         "_id": 100401004,
         "Key": "Monster_W1_CocoliaP1_00_Config",
-        "Name": "Cocolia",
-        "Desc": "The Guardian of Belobog, and the indisputable ruler of the Towering Citadel, Belobog.<br>Cocolia possesses the divine authority passed down through the generations of Guardians, giving her command over ice and snow to freeze her enemies in battle.",
+        "Name": "可可利亚",
+        "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>可可利亚秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
         "Stats": {
             "HP": 20.0,
             "ATK": 18.0,
@@ -6007,8 +5968,8 @@ var _monster_2 = {
     "100401005": {
         "_id": 100401005,
         "Key": "Monster_W1_CocoliaP1_00_Config",
-        "Name": "Cocolia",
-        "Desc": "The Guardian of Belobog, and the indisputable ruler of the Towering Citadel, Belobog.<br>Cocolia possesses the divine authority passed down through the generations of Guardians, giving her command over ice and snow to freeze her enemies in battle.",
+        "Name": "可可利亚",
+        "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>可可利亚秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
         "Stats": {
             "HP": 20.0,
             "ATK": 18.0,
@@ -6053,8 +6014,8 @@ var _monster_2 = {
     "100401006": {
         "_id": 100401006,
         "Key": "Monster_W1_CocoliaP1_00_Config",
-        "Name": "Cocolia",
-        "Desc": "The Guardian of Belobog, and the indisputable ruler of the Towering Citadel, Belobog.<br>Cocolia possesses the divine authority passed down through the generations of Guardians, giving her command over ice and snow to freeze her enemies in battle.",
+        "Name": "可可利亚",
+        "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>可可利亚秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
         "Stats": {
             "HP": 89.5,
             "ATK": 18.0,
@@ -6103,8 +6064,8 @@ var _monster_2 = {
     "100401007": {
         "_id": 100401007,
         "Key": "Monster_W1_CocoliaP1_00_Config",
-        "Name": "Cocolia",
-        "Desc": "The Guardian of Belobog, and the indisputable ruler of the Towering Citadel, Belobog.<br>Cocolia possesses the divine authority passed down through the generations of Guardians, giving her command over ice and snow to freeze her enemies in battle.",
+        "Name": "可可利亚",
+        "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>可可利亚秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
         "Stats": {
             "HP": 80.0,
             "ATK": 18.0,
@@ -6153,8 +6114,8 @@ var _monster_2 = {
     "100401008": {
         "_id": 100401008,
         "Key": "Monster_W1_CocoliaP1_00_Config",
-        "Name": "Cocolia",
-        "Desc": "The Guardian of Belobog, and the indisputable ruler of the Towering Citadel, Belobog.<br>Cocolia possesses the divine authority passed down through the generations of Guardians, giving her command over ice and snow to freeze her enemies in battle.",
+        "Name": "可可利亚",
+        "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>可可利亚秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
         "Stats": {
             "HP": 22.5,
             "ATK": 18.0,
@@ -6199,11 +6160,62 @@ var _monster_2 = {
         ],
         "Csxylic": "SCJarilo-VI/1004010"
     },
+    "100401401": {
+        "_id": 100401401,
+        "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
+        "Name": "无望冽风的幻灭者",
+        "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>无望冽风的幻灭者秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
+        "Stats": {
+            "HP": 65.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 144.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "Stance": -4.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.3,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            100401401,
+            100401402,
+            100401403,
+            100401404,
+            100401405,
+            100401406,
+            100401407,
+            100401409,
+            100401410,
+            100401411,
+            100401412,
+            100401413,
+            100401414
+        ],
+        "Rank": "LittleBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1004010.png",
+        "Figure": "monsterfigure/Monster_1004010.png"
+    },
     "100401402": {
         "_id": 100401402,
         "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
-        "Name": "Annihilator of Desolation Mistral",
-        "Desc": "The Guardian of Belobog, and the indisputable ruler of the Towering Citadel, Belobog.<br>The Annihilator of Desolation Mistral possesses the divine authority passed down through the generations of Guardians, giving her command over ice and snow to freeze her enemies in battle.",
+        "Name": "无望冽风的幻灭者",
+        "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>无望冽风的幻灭者秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
         "Stats": {
             "HP": 65.0,
             "ATK": 18.0,
@@ -6253,56 +6265,8 @@ var _monster_2 = {
     "100401403": {
         "_id": 100401403,
         "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
-        "Name": "Annihilator of Desolation Mistral",
-        "Desc": "The Guardian of Belobog, and the indisputable ruler of the Towering Citadel, Belobog.<br>The Annihilator of Desolation Mistral possesses the divine authority passed down through the generations of Guardians, giving her command over ice and snow to freeze her enemies in battle.",
-        "Stats": {
-            "HP": 65.0,
-            "ATK": 18.0,
-            "DEF": 1.0,
-            "SPD": 144.0,
-            "Stance": 10.0
-        },
-        "Weak": [
-            "Fire",
-            "Elec",
-            "Wind",
-            "Quantum"
-        ],
-        "RESBase": {
-            "Phys": 0.2,
-            "Ice": 0.2,
-            "Imaginary": 0.2
-        },
-        "StatusRESBase": 0.3,
-        "DebuffRES": {
-            "CTRL": 1.0
-        },
-        "HPCount": 2,
-        "Skills": [
-            100401401,
-            100401402,
-            100401403,
-            100401404,
-            100401405,
-            100401406,
-            100401407,
-            100401409,
-            100401410,
-            100401411,
-            100401412,
-            100401413,
-            100401414
-        ],
-        "Rank": "LittleBoss",
-        "Camp": 0,
-        "Icon": "mostericon/Monster_1004010.png",
-        "Figure": "monsterfigure/Monster_1004010.png"
-    },
-    "100401404": {
-        "_id": 100401404,
-        "Key": "Monster_W1_CocoliaP1_00_IF_02_Config",
-        "Name": "Annihilator of Desolation Mistral",
-        "Desc": "The Guardian of Belobog, and the indisputable ruler of the Towering Citadel, Belobog.<br>The Annihilator of Desolation Mistral possesses the divine authority passed down through the generations of Guardians, giving her command over ice and snow to freeze her enemies in battle.",
+        "Name": "无望冽风的幻灭者",
+        "Desc": "贝洛伯格的守护者，永屹之城贝洛伯格无可质疑的统治者。<br>无望冽风的幻灭者秉持传承自历代守护者的神迹权能，在战斗中号令冰雪的力量冻结敌人。",
         "Stats": {
             "HP": 65.0,
             "ATK": 18.0,
@@ -6349,8 +6313,8 @@ var _monster_2 = {
     "100402001": {
         "_id": 100402001,
         "Key": "Monster_W1_Gepard_00_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会指挥麾下士兵集中攻击，并且能为士兵提供免疫一次攻击的屏障。",
         "Stats": {
             "HP": 11.0,
             "ATK": 14.99994,
@@ -6396,8 +6360,8 @@ var _monster_2 = {
     "100402002": {
         "_id": 100402002,
         "Key": "Monster_W1_Gepard_00_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会指挥麾下士兵集中攻击，并且能为士兵提供免疫一次攻击的屏障。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -6443,8 +6407,8 @@ var _monster_2 = {
     "100402003": {
         "_id": 100402003,
         "Key": "Monster_W1_Gepard_00_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会指挥麾下士兵集中攻击，并且能为士兵提供免疫一次攻击的屏障。",
         "Stats": {
             "HP": 14.0,
             "ATK": 18.0,
@@ -6497,8 +6461,8 @@ var _monster_2 = {
     "100402004": {
         "_id": 100402004,
         "Key": "Monster_W1_Gepard_00_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会指挥麾下士兵集中攻击，并且能为士兵提供免疫一次攻击的屏障。",
         "Stats": {
             "HP": 32.5,
             "ATK": 18.0,
@@ -6541,8 +6505,8 @@ var _monster_2 = {
     "100402005": {
         "_id": 100402005,
         "Key": "Monster_W1_Gepard_00_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会指挥麾下士兵集中攻击，并且能为士兵提供免疫一次攻击的屏障。",
         "Stats": {
             "HP": 17.0,
             "ATK": 18.0,
@@ -6588,8 +6552,8 @@ var _monster_2 = {
     "100402006": {
         "_id": 100402006,
         "Key": "Monster_W1_Gepard_00_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会指挥麾下士兵集中攻击，并且能为士兵提供免疫一次攻击的屏障。",
         "Stats": {
             "HP": 20.0,
             "ATK": 18.0,
@@ -6632,8 +6596,8 @@ var _monster_2 = {
     "100402007": {
         "_id": 100402007,
         "Key": "Monster_W1_Gepard_00_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会指挥麾下士兵集中攻击，并且能为士兵提供免疫一次攻击的屏障。",
         "Stats": {
             "HP": 122.5,
             "ATK": 18.0,
@@ -6677,8 +6641,8 @@ var _monster_2 = {
     "100402008": {
         "_id": 100402008,
         "Key": "Monster_W1_Gepard_00_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会指挥麾下士兵集中攻击，并且能为士兵提供免疫一次攻击的屏障。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -6725,8 +6689,8 @@ var _monster_2 = {
     "100402009": {
         "_id": 100402009,
         "Key": "Monster_W1_Gepard_00_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会指挥麾下士兵集中攻击，并且能为士兵提供免疫一次攻击的屏障。",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,
@@ -6773,8 +6737,8 @@ var _monster_2 = {
     "100402010": {
         "_id": 100402010,
         "Key": "Monster_W1_Gepard_00_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会指挥麾下士兵集中攻击，并且能为士兵提供免疫一次攻击的屏障。",
         "Stats": {
             "HP": 24.0,
             "ATK": 18.0,
@@ -6820,8 +6784,8 @@ var _monster_2 = {
     "100402201": {
         "_id": 100402201,
         "Key": "Monster_W1_Gepard_00_Config_RL",
-        "Name": "Gepard (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is the leader of the Silvermane Guards.<br>Gepard (Complete) can command his soldiers to focus their attacks and offer soldiers a shield to block attacks.",
+        "Name": "杰帕德（完整）",
+        "Desc": "代码受到影响后的完整投影。参照本体为银鬃铁卫的戍卫长。<br>杰帕德（完整）会指挥麾下士兵集中攻击，并且能为士兵提供抵挡攻击伤害的护盾。",
         "Stats": {
             "HP": 20.0,
             "ATK": 18.0,
@@ -6879,8 +6843,8 @@ var _monster_2 = {
     "100402601": {
         "_id": 100402601,
         "Key": "Monster_W1_Gepard_00_IF_04_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard will provide soldiers with a shield that can block DMG taken.",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会为士兵提供抵挡攻击伤害的护盾。",
         "Stats": {
             "HP": 30.0,
             "ATK": 18.0,
@@ -6921,8 +6885,8 @@ var _monster_2 = {
     "100402602": {
         "_id": 100402602,
         "Key": "Monster_W1_Gepard_00_IF_04_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard will provide soldiers with a shield that can block DMG taken.",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会为士兵提供抵挡攻击伤害的护盾。",
         "Stats": {
             "HP": 30.0,
             "ATK": 18.0,
@@ -6963,47 +6927,8 @@ var _monster_2 = {
     "100402603": {
         "_id": 100402603,
         "Key": "Monster_W1_Gepard_00_IF_04_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard will provide soldiers with a shield that can block DMG taken.",
-        "Stats": {
-            "HP": 30.0,
-            "ATK": 18.0,
-            "DEF": 1.0,
-            "SPD": 125.0,
-            "Stance": 20.0
-        },
-        "Weak": [
-            "Elec",
-            "Quantum",
-            "Imaginary"
-        ],
-        "RESBase": {
-            "Phys": 0.2,
-            "Fire": 0.2,
-            "Ice": 0.2,
-            "Wind": 0.2
-        },
-        "StatusRESBase": 0.2,
-        "DebuffRES": {
-            "CTRL": 1.0
-        },
-        "Skills": [
-            100402601,
-            100402602,
-            100402603,
-            100402608,
-            100402607
-        ],
-        "Rank": "LittleBoss",
-        "Camp": 0,
-        "Icon": "mostericon/Monster_1003020.png",
-        "Figure": "monsterfigure/Monster_1004020.png"
-    },
-    "100402604": {
-        "_id": 100402604,
-        "Key": "Monster_W1_Gepard_00_IF_04_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard will provide soldiers with a shield that can block DMG taken.",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会为士兵提供抵挡攻击伤害的护盾。",
         "Stats": {
             "HP": 30.0,
             "ATK": 18.0,
@@ -7041,8 +6966,8 @@ var _monster_2 = {
     "100402701": {
         "_id": 100402701,
         "Key": "Monster_W1_Gepard_01_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会指挥麾下士兵集中攻击，并且能为士兵提供免疫一次攻击的屏障。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -7090,8 +7015,8 @@ var _monster_2 = {
     "100402702": {
         "_id": 100402702,
         "Key": "Monster_W1_Gepard_01_Config",
-        "Name": "Gepard",
-        "Desc": "Captain of the Silvermane Guards.<br>Gepard can command his soldiers to focus their attacks, and provide each of them with a barrier that blocks one attack.",
+        "Name": "杰帕德",
+        "Desc": "银鬃铁卫的戍卫长。<br>杰帕德会指挥麾下士兵集中攻击，并且能为士兵提供免疫一次攻击的屏障。",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,
@@ -7139,8 +7064,8 @@ var _monster_2 = {
     "100403001": {
         "_id": 100403001,
         "Key": "Monster_W1_Bronya_00_Config",
-        "Name": "Bronya",
-        "Desc": "Successor to Belobog's Guardian, and commander of the Silvermane Guards.<br>Bronya can use various tactics to attack her enemies, and greatly enhance the battle prowess of all allies.",
+        "Name": "布洛妮娅",
+        "Desc": "贝洛伯格守护者的继任者，银鬃铁卫的统帅。<br>布洛妮娅会使用多种战术攻击敌人，并大幅提升友军的作战能力。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -7181,8 +7106,8 @@ var _monster_2 = {
     "100403002": {
         "_id": 100403002,
         "Key": "Monster_W1_Bronya_00_Config",
-        "Name": "Bronya",
-        "Desc": "Successor to Belobog's Guardian, and commander of the Silvermane Guards.<br>Bronya can use various tactics to attack her enemies, and greatly enhance the battle prowess of all allies.",
+        "Name": "布洛妮娅",
+        "Desc": "贝洛伯格守护者的继任者，银鬃铁卫的统帅。<br>布洛妮娅会使用多种战术攻击敌人，并大幅提升友军的作战能力。",
         "Stats": {
             "HP": 17.0,
             "ATK": 18.0,
@@ -7223,8 +7148,8 @@ var _monster_2 = {
     "100403003": {
         "_id": 100403003,
         "Key": "Monster_W1_Bronya_00_Config",
-        "Name": "Bronya",
-        "Desc": "Successor to Belobog's Guardian, and commander of the Silvermane Guards.<br>Bronya can use various tactics to attack her enemies, and greatly enhance the battle prowess of all allies.",
+        "Name": "布洛妮娅",
+        "Desc": "贝洛伯格守护者的继任者，银鬃铁卫的统帅。<br>布洛妮娅会使用多种战术攻击敌人，并大幅提升友军的作战能力。",
         "Stats": {
             "HP": 21.0,
             "ATK": 18.0,
@@ -7266,8 +7191,8 @@ var _monster_2 = {
     "100403004": {
         "_id": 100403004,
         "Key": "Monster_W1_Bronya_00_Config",
-        "Name": "Bronya",
-        "Desc": "Successor to Belobog's Guardian, and commander of the Silvermane Guards.<br>Bronya can use various tactics to attack her enemies, and greatly enhance the battle prowess of all allies.",
+        "Name": "布洛妮娅",
+        "Desc": "贝洛伯格守护者的继任者，银鬃铁卫的统帅。<br>布洛妮娅会使用多种战术攻击敌人，并大幅提升友军的作战能力。",
         "Stats": {
             "HP": 20.0,
             "ATK": 18.0,
@@ -7305,8 +7230,8 @@ var _monster_2 = {
     "100403005": {
         "_id": 100403005,
         "Key": "Monster_W1_Bronya_00_Config",
-        "Name": "Bronya",
-        "Desc": "Successor to Belobog's Guardian, and commander of the Silvermane Guards.<br>Bronya can use various tactics to attack her enemies, and greatly enhance the battle prowess of all allies.",
+        "Name": "布洛妮娅",
+        "Desc": "贝洛伯格守护者的继任者，银鬃铁卫的统帅。<br>布洛妮娅会使用多种战术攻击敌人，并大幅提升友军的作战能力。",
         "Stats": {
             "HP": 50.0,
             "ATK": 18.0,
@@ -7348,8 +7273,8 @@ var _monster_2 = {
     "100403006": {
         "_id": 100403006,
         "Key": "Monster_W1_Bronya_00_Config",
-        "Name": "Bronya",
-        "Desc": "Successor to Belobog's Guardian, and commander of the Silvermane Guards.<br>Bronya can use various tactics to attack her enemies, and greatly enhance the battle prowess of all allies.",
+        "Name": "布洛妮娅",
+        "Desc": "贝洛伯格守护者的继任者，银鬃铁卫的统帅。<br>布洛妮娅会使用多种战术攻击敌人，并大幅提升友军的作战能力。",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -7387,8 +7312,8 @@ var _monster_2 = {
     "100403101": {
         "_id": 100403101,
         "Key": "Monster_W1_Bronya_00_Config_RL",
-        "Name": "Bronya (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is Belobog's Guardian successor and commander of the Silvermane Guards.<br>Bronya (complete) can use various tactics to attack her enemies, and greatly enhance the battle prowess of all allies.",
+        "Name": "布洛妮娅（完整）",
+        "Desc": "代码受到影响后的完整投影。参照本体为贝洛伯格守护者的继任者，银鬃铁卫的统帅。<br>布洛妮娅（完整）会使用多种战术攻击敌人，并大幅提升友军的作战能力。",
         "Stats": {
             "HP": 25.0,
             "ATK": 18.0,
@@ -7429,8 +7354,8 @@ var _monster_2 = {
     "100403102": {
         "_id": 100403102,
         "Key": "Monster_W1_Bronya_00_Config_RL",
-        "Name": "Bronya (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is Belobog's Guardian successor and commander of the Silvermane Guards.<br>Bronya (complete) can use various tactics to attack her enemies, and greatly enhance the battle prowess of all allies.",
+        "Name": "布洛妮娅（完整）",
+        "Desc": "代码受到影响后的完整投影。参照本体为贝洛伯格守护者的继任者，银鬃铁卫的统帅。<br>布洛妮娅（完整）会使用多种战术攻击敌人，并大幅提升友军的作战能力。",
         "Stats": {
             "HP": 50.0,
             "ATK": 12.00006,
@@ -7465,11 +7390,65 @@ var _monster_2 = {
         "Figure": "monsterfigure/Monster_1004030.png",
         "IsComplete": 1
     },
+    "100501401": {
+        "_id": 100501401,
+        "Key": "Monster_W1_CocoliaP2_00_IF_02_Config",
+        "Name": "无望冽风的幻灭者•虚妄之母",
+        "Desc": "受「星核」漫溢的裂界能量同化之后，大守护者幻化为操控虚数能量的歌者，亦是祂所承诺的「新世界」的代言人。",
+        "Stats": {
+            "HP": 65.0,
+            "ATK": 18.0,
+            "DEF": 1.0,
+            "SPD": 125.0,
+            "Stance": 10.0
+        },
+        "StatsExtra": {
+            "Stance": -4.0
+        },
+        "Weak": [
+            "Fire",
+            "Elec",
+            "Wind",
+            "Quantum"
+        ],
+        "RESBase": {
+            "Phys": 0.2,
+            "Ice": 0.2,
+            "Imaginary": 0.2
+        },
+        "StatusRESBase": 0.0,
+        "DebuffRES": {
+            "CTRL": 1.0
+        },
+        "HPCount": 2,
+        "Skills": [
+            100501402,
+            100501403,
+            100501405,
+            100501407,
+            100501408,
+            100501409,
+            100501411,
+            100501401,
+            100501404,
+            100501406,
+            100501410,
+            100501413,
+            100501414,
+            100501415,
+            100501416,
+            100501417
+        ],
+        "Rank": "BigBoss",
+        "Camp": 0,
+        "Icon": "mostericon/Monster_1005010.png",
+        "Figure": "monsterfigure/Monster_1005010.png"
+    },
     "100501402": {
         "_id": 100501402,
         "Key": "Monster_W1_CocoliaP2_00_IF_02_Config",
-        "Name": "Annihilator of Desolation Mistral: Mother of Deception",
-        "Desc": "After being assimilated by the overflowing Fragmentum energy of the Stellaron, the Supreme Guardian transforms into a chantress able to control Imaginary Energy and the mouthpiece of the Stellaron's promised \"new world.\"",
+        "Name": "无望冽风的幻灭者•虚妄之母",
+        "Desc": "受「星核」漫溢的裂界能量同化之后，大守护者幻化为操控虚数能量的歌者，亦是祂所承诺的「新世界」的代言人。",
         "Stats": {
             "HP": 65.0,
             "ATK": 18.0,
@@ -7522,59 +7501,8 @@ var _monster_2 = {
     "100501403": {
         "_id": 100501403,
         "Key": "Monster_W1_CocoliaP2_00_IF_02_Config",
-        "Name": "Annihilator of Desolation Mistral: Mother of Deception",
-        "Desc": "After being assimilated by the overflowing Fragmentum energy of the Stellaron, the Supreme Guardian transforms into a chantress able to control Imaginary Energy and the mouthpiece of the Stellaron's promised \"new world.\"",
-        "Stats": {
-            "HP": 65.0,
-            "ATK": 18.0,
-            "DEF": 1.0,
-            "SPD": 125.0,
-            "Stance": 10.0
-        },
-        "Weak": [
-            "Fire",
-            "Elec",
-            "Wind",
-            "Quantum"
-        ],
-        "RESBase": {
-            "Phys": 0.2,
-            "Ice": 0.2,
-            "Imaginary": 0.2
-        },
-        "StatusRESBase": 0.0,
-        "DebuffRES": {
-            "CTRL": 1.0
-        },
-        "HPCount": 2,
-        "Skills": [
-            100501402,
-            100501403,
-            100501405,
-            100501407,
-            100501408,
-            100501409,
-            100501411,
-            100501401,
-            100501404,
-            100501406,
-            100501410,
-            100501413,
-            100501414,
-            100501415,
-            100501416,
-            100501417
-        ],
-        "Rank": "BigBoss",
-        "Camp": 0,
-        "Icon": "mostericon/Monster_1005010.png",
-        "Figure": "monsterfigure/Monster_1005010.png"
-    },
-    "100501404": {
-        "_id": 100501404,
-        "Key": "Monster_W1_CocoliaP2_00_IF_02_Config",
-        "Name": "Annihilator of Desolation Mistral: Mother of Deception",
-        "Desc": "After being assimilated by the overflowing Fragmentum energy of the Stellaron, the Supreme Guardian transforms into a chantress able to control Imaginary Energy and the mouthpiece of the Stellaron's promised \"new world.\"",
+        "Name": "无望冽风的幻灭者•虚妄之母",
+        "Desc": "受「星核」漫溢的裂界能量同化之后，大守护者幻化为操控虚数能量的歌者，亦是祂所承诺的「新世界」的代言人。",
         "Stats": {
             "HP": 65.0,
             "ATK": 18.0,
@@ -7624,8 +7552,8 @@ var _monster_2 = {
     "101201001": {
         "_id": 101201001,
         "Key": "Monster_W1_Mecha02_00_Config",
-        "Name": "Automaton Hound",
-        "Desc": "An automaton pieced together with Old World technology. It looks like a transportation vehicle whose purpose has long been forgotten.<br>In combat, Automaton Hounds can provide support and restore HP to its allies.",
+        "Name": "自动机兵•战犬",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，形如某种载具，然而人们似乎早就忘却了它载具的用途。<br>战斗中自动机兵「战犬」能提供支援，回复战友的生命。",
         "Stats": {
             "HP": 1.4,
             "ATK": 18.0,
@@ -7658,8 +7586,8 @@ var _monster_2 = {
     "101201002": {
         "_id": 101201002,
         "Key": "Monster_W1_Mecha02_00_Config",
-        "Name": "Automaton Hound",
-        "Desc": "An automaton pieced together with Old World technology. It looks like a transportation vehicle whose purpose has long been forgotten.<br>In combat, Automaton Hounds can provide support and restore HP to its allies.",
+        "Name": "自动机兵•战犬",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，形如某种载具，然而人们似乎早就忘却了它载具的用途。<br>战斗中自动机兵「战犬」能提供支援，回复战友的生命。",
         "Stats": {
             "HP": 1.4,
             "ATK": 18.0,
@@ -7692,8 +7620,8 @@ var _monster_2 = {
     "101201003": {
         "_id": 101201003,
         "Key": "Monster_W1_Mecha02_00_Config",
-        "Name": "Automaton Hound",
-        "Desc": "An automaton pieced together with Old World technology. It looks like a transportation vehicle whose purpose has long been forgotten.<br>In combat, Automaton Hounds can provide support and restore HP to its allies.",
+        "Name": "自动机兵•战犬",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，形如某种载具，然而人们似乎早就忘却了它载具的用途。<br>战斗中自动机兵「战犬」能提供支援，回复战友的生命。",
         "Stats": {
             "HP": 2.38,
             "ATK": 14.4,
@@ -7726,8 +7654,8 @@ var _monster_2 = {
     "101201004": {
         "_id": 101201004,
         "Key": "Monster_W1_Mecha02_00_Config",
-        "Name": "Automaton Hound",
-        "Desc": "An automaton pieced together with Old World technology. It looks like a transportation vehicle whose purpose has long been forgotten.<br>In combat, Automaton Hounds can provide support and restore HP to its allies.",
+        "Name": "自动机兵•战犬",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，形如某种载具，然而人们似乎早就忘却了它载具的用途。<br>战斗中自动机兵「战犬」能提供支援，回复战友的生命。",
         "Stats": {
             "HP": 1.75,
             "ATK": 12.00006,
@@ -7760,8 +7688,8 @@ var _monster_2 = {
     "101201005": {
         "_id": 101201005,
         "Key": "Monster_W1_Mecha02_00_Config",
-        "Name": "Automaton Hound",
-        "Desc": "An automaton pieced together with Old World technology. It looks like a transportation vehicle whose purpose has long been forgotten.<br>In combat, Automaton Hounds can provide support and restore HP to its allies.",
+        "Name": "自动机兵•战犬",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，形如某种载具，然而人们似乎早就忘却了它载具的用途。<br>战斗中自动机兵「战犬」能提供支援，回复战友的生命。",
         "Stats": {
             "HP": 1.1,
             "ATK": 30.00006,
@@ -7794,8 +7722,8 @@ var _monster_2 = {
     "101201006": {
         "_id": 101201006,
         "Key": "Monster_W1_Mecha02_00_Config",
-        "Name": "Automaton Hound",
-        "Desc": "An automaton pieced together with Old World technology. It looks like a transportation vehicle whose purpose has long been forgotten.<br>In combat, Automaton Hounds can provide support and restore HP to its allies.",
+        "Name": "自动机兵•战犬",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，形如某种载具，然而人们似乎早就忘却了它载具的用途。<br>战斗中自动机兵「战犬」能提供支援，回复战友的生命。",
         "Stats": {
             "HP": 0.5,
             "ATK": 14.99994,
@@ -7828,8 +7756,8 @@ var _monster_2 = {
     "101201007": {
         "_id": 101201007,
         "Key": "Monster_W1_Mecha02_00_Config",
-        "Name": "Automaton Hound",
-        "Desc": "An automaton pieced together with Old World technology. It looks like a transportation vehicle whose purpose has long been forgotten.<br>In combat, Automaton Hounds can provide support and restore HP to its allies.",
+        "Name": "自动机兵•战犬",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，形如某种载具，然而人们似乎早就忘却了它载具的用途。<br>战斗中自动机兵「战犬」能提供支援，回复战友的生命。",
         "Stats": {
             "HP": 0.4,
             "ATK": 18.0,
@@ -7862,8 +7790,8 @@ var _monster_2 = {
     "101201008": {
         "_id": 101201008,
         "Key": "Monster_W1_Mecha02_00_Config",
-        "Name": "Distortion",
-        "Desc": "\"Memory\" is similar to \"photographs\". Even though it appears to record \"reality,\" it actually invades, alienates, and alters \"reality.\" Perhaps removing the \"distortion\" will make it reliable, or perhaps not.",
+        "Name": "失真",
+        "Desc": "「记忆」和「照片」很相似。它看似记录了「真实」，但却在侵入「真实」、异化「真实」、篡改「真实」。也许清除其中的「失真」会使它变得可靠，也许不会。",
         "Stats": {
             "HP": 1.4,
             "ATK": 18.0,
@@ -7896,8 +7824,8 @@ var _monster_2 = {
     "101201009": {
         "_id": 101201009,
         "Key": "Monster_W1_Mecha02_00_Config",
-        "Name": "Automaton Hound",
-        "Desc": "An automaton pieced together with Old World technology. It looks like a transportation vehicle whose purpose has long been forgotten.<br>In combat, Automaton Hounds can provide support and restore HP to its allies.",
+        "Name": "自动机兵•战犬",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，形如某种载具，然而人们似乎早就忘却了它载具的用途。<br>战斗中自动机兵「战犬」能提供支援，回复战友的生命。",
         "Stats": {
             "HP": 1.4,
             "ATK": 8.18172,
@@ -7930,8 +7858,8 @@ var _monster_2 = {
     "101201010": {
         "_id": 101201010,
         "Key": "Monster_W1_Mecha02_00_Config",
-        "Name": "Automaton Hound",
-        "Desc": "An automaton pieced together with Old World technology. It looks like a transportation vehicle whose purpose has long been forgotten.<br>In combat, Automaton Hounds can provide support and restore HP to its allies.",
+        "Name": "自动机兵•战犬",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，形如某种载具，然而人们似乎早就忘却了它载具的用途。<br>战斗中自动机兵「战犬」能提供支援，回复战友的生命。",
         "Stats": {
             "HP": 1.4,
             "ATK": 18.0,
@@ -7967,8 +7895,8 @@ var _monster_2 = {
     "101201011": {
         "_id": 101201011,
         "Key": "Monster_W1_Mecha02_00_Config",
-        "Name": "Automaton Hound",
-        "Desc": "An automaton pieced together with Old World technology. It looks like a transportation vehicle whose purpose has long been forgotten.<br>In combat, Automaton Hounds can provide support and restore HP to its allies.",
+        "Name": "自动机兵•战犬",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，形如某种载具，然而人们似乎早就忘却了它载具的用途。<br>战斗中自动机兵「战犬」能提供支援，回复战友的生命。",
         "Stats": {
             "HP": 3.5,
             "ATK": 12.00006,
@@ -8001,8 +7929,8 @@ var _monster_2 = {
     "101201012": {
         "_id": 101201012,
         "Key": "Monster_W1_Mecha02_00_Config",
-        "Name": "Automaton Hound",
-        "Desc": "An automaton pieced together with Old World technology. It looks like a transportation vehicle whose purpose has long been forgotten.<br>In combat, Automaton Hounds can provide support and restore HP to its allies.",
+        "Name": "自动机兵•战犬",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，形如某种载具，然而人们似乎早就忘却了它载具的用途。<br>战斗中自动机兵「战犬」能提供支援，回复战友的生命。",
         "Stats": {
             "HP": 0.65,
             "ATK": 3.6,
@@ -8038,8 +7966,8 @@ var _monster_2 = {
     "101201013": {
         "_id": 101201013,
         "Key": "Monster_W1_Mecha02_00_Config",
-        "Name": "Automaton Hound",
-        "Desc": "An automaton pieced together with Old World technology. It looks like a transportation vehicle whose purpose has long been forgotten.<br>In combat, Automaton Hounds can provide support and restore HP to its allies.",
+        "Name": "自动机兵•战犬",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，形如某种载具，然而人们似乎早就忘却了它载具的用途。<br>战斗中自动机兵「战犬」能提供支援，回复战友的生命。",
         "Stats": {
             "HP": 2.1,
             "ATK": 18.0,
@@ -8075,8 +8003,8 @@ var _monster_2 = {
     "101201014": {
         "_id": 101201014,
         "Key": "Monster_W1_Mecha02_00_Config",
-        "Name": "Automaton Hound",
-        "Desc": "An automaton pieced together with Old World technology. It looks like a transportation vehicle whose purpose has long been forgotten.<br>In combat, Automaton Hounds can provide support and restore HP to its allies.",
+        "Name": "自动机兵•战犬",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，形如某种载具，然而人们似乎早就忘却了它载具的用途。<br>战斗中自动机兵「战犬」能提供支援，回复战友的生命。",
         "Stats": {
             "HP": 0.65,
             "ATK": 3.6,
@@ -8112,8 +8040,8 @@ var _monster_2 = {
     "101201015": {
         "_id": 101201015,
         "Key": "Monster_W1_Mecha02_00_Config",
-        "Name": "Automaton Hound",
-        "Desc": "An automaton pieced together with Old World technology. It looks like a transportation vehicle whose purpose has long been forgotten.<br>In combat, Automaton Hounds can provide support and restore HP to its allies.",
+        "Name": "自动机兵•战犬",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，形如某种载具，然而人们似乎早就忘却了它载具的用途。<br>战斗中自动机兵「战犬」能提供支援，回复战友的生命。",
         "Stats": {
             "HP": 1.65,
             "ATK": 18.0,
@@ -8146,8 +8074,8 @@ var _monster_2 = {
     "101201016": {
         "_id": 101201016,
         "Key": "Monster_W1_Mecha02_00_Config",
-        "Name": "Automaton Hound",
-        "Desc": "An automaton pieced together with Old World technology. It looks like a transportation vehicle whose purpose has long been forgotten.<br>In combat, Automaton Hounds can provide support and restore HP to its allies.",
+        "Name": "自动机兵•战犬",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，形如某种载具，然而人们似乎早就忘却了它载具的用途。<br>战斗中自动机兵「战犬」能提供支援，回复战友的生命。",
         "Stats": {
             "HP": 2.1,
             "ATK": 18.0,
@@ -8180,8 +8108,8 @@ var _monster_2 = {
     "101201017": {
         "_id": 101201017,
         "Key": "Monster_W1_Mecha02_00_Config",
-        "Name": "Automaton Hound",
-        "Desc": "An automaton pieced together with Old World technology. It looks like a transportation vehicle whose purpose has long been forgotten.<br>In combat, Automaton Hounds can provide support and restore HP to its allies.",
+        "Name": "自动机兵•战犬",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，形如某种载具，然而人们似乎早就忘却了它载具的用途。<br>战斗中自动机兵「战犬」能提供支援，回复战友的生命。",
         "Stats": {
             "HP": 0.75,
             "ATK": 18.0,
@@ -8214,8 +8142,8 @@ var _monster_2 = {
     "101201018": {
         "_id": 101201018,
         "Key": "Monster_W1_Mecha02_00_Config",
-        "Name": "Automaton Hound",
-        "Desc": "An automaton pieced together with Old World technology. It looks like a transportation vehicle whose purpose has long been forgotten.<br>In combat, Automaton Hounds can provide support and restore HP to its allies.",
+        "Name": "自动机兵•战犬",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，形如某种载具，然而人们似乎早就忘却了它载具的用途。<br>战斗中自动机兵「战犬」能提供支援，回复战友的生命。",
         "Stats": {
             "HP": 1.0,
             "ATK": 12.00006,
@@ -8248,8 +8176,8 @@ var _monster_2 = {
     "101201019": {
         "_id": 101201019,
         "Key": "Monster_W1_Mecha02_00_Config",
-        "Name": "Automaton Hound",
-        "Desc": "An automaton pieced together with Old World technology. It looks like a transportation vehicle whose purpose has long been forgotten.<br>In combat, Automaton Hounds can provide support and restore HP to its allies.",
+        "Name": "自动机兵•战犬",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，形如某种载具，然而人们似乎早就忘却了它载具的用途。<br>战斗中自动机兵「战犬」能提供支援，回复战友的生命。",
         "Stats": {
             "HP": 4.0,
             "ATK": 12.00006,
@@ -8282,8 +8210,8 @@ var _monster_2 = {
     "101202001": {
         "_id": 101202001,
         "Key": "Monster_W1_Mecha01_00_Config",
-        "Name": "Rookie Buster: Silo",
-        "Desc": "An automaton pieced together with Old World technology, tasked with replacing humans in performing the most basic forms of physical labor.<br>In combat, Automaton Spiders are highly unstable, capable of exploding when damaged.",
+        "Name": "「新人克星」希罗",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责替代人类进行最基础的体力劳动。<br>战斗中，自动机兵「蜘蛛」的动力非常不稳定，极易在损毁时发生殉爆事故。",
         "Stats": {
             "HP": 3.5,
             "ATK": 30.00006,
@@ -8322,8 +8250,8 @@ var _monster_2 = {
     "101202002": {
         "_id": 101202002,
         "Key": "Monster_W1_Mecha01_00_Config",
-        "Name": "Rookie Buster: Yur",
-        "Desc": "An automaton pieced together with Old World technology, tasked with replacing humans in performing the most basic forms of physical labor.<br>In combat, Automaton Spiders are highly unstable, capable of exploding when damaged.",
+        "Name": "「新人克星」尤尔",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责替代人类进行最基础的体力劳动。<br>战斗中，自动机兵「蜘蛛」的动力非常不稳定，极易在损毁时发生殉爆事故。",
         "Stats": {
             "HP": 3.5,
             "ATK": 30.00006,
@@ -8362,8 +8290,8 @@ var _monster_2 = {
     "101202003": {
         "_id": 101202003,
         "Key": "Monster_W1_Mecha01_00_Config",
-        "Name": "Gear-Stealing Robot",
-        "Desc": "An automaton pieced together with Old World technology, tasked with replacing humans in performing the most basic forms of physical labor.<br>In combat, Automaton Spiders are highly unstable, capable of exploding when damaged.",
+        "Name": "偷窃零件的机器人",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责替代人类进行最基础的体力劳动。<br>战斗中，自动机兵「蜘蛛」的动力非常不稳定，极易在损毁时发生殉爆事故。",
         "Stats": {
             "HP": 0.75,
             "ATK": 18.0,
@@ -8399,8 +8327,8 @@ var _monster_2 = {
     "101202101": {
         "_id": 101202101,
         "Key": "Monster_W1_Mecha01_00_Config",
-        "Name": "Automaton Spider",
-        "Desc": "An automaton pieced together with Old World technology, tasked with replacing humans in performing the most basic forms of physical labor.<br>In combat, Automaton Spiders are highly unstable, capable of exploding when damaged.",
+        "Name": "自动机兵•蜘蛛",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责替代人类进行最基础的体力劳动。<br>战斗中，自动机兵「蜘蛛」的动力非常不稳定，极易在损毁时发生殉爆事故。",
         "Stats": {
             "HP": 0.75,
             "ATK": 18.0,
@@ -8434,8 +8362,8 @@ var _monster_2 = {
     "101202102": {
         "_id": 101202102,
         "Key": "Monster_W1_Mecha01_00_Config",
-        "Name": "Remote Support System: Light Cavalry",
-        "Desc": "An automaton pieced together with Old World technology, tasked with replacing humans in performing the most basic forms of physical labor.<br>In combat, Automaton Spiders are highly unstable, capable of exploding when damaged.",
+        "Name": "「遥控支援系统•轻骑兵」",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责替代人类进行最基础的体力劳动。<br>战斗中，自动机兵「蜘蛛」的动力非常不稳定，极易在损毁时发生殉爆事故。",
         "Stats": {
             "HP": 1.2,
             "ATK": 18.0,
@@ -8469,8 +8397,8 @@ var _monster_2 = {
     "101202103": {
         "_id": 101202103,
         "Key": "Monster_W1_Mecha01_00_Config",
-        "Name": "Automaton Spider",
-        "Desc": "An automaton pieced together with Old World technology, tasked with replacing humans in performing the most basic forms of physical labor.<br>In combat, Automaton Spiders are highly unstable, capable of exploding when damaged.",
+        "Name": "自动机兵•蜘蛛",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责替代人类进行最基础的体力劳动。<br>战斗中，自动机兵「蜘蛛」的动力非常不稳定，极易在损毁时发生殉爆事故。",
         "Stats": {
             "HP": 0.75,
             "ATK": 18.0,
@@ -8504,8 +8432,8 @@ var _monster_2 = {
     "101202104": {
         "_id": 101202104,
         "Key": "Monster_W1_Mecha01_00_Config",
-        "Name": "Automaton Spider",
-        "Desc": "An automaton pieced together with Old World technology, tasked with replacing humans in performing the most basic forms of physical labor.<br>In combat, Automaton Spiders are highly unstable, capable of exploding when damaged.",
+        "Name": "自动机兵•蜘蛛",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责替代人类进行最基础的体力劳动。<br>战斗中，自动机兵「蜘蛛」的动力非常不稳定，极易在损毁时发生殉爆事故。",
         "Stats": {
             "HP": 1.4,
             "ATK": 14.99994,
@@ -8543,8 +8471,8 @@ var _monster_2 = {
     "101202105": {
         "_id": 101202105,
         "Key": "Monster_W1_Mecha01_00_Config",
-        "Name": "Automaton Spider",
-        "Desc": "An automaton pieced together with Old World technology, tasked with replacing humans in performing the most basic forms of physical labor.<br>In combat, Automaton Spiders are highly unstable, capable of exploding when damaged.",
+        "Name": "自动机兵•蜘蛛",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责替代人类进行最基础的体力劳动。<br>战斗中，自动机兵「蜘蛛」的动力非常不稳定，极易在损毁时发生殉爆事故。",
         "Stats": {
             "HP": 0.75,
             "ATK": 30.00006,
@@ -8578,8 +8506,8 @@ var _monster_2 = {
     "101202106": {
         "_id": 101202106,
         "Key": "Monster_W1_Mecha01_00_Config",
-        "Name": "Automaton Spider",
-        "Desc": "An automaton pieced together with Old World technology, tasked with replacing humans in performing the most basic forms of physical labor.<br>In combat, Automaton Spiders are highly unstable, capable of exploding when damaged.",
+        "Name": "自动机兵•蜘蛛",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责替代人类进行最基础的体力劳动。<br>战斗中，自动机兵「蜘蛛」的动力非常不稳定，极易在损毁时发生殉爆事故。",
         "Stats": {
             "HP": 0.75,
             "ATK": 18.0,
@@ -8613,8 +8541,8 @@ var _monster_2 = {
     "101202107": {
         "_id": 101202107,
         "Key": "Monster_W1_Mecha01_00_Config",
-        "Name": "Automaton Spider",
-        "Desc": "An automaton pieced together with Old World technology, tasked with replacing humans in performing the most basic forms of physical labor.<br>In combat, Automaton Spiders are highly unstable, capable of exploding when damaged.",
+        "Name": "自动机兵•蜘蛛",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责替代人类进行最基础的体力劳动。<br>战斗中，自动机兵「蜘蛛」的动力非常不稳定，极易在损毁时发生殉爆事故。",
         "Stats": {
             "HP": 0.81,
             "ATK": 13.84614,
@@ -8652,8 +8580,8 @@ var _monster_2 = {
     "101202108": {
         "_id": 101202108,
         "Key": "Monster_W1_Mecha01_00_Config",
-        "Name": "Automaton Spider",
-        "Desc": "An automaton pieced together with Old World technology, tasked with replacing humans in performing the most basic forms of physical labor.<br>In combat, Automaton Spiders are highly unstable, capable of exploding when damaged.",
+        "Name": "自动机兵•蜘蛛",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责替代人类进行最基础的体力劳动。<br>战斗中，自动机兵「蜘蛛」的动力非常不稳定，极易在损毁时发生殉爆事故。",
         "Stats": {
             "HP": 0.75,
             "ATK": 18.0,
@@ -8687,8 +8615,8 @@ var _monster_2 = {
     "101202109": {
         "_id": 101202109,
         "Key": "Monster_W1_Mecha01_00_Config",
-        "Name": "Automaton Spider",
-        "Desc": "An automaton pieced together with Old World technology, tasked with replacing humans in performing the most basic forms of physical labor.<br>In combat, Automaton Spiders are highly unstable, capable of exploding when damaged.",
+        "Name": "自动机兵•蜘蛛",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责替代人类进行最基础的体力劳动。<br>战斗中，自动机兵「蜘蛛」的动力非常不稳定，极易在损毁时发生殉爆事故。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -8722,8 +8650,8 @@ var _monster_2 = {
     "101202110": {
         "_id": 101202110,
         "Key": "Monster_W1_Mecha01_00_Config",
-        "Name": "Automaton Spider",
-        "Desc": "An automaton pieced together with Old World technology, tasked with replacing humans in performing the most basic forms of physical labor.<br>In combat, Automaton Spiders are highly unstable, capable of exploding when damaged.",
+        "Name": "自动机兵•蜘蛛",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责替代人类进行最基础的体力劳动。<br>战斗中，自动机兵「蜘蛛」的动力非常不稳定，极易在损毁时发生殉爆事故。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -8757,8 +8685,8 @@ var _monster_2 = {
     "101202111": {
         "_id": 101202111,
         "Key": "Monster_W1_Mecha01_00_Config",
-        "Name": "Automaton Spider",
-        "Desc": "An automaton pieced together with Old World technology, tasked with replacing humans in performing the most basic forms of physical labor.<br>In combat, Automaton Spiders are highly unstable, capable of exploding when damaged.",
+        "Name": "自动机兵•蜘蛛",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责替代人类进行最基础的体力劳动。<br>战斗中，自动机兵「蜘蛛」的动力非常不稳定，极易在损毁时发生殉爆事故。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -8792,8 +8720,8 @@ var _monster_2 = {
     "101203001": {
         "_id": 101203001,
         "Key": "Monster_W1_Mecha01_01_Config",
-        "Name": "Automaton Beetle",
-        "Desc": "An automaton pieced together with Old World technology. A signal light is placed on its legs, and the unit may have been used for mining or construction operations.<br>In combat, Automaton Beetles can create forcefields to shield themselves.",
+        "Name": "自动机兵•甲虫",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责移动的附肢上装置着信号灯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「甲虫」会创造力场护盾保护自己。",
         "Stats": {
             "HP": 1.4,
             "ATK": 14.99994,
@@ -8832,8 +8760,8 @@ var _monster_2 = {
     "101203002": {
         "_id": 101203002,
         "Key": "Monster_W1_Mecha01_01_Config",
-        "Name": "Automaton Beetle",
-        "Desc": "An automaton pieced together with Old World technology. A signal light is placed on its legs, and the unit may have been used for mining or construction operations.<br>In combat, Automaton Beetles can create forcefields to shield themselves.",
+        "Name": "自动机兵•甲虫",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责移动的附肢上装置着信号灯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「甲虫」会创造力场护盾保护自己。",
         "Stats": {
             "HP": 2.38,
             "ATK": 14.4,
@@ -8872,8 +8800,8 @@ var _monster_2 = {
     "101203003": {
         "_id": 101203003,
         "Key": "Monster_W1_Mecha01_01_Config",
-        "Name": "Beet-Ka-Choo",
-        "Desc": "An automaton pieced together with Old World technology. A signal light is placed on its legs, and the unit may have been used for mining or construction operations.<br>In combat, Automaton Beetles can create forcefields to shield themselves.",
+        "Name": "「哔•咔•啾」",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责移动的附肢上装置着信号灯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「甲虫」会创造力场护盾保护自己。",
         "Stats": {
             "HP": 5.0,
             "ATK": 18.0,
@@ -8908,8 +8836,8 @@ var _monster_2 = {
     "101203004": {
         "_id": 101203004,
         "Key": "Monster_W1_Mecha01_01_Config",
-        "Name": "Gear-Stealing Robot",
-        "Desc": "An automaton pieced together with Old World technology. A signal light is placed on its legs, and the unit may have been used for mining or construction operations.<br>In combat, Automaton Beetles can create forcefields to shield themselves.",
+        "Name": "偷窃零件的机器人",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责移动的附肢上装置着信号灯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「甲虫」会创造力场护盾保护自己。",
         "Stats": {
             "HP": 1.4,
             "ATK": 18.0,
@@ -8941,8 +8869,8 @@ var _monster_2 = {
     "101203005": {
         "_id": 101203005,
         "Key": "Monster_W1_Mecha01_01_Config",
-        "Name": "Automaton Beetle",
-        "Desc": "An automaton pieced together with Old World technology. A signal light is placed on its legs, and the unit may have been used for mining or construction operations.<br>In combat, Automaton Beetles can create forcefields to shield themselves.",
+        "Name": "自动机兵•甲虫",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责移动的附肢上装置着信号灯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「甲虫」会创造力场护盾保护自己。",
         "Stats": {
             "HP": 0.7,
             "ATK": 18.0,
@@ -8974,8 +8902,8 @@ var _monster_2 = {
     "101203006": {
         "_id": 101203006,
         "Key": "Monster_W1_Mecha01_01_Config",
-        "Name": "Automaton Beetle",
-        "Desc": "An automaton pieced together with Old World technology. A signal light is placed on its legs, and the unit may have been used for mining or construction operations.<br>In combat, Automaton Beetles can create forcefields to shield themselves.",
+        "Name": "自动机兵•甲虫",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责移动的附肢上装置着信号灯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「甲虫」会创造力场护盾保护自己。",
         "Stats": {
             "HP": 1.1,
             "ATK": 8.18172,
@@ -9007,8 +8935,8 @@ var _monster_2 = {
     "101203007": {
         "_id": 101203007,
         "Key": "Monster_W1_Mecha01_01_Config",
-        "Name": "Automaton Beetle",
-        "Desc": "An automaton pieced together with Old World technology. A signal light is placed on its legs, and the unit may have been used for mining or construction operations.<br>In combat, Automaton Beetles can create forcefields to shield themselves.",
+        "Name": "自动机兵•甲虫",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责移动的附肢上装置着信号灯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「甲虫」会创造力场护盾保护自己。",
         "Stats": {
             "HP": 1.0,
             "ATK": 30.00006,
@@ -9040,8 +8968,8 @@ var _monster_2 = {
     "101203008": {
         "_id": 101203008,
         "Key": "Monster_W1_Mecha01_01_Config",
-        "Name": "Automaton Beetle",
-        "Desc": "An automaton pieced together with Old World technology. A signal light is placed on its legs, and the unit may have been used for mining or construction operations.<br>In combat, Automaton Beetles can create forcefields to shield themselves.",
+        "Name": "自动机兵•甲虫",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责移动的附肢上装置着信号灯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「甲虫」会创造力场护盾保护自己。",
         "Stats": {
             "HP": 0.55,
             "ATK": 14.99994,
@@ -9073,8 +9001,8 @@ var _monster_2 = {
     "101203009": {
         "_id": 101203009,
         "Key": "Monster_W1_Mecha01_01_Config",
-        "Name": "Automaton Beetle",
-        "Desc": "An automaton pieced together with Old World technology. A signal light is placed on its legs, and the unit may have been used for mining or construction operations.<br>In combat, Automaton Beetles can create forcefields to shield themselves.",
+        "Name": "自动机兵•甲虫",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责移动的附肢上装置着信号灯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「甲虫」会创造力场护盾保护自己。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -9106,8 +9034,8 @@ var _monster_2 = {
     "101203010": {
         "_id": 101203010,
         "Key": "Monster_W1_Mecha01_01_Config",
-        "Name": "Automaton Beetle",
-        "Desc": "An automaton pieced together with Old World technology. A signal light is placed on its legs, and the unit may have been used for mining or construction operations.<br>In combat, Automaton Beetles can create forcefields to shield themselves.",
+        "Name": "自动机兵•甲虫",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责移动的附肢上装置着信号灯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「甲虫」会创造力场护盾保护自己。",
         "Stats": {
             "HP": 1.4,
             "ATK": 18.0,
@@ -9139,8 +9067,8 @@ var _monster_2 = {
     "101203011": {
         "_id": 101203011,
         "Key": "Monster_W1_Mecha01_01_Config",
-        "Name": "Automaton Beetle",
-        "Desc": "An automaton pieced together with Old World technology. A signal light is placed on its legs, and the unit may have been used for mining or construction operations.<br>In combat, Automaton Beetles can create forcefields to shield themselves.",
+        "Name": "自动机兵•甲虫",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责移动的附肢上装置着信号灯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「甲虫」会创造力场护盾保护自己。",
         "Stats": {
             "HP": 1.4,
             "ATK": 18.0,
@@ -9172,8 +9100,8 @@ var _monster_2 = {
     "101203012": {
         "_id": 101203012,
         "Key": "Monster_W1_Mecha01_01_Config",
-        "Name": "Distortion",
-        "Desc": "\"Memory\" is similar to \"photographs\". Even though it appears to record \"reality,\" it actually invades, alienates, and alters \"reality.\" Perhaps removing the \"distortion\" will make it reliable, or perhaps not.",
+        "Name": "失真",
+        "Desc": "「记忆」和「照片」很相似。它看似记录了「真实」，但却在侵入「真实」、异化「真实」、篡改「真实」。也许清除其中的「失真」会使它变得可靠，也许不会。",
         "Stats": {
             "HP": 1.4,
             "ATK": 18.0,
@@ -9205,8 +9133,8 @@ var _monster_2 = {
     "101203013": {
         "_id": 101203013,
         "Key": "Monster_W1_Mecha01_01_Config",
-        "Name": "Automaton Beetle",
-        "Desc": "An automaton pieced together with Old World technology. A signal light is placed on its legs, and the unit may have been used for mining or construction operations.<br>In combat, Automaton Beetles can create forcefields to shield themselves.",
+        "Name": "自动机兵•甲虫",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责移动的附肢上装置着信号灯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「甲虫」会创造力场护盾保护自己。",
         "Stats": {
             "HP": 1.1,
             "ATK": 8.18172,
@@ -9238,8 +9166,8 @@ var _monster_2 = {
     "101203014": {
         "_id": 101203014,
         "Key": "Monster_W1_Mecha01_01_Config",
-        "Name": "Automaton Beetle",
-        "Desc": "An automaton pieced together with Old World technology. A signal light is placed on its legs, and the unit may have been used for mining or construction operations.<br>In combat, Automaton Beetles can create forcefields to shield themselves.",
+        "Name": "自动机兵•甲虫",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责移动的附肢上装置着信号灯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「甲虫」会创造力场护盾保护自己。",
         "Stats": {
             "HP": 3.5,
             "ATK": 8.18172,
@@ -9271,8 +9199,8 @@ var _monster_2 = {
     "101203015": {
         "_id": 101203015,
         "Key": "Monster_W1_Mecha01_01_Config",
-        "Name": "Automaton Beetle",
-        "Desc": "An automaton pieced together with Old World technology. A signal light is placed on its legs, and the unit may have been used for mining or construction operations.<br>In combat, Automaton Beetles can create forcefields to shield themselves.",
+        "Name": "自动机兵•甲虫",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责移动的附肢上装置着信号灯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「甲虫」会创造力场护盾保护自己。",
         "Stats": {
             "HP": 4.5,
             "ATK": 18.0,
@@ -9304,8 +9232,8 @@ var _monster_2 = {
     "101203016": {
         "_id": 101203016,
         "Key": "Monster_W1_Mecha01_01_Config",
-        "Name": "Automaton Beetle",
-        "Desc": "An automaton pieced together with Old World technology. A signal light is placed on its legs, and the unit may have been used for mining or construction operations.<br>In combat, Automaton Beetles can create forcefields to shield themselves.",
+        "Name": "自动机兵•甲虫",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责移动的附肢上装置着信号灯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「甲虫」会创造力场护盾保护自己。",
         "Stats": {
             "HP": 1.4,
             "ATK": 18.0,
@@ -9337,8 +9265,8 @@ var _monster_2 = {
     "101203017": {
         "_id": 101203017,
         "Key": "Monster_W1_Mecha01_01_Config",
-        "Name": "Automaton Beetle",
-        "Desc": "An automaton pieced together with Old World technology. A signal light is placed on its legs, and the unit may have been used for mining or construction operations.<br>In combat, Automaton Beetles can create forcefields to shield themselves.",
+        "Name": "自动机兵•甲虫",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，负责移动的附肢上装置着信号灯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「甲虫」会创造力场护盾保护自己。",
         "Stats": {
             "HP": 2.0,
             "ATK": 12.00006,
@@ -9373,8 +9301,8 @@ var _monster_2 = {
     "101301001": {
         "_id": 101301001,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 13.0,
             "ATK": 14.99994,
@@ -9424,8 +9352,8 @@ var _monster_2 = {
     "101301002": {
         "_id": 101301002,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 12.0,
             "ATK": 14.99994,
@@ -9468,8 +9396,8 @@ var _monster_2 = {
     "101301003": {
         "_id": 101301003,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 13.0,
             "ATK": 18.0,
@@ -9509,8 +9437,8 @@ var _monster_2 = {
     "101301004": {
         "_id": 101301004,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 20.0,
             "ATK": 18.0,
@@ -9560,8 +9488,8 @@ var _monster_2 = {
     "101301005": {
         "_id": 101301005,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Grayback Whale",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "「灰背鲸」",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -9601,8 +9529,8 @@ var _monster_2 = {
     "101301006": {
         "_id": 101301006,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 13.0,
             "ATK": 18.0,
@@ -9642,8 +9570,8 @@ var _monster_2 = {
     "101301007": {
         "_id": 101301007,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 13.0,
             "ATK": 18.0,
@@ -9683,8 +9611,8 @@ var _monster_2 = {
     "101301008": {
         "_id": 101301008,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 60.0,
             "ATK": 18.0,
@@ -9724,8 +9652,8 @@ var _monster_2 = {
     "101301009": {
         "_id": 101301009,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 13.0,
             "ATK": 14.99994,
@@ -9768,8 +9696,8 @@ var _monster_2 = {
     "101301010": {
         "_id": 101301010,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 6.3,
             "ATK": 18.0,
@@ -9812,8 +9740,8 @@ var _monster_2 = {
     "101301011": {
         "_id": 101301011,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -9853,8 +9781,8 @@ var _monster_2 = {
     "101301012": {
         "_id": 101301012,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 13.0,
             "ATK": 18.0,
@@ -9894,8 +9822,8 @@ var _monster_2 = {
     "101301013": {
         "_id": 101301013,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 22.5,
             "ATK": 25.71426,
@@ -9938,8 +9866,8 @@ var _monster_2 = {
     "101301014": {
         "_id": 101301014,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 6.7,
             "ATK": 18.0,
@@ -9979,8 +9907,8 @@ var _monster_2 = {
     "101301015": {
         "_id": 101301015,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 13.0,
             "ATK": 12.85722,
@@ -10023,8 +9951,8 @@ var _monster_2 = {
     "101301016": {
         "_id": 101301016,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 9.0,
             "ATK": 12.00006,
@@ -10067,8 +9995,8 @@ var _monster_2 = {
     "101301017": {
         "_id": 101301017,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 13.0,
             "ATK": 12.00006,
@@ -10111,8 +10039,8 @@ var _monster_2 = {
     "101301018": {
         "_id": 101301018,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -10152,8 +10080,8 @@ var _monster_2 = {
     "101301019": {
         "_id": 101301019,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 15.0,
             "ATK": 12.00006,
@@ -10196,8 +10124,8 @@ var _monster_2 = {
     "101301020": {
         "_id": 101301020,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 13.0,
             "ATK": 18.0,
@@ -10237,8 +10165,8 @@ var _monster_2 = {
     "101301021": {
         "_id": 101301021,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 9.5,
             "ATK": 18.0,
@@ -10281,8 +10209,8 @@ var _monster_2 = {
     "101301022": {
         "_id": 101301022,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -10325,8 +10253,8 @@ var _monster_2 = {
     "101301023": {
         "_id": 101301023,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 5.5,
             "ATK": 18.0,
@@ -10369,8 +10297,8 @@ var _monster_2 = {
     "101301024": {
         "_id": 101301024,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -10410,8 +10338,8 @@ var _monster_2 = {
     "101301025": {
         "_id": 101301025,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly",
-        "Desc": "An automaton pieced together with Old World technology. It has been reinforced with durable armor, so it can charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlys will summon Automaton Spiders and unleash a powerful charged attack.",
+        "Name": "自动机兵•灰熊",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」会发出信号召来「蜘蛛」合作战斗，同时会积蓄动能发出强力一击。",
         "Stats": {
             "HP": 6.5,
             "ATK": 18.0,
@@ -10451,8 +10379,8 @@ var _monster_2 = {
     "101301101": {
         "_id": 101301101,
         "Key": "Monster_W1_Mecha03_00_Config",
-        "Name": "Automaton Grizzly (Bug)",
-        "Desc": "A false projection produced by compromised codes. The original reference entity is an automaton pieced together with Old World technology. It's been reinforced with durable armor to charge forward and protect the Silvermane Guards.<br>In combat, Automaton Grizzlies (Bug) will send out a signal to summon Automaton Spiders and Beatles, and at the same time unleash powerful charged attacks.",
+        "Name": "自动机兵•灰熊（错误）",
+        "Desc": "代码受到影响后的错误投影。参照本体为以旧世界遗留的科技拼凑制造的自动机器单元，加装了厚重的铠甲，用于冲锋陷阵保护银鬃铁卫。<br>战斗中，自动机兵「灰熊」（错误）会发出信号召来「蜘蛛」和「甲虫」合作战斗，同时会积蓄动能发出强力攻击。",
         "Stats": {
             "HP": 18.0,
             "ATK": 18.0,
@@ -10496,8 +10424,8 @@ var _monster_2 = {
     "101302001": {
         "_id": 101302001,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 9.0,
             "ATK": 14.99994,
@@ -10539,8 +10467,8 @@ var _monster_2 = {
     "101302002": {
         "_id": 101302002,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 2.0,
             "ATK": 14.99994,
@@ -10583,8 +10511,8 @@ var _monster_2 = {
     "101302003": {
         "_id": 101302003,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Mechanical Fighting Style: Master",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "「机械格斗流」尊者",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 12.0,
             "ATK": 22.5,
@@ -10627,8 +10555,8 @@ var _monster_2 = {
     "101302004": {
         "_id": 101302004,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Remote Support System: Dragon Rider",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "「遥控支援系统•龙骑兵」",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 7.0,
             "ATK": 18.0,
@@ -10667,8 +10595,8 @@ var _monster_2 = {
     "101302005": {
         "_id": 101302005,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Almost scrapped Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "近乎报废的自动机兵「齿狼」",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -10707,8 +10635,8 @@ var _monster_2 = {
     "101302006": {
         "_id": 101302006,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 40.0,
             "ATK": 18.0,
@@ -10750,8 +10678,8 @@ var _monster_2 = {
     "101302007": {
         "_id": 101302007,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 11.0,
             "ATK": 14.99994,
@@ -10794,8 +10722,8 @@ var _monster_2 = {
     "101302008": {
         "_id": 101302008,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 5.1,
             "ATK": 14.99994,
@@ -10837,8 +10765,8 @@ var _monster_2 = {
     "101302009": {
         "_id": 101302009,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -10887,8 +10815,8 @@ var _monster_2 = {
     "101302010": {
         "_id": 101302010,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 9.0,
             "ATK": 18.0,
@@ -10927,8 +10855,8 @@ var _monster_2 = {
     "101302011": {
         "_id": 101302011,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 21.5,
             "ATK": 18.0,
@@ -10967,8 +10895,8 @@ var _monster_2 = {
     "101302012": {
         "_id": 101302012,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -11007,8 +10935,8 @@ var _monster_2 = {
     "101302013": {
         "_id": 101302013,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -11047,8 +10975,8 @@ var _monster_2 = {
     "101302014": {
         "_id": 101302014,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 4.7,
             "ATK": 18.0,
@@ -11087,8 +11015,8 @@ var _monster_2 = {
     "101302015": {
         "_id": 101302015,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 14.0,
             "ATK": 9.0,
@@ -11131,8 +11059,8 @@ var _monster_2 = {
     "101302020": {
         "_id": 101302020,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 7.8,
             "ATK": 59.99994,
@@ -11175,8 +11103,8 @@ var _monster_2 = {
     "101302021": {
         "_id": 101302021,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 11.0,
             "ATK": 12.00006,
@@ -11218,8 +11146,8 @@ var _monster_2 = {
     "101302022": {
         "_id": 101302022,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 11.0,
             "ATK": 12.00006,
@@ -11261,8 +11189,8 @@ var _monster_2 = {
     "101302023": {
         "_id": 101302023,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 13.75,
             "ATK": 18.0,
@@ -11301,8 +11229,8 @@ var _monster_2 = {
     "101302024": {
         "_id": 101302024,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 12.5,
             "ATK": 7.2,
@@ -11344,8 +11272,8 @@ var _monster_2 = {
     "101302025": {
         "_id": 101302025,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 30.0,
             "ATK": 18.0,
@@ -11384,8 +11312,8 @@ var _monster_2 = {
     "101302026": {
         "_id": 101302026,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 4.5,
             "ATK": 14.99994,
@@ -11428,8 +11356,8 @@ var _monster_2 = {
     "101302027": {
         "_id": 101302027,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -11471,8 +11399,8 @@ var _monster_2 = {
     "101302028": {
         "_id": 101302028,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 5.5,
             "ATK": 18.0,
@@ -11514,8 +11442,8 @@ var _monster_2 = {
     "101302029": {
         "_id": 101302029,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 11.0,
             "ATK": 12.00006,
@@ -11557,8 +11485,8 @@ var _monster_2 = {
     "101302030": {
         "_id": 101302030,
         "Key": "Monster_W1_Mecha04_00_Config",
-        "Name": "Automaton Direwolf",
-        "Desc": "An automaton pieced together with Old World technology. This rare type of humanoid automaton is equipped with a chainsaw on its right arm, presumably used for mining or construction operations.<br>In combat, Automaton Direwolfs will use their chainsaw to Bleed enemies, dealing DoT.",
+        "Name": "自动机兵•齿狼",
+        "Desc": "以旧世界遗留的科技拼凑制造的自动机器单元，少见的人形机械，其右臂部分统一装置着链锯，似乎曾用于采集或建造作业。<br>战斗中，自动机兵「齿狼」的链锯会造成裂伤，令对手持续损失生命值。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -11597,8 +11525,8 @@ var _monster_2 = {
     "101401001": {
         "_id": 101401001,
         "Key": "Monster_W1_Svarog_00_Config",
-        "Name": "Svarog",
-        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Name": "史瓦罗",
+        "Desc": "旧世界的古老遗物，地髓开拓团的时代遗留下的自动控制单元。与大部分无智、只接受指令的机器不同，史瓦罗具有复杂的思考能力。<br>在战斗中，史瓦罗会召来机械臂抓取和控制敌人，对目标进行沉重的打击。",
         "Stats": {
             "HP": 16.0,
             "ATK": 19.99998,
@@ -11648,8 +11576,8 @@ var _monster_2 = {
     "101401002": {
         "_id": 101401002,
         "Key": "Monster_W1_Svarog_00_Config",
-        "Name": "Svarog",
-        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Name": "史瓦罗",
+        "Desc": "旧世界的古老遗物，地髓开拓团的时代遗留下的自动控制单元。与大部分无智、只接受指令的机器不同，史瓦罗具有复杂的思考能力。<br>在战斗中，史瓦罗会召来机械臂抓取和控制敌人，对目标进行沉重的打击。",
         "Stats": {
             "HP": 87.5,
             "ATK": 18.0,
@@ -11702,8 +11630,8 @@ var _monster_2 = {
     "101401003": {
         "_id": 101401003,
         "Key": "Monster_W1_Svarog_00_Config",
-        "Name": "Svarog",
-        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Name": "史瓦罗",
+        "Desc": "旧世界的古老遗物，地髓开拓团的时代遗留下的自动控制单元。与大部分无智、只接受指令的机器不同，史瓦罗具有复杂的思考能力。<br>在战斗中，史瓦罗会召来机械臂抓取和控制敌人，对目标进行沉重的打击。",
         "Stats": {
             "HP": 16.0,
             "ATK": 18.0,
@@ -11753,8 +11681,8 @@ var _monster_2 = {
     "101401004": {
         "_id": 101401004,
         "Key": "Monster_W1_Svarog_00_Config",
-        "Name": "Svarog",
-        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Name": "史瓦罗",
+        "Desc": "旧世界的古老遗物，地髓开拓团的时代遗留下的自动控制单元。与大部分无智、只接受指令的机器不同，史瓦罗具有复杂的思考能力。<br>在战斗中，史瓦罗会召来机械臂抓取和控制敌人，对目标进行沉重的打击。",
         "Stats": {
             "HP": 16.0,
             "ATK": 19.99998,
@@ -11804,8 +11732,8 @@ var _monster_2 = {
     "101401005": {
         "_id": 101401005,
         "Key": "Monster_W1_Svarog_00_Config",
-        "Name": "Svarog",
-        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Name": "史瓦罗",
+        "Desc": "旧世界的古老遗物，地髓开拓团的时代遗留下的自动控制单元。与大部分无智、只接受指令的机器不同，史瓦罗具有复杂的思考能力。<br>在战斗中，史瓦罗会召来机械臂抓取和控制敌人，对目标进行沉重的打击。",
         "Stats": {
             "HP": 62.5,
             "ATK": 25.71426,
@@ -11858,8 +11786,8 @@ var _monster_2 = {
     "101401006": {
         "_id": 101401006,
         "Key": "Monster_W1_Svarog_00_Config",
-        "Name": "Monitoring Automaton Prototype 2",
-        "Desc": "An ancient relic from the Old World, an automated control unit left behind by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, \"monitoring automaton\" is capable of much more complex thinking.<br>In battle, \"monitoring automaton\" can summon various machines as well as a robot arm unit to grab and control enemies while unleashing devastating strikes.",
+        "Name": "「监督机器」原型机2号",
+        "Desc": "旧世界的古老遗物，地髓开拓团的时代遗留下的自动控制单元。与大部分无智、只接受指令的机器不同，「监督机器」具有复杂的思考能力。<br>在战斗中，「监督机器」能召唤各种类型的机械并操控机械臂抓取和控制敌人，对目标进行沉重的打击。",
         "Stats": {
             "HP": 22.0,
             "ATK": 18.0,
@@ -11912,8 +11840,8 @@ var _monster_2 = {
     "101401007": {
         "_id": 101401007,
         "Key": "Monster_W1_Svarog_00_Config",
-        "Name": "Svarog",
-        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Name": "史瓦罗",
+        "Desc": "旧世界的古老遗物，地髓开拓团的时代遗留下的自动控制单元。与大部分无智、只接受指令的机器不同，史瓦罗具有复杂的思考能力。<br>在战斗中，史瓦罗会召来机械臂抓取和控制敌人，对目标进行沉重的打击。",
         "Stats": {
             "HP": 12.0,
             "ATK": 12.00006,
@@ -11963,8 +11891,8 @@ var _monster_2 = {
     "101401008": {
         "_id": 101401008,
         "Key": "Monster_W1_Svarog_00_Config",
-        "Name": "Svarog",
-        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Name": "史瓦罗",
+        "Desc": "旧世界的古老遗物，地髓开拓团的时代遗留下的自动控制单元。与大部分无智、只接受指令的机器不同，史瓦罗具有复杂的思考能力。<br>在战斗中，史瓦罗会召来机械臂抓取和控制敌人，对目标进行沉重的打击。",
         "Stats": {
             "HP": 27.5,
             "ATK": 18.0,
@@ -12014,8 +11942,8 @@ var _monster_2 = {
     "101401009": {
         "_id": 101401009,
         "Key": "Monster_W1_Svarog_00_Config",
-        "Name": "Svarog",
-        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Name": "史瓦罗",
+        "Desc": "旧世界的古老遗物，地髓开拓团的时代遗留下的自动控制单元。与大部分无智、只接受指令的机器不同，史瓦罗具有复杂的思考能力。<br>在战斗中，史瓦罗会召来机械臂抓取和控制敌人，对目标进行沉重的打击。",
         "Stats": {
             "HP": 23.0,
             "ATK": 18.0,
@@ -12065,8 +11993,8 @@ var _monster_2 = {
     "101401010": {
         "_id": 101401010,
         "Key": "Monster_W1_Svarog_00_Config",
-        "Name": "Svarog",
-        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Name": "史瓦罗",
+        "Desc": "旧世界的古老遗物，地髓开拓团的时代遗留下的自动控制单元。与大部分无智、只接受指令的机器不同，史瓦罗具有复杂的思考能力。<br>在战斗中，史瓦罗会召来机械臂抓取和控制敌人，对目标进行沉重的打击。",
         "Stats": {
             "HP": 80.0,
             "ATK": 18.0,
@@ -12120,8 +12048,8 @@ var _monster_2 = {
     "101401011": {
         "_id": 101401011,
         "Key": "Monster_W1_Svarog_00_Config",
-        "Name": "Svarog",
-        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Name": "史瓦罗",
+        "Desc": "旧世界的古老遗物，地髓开拓团的时代遗留下的自动控制单元。与大部分无智、只接受指令的机器不同，史瓦罗具有复杂的思考能力。<br>在战斗中，史瓦罗会召来机械臂抓取和控制敌人，对目标进行沉重的打击。",
         "Stats": {
             "HP": 17.0,
             "ATK": 18.0,
@@ -12171,8 +12099,8 @@ var _monster_2 = {
     "101401012": {
         "_id": 101401012,
         "Key": "Monster_W1_Svarog_00_Config",
-        "Name": "Svarog",
-        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Name": "史瓦罗",
+        "Desc": "旧世界的古老遗物，地髓开拓团的时代遗留下的自动控制单元。与大部分无智、只接受指令的机器不同，史瓦罗具有复杂的思考能力。<br>在战斗中，史瓦罗会召来机械臂抓取和控制敌人，对目标进行沉重的打击。",
         "Stats": {
             "HP": 26.0,
             "ATK": 18.0,
@@ -12222,8 +12150,8 @@ var _monster_2 = {
     "101401301": {
         "_id": 101401301,
         "Key": "Monster_W1_Svarog_00_Config_Fever",
-        "Name": "Svarog",
-        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Name": "史瓦罗",
+        "Desc": "旧世界的古老遗物，地髓开拓团的时代遗留下的自动控制单元。与大部分无智、只接受指令的机器不同，史瓦罗具有复杂的思考能力。<br>在战斗中，史瓦罗会召来机械臂抓取和控制敌人，对目标进行沉重的打击。",
         "Stats": {
             "HP": 25.0,
             "ATK": 18.0,
@@ -12277,8 +12205,8 @@ var _monster_2 = {
     "101401302": {
         "_id": 101401302,
         "Key": "Monster_W1_Svarog_00_Config_Fever",
-        "Name": "Svarog",
-        "Desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.<br>In battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+        "Name": "史瓦罗",
+        "Desc": "旧世界的古老遗物，地髓开拓团的时代遗留下的自动控制单元。与大部分无智、只接受指令的机器不同，史瓦罗具有复杂的思考能力。<br>在战斗中，史瓦罗会召来机械臂抓取和控制敌人，对目标进行沉重的打击。",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,
@@ -12332,8 +12260,8 @@ var _monster_2 = {
     "102201001": {
         "_id": 102201001,
         "Key": "Monster_W1_Soldier01_02_Config",
-        "Name": "Everwinter Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by an icicle of faceless ice.<br>Everwinter Shadewalkers will swing their ice ax and slow their enemies in battle.",
+        "Name": "永冬灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形，其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的冰棱所取代。<br>战斗中永冬灾影会挥舞冰造的斧刃，延缓敌人的行动。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -12368,8 +12296,8 @@ var _monster_2 = {
     "102201002": {
         "_id": 102201002,
         "Key": "Monster_W1_Soldier01_02_Config",
-        "Name": "Everwinter Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by an icicle of faceless ice.<br>Everwinter Shadewalkers will swing their ice ax and slow their enemies in battle.",
+        "Name": "永冬灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形，其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的冰棱所取代。<br>战斗中永冬灾影会挥舞冰造的斧刃，延缓敌人的行动。",
         "Stats": {
             "HP": 0.9,
             "ATK": 14.99994,
@@ -12404,8 +12332,8 @@ var _monster_2 = {
     "102201003": {
         "_id": 102201003,
         "Key": "Monster_W1_Soldier01_02_Config",
-        "Name": "Everwinter Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by an icicle of faceless ice.<br>Everwinter Shadewalkers will swing their ice ax and slow their enemies in battle.",
+        "Name": "永冬灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形，其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的冰棱所取代。<br>战斗中永冬灾影会挥舞冰造的斧刃，延缓敌人的行动。",
         "Stats": {
             "HP": 2.9,
             "ATK": 14.99994,
@@ -12443,8 +12371,8 @@ var _monster_2 = {
     "102201004": {
         "_id": 102201004,
         "Key": "Monster_W1_Soldier01_02_Config",
-        "Name": "Everwinter Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by an icicle of faceless ice.<br>Everwinter Shadewalkers will swing their ice ax and slow their enemies in battle.",
+        "Name": "永冬灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形，其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的冰棱所取代。<br>战斗中永冬灾影会挥舞冰造的斧刃，延缓敌人的行动。",
         "Stats": {
             "HP": 2.1,
             "ATK": 30.00006,
@@ -12479,8 +12407,8 @@ var _monster_2 = {
     "102201005": {
         "_id": 102201005,
         "Key": "Monster_W1_Soldier01_02_Config",
-        "Name": "Everwinter Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by an icicle of faceless ice.<br>Everwinter Shadewalkers will swing their ice ax and slow their enemies in battle.",
+        "Name": "永冬灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形，其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的冰棱所取代。<br>战斗中永冬灾影会挥舞冰造的斧刃，延缓敌人的行动。",
         "Stats": {
             "HP": 1.95,
             "ATK": 18.0,
@@ -12515,8 +12443,8 @@ var _monster_2 = {
     "102201006": {
         "_id": 102201006,
         "Key": "Monster_W1_Soldier01_02_Config",
-        "Name": "Everwinter Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by an icicle of faceless ice.<br>Everwinter Shadewalkers will swing their ice ax and slow their enemies in battle.",
+        "Name": "永冬灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形，其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的冰棱所取代。<br>战斗中永冬灾影会挥舞冰造的斧刃，延缓敌人的行动。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -12554,8 +12482,8 @@ var _monster_2 = {
     "102201007": {
         "_id": 102201007,
         "Key": "Monster_W1_Soldier01_02_Config",
-        "Name": "Everwinter Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by an icicle of faceless ice.<br>Everwinter Shadewalkers will swing their ice ax and slow their enemies in battle.",
+        "Name": "永冬灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形，其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的冰棱所取代。<br>战斗中永冬灾影会挥舞冰造的斧刃，延缓敌人的行动。",
         "Stats": {
             "HP": 2.25,
             "ATK": 18.0,
@@ -12590,8 +12518,8 @@ var _monster_2 = {
     "102201008": {
         "_id": 102201008,
         "Key": "Monster_W1_Soldier01_02_Config",
-        "Name": "Everwinter Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by an icicle of faceless ice.<br>Everwinter Shadewalkers will swing their ice ax and slow their enemies in battle.",
+        "Name": "永冬灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形，其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的冰棱所取代。<br>战斗中永冬灾影会挥舞冰造的斧刃，延缓敌人的行动。",
         "Stats": {
             "HP": 1.5,
             "ATK": 14.4,
@@ -12626,8 +12554,8 @@ var _monster_2 = {
     "102201009": {
         "_id": 102201009,
         "Key": "Monster_W1_Soldier01_02_Config",
-        "Name": "Everwinter Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by an icicle of faceless ice.<br>Everwinter Shadewalkers will swing their ice ax and slow their enemies in battle.",
+        "Name": "永冬灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形，其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的冰棱所取代。<br>战斗中永冬灾影会挥舞冰造的斧刃，延缓敌人的行动。",
         "Stats": {
             "HP": 2.4,
             "ATK": 18.0,
@@ -12662,8 +12590,8 @@ var _monster_2 = {
     "102201010": {
         "_id": 102201010,
         "Key": "Monster_W1_Soldier01_02_Config",
-        "Name": "Everwinter Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by an icicle of faceless ice.<br>Everwinter Shadewalkers will swing their ice ax and slow their enemies in battle.",
+        "Name": "永冬灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形，其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的冰棱所取代。<br>战斗中永冬灾影会挥舞冰造的斧刃，延缓敌人的行动。",
         "Stats": {
             "HP": 1.775,
             "ATK": 4.5,
@@ -12698,8 +12626,8 @@ var _monster_2 = {
     "102201011": {
         "_id": 102201011,
         "Key": "Monster_W1_Soldier01_02_Config",
-        "Name": "Everwinter Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by an icicle of faceless ice.<br>Everwinter Shadewalkers will swing their ice ax and slow their enemies in battle.",
+        "Name": "永冬灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形，其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的冰棱所取代。<br>战斗中永冬灾影会挥舞冰造的斧刃，延缓敌人的行动。",
         "Stats": {
             "HP": 1.75,
             "ATK": 36.0,
@@ -12734,8 +12662,8 @@ var _monster_2 = {
     "102201012": {
         "_id": 102201012,
         "Key": "Monster_W1_Soldier01_02_Config",
-        "Name": "Everwinter Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by an icicle of faceless ice.<br>Everwinter Shadewalkers will swing their ice ax and slow their enemies in battle.",
+        "Name": "永冬灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形，其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的冰棱所取代。<br>战斗中永冬灾影会挥舞冰造的斧刃，延缓敌人的行动。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -12770,8 +12698,8 @@ var _monster_2 = {
     "102201013": {
         "_id": 102201013,
         "Key": "Monster_W1_Soldier01_02_Config",
-        "Name": "Everwinter Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by an icicle of faceless ice.<br>Everwinter Shadewalkers will swing their ice ax and slow their enemies in battle.",
+        "Name": "永冬灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形，其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的冰棱所取代。<br>战斗中永冬灾影会挥舞冰造的斧刃，延缓敌人的行动。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -12806,8 +12734,8 @@ var _monster_2 = {
     "102201014": {
         "_id": 102201014,
         "Key": "Monster_W1_Soldier01_02_Config",
-        "Name": "Everwinter Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by an icicle of faceless ice.<br>Everwinter Shadewalkers will swing their ice ax and slow their enemies in battle.",
+        "Name": "永冬灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形，其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的冰棱所取代。<br>战斗中永冬灾影会挥舞冰造的斧刃，延缓敌人的行动。",
         "Stats": {
             "HP": 0.95,
             "ATK": 7.2,
@@ -12846,8 +12774,8 @@ var _monster_2 = {
     "102202001": {
         "_id": 102202001,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -12885,8 +12813,8 @@ var _monster_2 = {
     "102202002": {
         "_id": 102202002,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 1.5,
             "ATK": 12.00006,
@@ -12924,8 +12852,8 @@ var _monster_2 = {
     "102202003": {
         "_id": 102202003,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 2.9,
             "ATK": 14.99994,
@@ -12966,8 +12894,8 @@ var _monster_2 = {
     "102202004": {
         "_id": 102202004,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 2.25,
             "ATK": 30.00006,
@@ -13005,8 +12933,8 @@ var _monster_2 = {
     "102202005": {
         "_id": 102202005,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 2.1,
             "ATK": 30.00006,
@@ -13044,8 +12972,8 @@ var _monster_2 = {
     "102202006": {
         "_id": 102202006,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -13083,8 +13011,8 @@ var _monster_2 = {
     "102202007": {
         "_id": 102202007,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -13125,8 +13053,8 @@ var _monster_2 = {
     "102202008": {
         "_id": 102202008,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 2.5,
             "ATK": 18.0,
@@ -13164,8 +13092,8 @@ var _monster_2 = {
     "102202009": {
         "_id": 102202009,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -13203,8 +13131,8 @@ var _monster_2 = {
     "102202010": {
         "_id": 102202010,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 0.75,
             "ATK": 13.84614,
@@ -13242,8 +13170,8 @@ var _monster_2 = {
     "102202011": {
         "_id": 102202011,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 0.75,
             "ATK": 13.84614,
@@ -13281,8 +13209,8 @@ var _monster_2 = {
     "102202012": {
         "_id": 102202012,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 3.0,
             "ATK": 18.0,
@@ -13320,8 +13248,8 @@ var _monster_2 = {
     "102202013": {
         "_id": 102202013,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 6.0,
             "ATK": 18.0,
@@ -13359,8 +13287,8 @@ var _monster_2 = {
     "102202014": {
         "_id": 102202014,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 6.0,
             "ATK": 18.0,
@@ -13398,8 +13326,8 @@ var _monster_2 = {
     "102202015": {
         "_id": 102202015,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 0.56,
             "ATK": 12.00006,
@@ -13437,8 +13365,8 @@ var _monster_2 = {
     "102202016": {
         "_id": 102202016,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 1.775,
             "ATK": 4.5,
@@ -13476,8 +13404,8 @@ var _monster_2 = {
     "102202017": {
         "_id": 102202017,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 0.56,
             "ATK": 12.00006,
@@ -13515,8 +13443,8 @@ var _monster_2 = {
     "102202018": {
         "_id": 102202018,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 1.075,
             "ATK": 36.0,
@@ -13554,8 +13482,8 @@ var _monster_2 = {
     "102202019": {
         "_id": 102202019,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 1.5,
             "ATK": 12.00006,
@@ -13593,8 +13521,8 @@ var _monster_2 = {
     "102202020": {
         "_id": 102202020,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 1.5,
             "ATK": 12.00006,
@@ -13632,8 +13560,8 @@ var _monster_2 = {
     "102202021": {
         "_id": 102202021,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -13671,8 +13599,8 @@ var _monster_2 = {
     "102202022": {
         "_id": 102202022,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -13710,8 +13638,8 @@ var _monster_2 = {
     "102202023": {
         "_id": 102202023,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 0.75,
             "ATK": 7.2,
@@ -13749,8 +13677,8 @@ var _monster_2 = {
     "102202024": {
         "_id": 102202024,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -13788,8 +13716,8 @@ var _monster_2 = {
     "102202025": {
         "_id": 102202025,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 0.4,
             "ATK": 18.0,
@@ -13827,8 +13755,8 @@ var _monster_2 = {
     "102202026": {
         "_id": 102202026,
         "Key": "Monster_W1_Soldier01_01_Config",
-        "Name": "Incineration Shadewalker",
-        "Desc": "Shades that wander in the Fragmentum after the arrival of the Eternal Freeze. It mimics the form of the Silvermane Guards in a twisted manner. Fitted with the same uniformed armors as the Belobog warriors, its skull is however replaced by faceless embers.<br>Incineration Shadewalkers will swing their fiery ax and burn their enemies in battle.",
+        "Name": "火焚灾影",
+        "Desc": "寒潮降临后逡巡在裂界中的虚影。它扭曲地模仿着银鬃铁卫的身形。其甲胄着装与贝洛伯格的战士们同样严整，头颅却被没有五官的燃烬所取代。<br>战斗中火焚灾影会挥舞燃烧的斧刃，灼烧敌人。",
         "Stats": {
             "HP": 0.95,
             "ATK": 7.2,
@@ -13868,8 +13796,8 @@ var _monster_2 = {
     "102301001": {
         "_id": 102301001,
         "Key": "Monster_W1_Mecha04_01_Config",
-        "Name": "Searing Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Searing Prowler's attacks will deal extra damage against enemies afflicted with Burn.",
+        "Name": "炽燃徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>炽燃徘徊者的攻击会对处于灼烧状态的敌人造成额外效果。",
         "Stats": {
             "HP": 4.04998,
             "ATK": 18.0,
@@ -13917,8 +13845,8 @@ var _monster_2 = {
     "102301002": {
         "_id": 102301002,
         "Key": "Monster_W1_Mecha04_01_Config",
-        "Name": "Searing Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Searing Prowler's attacks will deal extra damage against enemies afflicted with Burn.",
+        "Name": "炽燃徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>炽燃徘徊者的攻击会对处于灼烧状态的敌人造成额外效果。",
         "Stats": {
             "HP": 3.85,
             "ATK": 13.84614,
@@ -13966,8 +13894,8 @@ var _monster_2 = {
     "102301003": {
         "_id": 102301003,
         "Key": "Monster_W1_Mecha04_01_Config",
-        "Name": "Searing Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Searing Prowler's attacks will deal extra damage against enemies afflicted with Burn.",
+        "Name": "炽燃徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>炽燃徘徊者的攻击会对处于灼烧状态的敌人造成额外效果。",
         "Stats": {
             "HP": 6.5,
             "ATK": 30.00006,
@@ -14011,8 +13939,8 @@ var _monster_2 = {
     "102301004": {
         "_id": 102301004,
         "Key": "Monster_W1_Mecha04_01_Config",
-        "Name": "Searing Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Searing Prowler's attacks will deal extra damage against enemies afflicted with Burn.",
+        "Name": "炽燃徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>炽燃徘徊者的攻击会对处于灼烧状态的敌人造成额外效果。",
         "Stats": {
             "HP": 24.5,
             "ATK": 18.0,
@@ -14056,8 +13984,8 @@ var _monster_2 = {
     "102301005": {
         "_id": 102301005,
         "Key": "Monster_W1_Mecha04_01_Config",
-        "Name": "Searing Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Searing Prowler's attacks will deal extra damage against enemies afflicted with Burn.",
+        "Name": "炽燃徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>炽燃徘徊者的攻击会对处于灼烧状态的敌人造成额外效果。",
         "Stats": {
             "HP": 2.65001,
             "ATK": 18.0,
@@ -14105,8 +14033,8 @@ var _monster_2 = {
     "102301006": {
         "_id": 102301006,
         "Key": "Monster_W1_Mecha04_01_Config",
-        "Name": "Searing Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Searing Prowler's attacks will deal extra damage against enemies afflicted with Burn.",
+        "Name": "炽燃徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>炽燃徘徊者的攻击会对处于灼烧状态的敌人造成额外效果。",
         "Stats": {
             "HP": 2.65001,
             "ATK": 18.0,
@@ -14154,8 +14082,8 @@ var _monster_2 = {
     "102301007": {
         "_id": 102301007,
         "Key": "Monster_W1_Mecha04_01_Config",
-        "Name": "Searing Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Searing Prowler's attacks will deal extra damage against enemies afflicted with Burn.",
+        "Name": "炽燃徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>炽燃徘徊者的攻击会对处于灼烧状态的敌人造成额外效果。",
         "Stats": {
             "HP": 11.0,
             "ATK": 12.00006,
@@ -14203,8 +14131,8 @@ var _monster_2 = {
     "102301008": {
         "_id": 102301008,
         "Key": "Monster_W1_Mecha04_01_Config",
-        "Name": "Searing Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Searing Prowler's attacks will deal extra damage against enemies afflicted with Burn.",
+        "Name": "炽燃徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>炽燃徘徊者的攻击会对处于灼烧状态的敌人造成额外效果。",
         "Stats": {
             "HP": 8.0,
             "ATK": 13.84614,
@@ -14248,8 +14176,8 @@ var _monster_2 = {
     "102301009": {
         "_id": 102301009,
         "Key": "Monster_W1_Mecha04_01_Config",
-        "Name": "Searing Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Searing Prowler's attacks will deal extra damage against enemies afflicted with Burn.",
+        "Name": "炽燃徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>炽燃徘徊者的攻击会对处于灼烧状态的敌人造成额外效果。",
         "Stats": {
             "HP": 6.0,
             "ATK": 18.0,
@@ -14293,8 +14221,8 @@ var _monster_2 = {
     "102301010": {
         "_id": 102301010,
         "Key": "Monster_W1_Mecha04_01_Config",
-        "Name": "Searing Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Searing Prowler's attacks will deal extra damage against enemies afflicted with Burn.",
+        "Name": "炽燃徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>炽燃徘徊者的攻击会对处于灼烧状态的敌人造成额外效果。",
         "Stats": {
             "HP": 12.5,
             "ATK": 18.0,
@@ -14341,8 +14269,8 @@ var _monster_2 = {
     "102301011": {
         "_id": 102301011,
         "Key": "Monster_W1_Mecha04_01_Config",
-        "Name": "Searing Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Searing Prowler's attacks will deal extra damage against enemies afflicted with Burn.",
+        "Name": "炽燃徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>炽燃徘徊者的攻击会对处于灼烧状态的敌人造成额外效果。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -14386,8 +14314,8 @@ var _monster_2 = {
     "102301012": {
         "_id": 102301012,
         "Key": "Monster_W1_Mecha04_01_Config",
-        "Name": "Searing Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Searing Prowler's attacks will deal extra damage against enemies afflicted with Burn.",
+        "Name": "炽燃徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>炽燃徘徊者的攻击会对处于灼烧状态的敌人造成额外效果。",
         "Stats": {
             "HP": 11.0,
             "ATK": 12.00006,
@@ -14431,8 +14359,8 @@ var _monster_2 = {
     "102301013": {
         "_id": 102301013,
         "Key": "Monster_W1_Mecha04_01_Config",
-        "Name": "Searing Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Searing Prowler's attacks will deal extra damage against enemies afflicted with Burn.",
+        "Name": "炽燃徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>炽燃徘徊者的攻击会对处于灼烧状态的敌人造成额外效果。",
         "Stats": {
             "HP": 11.0,
             "ATK": 12.00006,
@@ -14479,8 +14407,8 @@ var _monster_2 = {
     "102301014": {
         "_id": 102301014,
         "Key": "Monster_W1_Mecha04_01_Config",
-        "Name": "Searing Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Searing Prowler's attacks will deal extra damage against enemies afflicted with Burn.",
+        "Name": "炽燃徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>炽燃徘徊者的攻击会对处于灼烧状态的敌人造成额外效果。",
         "Stats": {
             "HP": 6.0,
             "ATK": 12.00006,
@@ -14527,8 +14455,8 @@ var _monster_2 = {
     "102301015": {
         "_id": 102301015,
         "Key": "Monster_W1_Mecha04_01_Config",
-        "Name": "Searing Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Searing Prowler's attacks will deal extra damage against enemies afflicted with Burn.",
+        "Name": "炽燃徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>炽燃徘徊者的攻击会对处于灼烧状态的敌人造成额外效果。",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -14576,8 +14504,8 @@ var _monster_2 = {
     "102301016": {
         "_id": 102301016,
         "Key": "Monster_W1_Mecha04_01_Config",
-        "Name": "Searing Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Searing Prowler's attacks will deal extra damage against enemies afflicted with Burn.",
+        "Name": "炽燃徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>炽燃徘徊者的攻击会对处于灼烧状态的敌人造成额外效果。",
         "Stats": {
             "HP": 6.5,
             "ATK": 18.0,
@@ -14624,8 +14552,8 @@ var _monster_2 = {
     "102301017": {
         "_id": 102301017,
         "Key": "Monster_W1_Mecha04_01_Config",
-        "Name": "Searing Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Searing Prowler's attacks will deal extra damage against enemies afflicted with Burn.",
+        "Name": "炽燃徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>炽燃徘徊者的攻击会对处于灼烧状态的敌人造成额外效果。",
         "Stats": {
             "HP": 5.5,
             "ATK": 18.0,
@@ -14672,8 +14600,8 @@ var _monster_2 = {
     "102301018": {
         "_id": 102301018,
         "Key": "Monster_W1_Mecha04_01_Config",
-        "Name": "Searing Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Searing Prowler's attacks will deal extra damage against enemies afflicted with Burn.",
+        "Name": "炽燃徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>炽燃徘徊者的攻击会对处于灼烧状态的敌人造成额外效果。",
         "Stats": {
             "HP": 5.5,
             "ATK": 18.0,
@@ -14717,8 +14645,8 @@ var _monster_2 = {
     "102302001": {
         "_id": 102302001,
         "Key": "Monster_W1_Mecha03_01_Config",
-        "Name": "Frigid Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Frigid Prowlers will attract Everwinter Shadewalkers and reduce its enemy's SPD and Ice RES.",
+        "Name": "深寒徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>深寒徘徊者会吸引永冬灾影，同时能降低我方的速度与冰属性抗性。",
         "Stats": {
             "HP": 6.5,
             "ATK": 30.00006,
@@ -14765,8 +14693,8 @@ var _monster_2 = {
     "102302002": {
         "_id": 102302002,
         "Key": "Monster_W1_Mecha03_01_Config",
-        "Name": "Frigid Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Frigid Prowlers will attract Everwinter Shadewalkers and reduce its enemy's SPD and Ice RES.",
+        "Name": "深寒徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>深寒徘徊者会吸引永冬灾影，同时能降低我方的速度与冰属性抗性。",
         "Stats": {
             "HP": 26.5,
             "ATK": 18.0,
@@ -14813,8 +14741,8 @@ var _monster_2 = {
     "102302003": {
         "_id": 102302003,
         "Key": "Monster_W1_Mecha03_01_Config",
-        "Name": "Frigid Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Frigid Prowlers will attract Everwinter Shadewalkers and reduce its enemy's SPD and Ice RES.",
+        "Name": "深寒徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>深寒徘徊者会吸引永冬灾影，同时能降低我方的速度与冰属性抗性。",
         "Stats": {
             "HP": 4.0,
             "ATK": 12.85722,
@@ -14864,8 +14792,8 @@ var _monster_2 = {
     "102302004": {
         "_id": 102302004,
         "Key": "Monster_W1_Mecha03_01_Config",
-        "Name": "Frigid Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Frigid Prowlers will attract Everwinter Shadewalkers and reduce its enemy's SPD and Ice RES.",
+        "Name": "深寒徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>深寒徘徊者会吸引永冬灾影，同时能降低我方的速度与冰属性抗性。",
         "Stats": {
             "HP": 12.0,
             "ATK": 9.0,
@@ -14916,8 +14844,8 @@ var _monster_2 = {
     "102302005": {
         "_id": 102302005,
         "Key": "Monster_W1_Mecha03_01_Config",
-        "Name": "Frigid Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Frigid Prowlers will attract Everwinter Shadewalkers and reduce its enemy's SPD and Ice RES.",
+        "Name": "深寒徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>深寒徘徊者会吸引永冬灾影，同时能降低我方的速度与冰属性抗性。",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -14964,8 +14892,8 @@ var _monster_2 = {
     "102302007": {
         "_id": 102302007,
         "Key": "Monster_W1_Mecha03_01_Config",
-        "Name": "Frigid Prowler",
-        "Desc": "A machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Frigid Prowlers will attract Everwinter Shadewalkers and reduce its enemy's SPD and Ice RES.",
+        "Name": "深寒徘徊者",
+        "Desc": "徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>深寒徘徊者会吸引永冬灾影，同时能降低我方的速度与冰属性抗性。",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -15012,8 +14940,8 @@ var _monster_2 = {
     "102302101": {
         "_id": 102302101,
         "Key": "Monster_W1_Mecha03_01_Config_A",
-        "Name": "Frigid Prowler (Bug)",
-        "Desc": "A false projection produced by compromised codes. The referenced entity is a machine unit prowling in the Fragmentum. Undoubtedly, this monstrosity is not a human creation, but one that was born out of the perversion of the Fragmentum.<br>Frigid Prowler (Bug) will attract Everwinter Shadewalker and reduce its opponents' SPD and Ice RES.",
+        "Name": "深寒徘徊者（错误）",
+        "Desc": "代码受到影响后的错误投影。参照本体为徘徊在裂界中的机械单元，但毫无疑问这并非人类技术造就的产物，而是裂界扭曲的力量模仿而成的怪物。<br>深寒徘徊者（错误）会吸引永冬灾影，同时能降低我方的速度与冰属性抗性。",
         "Stats": {
             "HP": 25.0,
             "ATK": 18.0,
@@ -15065,8 +14993,8 @@ var _monster_2 = {
     "200201001": {
         "_id": 200201001,
         "Key": "Monster_W2_Knight01_00_Config",
-        "Name": "Distortion",
-        "Desc": "\"Memory\" is similar to \"photographs\". Even though it appears to record \"reality,\" it actually invades, alienates, and alters \"reality.\" Perhaps removing the \"distortion\" will make it reliable, or perhaps not.",
+        "Name": "失真",
+        "Desc": "「记忆」和「照片」很相似。它看似记录了「真实」，但却在侵入「真实」、异化「真实」、篡改「真实」。也许清除其中的「失真」会使它变得可靠，也许不会。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -15104,8 +15032,8 @@ var _monster_2 = {
     "200201002": {
         "_id": 200201002,
         "Key": "Monster_W2_Knight01_00_Config",
-        "Name": "Cloud Knights Patroller",
-        "Desc": "Member of the ground patrol division of the Xianzhou Luofu Cloud Knights. Wearing a light set of silver armor and with a Devastator Glaive in hand, they are in charge of maintaining order in every delve.",
+        "Name": "云骑巡防士卒",
+        "Desc": "罗浮仙舟云骑军地面巡防部队的成员，手持阵刀，身着轻银打造的铠甲，维护各个洞天的日常秩序。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -15146,8 +15074,8 @@ var _monster_2 = {
     "200201003": {
         "_id": 200201003,
         "Key": "Monster_W2_Knight01_00_Config",
-        "Name": "Cloud Knights Patroller",
-        "Desc": "Member of the ground patrol division of the Xianzhou Luofu Cloud Knights. Wearing a light set of silver armor and with a Devastator Glaive in hand, they are in charge of maintaining order in every delve.",
+        "Name": "云骑巡防士卒",
+        "Desc": "罗浮仙舟云骑军地面巡防部队的成员，手持阵刀，身着轻银打造的铠甲，维护各个洞天的日常秩序。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -15185,8 +15113,8 @@ var _monster_2 = {
     "200201004": {
         "_id": 200201004,
         "Key": "Monster_W2_Knight01_00_Config",
-        "Name": "Cloud Knights Patroller",
-        "Desc": "Member of the ground patrol division of the Xianzhou Luofu Cloud Knights. Wearing a light set of silver armor and with a Devastator Glaive in hand, they are in charge of maintaining order in every delve.",
+        "Name": "云骑巡防士卒",
+        "Desc": "罗浮仙舟云骑军地面巡防部队的成员，手持阵刀，身着轻银打造的铠甲，维护各个洞天的日常秩序。",
         "Stats": {
             "HP": 2.5,
             "ATK": 18.0,
@@ -15227,8 +15155,8 @@ var _monster_2 = {
     "200201005": {
         "_id": 200201005,
         "Key": "Monster_W2_Knight01_00_Config",
-        "Name": "Delirious Cloud Knight",
-        "Desc": "Member of the ground patrol division of the Xianzhou Luofu Cloud Knights. Wearing a light set of silver armor and with a Devastator Glaive in hand, they are in charge of maintaining order in every delve.",
+        "Name": "神智昏乱的云骑",
+        "Desc": "罗浮仙舟云骑军地面巡防部队的成员，手持阵刀，身着轻银打造的铠甲，维护各个洞天的日常秩序。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -15266,8 +15194,8 @@ var _monster_2 = {
     "200201006": {
         "_id": 200201006,
         "Key": "Monster_W2_Knight01_00_Config",
-        "Name": "Cloud Knights Patroller",
-        "Desc": "Member of the ground patrol division of the Xianzhou Luofu Cloud Knights. Wearing a light set of silver armor and with a Devastator Glaive in hand, they are in charge of maintaining order in every delve.",
+        "Name": "云骑巡防士卒",
+        "Desc": "罗浮仙舟云骑军地面巡防部队的成员，手持阵刀，身着轻银打造的铠甲，维护各个洞天的日常秩序。",
         "Stats": {
             "HP": 6.4,
             "ATK": 18.0,
@@ -15308,8 +15236,8 @@ var _monster_2 = {
     "200201007": {
         "_id": 200201007,
         "Key": "Monster_W2_Knight01_00_Config",
-        "Name": "Cloud Knights Patroller",
-        "Desc": "Member of the ground patrol division of the Xianzhou Luofu Cloud Knights. Wearing a light set of silver armor and with a Devastator Glaive in hand, they are in charge of maintaining order in every delve.",
+        "Name": "云骑巡防士卒",
+        "Desc": "罗浮仙舟云骑军地面巡防部队的成员，手持阵刀，身着轻银打造的铠甲，维护各个洞天的日常秩序。",
         "Stats": {
             "HP": 1.0,
             "ATK": 18.0,
@@ -15347,8 +15275,8 @@ var _monster_2 = {
     "200201008": {
         "_id": 200201008,
         "Key": "Monster_W2_Knight01_00_Config",
-        "Name": "Cloud Knights Patroller",
-        "Desc": "Member of the ground patrol division of the Xianzhou Luofu Cloud Knights. Wearing a light set of silver armor and with a Devastator Glaive in hand, they are in charge of maintaining order in every delve.",
+        "Name": "云骑巡防士卒",
+        "Desc": "罗浮仙舟云骑军地面巡防部队的成员，手持阵刀，身着轻银打造的铠甲，维护各个洞天的日常秩序。",
         "Stats": {
             "HP": 4.0,
             "ATK": 18.0,
@@ -15386,8 +15314,8 @@ var _monster_2 = {
     "200202001": {
         "_id": 200202001,
         "Key": "Monster_W2_Yanqing_01_Config",
-        "Name": "Flying Sword",
-        "Desc": "Qi-controlled hovering attack unit, also named \"Flying Sword.\" Closely connected to the wielder's psyche and can be used as an extension of its wielder's will.",
+        "Name": "飞剑",
+        "Desc": "真气操作浮游攻击单元，别名「飞剑」的武器。同御剑者心智紧密相连，如臂使指。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -15422,8 +15350,8 @@ var _monster_2 = {
     "200202002": {
         "_id": 200202002,
         "Key": "Monster_W2_Yanqing_01_Config",
-        "Name": "Flying Sword",
-        "Desc": "Qi-controlled hovering attack unit, also named \"Flying Sword.\" Closely connected to the wielder's psyche and can be used as an extension of its wielder's will.",
+        "Name": "飞剑",
+        "Desc": "真气操作浮游攻击单元，别名「飞剑」的武器。同御剑者心智紧密相连，如臂使指。",
         "Stats": {
             "HP": 3.0,
             "ATK": 19.99998,
@@ -15458,8 +15386,8 @@ var _monster_2 = {
     "200202003": {
         "_id": 200202003,
         "Key": "Monster_W2_Yanqing_01_Config",
-        "Name": "Flying Sword (Illusion)",
-        "Desc": "Qi-controlled hovering attack unit, also named \"Flying Sword.\" Closely connected to the wielder's psyche and can be used as an extension of its wielder's will. This entity is a phantom borne from your memories.",
+        "Name": "飞剑（幻象）",
+        "Desc": "真气操作浮游攻击单元，别名「飞剑」的武器。同御剑者心智紧密相连，如臂使指。出现于此的是基于你的记忆模拟出的幻影。",
         "Stats": {
             "HP": 30.0,
             "ATK": 19.99998,
@@ -15498,8 +15426,8 @@ var _monster_2 = {
     "200202101": {
         "_id": 200202101,
         "Key": "Monster_W2_Yanqing_02_Config",
-        "Name": "Flying Sword",
-        "Desc": "Qi-controlled hovering attack unit, also named \"Flying Sword.\" Closely connected to the wielder's psyche and can be used as an extension of its wielder's will.",
+        "Name": "飞剑",
+        "Desc": "真气操作浮游攻击单元，别名「飞剑」的武器。同御剑者心智紧密相连，如臂使指。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -15533,8 +15461,8 @@ var _monster_2 = {
     "200202102": {
         "_id": 200202102,
         "Key": "Monster_W2_Yanqing_02_Config",
-        "Name": "Flying Sword",
-        "Desc": "Qi-controlled hovering attack unit, also named \"Flying Sword.\" Closely connected to the wielder's psyche and can be used as an extension of its wielder's will.",
+        "Name": "飞剑",
+        "Desc": "真气操作浮游攻击单元，别名「飞剑」的武器。同御剑者心智紧密相连，如臂使指。",
         "Stats": {
             "HP": 3.0,
             "ATK": 19.99998,
@@ -15568,8 +15496,8 @@ var _monster_2 = {
     "200202103": {
         "_id": 200202103,
         "Key": "Monster_W2_Yanqing_02_Config",
-        "Name": "Flying Sword (Illusion)",
-        "Desc": "Qi-controlled hovering attack unit, also named \"Flying Sword.\" Closely connected to the wielder's psyche and can be used as an extension of its wielder's will. This entity is a phantom borne from your memories.",
+        "Name": "飞剑（幻象）",
+        "Desc": "真气操作浮游攻击单元，别名「飞剑」的武器。同御剑者心智紧密相连，如臂使指。出现于此的是基于你的记忆模拟出的幻影。",
         "Stats": {
             "HP": 30.0,
             "ATK": 19.99998,
@@ -15607,8 +15535,8 @@ var _monster_2 = {
     "200203001": {
         "_id": 200203001,
         "Key": "Monster_W2_Valkyrie01_00_Config",
-        "Name": "Wraith Warden",
-        "Desc": "A somber warrior that accompanies the Judges of the Ten-Lords Commission to execute missions.<br>Adorned with the black and white mask that symbolizes the netherworld envoy, they wield a guillotine blade, their strikes echoing the weighty and unyielding duty of the Ten-Lords Commission.",
+        "Name": "幽府武弁",
+        "Desc": "追随十王司判官执行任务的武卫。<br>面戴象征冥世来使的黑白绘面，手持铡刀，其攻击一如十王司的使命沉重而不可违逆。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -15644,8 +15572,8 @@ var _monster_2 = {
     "200203002": {
         "_id": 200203002,
         "Key": "Monster_W2_Valkyrie01_00_Config",
-        "Name": "Wraith Warden",
-        "Desc": "A somber warrior that accompanies the Judges of the Ten-Lords Commission to execute missions.<br>Adorned with the black and white mask that symbolizes the netherworld envoy, they wield a guillotine blade, their strikes echoing the weighty and unyielding duty of the Ten-Lords Commission.",
+        "Name": "幽府武弁",
+        "Desc": "追随十王司判官执行任务的武卫。<br>面戴象征冥世来使的黑白绘面，手持铡刀，其攻击一如十王司的使命沉重而不可违逆。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -15681,8 +15609,8 @@ var _monster_2 = {
     "200203003": {
         "_id": 200203003,
         "Key": "Monster_W2_Valkyrie01_00_Config",
-        "Name": "Delirious Wraith Warden",
-        "Desc": "A somber warrior that accompanies the Judges of the Ten-Lords Commission to execute missions.<br>Adorned with the black and white mask that symbolizes the netherworld envoy, they wield a guillotine blade, their strikes echoing the weighty and unyielding duty of the Ten-Lords Commission.",
+        "Name": "神智昏乱的幽府武弁",
+        "Desc": "追随十王司判官执行任务的武卫。<br>面戴象征冥世来使的黑白绘面，手持铡刀，其攻击一如十王司的使命沉重而不可违逆。",
         "Stats": {
             "HP": 3.0,
             "ATK": 18.0,
@@ -15718,8 +15646,8 @@ var _monster_2 = {
     "200203004": {
         "_id": 200203004,
         "Key": "Monster_W2_Valkyrie01_00_Config",
-        "Name": "Wraith Warden",
-        "Desc": "A somber warrior that accompanies the Judges of the Ten-Lords Commission to execute missions.<br>Adorned with the black and white mask that symbolizes the netherworld envoy, they wield a guillotine blade, their strikes echoing the weighty and unyielding duty of the Ten-Lords Commission.",
+        "Name": "幽府武弁",
+        "Desc": "追随十王司判官执行任务的武卫。<br>面戴象征冥世来使的黑白绘面，手持铡刀，其攻击一如十王司的使命沉重而不可违逆。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -15755,8 +15683,8 @@ var _monster_2 = {
     "200203005": {
         "_id": 200203005,
         "Key": "Monster_W2_Valkyrie01_00_Config",
-        "Name": "Wraith Warden",
-        "Desc": "A somber warrior that accompanies the Judges of the Ten-Lords Commission to execute missions.<br>Adorned with the black and white mask that symbolizes the netherworld envoy, they wield a guillotine blade, their strikes echoing the weighty and unyielding duty of the Ten-Lords Commission.",
+        "Name": "幽府武弁",
+        "Desc": "追随十王司判官执行任务的武卫。<br>面戴象征冥世来使的黑白绘面，手持铡刀，其攻击一如十王司的使命沉重而不可违逆。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -15792,8 +15720,8 @@ var _monster_2 = {
     "200203103": {
         "_id": 200203103,
         "Key": "Monster_W2_Valkyrie01_00_Config",
-        "Name": "Wraith Warden",
-        "Desc": "A somber warrior that accompanies the Judges of the Ten-Lords Commission to execute missions.<br>Adorned with the black and white mask that symbolizes the netherworld envoy, they wield a guillotine blade, their strikes echoing the weighty and unyielding duty of the Ten-Lords Commission.",
+        "Name": "幽府武弁",
+        "Desc": "追随十王司判官执行任务的武卫。<br>面戴象征冥世来使的黑白绘面，手持铡刀，其攻击一如十王司的使命沉重而不可违逆。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -15824,8 +15752,8 @@ var _monster_2 = {
     "200203201": {
         "_id": 200203201,
         "Key": "Monster_W2_Valkyrie01_00_Config_RLSummon",
-        "Name": "Wraith Warden",
-        "Desc": "A somber warrior that accompanies the Judges of the Ten-Lords Commission to execute missions.<br>Adorned with the black and white mask that symbolizes the netherworld envoy, they wield a guillotine blade, their strikes echoing the weighty and unyielding duty of the Ten-Lords Commission.",
+        "Name": "幽府武弁",
+        "Desc": "追随十王司判官执行任务的武卫。<br>面戴象征冥世来使的黑白绘面，手持铡刀，其攻击一如十王司的使命沉重而不可违逆。",
         "Stats": {
             "HP": 3.0,
             "ATK": 18.0,
@@ -15860,8 +15788,8 @@ var _monster_2 = {
     "200203202": {
         "_id": 200203202,
         "Key": "Monster_W2_Valkyrie01_00_Config_RLSummon",
-        "Name": "Wraith Warden",
-        "Desc": "A somber warrior that accompanies the Judges of the Ten-Lords Commission to execute missions.<br>Adorned with the black and white mask that symbolizes the netherworld envoy, they wield a guillotine blade, their strikes echoing the weighty and unyielding duty of the Ten-Lords Commission.",
+        "Name": "幽府武弁",
+        "Desc": "追随十王司判官执行任务的武卫。<br>面戴象征冥世来使的黑白绘面，手持铡刀，其攻击一如十王司的使命沉重而不可违逆。",
         "Stats": {
             "HP": 3.0,
             "ATK": 18.0,
@@ -15896,8 +15824,8 @@ var _monster_2 = {
     "200401001": {
         "_id": 200401001,
         "Key": "Monster_W2_Kafka_00_Config",
-        "Name": "Stellaron Hunter: Kafka",
-        "Desc": "One of the Stellaron Hunters. A beautiful assassin wearing an enigmatic smile, she excels in manipulation and various weaponry. It was by her design that the Astral Express was led here, all of which was simply part of a certain plan...",
+        "Name": "「星核猎手」卡芙卡",
+        "Desc": "「星核猎手」的一员，面带莫测笑容的杀手丽人，善用种类纷繁的武器和心控之术。正是她将星穹列车引至此处，以实现某个计划……",
         "Stats": {
             "HP": 11.0,
             "ATK": 12.85722,
@@ -15944,8 +15872,8 @@ var _monster_2 = {
     "200401002": {
         "_id": 200401002,
         "Key": "Monster_W2_Kafka_00_Config",
-        "Name": "Stellaron Hunter: Kafka",
-        "Desc": "One of the Stellaron Hunters. A beautiful assassin wearing an enigmatic smile, she excels in manipulation and various weaponry. It was by her design that the Astral Express was led here, all of which was simply part of a certain plan...",
+        "Name": "「星核猎手」卡芙卡",
+        "Desc": "「星核猎手」的一员，面带莫测笑容的杀手丽人，善用种类纷繁的武器和心控之术。正是她将星穹列车引至此处，以实现某个计划……",
         "Stats": {
             "HP": 14.0,
             "ATK": 18.0,
@@ -15989,8 +15917,8 @@ var _monster_2 = {
     "200401003": {
         "_id": 200401003,
         "Key": "Monster_W2_Kafka_00_Config",
-        "Name": "Stellaron Hunter: Kafka",
-        "Desc": "One of the Stellaron Hunters. A beautiful assassin wearing an enigmatic smile, she excels in manipulation and various weaponry. It was by her design that the Astral Express was led here, all of which was simply part of a certain plan...",
+        "Name": "「星核猎手」卡芙卡",
+        "Desc": "「星核猎手」的一员，面带莫测笑容的杀手丽人，善用种类纷繁的武器和心控之术。正是她将星穹列车引至此处，以实现某个计划……",
         "Stats": {
             "HP": 22.5,
             "ATK": 18.0,
@@ -16034,8 +15962,8 @@ var _monster_2 = {
     "200401004": {
         "_id": 200401004,
         "Key": "Monster_W2_Kafka_00_Config",
-        "Name": "Stellaron Hunter: Kafka",
-        "Desc": "One of the Stellaron Hunters. A beautiful assassin wearing an enigmatic smile, she excels in manipulation and various weaponry. It was by her design that the Astral Express was led here, all of which was simply part of a certain plan...",
+        "Name": "「星核猎手」卡芙卡",
+        "Desc": "「星核猎手」的一员，面带莫测笑容的杀手丽人，善用种类纷繁的武器和心控之术。正是她将星穹列车引至此处，以实现某个计划……",
         "Stats": {
             "HP": 20.0,
             "ATK": 18.0,
@@ -16079,8 +16007,8 @@ var _monster_2 = {
     "200401005": {
         "_id": 200401005,
         "Key": "Monster_W2_Kafka_00_Config",
-        "Name": "Stellaron Hunter: Kafka",
-        "Desc": "One of the Stellaron Hunters. A beautiful assassin wearing an enigmatic smile, she excels in manipulation and various weaponry. It was by her design that the Astral Express was led here, all of which was simply part of a certain plan...",
+        "Name": "「星核猎手」卡芙卡",
+        "Desc": "「星核猎手」的一员，面带莫测笑容的杀手丽人，善用种类纷繁的武器和心控之术。正是她将星穹列车引至此处，以实现某个计划……",
         "Stats": {
             "HP": 30.0,
             "ATK": 18.0,
@@ -16127,8 +16055,8 @@ var _monster_2 = {
     "200401006": {
         "_id": 200401006,
         "Key": "Monster_W2_Kafka_00_Config",
-        "Name": "Stellaron Hunter: Kafka",
-        "Desc": "One of the Stellaron Hunters. A beautiful assassin wearing an enigmatic smile, she excels in manipulation and various weaponry. It was by her design that the Astral Express was led here, all of which was simply part of a certain plan...",
+        "Name": "「星核猎手」卡芙卡",
+        "Desc": "「星核猎手」的一员，面带莫测笑容的杀手丽人，善用种类纷繁的武器和心控之术。正是她将星穹列车引至此处，以实现某个计划……",
         "Stats": {
             "HP": 17.0,
             "ATK": 18.0,
@@ -16172,8 +16100,8 @@ var _monster_2 = {
     "200401007": {
         "_id": 200401007,
         "Key": "Monster_W2_Kafka_00_Config",
-        "Name": "Stellaron Hunter: Kafka",
-        "Desc": "One of the Stellaron Hunters. A beautiful assassin wearing an enigmatic smile, she excels in manipulation and various weaponry. It was by her design that the Astral Express was led here, all of which was simply part of a certain plan...",
+        "Name": "「星核猎手」卡芙卡",
+        "Desc": "「星核猎手」的一员，面带莫测笑容的杀手丽人，善用种类纷繁的武器和心控之术。正是她将星穹列车引至此处，以实现某个计划……",
         "Stats": {
             "HP": 28.0,
             "ATK": 18.0,
@@ -16217,8 +16145,8 @@ var _monster_2 = {
     "200402001": {
         "_id": 200402001,
         "Key": "Monster_W2_Yanqing_00_Config",
-        "Name": "Cloud Knight Lieutenant: Yanqing",
-        "Desc": "...",
+        "Name": "云骑骁卫•彦卿",
+        "Desc": "…",
         "Stats": {
             "HP": 6.5,
             "ATK": 18.0,
@@ -16269,8 +16197,8 @@ var _monster_2 = {
     "200402002": {
         "_id": 200402002,
         "Key": "Monster_W2_Yanqing_00_Config",
-        "Name": "Cloud Knight Lieutenant: Yanqing",
-        "Desc": "...",
+        "Name": "云骑骁卫•彦卿",
+        "Desc": "…",
         "Stats": {
             "HP": 22.5,
             "ATK": 18.94734,
@@ -16317,8 +16245,8 @@ var _monster_2 = {
     "200402003": {
         "_id": 200402003,
         "Key": "Monster_W2_Yanqing_00_Config",
-        "Name": "Heliobus-Possessed Yanqing",
-        "Desc": "Swordmaster Yanqing possessed by the heliobus, Apyra.",
+        "Name": "被岁阳附身的彦卿",
+        "Desc": "被岁阳熔炬寄体的剑士彦卿。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -16365,8 +16293,8 @@ var _monster_2 = {
     "200402004": {
         "_id": 200402004,
         "Key": "Monster_W2_Yanqing_00_Config",
-        "Name": "Apyra's Illusion",
-        "Desc": "An illusion modeled on Yanqing's swordplay by the heliobus, Apyra.",
+        "Name": "熔炬的幻影",
+        "Desc": "岁阳熔炬模拟彦卿剑法而塑造的幻影。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -16413,8 +16341,8 @@ var _monster_2 = {
     "200402005": {
         "_id": 200402005,
         "Key": "Monster_W2_Yanqing_00_Config",
-        "Name": "Cloud Knight Lieutenant: Yanqing",
-        "Desc": "...",
+        "Name": "云骑骁卫•彦卿",
+        "Desc": "…",
         "Stats": {
             "HP": 35.0,
             "ATK": 18.0,
@@ -16461,8 +16389,8 @@ var _monster_2 = {
     "200402006": {
         "_id": 200402006,
         "Key": "Monster_W2_Yanqing_00_Config",
-        "Name": "Cloud Knight Lieutenant: Yanqing",
-        "Desc": "...",
+        "Name": "云骑骁卫•彦卿",
+        "Desc": "…",
         "Stats": {
             "HP": 25.0,
             "ATK": 18.94734,
@@ -16509,8 +16437,8 @@ var _monster_2 = {
     "200402007": {
         "_id": 200402007,
         "Key": "Monster_W2_Yanqing_00_Config",
-        "Name": "Cloud Knight Lieutenant: Yanqing",
-        "Desc": "...",
+        "Name": "云骑骁卫•彦卿",
+        "Desc": "…",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,
@@ -16561,8 +16489,8 @@ var _monster_2 = {
     "200402201": {
         "_id": 200402201,
         "Key": "Monster_W2_Yanqing_00_Config_RL",
-        "Name": "Cloud Knight Lieutenant: Yanqing (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is General Jing Yuan's retainer, a gifted swordsman who hasn't even come of age.",
+        "Name": "云骑骁卫•彦卿（完整）",
+        "Desc": "代码受到影响后的完整投影。参照本体为将军景元的侍卫，不过总角之年的御剑天才。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -16608,8 +16536,8 @@ var _monster_2 = {
     "200402401": {
         "_id": 200402401,
         "Key": "Monster_W2_Yanqing_03_Config",
-        "Name": "Cloud Knight Lieutenant: Yanqing",
-        "Desc": "General Jing Yuan's retainer. A gifted swordsman who hasn't even come of age.",
+        "Name": "云骑骁卫•彦卿",
+        "Desc": "将军景元的侍卫，不过总角之年的御剑天才。",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,
@@ -16658,8 +16586,8 @@ var _monster_2 = {
     "201101001": {
         "_id": 201101001,
         "Key": "Monster_W2_Mecha01_00_Config",
-        "Name": "Entranced Ingenium: Obedient Dracolion",
-        "Desc": "An ingenium casually made by craftsmasters of the Artisanship Commission. It was originally an inanimate alarm bell used for warnings, but now it has been given a short-lived \"life\" due to certain mutations.",
+        "Name": "入魔机巧 • 率从狻猊",
+        "Desc": "工造司匠人随手造就的机巧发明。原本是不具灵智，用以示警招众的警铃，如今却因为某些异变被赋予了短暂的「生命」。",
         "Stats": {
             "HP": 25.0,
             "ATK": 18.0,
@@ -16698,8 +16626,8 @@ var _monster_2 = {
     "201101002": {
         "_id": 201101002,
         "Key": "Monster_W2_Mecha01_00_Config",
-        "Name": "Entranced Ingenium: Obedient Dracolion",
-        "Desc": "An ingenium casually made by craftsmasters of the Artisanship Commission. It was originally an inanimate alarm bell used for warnings, but now it has been given a short-lived \"life\" due to certain mutations.",
+        "Name": "入魔机巧 • 率从狻猊",
+        "Desc": "工造司匠人随手造就的机巧发明。原本是不具灵智，用以示警招众的警铃，如今却因为某些异变被赋予了短暂的「生命」。",
         "Stats": {
             "HP": 0.9,
             "ATK": 18.0,
@@ -16737,8 +16665,8 @@ var _monster_2 = {
     "201101003": {
         "_id": 201101003,
         "Key": "Monster_W2_Mecha01_00_Config",
-        "Name": "Entranced Ingenium: Obedient Dracolion",
-        "Desc": "An ingenium casually made by craftsmasters of the Artisanship Commission. It was originally an inanimate alarm bell used for warnings, but now it has been given a short-lived \"life\" due to certain mutations.",
+        "Name": "入魔机巧 • 率从狻猊",
+        "Desc": "工造司匠人随手造就的机巧发明。原本是不具灵智，用以示警招众的警铃，如今却因为某些异变被赋予了短暂的「生命」。",
         "Stats": {
             "HP": 0.9,
             "ATK": 18.0,
@@ -16773,8 +16701,8 @@ var _monster_2 = {
     "201102001": {
         "_id": 201102001,
         "Key": "Monster_W2_Mecha01_01_Config",
-        "Name": "Entranced Ingenium: Golden Cloud Toad",
-        "Desc": "An ingenium casually made by craftsmasters of the Artisanship Commission. It was originally an inanimate burner used for purifying the air, but now it has been given a short-lived \"life\" due to certain mutations.",
+        "Name": "入魔机巧 • 浓云金蟾",
+        "Desc": "工造司匠人随手造就的机巧发明。原本是不具灵智，用以净化空气的香炉，如今却因为某些异变被赋予了短暂的「生命」。",
         "Stats": {
             "HP": 25.0,
             "ATK": 18.0,
@@ -16813,8 +16741,8 @@ var _monster_2 = {
     "201102002": {
         "_id": 201102002,
         "Key": "Monster_W2_Mecha01_01_Config",
-        "Name": "Entranced Ingenium: Golden Cloud Toad",
-        "Desc": "An ingenium casually made by craftsmasters of the Artisanship Commission. It was originally an inanimate burner used for purifying the air, but now it has been given a short-lived \"life\" due to certain mutations.",
+        "Name": "入魔机巧 • 浓云金蟾",
+        "Desc": "工造司匠人随手造就的机巧发明。原本是不具灵智，用以净化空气的香炉，如今却因为某些异变被赋予了短暂的「生命」。",
         "Stats": {
             "HP": 0.9,
             "ATK": 18.0,
@@ -16852,8 +16780,8 @@ var _monster_2 = {
     "201102003": {
         "_id": 201102003,
         "Key": "Monster_W2_Mecha01_01_Config",
-        "Name": "Entranced Ingenium: Golden Cloud Toad",
-        "Desc": "An ingenium casually made by craftsmasters of the Artisanship Commission. It was originally an inanimate burner used for purifying the air, but now it has been given a short-lived \"life\" due to certain mutations.",
+        "Name": "入魔机巧 • 浓云金蟾",
+        "Desc": "工造司匠人随手造就的机巧发明。原本是不具灵智，用以净化空气的香炉，如今却因为某些异变被赋予了短暂的「生命」。",
         "Stats": {
             "HP": 0.9,
             "ATK": 18.0,
@@ -16888,8 +16816,8 @@ var _monster_2 = {
     "201201001": {
         "_id": 201201001,
         "Key": "Monster_W2_Mecha02_00_Config",
-        "Name": "Metrical Poet",
-        "Desc": "A Metrical Poet created by Cong.<br>Its built-in \"Inspo Jade Abacus\" collects data such as poetry forms, rhythmic patterns, and so on, to aid in the creation of metrical poems.",
+        "Name": "格律诗人",
+        "Desc": "由小聪打造的「格律诗人」。<br>内置「灵感玉兆」，搜集诗体格式，节奏音律等素材，用于辅助诗歌格律的创作。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -16925,8 +16853,8 @@ var _monster_2 = {
     "201201002": {
         "_id": 201201002,
         "Key": "Monster_W2_Mecha02_00_Config",
-        "Name": "Entranced Ingenium: Illumination Dragonfish",
-        "Desc": "An ingenium casually made by craftsmasters of the Artisanship Commission. It was originally an inanimate illuminator used for casting light upon darkness, but now it has been given a short-lived \"life\" due to certain mutations.",
+        "Name": "入魔机巧 • 灯昼龙鱼",
+        "Desc": "工造司匠人随手造就的机巧发明。原本是不具灵智，用以烛照黑暗的灯具，如今却因为某些异变被赋予了短暂的「生命」。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -16965,8 +16893,8 @@ var _monster_2 = {
     "201201003": {
         "_id": 201201003,
         "Key": "Monster_W2_Mecha02_00_Config",
-        "Name": "Entranced Ingenium: Illumination Dragonfish",
-        "Desc": "An ingenium casually made by craftsmasters of the Artisanship Commission. It was originally an inanimate illuminator used for casting light upon darkness, but now it has been given a short-lived \"life\" due to certain mutations.",
+        "Name": "入魔机巧 • 灯昼龙鱼",
+        "Desc": "工造司匠人随手造就的机巧发明。原本是不具灵智，用以烛照黑暗的灯具，如今却因为某些异变被赋予了短暂的「生命」。",
         "Stats": {
             "HP": 1.8,
             "ATK": 18.0,
@@ -17002,8 +16930,8 @@ var _monster_2 = {
     "201201004": {
         "_id": 201201004,
         "Key": "Monster_W2_Mecha02_00_Config",
-        "Name": "Entranced Ingenium: Illumination Dragonfish",
-        "Desc": "An ingenium casually made by craftsmasters of the Artisanship Commission. It was originally an inanimate illuminator used for casting light upon darkness, but now it has been given a short-lived \"life\" due to certain mutations.",
+        "Name": "入魔机巧 • 灯昼龙鱼",
+        "Desc": "工造司匠人随手造就的机巧发明。原本是不具灵智，用以烛照黑暗的灯具，如今却因为某些异变被赋予了短暂的「生命」。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -17039,8 +16967,8 @@ var _monster_2 = {
     "201201005": {
         "_id": 201201005,
         "Key": "Monster_W2_Mecha02_00_Config",
-        "Name": "Entranced Ingenium: Illumination Dragonfish",
-        "Desc": "An ingenium casually made by craftsmasters of the Artisanship Commission. It was originally an inanimate illuminator used for casting light upon darkness, but now it has been given a short-lived \"life\" due to certain mutations.",
+        "Name": "入魔机巧 • 灯昼龙鱼",
+        "Desc": "工造司匠人随手造就的机巧发明。原本是不具灵智，用以烛照黑暗的灯具，如今却因为某些异变被赋予了短暂的「生命」。",
         "Stats": {
             "HP": 1.2,
             "ATK": 18.0,
@@ -17076,8 +17004,8 @@ var _monster_2 = {
     "201201006": {
         "_id": 201201006,
         "Key": "Monster_W2_Mecha02_00_Config",
-        "Name": "Entranced Ingenium: Illumination Dragonfish",
-        "Desc": "An ingenium casually made by craftsmasters of the Artisanship Commission. It was originally an inanimate illuminator used for casting light upon darkness, but now it has been given a short-lived \"life\" due to certain mutations.",
+        "Name": "入魔机巧 • 灯昼龙鱼",
+        "Desc": "工造司匠人随手造就的机巧发明。原本是不具灵智，用以烛照黑暗的灯具，如今却因为某些异变被赋予了短暂的「生命」。",
         "Stats": {
             "HP": 3.0,
             "ATK": 18.0,
@@ -17116,8 +17044,8 @@ var _monster_2 = {
     "201201007": {
         "_id": 201201007,
         "Key": "Monster_W2_Mecha02_00_Config",
-        "Name": "Entranced Ingenium: Illumination Dragonfish",
-        "Desc": "An ingenium casually made by craftsmasters of the Artisanship Commission. It was originally an inanimate illuminator used for casting light upon darkness, but now it has been given a short-lived \"life\" due to certain mutations.",
+        "Name": "入魔机巧 • 灯昼龙鱼",
+        "Desc": "工造司匠人随手造就的机巧发明。原本是不具灵智，用以烛照黑暗的灯具，如今却因为某些异变被赋予了短暂的「生命」。",
         "Stats": {
             "HP": 6.0,
             "ATK": 18.0,
@@ -17156,8 +17084,8 @@ var _monster_2 = {
     "201201008": {
         "_id": 201201008,
         "Key": "Monster_W2_Mecha02_00_Config",
-        "Name": "Entranced Ingenium: Illumination Dragonfish",
-        "Desc": "An ingenium casually made by craftsmasters of the Artisanship Commission. It was originally an inanimate illuminator used for casting light upon darkness, but now it has been given a short-lived \"life\" due to certain mutations.",
+        "Name": "入魔机巧 • 灯昼龙鱼",
+        "Desc": "工造司匠人随手造就的机巧发明。原本是不具灵智，用以烛照黑暗的灯具，如今却因为某些异变被赋予了短暂的「生命」。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -17193,8 +17121,8 @@ var _monster_2 = {
     "201301001": {
         "_id": 201301001,
         "Key": "Monster_W2_Mecha03_00_Config",
-        "Name": "Borderland Poet",
-        "Desc": "A Borderland Poet created by Cong.<br>Its built-in \"Inspo Jade Abacus\" collects data such as military careers, lofty aspirations, and so on, to create \"borderland poems.\"",
+        "Name": "边塞诗人",
+        "Desc": "由小聪打造的「边塞诗人」。<br>内置「灵感玉兆」，搜集军旅生涯、豪情壮志等素材，用于「边塞诗」的类型创作。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -17233,8 +17161,8 @@ var _monster_2 = {
     "201301002": {
         "_id": 201301002,
         "Key": "Monster_W2_Mecha03_00_Config",
-        "Name": "Aurumaton Gatekeeper",
-        "Desc": "Garrison aurumaton created with ancient ingenium technology.<br>Countless years ago, the aurumatons set sail with the Xianzhou to seek divine recipes of immortality, and were tasked to oversee humanity and to aid humankind during warfare. However, after countless rebellions, they were finally overpowered by the Xianzhou natives.<br>Now, all aurumatons are strictly controlled with talismans, and are employed to guard important places.",
+        "Name": "金人司阍",
+        "Desc": "以古老机巧术铸造的镇守金人。<br>无数岁月前，金人随着仙舟出航求取仙方，监管和辅助人类进行战争——但历尽叛乱后，金人最终为仙舟人所降服。<br>而今所有的金人都被符箓严格宰制，用以把守机要重地。",
         "Stats": {
             "HP": 17.0,
             "ATK": 18.0,
@@ -17273,8 +17201,8 @@ var _monster_2 = {
     "201301003": {
         "_id": 201301003,
         "Key": "Monster_W2_Mecha03_00_Config",
-        "Name": "Aurumaton Gatekeeper",
-        "Desc": "Garrison aurumaton created with ancient ingenium technology.<br>Countless years ago, the aurumatons set sail with the Xianzhou to seek divine recipes of immortality, and were tasked to oversee humanity and to aid humankind during warfare. However, after countless rebellions, they were finally overpowered by the Xianzhou natives.<br>Now, all aurumatons are strictly controlled with talismans, and are employed to guard important places.",
+        "Name": "金人司阍",
+        "Desc": "以古老机巧术铸造的镇守金人。<br>无数岁月前，金人随着仙舟出航求取仙方，监管和辅助人类进行战争——但历尽叛乱后，金人最终为仙舟人所降服。<br>而今所有的金人都被符箓严格宰制，用以把守机要重地。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -17316,8 +17244,8 @@ var _monster_2 = {
     "201301004": {
         "_id": 201301004,
         "Key": "Monster_W2_Mecha03_00_Config",
-        "Name": "Aurumaton Gatekeeper",
-        "Desc": "Garrison aurumaton created with ancient ingenium technology.<br>Countless years ago, the aurumatons set sail with the Xianzhou to seek divine recipes of immortality, and were tasked to oversee humanity and to aid humankind during warfare. However, after countless rebellions, they were finally overpowered by the Xianzhou natives.<br>Now, all aurumatons are strictly controlled with talismans, and are employed to guard important places.",
+        "Name": "金人司阍",
+        "Desc": "以古老机巧术铸造的镇守金人。<br>无数岁月前，金人随着仙舟出航求取仙方，监管和辅助人类进行战争——但历尽叛乱后，金人最终为仙舟人所降服。<br>而今所有的金人都被符箓严格宰制，用以把守机要重地。",
         "Stats": {
             "HP": 5.0,
             "ATK": 18.0,
@@ -17356,8 +17284,8 @@ var _monster_2 = {
     "201301005": {
         "_id": 201301005,
         "Key": "Monster_W2_Mecha03_00_Config",
-        "Name": "Aurumaton Gatekeeper",
-        "Desc": "Garrison aurumaton created with ancient ingenium technology.<br>Countless years ago, the aurumatons set sail with the Xianzhou to seek divine recipes of immortality, and were tasked to oversee humanity and to aid humankind during warfare. However, after countless rebellions, they were finally overpowered by the Xianzhou natives.<br>Now, all aurumatons are strictly controlled with talismans, and are employed to guard important places.",
+        "Name": "金人司阍",
+        "Desc": "以古老机巧术铸造的镇守金人。<br>无数岁月前，金人随着仙舟出航求取仙方，监管和辅助人类进行战争——但历尽叛乱后，金人最终为仙舟人所降服。<br>而今所有的金人都被符箓严格宰制，用以把守机要重地。",
         "Stats": {
             "HP": 8.0,
             "ATK": 18.0,
@@ -17396,8 +17324,8 @@ var _monster_2 = {
     "201301006": {
         "_id": 201301006,
         "Key": "Monster_W2_Mecha03_00_Config",
-        "Name": "Aurumaton Gatekeeper",
-        "Desc": "Garrison aurumaton created with ancient ingenium technology.<br>Countless years ago, the aurumatons set sail with the Xianzhou to seek divine recipes of immortality, and were tasked to oversee humanity and to aid humankind during warfare. However, after countless rebellions, they were finally overpowered by the Xianzhou natives.<br>Now, all aurumatons are strictly controlled with talismans, and are employed to guard important places.",
+        "Name": "金人司阍",
+        "Desc": "以古老机巧术铸造的镇守金人。<br>无数岁月前，金人随着仙舟出航求取仙方，监管和辅助人类进行战争——但历尽叛乱后，金人最终为仙舟人所降服。<br>而今所有的金人都被符箓严格宰制，用以把守机要重地。",
         "Stats": {
             "HP": 8.0,
             "ATK": 18.0,
@@ -17436,8 +17364,8 @@ var _monster_2 = {
     "201301007": {
         "_id": 201301007,
         "Key": "Monster_W2_Mecha03_00_Config",
-        "Name": "Aurumaton Gatekeeper",
-        "Desc": "Garrison aurumaton created with ancient ingenium technology.<br>Countless years ago, the aurumatons set sail with the Xianzhou to seek divine recipes of immortality, and were tasked to oversee humanity and to aid humankind during warfare. However, after countless rebellions, they were finally overpowered by the Xianzhou natives.<br>Now, all aurumatons are strictly controlled with talismans, and are employed to guard important places.",
+        "Name": "金人司阍",
+        "Desc": "以古老机巧术铸造的镇守金人。<br>无数岁月前，金人随着仙舟出航求取仙方，监管和辅助人类进行战争——但历尽叛乱后，金人最终为仙舟人所降服。<br>而今所有的金人都被符箓严格宰制，用以把守机要重地。",
         "Stats": {
             "HP": 5.0,
             "ATK": 18.0,
@@ -17476,8 +17404,8 @@ var _monster_2 = {
     "201301101": {
         "_id": 201301101,
         "Key": "Monster_W2_Mecha03_00_Config_RLElite",
-        "Name": "Aurumaton Gatekeeper (Bug)",
-        "Desc": "A false projection produced by compromised codes. The original referent entity is the garrison aurumatons created with ancient ingenium technology.<br>Countless years ago, the aurumatons set sail with the Xianzhou to seek divine recipes of immortality, and were tasked to oversee humanity and to aid humankind during warfare. However, after countless rebellions, they were finally overpowered by the Xianzhou natives.<br>Now, all aurumatons are strictly controlled with talismans, and are employed to guard important places.",
+        "Name": "金人司阍（错误）",
+        "Desc": "代码受到影响后的错误投影。参照本体为以古老机巧术铸造的镇守金人。<br>无数岁月前，金人随着仙舟出航求取仙方，监管和辅助人类进行战争——但历尽叛乱后，金人最终为仙舟人所降服。<br>而今所有的金人都被符箓严格宰制，用以把守机要重地。",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -17518,8 +17446,8 @@ var _monster_2 = {
     "201302001": {
         "_id": 201302001,
         "Key": "Monster_W2_Valkyrie02_00_Config",
-        "Name": "Aurumaton Spectral Envoy",
-        "Desc": "A law-enforcing aurumaton engraved with the Ten-Lords Martial Scriptures and taking orders from the Ten-Lords Commission.<br>Living beings are susceptible to the corporeal and mental existence of the self, but gold and metal will never be swayed and will unwaveringly follow the Ten-Lords' edicts.<br>These aurumaton law enforcers use their strength to subdue evils that have strayed from the natural order of life, and bring them to the Netherworld to meet their sentence. Its authority is sometimes even greater than that of a judge.",
+        "Name": "金人勾魂使",
+        "Desc": "刻录着《十王武经》，听命于十王司的执法金人。<br>血肉易受五阴之苦所执，唯有金铁不动其心，奉行十王敕令不渝。<br>这些金人执法者以力降伏脱离生命秩序的邪物，将之带入幽府，接受判罚，其权限有时甚于判官。",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -17560,8 +17488,8 @@ var _monster_2 = {
     "201302002": {
         "_id": 201302002,
         "Key": "Monster_W2_Valkyrie02_00_Config",
-        "Name": "Aurumaton Spectral Envoy",
-        "Desc": "A law-enforcing aurumaton engraved with the Ten-Lords Martial Scriptures and taking orders from the Ten-Lords Commission.<br>Living beings are susceptible to the corporeal and mental existence of the self, but gold and metal will never be swayed and will unwaveringly follow the Ten-Lords' edicts.<br>These aurumaton law enforcers use their strength to subdue evils that have strayed from the natural order of life, and bring them to the Netherworld to meet their sentence. Its authority is sometimes even greater than that of a judge.",
+        "Name": "金人勾魂使",
+        "Desc": "刻录着《十王武经》，听命于十王司的执法金人。<br>血肉易受五阴之苦所执，唯有金铁不动其心，奉行十王敕令不渝。<br>这些金人执法者以力降伏脱离生命秩序的邪物，将之带入幽府，接受判罚，其权限有时甚于判官。",
         "Stats": {
             "HP": 12.0,
             "ATK": 16.363619999999997,
@@ -17602,8 +17530,8 @@ var _monster_2 = {
     "201302003": {
         "_id": 201302003,
         "Key": "Monster_W2_Valkyrie02_00_Config",
-        "Name": "Aurumaton Spectral Envoy",
-        "Desc": "A law-enforcing aurumaton engraved with the Ten-Lords Martial Scriptures and taking orders from the Ten-Lords Commission.<br>Living beings are susceptible to the corporeal and mental existence of the self, but gold and metal will never be swayed and will unwaveringly follow the Ten-Lords' edicts.<br>These aurumaton law enforcers use their strength to subdue evils that have strayed from the natural order of life, and bring them to the Netherworld to meet their sentence. Its authority is sometimes even greater than that of a judge.",
+        "Name": "金人勾魂使",
+        "Desc": "刻录着《十王武经》，听命于十王司的执法金人。<br>血肉易受五阴之苦所执，唯有金铁不动其心，奉行十王敕令不渝。<br>这些金人执法者以力降伏脱离生命秩序的邪物，将之带入幽府，接受判罚，其权限有时甚于判官。",
         "Stats": {
             "HP": 6.0,
             "ATK": 16.363619999999997,
@@ -17644,8 +17572,8 @@ var _monster_2 = {
     "201302004": {
         "_id": 201302004,
         "Key": "Monster_W2_Valkyrie02_00_Config",
-        "Name": "Aurumaton Spectral Envoy",
-        "Desc": "A law-enforcing aurumaton engraved with the Ten-Lords Martial Scriptures and taking orders from the Ten-Lords Commission.<br>Living beings are susceptible to the corporeal and mental existence of the self, but gold and metal will never be swayed and will unwaveringly follow the Ten-Lords' edicts.<br>These aurumaton law enforcers use their strength to subdue evils that have strayed from the natural order of life, and bring them to the Netherworld to meet their sentence. Its authority is sometimes even greater than that of a judge.",
+        "Name": "金人勾魂使",
+        "Desc": "刻录着《十王武经》，听命于十王司的执法金人。<br>血肉易受五阴之苦所执，唯有金铁不动其心，奉行十王敕令不渝。<br>这些金人执法者以力降伏脱离生命秩序的邪物，将之带入幽府，接受判罚，其权限有时甚于判官。",
         "Stats": {
             "HP": 9.0,
             "ATK": 10.588140000000001,
@@ -17686,8 +17614,8 @@ var _monster_2 = {
     "201302006": {
         "_id": 201302006,
         "Key": "Monster_W2_Valkyrie02_00_Config",
-        "Name": "Aurumaton Spectral Envoy",
-        "Desc": "A law-enforcing aurumaton engraved with the Ten-Lords Martial Scriptures and taking orders from the Ten-Lords Commission.<br>Living beings are susceptible to the corporeal and mental existence of the self, but gold and metal will never be swayed and will unwaveringly follow the Ten-Lords' edicts.<br>These aurumaton law enforcers use their strength to subdue evils that have strayed from the natural order of life, and bring them to the Netherworld to meet their sentence. Its authority is sometimes even greater than that of a judge.",
+        "Name": "金人勾魂使",
+        "Desc": "刻录着《十王武经》，听命于十王司的执法金人。<br>血肉易受五阴之苦所执，唯有金铁不动其心，奉行十王敕令不渝。<br>这些金人执法者以力降伏脱离生命秩序的邪物，将之带入幽府，接受判罚，其权限有时甚于判官。",
         "Stats": {
             "HP": 5.0,
             "ATK": 18.0,
@@ -17731,8 +17659,8 @@ var _monster_2 = {
     "201302007": {
         "_id": 201302007,
         "Key": "Monster_W2_Valkyrie02_00_Config",
-        "Name": "Aurumaton Spectral Envoy",
-        "Desc": "A law-enforcing aurumaton engraved with the Ten-Lords Martial Scriptures and taking orders from the Ten-Lords Commission.<br>Living beings are susceptible to the corporeal and mental existence of the self, but gold and metal will never be swayed and will unwaveringly follow the Ten-Lords' edicts.<br>These aurumaton law enforcers use their strength to subdue evils that have strayed from the natural order of life, and bring them to the Netherworld to meet their sentence. Its authority is sometimes even greater than that of a judge.",
+        "Name": "金人勾魂使",
+        "Desc": "刻录着《十王武经》，听命于十王司的执法金人。<br>血肉易受五阴之苦所执，唯有金铁不动其心，奉行十王敕令不渝。<br>这些金人执法者以力降伏脱离生命秩序的邪物，将之带入幽府，接受判罚，其权限有时甚于判官。",
         "Stats": {
             "HP": 18.5,
             "ATK": 18.0,
@@ -17776,8 +17704,8 @@ var _monster_2 = {
     "201302008": {
         "_id": 201302008,
         "Key": "Monster_W2_Valkyrie02_00_Config",
-        "Name": "Aurumaton Spectral Envoy",
-        "Desc": "A law-enforcing aurumaton engraved with the Ten-Lords Martial Scriptures and taking orders from the Ten-Lords Commission.<br>Living beings are susceptible to the corporeal and mental existence of the self, but gold and metal will never be swayed and will unwaveringly follow the Ten-Lords' edicts.<br>These aurumaton law enforcers use their strength to subdue evils that have strayed from the natural order of life, and bring them to the Netherworld to meet their sentence. Its authority is sometimes even greater than that of a judge.",
+        "Name": "金人勾魂使",
+        "Desc": "刻录着《十王武经》，听命于十王司的执法金人。<br>血肉易受五阴之苦所执，唯有金铁不动其心，奉行十王敕令不渝。<br>这些金人执法者以力降伏脱离生命秩序的邪物，将之带入幽府，接受判罚，其权限有时甚于判官。",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -17817,8 +17745,8 @@ var _monster_2 = {
     "201302009": {
         "_id": 201302009,
         "Key": "Monster_W2_Valkyrie02_00_Config",
-        "Name": "Aurumaton Spectral Envoy",
-        "Desc": "A law-enforcing aurumaton engraved with the Ten-Lords Martial Scriptures and taking orders from the Ten-Lords Commission.<br>Living beings are susceptible to the corporeal and mental existence of the self, but gold and metal will never be swayed and will unwaveringly follow the Ten-Lords' edicts.<br>These aurumaton law enforcers use their strength to subdue evils that have strayed from the natural order of life, and bring them to the Netherworld to meet their sentence. Its authority is sometimes even greater than that of a judge.",
+        "Name": "金人勾魂使",
+        "Desc": "刻录着《十王武经》，听命于十王司的执法金人。<br>血肉易受五阴之苦所执，唯有金铁不动其心，奉行十王敕令不渝。<br>这些金人执法者以力降伏脱离生命秩序的邪物，将之带入幽府，接受判罚，其权限有时甚于判官。",
         "Stats": {
             "HP": 6.0,
             "ATK": 18.0,
@@ -17859,8 +17787,8 @@ var _monster_2 = {
     "202201001": {
         "_id": 202201001,
         "Key": "Monster_W2_Abomi01_00_Config",
-        "Name": "Mara-Struck Soldier",
-        "Desc": "Soldiers of the Xianzhou who somehow fell into madness. Their bodies continue to grow and mutate and have long lost their humanoid form. It is said that the long-lived Xianzhou natives would eventually be stricken with mara.",
+        "Name": "魔阴身士卒",
+        "Desc": "不知何故陷入狂乱的仙舟士兵，躯壳已不见人形，只余无穷的增生变异。相传无量寿中，仙舟人会堕入名为「魔阴身」的状态。",
         "Stats": {
             "HP": 1.8,
             "ATK": 14.99994,
@@ -17899,8 +17827,8 @@ var _monster_2 = {
     "202201002": {
         "_id": 202201002,
         "Key": "Monster_W2_Abomi01_00_Config",
-        "Name": "Mara-Struck Soldier",
-        "Desc": "Soldiers of the Xianzhou who somehow fell into madness. Their bodies continue to grow and mutate and have long lost their humanoid form. It is said that the long-lived Xianzhou natives would eventually be stricken with mara.",
+        "Name": "魔阴身士卒",
+        "Desc": "不知何故陷入狂乱的仙舟士兵，躯壳已不见人形，只余无穷的增生变异。相传无量寿中，仙舟人会堕入名为「魔阴身」的状态。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -17942,8 +17870,8 @@ var _monster_2 = {
     "202201003": {
         "_id": 202201003,
         "Key": "Monster_W2_Abomi01_00_Config",
-        "Name": "Furtive Assassin",
-        "Desc": "An assassin who conceals their presence using the Cloudhymn technique. It is unclear by whom they are sent.",
+        "Name": "隐秘的行刺者",
+        "Desc": "以云吟之术消隐身形的刺客，不知受何人所遣。",
         "Stats": {
             "HP": 1.2,
             "ATK": 18.0,
@@ -17982,8 +17910,8 @@ var _monster_2 = {
     "202201004": {
         "_id": 202201004,
         "Key": "Monster_W2_Abomi01_00_Config",
-        "Name": "Distortion",
-        "Desc": "\"Memory\" is similar to \"photographs\". Even though it appears to record \"reality,\" it actually invades, alienates, and alters \"reality.\" Perhaps removing the \"distortion\" will make it reliable, or perhaps not.",
+        "Name": "失真",
+        "Desc": "「记忆」和「照片」很相似。它看似记录了「真实」，但却在侵入「真实」、异化「真实」、篡改「真实」。也许清除其中的「失真」会使它变得可靠，也许不会。",
         "Stats": {
             "HP": 1.2,
             "ATK": 18.0,
@@ -18022,8 +17950,8 @@ var _monster_2 = {
     "202201005": {
         "_id": 202201005,
         "Key": "Monster_W2_Abomi01_00_Config",
-        "Name": "Furtive Assassin",
-        "Desc": "An assassin who conceals their presence using the Cloudhymn technique. It is unclear by whom they are sent.",
+        "Name": "隐秘的行刺者",
+        "Desc": "以云吟之术消隐身形的刺客，不知受何人所遣。",
         "Stats": {
             "HP": 1.2,
             "ATK": 18.0,
@@ -18062,8 +17990,8 @@ var _monster_2 = {
     "202201006": {
         "_id": 202201006,
         "Key": "Monster_W2_Abomi01_00_Config",
-        "Name": "Mara-Struck Soldier",
-        "Desc": "Soldiers of the Xianzhou who somehow fell into madness. Their bodies continue to grow and mutate and have long lost their humanoid form. It is said that the long-lived Xianzhou natives would eventually be stricken with mara.",
+        "Name": "魔阴身士卒",
+        "Desc": "不知何故陷入狂乱的仙舟士兵，躯壳已不见人形，只余无穷的增生变异。相传无量寿中，仙舟人会堕入名为「魔阴身」的状态。",
         "Stats": {
             "HP": 1.2,
             "ATK": 18.0,
@@ -18102,8 +18030,8 @@ var _monster_2 = {
     "202201007": {
         "_id": 202201007,
         "Key": "Monster_W2_Abomi01_00_Config",
-        "Name": "Mara-Struck Soldier",
-        "Desc": "Soldiers of the Xianzhou who somehow fell into madness. Their bodies continue to grow and mutate and have long lost their humanoid form. It is said that the long-lived Xianzhou natives would eventually be stricken with mara.",
+        "Name": "魔阴身士卒",
+        "Desc": "不知何故陷入狂乱的仙舟士兵，躯壳已不见人形，只余无穷的增生变异。相传无量寿中，仙舟人会堕入名为「魔阴身」的状态。",
         "Stats": {
             "HP": 0.8,
             "ATK": 10.00008,
@@ -18142,8 +18070,8 @@ var _monster_2 = {
     "202201008": {
         "_id": 202201008,
         "Key": "Monster_W2_Abomi01_00_Config",
-        "Name": "Mara-Struck Soldier",
-        "Desc": "Soldiers of the Xianzhou who somehow fell into madness. Their bodies continue to grow and mutate and have long lost their humanoid form. It is said that the long-lived Xianzhou natives would eventually be stricken with mara.",
+        "Name": "魔阴身士卒",
+        "Desc": "不知何故陷入狂乱的仙舟士兵，躯壳已不见人形，只余无穷的增生变异。相传无量寿中，仙舟人会堕入名为「魔阴身」的状态。",
         "Stats": {
             "HP": 1.2,
             "ATK": 18.0,
@@ -18182,8 +18110,8 @@ var _monster_2 = {
     "202201009": {
         "_id": 202201009,
         "Key": "Monster_W2_Abomi01_00_Config",
-        "Name": "Mara-Struck Soldier",
-        "Desc": "Soldiers of the Xianzhou who somehow fell into madness. Their bodies continue to grow and mutate and have long lost their humanoid form. It is said that the long-lived Xianzhou natives would eventually be stricken with mara.",
+        "Name": "魔阴身士卒",
+        "Desc": "不知何故陷入狂乱的仙舟士兵，躯壳已不见人形，只余无穷的增生变异。相传无量寿中，仙舟人会堕入名为「魔阴身」的状态。",
         "Stats": {
             "HP": 1.2,
             "ATK": 18.0,
@@ -18222,8 +18150,8 @@ var _monster_2 = {
     "202201010": {
         "_id": 202201010,
         "Key": "Monster_W2_Abomi01_00_Config",
-        "Name": "Mara-Struck Soldier",
-        "Desc": "Soldiers of the Xianzhou who somehow fell into madness. Their bodies continue to grow and mutate and have long lost their humanoid form. It is said that the long-lived Xianzhou natives would eventually be stricken with mara.",
+        "Name": "魔阴身士卒",
+        "Desc": "不知何故陷入狂乱的仙舟士兵，躯壳已不见人形，只余无穷的增生变异。相传无量寿中，仙舟人会堕入名为「魔阴身」的状态。",
         "Stats": {
             "HP": 0.9,
             "ATK": 18.0,
@@ -18262,8 +18190,8 @@ var _monster_2 = {
     "202201011": {
         "_id": 202201011,
         "Key": "Monster_W2_Abomi01_00_Config",
-        "Name": "Mara-Struck Soldier",
-        "Desc": "Soldiers of the Xianzhou who somehow fell into madness. Their bodies continue to grow and mutate and have long lost their humanoid form. It is said that the long-lived Xianzhou natives would eventually be stricken with mara.",
+        "Name": "魔阴身士卒",
+        "Desc": "不知何故陷入狂乱的仙舟士兵，躯壳已不见人形，只余无穷的增生变异。相传无量寿中，仙舟人会堕入名为「魔阴身」的状态。",
         "Stats": {
             "HP": 1.2,
             "ATK": 18.0,
@@ -18302,8 +18230,8 @@ var _monster_2 = {
     "202202001": {
         "_id": 202202001,
         "Key": "Monster_W2_Abomi02_00_Config",
-        "Name": "Seat of Divine Foresight Guard",
-        "Desc": "A member of the Disciples of Sanctus Medicus, the secret sect that hid within the Xianzhou Luofu. <br>With medicine, purify the heart. With elixir, transform one's body. They long to revive the ancient mysteries of Abundance, hoping to spur Xianzhou natives towards their next stage of evolution.",
+        "Name": "神策府护卫",
+        "Desc": "潜伏于罗浮仙舟中的秘密传承「药王秘传」的成员。<br>得药炼心，结丹炼己。他们渴求复兴古老的丰饶之秘，令仙舟人跨入下一阶段的进化。",
         "Stats": {
             "HP": 1.2,
             "ATK": 14.99994,
@@ -18341,8 +18269,8 @@ var _monster_2 = {
     "202202002": {
         "_id": 202202002,
         "Key": "Monster_W2_Abomi02_00_Config",
-        "Name": "Furtive Assassin",
-        "Desc": "An assassin who conceals their presence using the Cloudhymn technique. It is unclear by whom they are sent.",
+        "Name": "隐秘的行刺者",
+        "Desc": "以云吟之术消隐身形的刺客，不知受何人所遣。",
         "Stats": {
             "HP": 1.2,
             "ATK": 18.0,
@@ -18380,8 +18308,8 @@ var _monster_2 = {
     "202202003": {
         "_id": 202202003,
         "Key": "Monster_W2_Abomi02_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Internal Alchemist",
-        "Desc": "A member of the Disciples of Sanctus Medicus, the secret sect that hid within the Xianzhou Luofu. <br>With medicine, purify the heart. With elixir, transform one's body. They long to revive the ancient mysteries of Abundance, hoping to spur Xianzhou natives towards their next stage of evolution.",
+        "Name": "「药王秘传」内丹士",
+        "Desc": "潜伏于罗浮仙舟中的秘密传承「药王秘传」的成员。<br>得药炼心，结丹炼己。他们渴求复兴古老的丰饶之秘，令仙舟人跨入下一阶段的进化。",
         "Stats": {
             "HP": 1.4,
             "ATK": 45.0,
@@ -18423,8 +18351,8 @@ var _monster_2 = {
     "202202004": {
         "_id": 202202004,
         "Key": "Monster_W2_Abomi02_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Internal Alchemist",
-        "Desc": "A member of the Disciples of Sanctus Medicus, the secret sect that hid within the Xianzhou Luofu. <br>With medicine, purify the heart. With elixir, transform one's body. They long to revive the ancient mysteries of Abundance, hoping to spur Xianzhou natives towards their next stage of evolution.",
+        "Name": "「药王秘传」内丹士",
+        "Desc": "潜伏于罗浮仙舟中的秘密传承「药王秘传」的成员。<br>得药炼心，结丹炼己。他们渴求复兴古老的丰饶之秘，令仙舟人跨入下一阶段的进化。",
         "Stats": {
             "HP": 0.8,
             "ATK": 22.5,
@@ -18462,8 +18390,8 @@ var _monster_2 = {
     "202202005": {
         "_id": 202202005,
         "Key": "Monster_W2_Abomi02_00_Config",
-        "Name": "Unsought Guest",
-        "Desc": "A malevolent intruder. Seeks to assassinate Dan Heng in order to eliminate the reincarnation of Dan Feng.",
+        "Name": "不速之客",
+        "Desc": "怀抱恶意的来者，以铲除丹枫转世之身为名，前来刺杀丹恒。",
         "Stats": {
             "HP": 1.2,
             "ATK": 18.0,
@@ -18501,8 +18429,8 @@ var _monster_2 = {
     "202202006": {
         "_id": 202202006,
         "Key": "Monster_W2_Abomi02_00_Config",
-        "Name": "Furtive Assassin",
-        "Desc": "An assassin who conceals their presence using the Cloudhymn technique. It is unclear by whom they are sent.",
+        "Name": "隐秘的行刺者",
+        "Desc": "以云吟之术消隐身形的刺客，不知受何人所遣。",
         "Stats": {
             "HP": 1.2,
             "ATK": 18.0,
@@ -18540,8 +18468,8 @@ var _monster_2 = {
     "202202007": {
         "_id": 202202007,
         "Key": "Monster_W2_Abomi02_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Internal Alchemist",
-        "Desc": "A member of the Disciples of Sanctus Medicus, the secret sect that hid within the Xianzhou Luofu. <br>With medicine, purify the heart. With elixir, transform one's body. They long to revive the ancient mysteries of Abundance, hoping to spur Xianzhou natives towards their next stage of evolution.",
+        "Name": "「药王秘传」内丹士",
+        "Desc": "潜伏于罗浮仙舟中的秘密传承「药王秘传」的成员。<br>得药炼心，结丹炼己。他们渴求复兴古老的丰饶之秘，令仙舟人跨入下一阶段的进化。",
         "Stats": {
             "HP": 1.2,
             "ATK": 18.0,
@@ -18579,8 +18507,8 @@ var _monster_2 = {
     "202202008": {
         "_id": 202202008,
         "Key": "Monster_W2_Abomi02_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Internal Alchemist",
-        "Desc": "A member of the Disciples of Sanctus Medicus, the secret sect that hid within the Xianzhou Luofu. <br>With medicine, purify the heart. With elixir, transform one's body. They long to revive the ancient mysteries of Abundance, hoping to spur Xianzhou natives towards their next stage of evolution.",
+        "Name": "「药王秘传」内丹士",
+        "Desc": "潜伏于罗浮仙舟中的秘密传承「药王秘传」的成员。<br>得药炼心，结丹炼己。他们渴求复兴古老的丰饶之秘，令仙舟人跨入下一阶段的进化。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -18618,8 +18546,8 @@ var _monster_2 = {
     "202202009": {
         "_id": 202202009,
         "Key": "Monster_W2_Abomi02_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Internal Alchemist",
-        "Desc": "A member of the Disciples of Sanctus Medicus, the secret sect that hid within the Xianzhou Luofu. <br>With medicine, purify the heart. With elixir, transform one's body. They long to revive the ancient mysteries of Abundance, hoping to spur Xianzhou natives towards their next stage of evolution.",
+        "Name": "「药王秘传」内丹士",
+        "Desc": "潜伏于罗浮仙舟中的秘密传承「药王秘传」的成员。<br>得药炼心，结丹炼己。他们渴求复兴古老的丰饶之秘，令仙舟人跨入下一阶段的进化。",
         "Stats": {
             "HP": 1.2,
             "ATK": 18.0,
@@ -18657,8 +18585,8 @@ var _monster_2 = {
     "202202010": {
         "_id": 202202010,
         "Key": "Monster_W2_Abomi02_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Internal Alchemist",
-        "Desc": "A member of the Disciples of Sanctus Medicus, the secret sect that hid within the Xianzhou Luofu. <br>With medicine, purify the heart. With elixir, transform one's body. They long to revive the ancient mysteries of Abundance, hoping to spur Xianzhou natives towards their next stage of evolution.",
+        "Name": "「药王秘传」内丹士",
+        "Desc": "潜伏于罗浮仙舟中的秘密传承「药王秘传」的成员。<br>得药炼心，结丹炼己。他们渴求复兴古老的丰饶之秘，令仙舟人跨入下一阶段的进化。",
         "Stats": {
             "HP": 1.0,
             "ATK": 12.00006,
@@ -18696,8 +18624,8 @@ var _monster_2 = {
     "202204001": {
         "_id": 202204001,
         "Key": "Monster_W2_Beast01_00_Config",
-        "Name": "Distortion",
-        "Desc": "\"Memory\" is similar to \"photographs\". Even though it appears to record \"reality,\" it actually invades, alienates, and alters \"reality.\" Perhaps removing the \"distortion\" will make it reliable, or perhaps not.",
+        "Name": "失真",
+        "Desc": "「记忆」和「照片」很相似。它看似记录了「真实」，但却在侵入「真实」、异化「真实」、篡改「真实」。也许清除其中的「失真」会使它变得可靠，也许不会。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -18730,8 +18658,8 @@ var _monster_2 = {
     "202204002": {
         "_id": 202204002,
         "Key": "Monster_W2_Beast01_00_Config",
-        "Name": "Abundance Sprite: Golden Hound",
-        "Desc": "A gilded hunting hound that moves with grace and speed.<br>When the Ambrosial Arbor still stood, the Xianzhou people bred many fantastic creatures with esoteric techniques. Golden Hounds were one of the war beasts that walked alongside the army.",
+        "Name": "丰饶灵兽•娄金",
+        "Desc": "金缕错饰的猎犬，行动优雅迅疾。<br>在「建木」上一次伫立时，仙舟人曾以奇术繁育众多异兽珍禽。娄金即为伴随军阵行进的战兽之一。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -18764,8 +18692,8 @@ var _monster_2 = {
     "202204003": {
         "_id": 202204003,
         "Key": "Monster_W2_Beast01_00_Config",
-        "Name": "Abundance Sprite: Golden Hound",
-        "Desc": "A gilded hunting hound that moves with grace and speed.<br>When the Ambrosial Arbor still stood, the Xianzhou people bred many fantastic creatures with esoteric techniques. Golden Hounds were one of the war beasts that walked alongside the army.",
+        "Name": "丰饶灵兽•娄金",
+        "Desc": "金缕错饰的猎犬，行动优雅迅疾。<br>在「建木」上一次伫立时，仙舟人曾以奇术繁育众多异兽珍禽。娄金即为伴随军阵行进的战兽之一。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -18798,8 +18726,8 @@ var _monster_2 = {
     "202204004": {
         "_id": 202204004,
         "Key": "Monster_W2_Beast01_00_Config",
-        "Name": "Abundance Sprite: Golden Hound",
-        "Desc": "A gilded hunting hound that moves with grace and speed.<br>When the Ambrosial Arbor still stood, the Xianzhou people bred many fantastic creatures with esoteric techniques. Golden Hounds were one of the war beasts that walked alongside the army.",
+        "Name": "丰饶灵兽•娄金",
+        "Desc": "金缕错饰的猎犬，行动优雅迅疾。<br>在「建木」上一次伫立时，仙舟人曾以奇术繁育众多异兽珍禽。娄金即为伴随军阵行进的战兽之一。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -18832,8 +18760,8 @@ var _monster_2 = {
     "202205001": {
         "_id": 202205001,
         "Key": "Monster_W2_Beast01_01_Config",
-        "Name": "Abundance Sprite: Wooden Lupus",
-        "Desc": "A wolf surrounded with haze, its movement is elusive and unexpected.<br>When the Ambrosial Arbor still stood, the Xianzhou people bred many fantastic creatures with esoteric techniques. Wooden Lupuses were one of the war beasts that walked alongside the army.",
+        "Name": "丰饶灵兽•奎木",
+        "Desc": "身披烟雾的奔狼，行动飘忽不定。<br>在「建木」上一次伫立时，仙舟人曾以奇术繁育众多异兽珍禽。奎木即为伴随军阵行进的战兽之一。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -18870,8 +18798,8 @@ var _monster_2 = {
     "202205002": {
         "_id": 202205002,
         "Key": "Monster_W2_Beast01_01_Config",
-        "Name": "Abundance Sprite: Wooden Lupus",
-        "Desc": "A wolf surrounded with haze, its movement is elusive and unexpected.<br>When the Ambrosial Arbor still stood, the Xianzhou people bred many fantastic creatures with esoteric techniques. Wooden Lupuses were one of the war beasts that walked alongside the army.",
+        "Name": "丰饶灵兽•奎木",
+        "Desc": "身披烟雾的奔狼，行动飘忽不定。<br>在「建木」上一次伫立时，仙舟人曾以奇术繁育众多异兽珍禽。奎木即为伴随军阵行进的战兽之一。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -18908,8 +18836,8 @@ var _monster_2 = {
     "202205003": {
         "_id": 202205003,
         "Key": "Monster_W2_Beast01_01_Config",
-        "Name": "Abundance Sprite: Wooden Lupus",
-        "Desc": "A wolf surrounded with haze, its movement is elusive and unexpected.<br>When the Ambrosial Arbor still stood, the Xianzhou people bred many fantastic creatures with esoteric techniques. Wooden Lupuses were one of the war beasts that walked alongside the army.",
+        "Name": "丰饶灵兽•奎木",
+        "Desc": "身披烟雾的奔狼，行动飘忽不定。<br>在「建木」上一次伫立时，仙舟人曾以奇术繁育众多异兽珍禽。奎木即为伴随军阵行进的战兽之一。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -18946,8 +18874,8 @@ var _monster_2 = {
     "202205004": {
         "_id": 202205004,
         "Key": "Monster_W2_Beast01_01_Config",
-        "Name": "Abundance Sprite: Wooden Lupus",
-        "Desc": "A wolf surrounded with haze, its movement is elusive and unexpected.<br>When the Ambrosial Arbor still stood, the Xianzhou people bred many fantastic creatures with esoteric techniques. Wooden Lupuses were one of the war beasts that walked alongside the army.",
+        "Name": "丰饶灵兽•奎木",
+        "Desc": "身披烟雾的奔狼，行动飘忽不定。<br>在「建木」上一次伫立时，仙舟人曾以奇术繁育众多异兽珍禽。奎木即为伴随军阵行进的战兽之一。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -18984,8 +18912,8 @@ var _monster_2 = {
     "202205005": {
         "_id": 202205005,
         "Key": "Monster_W2_Beast01_01_Config",
-        "Name": "Abundance Sprite: Wooden Lupus",
-        "Desc": "A wolf surrounded with haze, its movement is elusive and unexpected.<br>When the Ambrosial Arbor still stood, the Xianzhou people bred many fantastic creatures with esoteric techniques. Wooden Lupuses were one of the war beasts that walked alongside the army.",
+        "Name": "丰饶灵兽•奎木",
+        "Desc": "身披烟雾的奔狼，行动飘忽不定。<br>在「建木」上一次伫立时，仙舟人曾以奇术繁育众多异兽珍禽。奎木即为伴随军阵行进的战兽之一。",
         "Stats": {
             "HP": 2.0,
             "ATK": 12.00006,
@@ -19022,8 +18950,8 @@ var _monster_2 = {
     "202206001": {
         "_id": 202206001,
         "Key": "Monster_W2_Abomi03_00_Config",
-        "Name": "Furtive Assassin",
-        "Desc": "An assassin who conceals their presence using the Cloudhymn technique. It is unclear by whom they are sent.",
+        "Name": "隐秘的行刺者",
+        "Desc": "以云吟之术消隐身形的刺客，不知受何人所遣。",
         "Stats": {
             "HP": 2.2,
             "ATK": 18.0,
@@ -19055,8 +18983,8 @@ var _monster_2 = {
     "202206002": {
         "_id": 202206002,
         "Key": "Monster_W2_Abomi03_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Ballistarius",
-        "Desc": "A member of the Disciples of Sanctus Medicus, the secret organization that had lain hidden in the Xianzhou Luofu.<br>They pursue cultivation using tools and merge with them. They long to revive the lost secrets of Abundance, hoping to spur Xianzhou natives toward their next stage of evolution.",
+        "Name": "「药王秘传」器元士",
+        "Desc": "潜伏于罗浮仙舟中的秘密传承「药王秘传」的成员。<br>借器修道，与之连同一体。他们渴求复兴古老的丰饶之秘，令仙舟人跨入下一阶段的进化。",
         "Stats": {
             "HP": 2.2,
             "ATK": 18.0,
@@ -19088,8 +19016,8 @@ var _monster_2 = {
     "202206003": {
         "_id": 202206003,
         "Key": "Monster_W2_Abomi03_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Ballistarius",
-        "Desc": "A member of the Disciples of Sanctus Medicus, the secret organization that had lain hidden in the Xianzhou Luofu.<br>They pursue cultivation using tools and merge with them. They long to revive the lost secrets of Abundance, hoping to spur Xianzhou natives toward their next stage of evolution.",
+        "Name": "「药王秘传」器元士",
+        "Desc": "潜伏于罗浮仙舟中的秘密传承「药王秘传」的成员。<br>借器修道，与之连同一体。他们渴求复兴古老的丰饶之秘，令仙舟人跨入下一阶段的进化。",
         "Stats": {
             "HP": 2.2,
             "ATK": 18.0,
@@ -19121,8 +19049,8 @@ var _monster_2 = {
     "202206004": {
         "_id": 202206004,
         "Key": "Monster_W2_Abomi03_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Ballistarius",
-        "Desc": "A member of the Disciples of Sanctus Medicus, the secret organization that had lain hidden in the Xianzhou Luofu.<br>They pursue cultivation using tools and merge with them. They long to revive the lost secrets of Abundance, hoping to spur Xianzhou natives toward their next stage of evolution.",
+        "Name": "「药王秘传」器元士",
+        "Desc": "潜伏于罗浮仙舟中的秘密传承「药王秘传」的成员。<br>借器修道，与之连同一体。他们渴求复兴古老的丰饶之秘，令仙舟人跨入下一阶段的进化。",
         "Stats": {
             "HP": 2.2,
             "ATK": 18.0,
@@ -19154,8 +19082,8 @@ var _monster_2 = {
     "202206005": {
         "_id": 202206005,
         "Key": "Monster_W2_Abomi03_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Ballistarius",
-        "Desc": "A member of the Disciples of Sanctus Medicus, the secret organization that had lain hidden in the Xianzhou Luofu.<br>They pursue cultivation using tools and merge with them. They long to revive the lost secrets of Abundance, hoping to spur Xianzhou natives toward their next stage of evolution.",
+        "Name": "「药王秘传」器元士",
+        "Desc": "潜伏于罗浮仙舟中的秘密传承「药王秘传」的成员。<br>借器修道，与之连同一体。他们渴求复兴古老的丰饶之秘，令仙舟人跨入下一阶段的进化。",
         "Stats": {
             "HP": 2.2,
             "ATK": 18.0,
@@ -19187,8 +19115,8 @@ var _monster_2 = {
     "202206006": {
         "_id": 202206006,
         "Key": "Monster_W2_Abomi03_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Ballistarius",
-        "Desc": "A member of the Disciples of Sanctus Medicus, the secret organization that had lain hidden in the Xianzhou Luofu.<br>They pursue cultivation using tools and merge with them. They long to revive the lost secrets of Abundance, hoping to spur Xianzhou natives toward their next stage of evolution.",
+        "Name": "「药王秘传」器元士",
+        "Desc": "潜伏于罗浮仙舟中的秘密传承「药王秘传」的成员。<br>借器修道，与之连同一体。他们渴求复兴古老的丰饶之秘，令仙舟人跨入下一阶段的进化。",
         "Stats": {
             "HP": 2.2,
             "ATK": 18.0,
@@ -19220,8 +19148,8 @@ var _monster_2 = {
     "202206007": {
         "_id": 202206007,
         "Key": "Monster_W2_Abomi03_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Ballistarius",
-        "Desc": "A member of the Disciples of Sanctus Medicus, the secret organization that had lain hidden in the Xianzhou Luofu.<br>They pursue cultivation using tools and merge with them. They long to revive the lost secrets of Abundance, hoping to spur Xianzhou natives toward their next stage of evolution.",
+        "Name": "「药王秘传」器元士",
+        "Desc": "潜伏于罗浮仙舟中的秘密传承「药王秘传」的成员。<br>借器修道，与之连同一体。他们渴求复兴古老的丰饶之秘，令仙舟人跨入下一阶段的进化。",
         "Stats": {
             "HP": 2.2,
             "ATK": 18.0,
@@ -19253,8 +19181,8 @@ var _monster_2 = {
     "202206008": {
         "_id": 202206008,
         "Key": "Monster_W2_Abomi03_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Ballistarius",
-        "Desc": "A member of the Disciples of Sanctus Medicus, the secret organization that had lain hidden in the Xianzhou Luofu.<br>They pursue cultivation using tools and merge with them. They long to revive the lost secrets of Abundance, hoping to spur Xianzhou natives toward their next stage of evolution.",
+        "Name": "「药王秘传」器元士",
+        "Desc": "潜伏于罗浮仙舟中的秘密传承「药王秘传」的成员。<br>借器修道，与之连同一体。他们渴求复兴古老的丰饶之秘，令仙舟人跨入下一阶段的进化。",
         "Stats": {
             "HP": 4.0,
             "ATK": 12.00006,
@@ -19286,8 +19214,8 @@ var _monster_2 = {
     "202206009": {
         "_id": 202206009,
         "Key": "Monster_W2_Abomi03_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Ballistarius",
-        "Desc": "A member of the Disciples of Sanctus Medicus, the secret organization that had lain hidden in the Xianzhou Luofu.<br>They pursue cultivation using tools and merge with them. They long to revive the lost secrets of Abundance, hoping to spur Xianzhou natives toward their next stage of evolution.",
+        "Name": "「药王秘传」器元士",
+        "Desc": "潜伏于罗浮仙舟中的秘密传承「药王秘传」的成员。<br>借器修道，与之连同一体。他们渴求复兴古老的丰饶之秘，令仙舟人跨入下一阶段的进化。",
         "Stats": {
             "HP": 1.0,
             "ATK": 12.00006,
@@ -19319,8 +19247,8 @@ var _monster_2 = {
     "202207001": {
         "_id": 202207001,
         "Key": "Monster_W2_Xuanlu_01_Config",
-        "Name": "Twig of Wintry Wind",
-        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint",
+        "Name": "肃风之杪",
+        "Desc": "随玄鹿足迹而生的建木枝梢。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -19355,8 +19283,8 @@ var _monster_2 = {
     "202207002": {
         "_id": 202207002,
         "Key": "Monster_W2_Xuanlu_01_Config",
-        "Name": "Twig of Wintry Wind",
-        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint",
+        "Name": "肃风之杪",
+        "Desc": "随玄鹿足迹而生的建木枝梢。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -19391,8 +19319,8 @@ var _monster_2 = {
     "202207003": {
         "_id": 202207003,
         "Key": "Monster_W2_Xuanlu_01_Config",
-        "Name": "Twig of Wintry Wind",
-        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint",
+        "Name": "肃风之杪",
+        "Desc": "随玄鹿足迹而生的建木枝梢。",
         "Stats": {
             "HP": 0.75,
             "ATK": 18.0,
@@ -19427,8 +19355,8 @@ var _monster_2 = {
     "202207004": {
         "_id": 202207004,
         "Key": "Monster_W2_Xuanlu_01_Config",
-        "Name": "Twig of Wintry Wind",
-        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint",
+        "Name": "肃风之杪",
+        "Desc": "随玄鹿足迹而生的建木枝梢。",
         "Stats": {
             "HP": 3.0,
             "ATK": 18.0,
@@ -19463,8 +19391,8 @@ var _monster_2 = {
     "202207101": {
         "_id": 202207101,
         "Key": "Monster_W2_Xuanlu_01_Config_RL",
-        "Name": "Twig of Wintry Wind (Illusion)",
-        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint. This entity is a phantom borne from your memories.",
+        "Name": "肃风之杪（幻象）",
+        "Desc": "随玄鹿足迹而生的建木枝梢。出现于此的是基于你的记忆模拟出的幻影。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -19500,8 +19428,8 @@ var _monster_2 = {
     "202208001": {
         "_id": 202208001,
         "Key": "Monster_W2_Xuanlu_02_Config",
-        "Name": "Twig of Marple Leaf",
-        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint",
+        "Name": "缃叶之杪",
+        "Desc": "随玄鹿足迹而生的建木枝梢。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -19539,8 +19467,8 @@ var _monster_2 = {
     "202208002": {
         "_id": 202208002,
         "Key": "Monster_W2_Xuanlu_02_Config",
-        "Name": "Twig of Marple Leaf",
-        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint",
+        "Name": "缃叶之杪",
+        "Desc": "随玄鹿足迹而生的建木枝梢。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -19578,8 +19506,8 @@ var _monster_2 = {
     "202208003": {
         "_id": 202208003,
         "Key": "Monster_W2_Xuanlu_02_Config",
-        "Name": "Twig of Marple Leaf",
-        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint",
+        "Name": "缃叶之杪",
+        "Desc": "随玄鹿足迹而生的建木枝梢。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -19617,8 +19545,8 @@ var _monster_2 = {
     "202208101": {
         "_id": 202208101,
         "Key": "Monster_W2_Xuanlu_02_Config_RL",
-        "Name": "Twig of Marple Leaf (Illusion)",
-        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint. This entity is a phantom borne from your memories.",
+        "Name": "缃叶之杪（幻象）",
+        "Desc": "随玄鹿足迹而生的建木枝梢。出现于此的是基于你的记忆模拟出的幻影。",
         "Stats": {
             "HP": 3.75,
             "ATK": 18.0,
@@ -19660,8 +19588,8 @@ var _monster_2 = {
     "202209002": {
         "_id": 202209002,
         "Key": "Monster_W2_Xuanlu_03_Config",
-        "Name": "Twig of Glorious Blooms",
-        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint",
+        "Name": "繁花之杪",
+        "Desc": "随玄鹿足迹而生的建木枝梢。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -19693,8 +19621,8 @@ var _monster_2 = {
     "202209101": {
         "_id": 202209101,
         "Key": "Monster_W2_Xuanlu_03_Config",
-        "Name": "Twig of Glorious Blooms (Illusion)",
-        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint. This entity is a phantom borne from your memories.",
+        "Name": "繁花之杪（幻象）",
+        "Desc": "随玄鹿足迹而生的建木枝梢。出现于此的是基于你的记忆模拟出的幻影。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -19726,8 +19654,8 @@ var _monster_2 = {
     "202210101": {
         "_id": 202210101,
         "Key": "Monster_W2_Xuanlu_04_Config",
-        "Name": "Twig of Lavish Fruits (Illusion)",
-        "Desc": "A branch of Ambrosial Arbor created from the Ebon Deer's footprint. This entity is a phantom borne from your memories.",
+        "Name": "嘉实之杪（幻象）",
+        "Desc": "随玄鹿足迹而生的建木枝梢。出现于此的是基于你的记忆模拟出的幻影。",
         "Stats": {
             "HP": 2.4,
             "ATK": 18.0,
@@ -19763,8 +19691,8 @@ var _monster_2 = {
     "202211001": {
         "_id": 202211001,
         "Key": "Monster_W2_Valkyrie01_01_Config",
-        "Name": "Mara-Struck Warden",
-        "Desc": "A Ten-Lords Commission soldier that has fallen to mara.<br>As long as they are still mortals of flesh and blood, the people of Xianzhou will never be able to escape their fate.",
+        "Name": "魔阴武弁",
+        "Desc": "堕入魔阴身的十王司武卫。<br>只要还是血肉凡胎，仙舟人终不能斩断宿命。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -19801,8 +19729,8 @@ var _monster_2 = {
     "202211002": {
         "_id": 202211002,
         "Key": "Monster_W2_Valkyrie01_01_Config",
-        "Name": "Ruoxi's Illusion",
-        "Desc": "An illusion created by the heliobus, Ruoxi.",
+        "Name": "若昔的化形",
+        "Desc": "岁阳「若昔」变化出的幻影。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -19839,8 +19767,8 @@ var _monster_2 = {
     "202211003": {
         "_id": 202211003,
         "Key": "Monster_W2_Valkyrie01_01_Config",
-        "Name": "Bizarre Wraith Warden",
-        "Desc": "A mara-struck soldier seemingly possessed by a heliobus, but not controlled by it.",
+        "Name": "古怪的幽府武弁",
+        "Desc": "似乎是被岁阳附身却不被岁阳控制的魔阴身士兵。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -19877,8 +19805,8 @@ var _monster_2 = {
     "202211004": {
         "_id": 202211004,
         "Key": "Monster_W2_Valkyrie01_01_Config",
-        "Name": "Mara-Struck Warden",
-        "Desc": "A Ten-Lords Commission soldier that has fallen to mara.<br>As long as they are still mortals of flesh and blood, the people of Xianzhou will never be able to escape their fate.",
+        "Name": "魔阴武弁",
+        "Desc": "堕入魔阴身的十王司武卫。<br>只要还是血肉凡胎，仙舟人终不能斩断宿命。",
         "Stats": {
             "HP": 0.4,
             "ATK": 18.0,
@@ -19915,8 +19843,8 @@ var _monster_2 = {
     "202211005": {
         "_id": 202211005,
         "Key": "Monster_W2_Valkyrie01_01_Config",
-        "Name": "Mara-Struck Warden",
-        "Desc": "A Ten-Lords Commission soldier that has fallen to mara.<br>As long as they are still mortals of flesh and blood, the people of Xianzhou will never be able to escape their fate.",
+        "Name": "魔阴武弁",
+        "Desc": "堕入魔阴身的十王司武卫。<br>只要还是血肉凡胎，仙舟人终不能斩断宿命。",
         "Stats": {
             "HP": 2.0,
             "ATK": 18.0,
@@ -19953,8 +19881,8 @@ var _monster_2 = {
     "202301001": {
         "_id": 202301001,
         "Key": "Monster_W2_Abomi04_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Shape Shifter",
-        "Desc": "A cultivator who longs to revive the ancient mysteries of Abundance, and to guide the Xianzhou natives back on the liberating path of immortality.<br>Now, their wish has been fulfilled. Gifted by the power of the ancient miracle and using it as both weapon and armor, they managed to touch on the secret of immortality.",
+        "Name": "「药王秘传」炼形者",
+        "Desc": "渴求复兴古老的丰饶之秘，并引领仙舟人再度踏上解脱登仙大道的修炼者。<br>如今，他们的愿望得遂。受赐于古老神迹的力量，以其为甲胄、为武器，并触及了长生不死的秘密。",
         "Stats": {
             "HP": 7.0,
             "ATK": 18.0,
@@ -19997,8 +19925,8 @@ var _monster_2 = {
     "202301002": {
         "_id": 202301002,
         "Key": "Monster_W2_Abomi04_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Shape Shifter",
-        "Desc": "A cultivator who longs to revive the ancient mysteries of Abundance, and to guide the Xianzhou natives back on the liberating path of immortality.<br>Now, their wish has been fulfilled. Gifted by the power of the ancient miracle and using it as both weapon and armor, they managed to touch on the secret of immortality.",
+        "Name": "「药王秘传」炼形者",
+        "Desc": "渴求复兴古老的丰饶之秘，并引领仙舟人再度踏上解脱登仙大道的修炼者。<br>如今，他们的愿望得遂。受赐于古老神迹的力量，以其为甲胄、为武器，并触及了长生不死的秘密。",
         "Stats": {
             "HP": 7.0,
             "ATK": 18.0,
@@ -20041,8 +19969,8 @@ var _monster_2 = {
     "202301003": {
         "_id": 202301003,
         "Key": "Monster_W2_Abomi04_00_Config",
-        "Name": "Differently Appearing Enemy",
-        "Desc": "A cultivator who longs to revive the ancient mysteries of Abundance, and to guide the Xianzhou natives back on the liberating path of immortality.<br>Now, their wish has been fulfilled. Gifted by the power of the ancient miracle and using it as both weapon and armor, they managed to touch on the secret of immortality.",
+        "Name": "身具异相的敌人",
+        "Desc": "渴求复兴古老的丰饶之秘，并引领仙舟人再度踏上解脱登仙大道的修炼者。<br>如今，他们的愿望得遂。受赐于古老神迹的力量，以其为甲胄、为武器，并触及了长生不死的秘密。",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -20082,8 +20010,8 @@ var _monster_2 = {
     "202301004": {
         "_id": 202301004,
         "Key": "Monster_W2_Abomi04_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Shape Shifter",
-        "Desc": "A cultivator who longs to revive the ancient mysteries of Abundance, and to guide the Xianzhou natives back on the liberating path of immortality.<br>Now, their wish has been fulfilled. Gifted by the power of the ancient miracle and using it as both weapon and armor, they managed to touch on the secret of immortality.",
+        "Name": "「药王秘传」炼形者",
+        "Desc": "渴求复兴古老的丰饶之秘，并引领仙舟人再度踏上解脱登仙大道的修炼者。<br>如今，他们的愿望得遂。受赐于古老神迹的力量，以其为甲胄、为武器，并触及了长生不死的秘密。",
         "Stats": {
             "HP": 5.0,
             "ATK": 18.0,
@@ -20126,8 +20054,8 @@ var _monster_2 = {
     "202301005": {
         "_id": 202301005,
         "Key": "Monster_W2_Abomi04_00_Config",
-        "Name": "Yutie",
-        "Desc": "A cultivator who longs to revive the ancient mysteries of Abundance, and to guide the Xianzhou natives back on the liberating path of immortality.<br>Now, their wish has been fulfilled. Gifted by the power of the ancient miracle and using it as both weapon and armor, they managed to touch on the secret of immortality.",
+        "Name": "浴铁",
+        "Desc": "渴求复兴古老的丰饶之秘，并引领仙舟人再度踏上解脱登仙大道的修炼者。<br>如今，他们的愿望得遂。受赐于古老神迹的力量，以其为甲胄、为武器，并触及了长生不死的秘密。",
         "Stats": {
             "HP": 9.0,
             "ATK": 18.0,
@@ -20170,8 +20098,8 @@ var _monster_2 = {
     "202301006": {
         "_id": 202301006,
         "Key": "Monster_W2_Abomi04_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Shape Shifter",
-        "Desc": "A cultivator who longs to revive the ancient mysteries of Abundance, and to guide the Xianzhou natives back on the liberating path of immortality.<br>Now, their wish has been fulfilled. Gifted by the power of the ancient miracle and using it as both weapon and armor, they managed to touch on the secret of immortality.",
+        "Name": "「药王秘传」炼形者",
+        "Desc": "渴求复兴古老的丰饶之秘，并引领仙舟人再度踏上解脱登仙大道的修炼者。<br>如今，他们的愿望得遂。受赐于古老神迹的力量，以其为甲胄、为武器，并触及了长生不死的秘密。",
         "Stats": {
             "HP": 6.0,
             "ATK": 14.99994,
@@ -20214,8 +20142,8 @@ var _monster_2 = {
     "202301007": {
         "_id": 202301007,
         "Key": "Monster_W2_Abomi04_00_Config",
-        "Name": "Furtive Assassin",
-        "Desc": "An assassin who conceals their presence using the Cloudhymn technique. It is unclear by whom they are sent.",
+        "Name": "隐秘的行刺者",
+        "Desc": "以云吟之术消隐身形的刺客，不知受何人所遣。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -20255,8 +20183,8 @@ var _monster_2 = {
     "202301008": {
         "_id": 202301008,
         "Key": "Monster_W2_Abomi04_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Shape Shifter",
-        "Desc": "A cultivator who longs to revive the ancient mysteries of Abundance, and to guide the Xianzhou natives back on the liberating path of immortality.<br>Now, their wish has been fulfilled. Gifted by the power of the ancient miracle and using it as both weapon and armor, they managed to touch on the secret of immortality.",
+        "Name": "「药王秘传」炼形者",
+        "Desc": "渴求复兴古老的丰饶之秘，并引领仙舟人再度踏上解脱登仙大道的修炼者。<br>如今，他们的愿望得遂。受赐于古老神迹的力量，以其为甲胄、为武器，并触及了长生不死的秘密。",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -20296,8 +20224,8 @@ var _monster_2 = {
     "202301009": {
         "_id": 202301009,
         "Key": "Monster_W2_Abomi04_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Shape Shifter",
-        "Desc": "A cultivator who longs to revive the ancient mysteries of Abundance, and to guide the Xianzhou natives back on the liberating path of immortality.<br>Now, their wish has been fulfilled. Gifted by the power of the ancient miracle and using it as both weapon and armor, they managed to touch on the secret of immortality.",
+        "Name": "「药王秘传」炼形者",
+        "Desc": "渴求复兴古老的丰饶之秘，并引领仙舟人再度踏上解脱登仙大道的修炼者。<br>如今，他们的愿望得遂。受赐于古老神迹的力量，以其为甲胄、为武器，并触及了长生不死的秘密。",
         "Stats": {
             "HP": 6.0,
             "ATK": 18.0,
@@ -20337,8 +20265,8 @@ var _monster_2 = {
     "202301010": {
         "_id": 202301010,
         "Key": "Monster_W2_Abomi04_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Shape Shifter",
-        "Desc": "A cultivator who longs to revive the ancient mysteries of Abundance, and to guide the Xianzhou natives back on the liberating path of immortality.<br>Now, their wish has been fulfilled. Gifted by the power of the ancient miracle and using it as both weapon and armor, they managed to touch on the secret of immortality.",
+        "Name": "「药王秘传」炼形者",
+        "Desc": "渴求复兴古老的丰饶之秘，并引领仙舟人再度踏上解脱登仙大道的修炼者。<br>如今，他们的愿望得遂。受赐于古老神迹的力量，以其为甲胄、为武器，并触及了长生不死的秘密。",
         "Stats": {
             "HP": 9.6,
             "ATK": 18.0,
@@ -20378,8 +20306,8 @@ var _monster_2 = {
     "202301011": {
         "_id": 202301011,
         "Key": "Monster_W2_Abomi04_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Shape Shifter",
-        "Desc": "A cultivator who longs to revive the ancient mysteries of Abundance, and to guide the Xianzhou natives back on the liberating path of immortality.<br>Now, their wish has been fulfilled. Gifted by the power of the ancient miracle and using it as both weapon and armor, they managed to touch on the secret of immortality.",
+        "Name": "「药王秘传」炼形者",
+        "Desc": "渴求复兴古老的丰饶之秘，并引领仙舟人再度踏上解脱登仙大道的修炼者。<br>如今，他们的愿望得遂。受赐于古老神迹的力量，以其为甲胄、为武器，并触及了长生不死的秘密。",
         "Stats": {
             "HP": 12.0,
             "ATK": 10.00008,
@@ -20419,8 +20347,8 @@ var _monster_2 = {
     "202301012": {
         "_id": 202301012,
         "Key": "Monster_W2_Abomi04_00_Config",
-        "Name": "Disciples of Sanctus Medicus: Shape Shifter",
-        "Desc": "A cultivator who longs to revive the ancient mysteries of Abundance, and to guide the Xianzhou natives back on the liberating path of immortality.<br>Now, their wish has been fulfilled. Gifted by the power of the ancient miracle and using it as both weapon and armor, they managed to touch on the secret of immortality.",
+        "Name": "「药王秘传」炼形者",
+        "Desc": "渴求复兴古老的丰饶之秘，并引领仙舟人再度踏上解脱登仙大道的修炼者。<br>如今，他们的愿望得遂。受赐于古老神迹的力量，以其为甲胄、为武器，并触及了长生不死的秘密。",
         "Stats": {
             "HP": 6.0,
             "ATK": 18.0,
@@ -20460,8 +20388,8 @@ var _monster_2 = {
     "202301101": {
         "_id": 202301101,
         "Key": "Monster_W2_Abomi04_00_Config_RLElite",
-        "Name": "Disciples of Sanctus Medicus: Shape Shifter (Bug)",
-        "Desc": "A false projection produced by compromised codes. The original referent entity is a cultivator who longs to revive the ancient mysteries of Abundance, and to guide the Xianzhou natives back on the liberating path of immortality.<br>Now, their wish has been fulfilled. Gifted by the power of the ancient miracle and using it as both weapon and armor, they managed to touch on the secret of immortality.",
+        "Name": "「药王秘传」炼形者（错误）",
+        "Desc": "代码受到影响后的错误投影。参照本体为渴求复兴古老的丰饶之秘，并引领仙舟人再度踏上解脱登仙大道的修炼者。<br>如今，他们的愿望得遂。受赐于古老神迹的力量，以其为甲胄、为武器，并触及了长生不死的秘密。",
         "Stats": {
             "HP": 17.0,
             "ATK": 18.0,
@@ -20502,8 +20430,8 @@ var _monster_2 = {
     "202302001": {
         "_id": 202302001,
         "Key": "Monster_W2_Beast02_00_Config",
-        "Name": "Abundance Sprite: Malefic Ape",
-        "Desc": "An ape as tall as mountainous boulders with terrifying might.<br>When the Ambrosial Arbor still stood, the Xianzhou people bred many fantastic creatures with their esoteric techniques. Malefic Apes were one of the war beasts that walked alongside the army.",
+        "Name": "丰饶灵兽•长右",
+        "Desc": "高如山岩的苍猿，破坏力惊人。<br>在「建木」上一次伫立时，仙舟人曾以奇术繁育众多异兽珍禽。长右即为伴随军阵行进的战兽之一。",
         "Stats": {
             "HP": 9.0,
             "ATK": 22.5,
@@ -20548,8 +20476,8 @@ var _monster_2 = {
     "202302002": {
         "_id": 202302002,
         "Key": "Monster_W2_Beast02_00_Config",
-        "Name": "Phantylia",
-        "Desc": "The form craved by the members of Disciples of Sanctus Medicus, a secret organization that worships Abundance. A true appearance that cast off the burdens of humanity and has been reforged using the way of immortality.<br>In ancient times, those who sought immortality received wisdom from the Ambrosial Arbor and called themselves Celestials. They lived without restraints and molded the flesh of themselves and others at will. They have long forgotten their original appearances after countless metamorphoses.",
+        "Name": "幻胧",
+        "Desc": "崇信丰饶的秘密组织「药王秘传」信徒渴求的形态，摆脱人性重负，以仙道重塑的真体。<br>太古时代，求道者们自建木中参悟玄旨，自诩「仙人」。他们自在无拘，将血肉众生如泥塑形。在无数次变化间，他们忘却了自己的本来面目。",
         "Stats": {
             "HP": 9.0,
             "ATK": 18.0,
@@ -20591,8 +20519,8 @@ var _monster_2 = {
     "202302003": {
         "_id": 202302003,
         "Key": "Monster_W2_Beast02_00_Config",
-        "Name": "Abundance Sprite: Malefic Ape",
-        "Desc": "An ape as tall as mountainous boulders with terrifying might.<br>When the Ambrosial Arbor still stood, the Xianzhou people bred many fantastic creatures with their esoteric techniques. Malefic Apes were one of the war beasts that walked alongside the army.",
+        "Name": "丰饶灵兽•长右",
+        "Desc": "高如山岩的苍猿，破坏力惊人。<br>在「建木」上一次伫立时，仙舟人曾以奇术繁育众多异兽珍禽。长右即为伴随军阵行进的战兽之一。",
         "Stats": {
             "HP": 6.0,
             "ATK": 18.0,
@@ -20634,8 +20562,8 @@ var _monster_2 = {
     "202302004": {
         "_id": 202302004,
         "Key": "Monster_W2_Beast02_00_Config",
-        "Name": "Abundance Sprite: Malefic Ape",
-        "Desc": "An ape as tall as mountainous boulders with terrifying might.<br>When the Ambrosial Arbor still stood, the Xianzhou people bred many fantastic creatures with their esoteric techniques. Malefic Apes were one of the war beasts that walked alongside the army.",
+        "Name": "丰饶灵兽•长右",
+        "Desc": "高如山岩的苍猿，破坏力惊人。<br>在「建木」上一次伫立时，仙舟人曾以奇术繁育众多异兽珍禽。长右即为伴随军阵行进的战兽之一。",
         "Stats": {
             "HP": 9.6,
             "ATK": 18.0,
@@ -20677,8 +20605,8 @@ var _monster_2 = {
     "202302005": {
         "_id": 202302005,
         "Key": "Monster_W2_Beast02_00_Config",
-        "Name": "Abundance Sprite: Malefic Ape",
-        "Desc": "An ape as tall as mountainous boulders with terrifying might.<br>When the Ambrosial Arbor still stood, the Xianzhou people bred many fantastic creatures with their esoteric techniques. Malefic Apes were one of the war beasts that walked alongside the army.",
+        "Name": "丰饶灵兽•长右",
+        "Desc": "高如山岩的苍猿，破坏力惊人。<br>在「建木」上一次伫立时，仙舟人曾以奇术繁育众多异兽珍禽。长右即为伴随军阵行进的战兽之一。",
         "Stats": {
             "HP": 10.0,
             "ATK": 12.00006,
@@ -20720,8 +20648,8 @@ var _monster_2 = {
     "202302006": {
         "_id": 202302006,
         "Key": "Monster_W2_Beast02_00_Config",
-        "Name": "Abundance Sprite: Malefic Ape",
-        "Desc": "An ape as tall as mountainous boulders with terrifying might.<br>When the Ambrosial Arbor still stood, the Xianzhou people bred many fantastic creatures with their esoteric techniques. Malefic Apes were one of the war beasts that walked alongside the army.",
+        "Name": "丰饶灵兽•长右",
+        "Desc": "高如山岩的苍猿，破坏力惊人。<br>在「建木」上一次伫立时，仙舟人曾以奇术繁育众多异兽珍禽。长右即为伴随军阵行进的战兽之一。",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -20763,8 +20691,8 @@ var _monster_2 = {
     "202302007": {
         "_id": 202302007,
         "Key": "Monster_W2_Beast02_00_Config",
-        "Name": "Abundance Sprite: Malefic Ape",
-        "Desc": "An ape as tall as mountainous boulders with terrifying might.<br>When the Ambrosial Arbor still stood, the Xianzhou people bred many fantastic creatures with their esoteric techniques. Malefic Apes were one of the war beasts that walked alongside the army.",
+        "Name": "丰饶灵兽•长右",
+        "Desc": "高如山岩的苍猿，破坏力惊人。<br>在「建木」上一次伫立时，仙舟人曾以奇术繁育众多异兽珍禽。长右即为伴随军阵行进的战兽之一。",
         "Stats": {
             "HP": 12.5,
             "ATK": 18.0,
@@ -20809,8 +20737,8 @@ var _monster_2 = {
     "202302008": {
         "_id": 202302008,
         "Key": "Monster_W2_Beast02_00_Config",
-        "Name": "Abundance Sprite: Malefic Ape",
-        "Desc": "An ape as tall as mountainous boulders with terrifying might.<br>When the Ambrosial Arbor still stood, the Xianzhou people bred many fantastic creatures with their esoteric techniques. Malefic Apes were one of the war beasts that walked alongside the army.",
+        "Name": "丰饶灵兽•长右",
+        "Desc": "高如山岩的苍猿，破坏力惊人。<br>在「建木」上一次伫立时，仙舟人曾以奇术繁育众多异兽珍禽。长右即为伴随军阵行进的战兽之一。",
         "Stats": {
             "HP": 5.5,
             "ATK": 18.0,
@@ -20855,8 +20783,8 @@ var _monster_2 = {
     "202302009": {
         "_id": 202302009,
         "Key": "Monster_W2_Beast02_00_Config",
-        "Name": "Abundance Sprite: Malefic Ape",
-        "Desc": "An ape as tall as mountainous boulders with terrifying might.<br>When the Ambrosial Arbor still stood, the Xianzhou people bred many fantastic creatures with their esoteric techniques. Malefic Apes were one of the war beasts that walked alongside the army.",
+        "Name": "丰饶灵兽•长右",
+        "Desc": "高如山岩的苍猿，破坏力惊人。<br>在「建木」上一次伫立时，仙舟人曾以奇术繁育众多异兽珍禽。长右即为伴随军阵行进的战兽之一。",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -20902,8 +20830,8 @@ var _monster_2 = {
     "202303001": {
         "_id": 202303001,
         "Key": "Monster_XP_Elite02_02_Config",
-        "Name": "The Ascended",
-        "Desc": "The form that the Disciples of Sanctus Medicus crave. A true appearance that cast off the burdens of humanity and has been reforged using the way of immortality.<br>In ancient times, those who sought immortality received wisdom from the Ambrosial Arbor and called themselves Celestials. They lived without restraints and molded the flesh of themselves and others at will. They have long forgotten their original appearances after countless metamorphoses.",
+        "Name": "承露天人",
+        "Desc": "「药王秘传」信徒渴求的形态，摆脱人性重负，以仙道重塑的真体。<br>太古时代，求道者们自建木中参悟玄旨，自诩「仙人」。他们自在无拘，将血肉众生如泥塑形。在无数次变化间，他们忘却了自己的本来面目。",
         "Stats": {
             "HP": 30.0,
             "ATK": 18.0,
@@ -20944,8 +20872,8 @@ var _monster_2 = {
     "202303002": {
         "_id": 202303002,
         "Key": "Monster_XP_Elite02_02_Config",
-        "Name": "Master of the Disciples of Sanctus Medicus",
-        "Desc": "The form that the Disciples of Sanctus Medicus crave. A true appearance that cast off the burdens of humanity and has been reforged using the way of immortality.<br>In ancient times, those who sought immortality received wisdom from the Ambrosial Arbor and called themselves Celestials. They lived without restraints and molded the flesh of themselves and others at will. They have long forgotten their original appearances after countless metamorphoses.",
+        "Name": "药王秘传•魁首",
+        "Desc": "「药王秘传」信徒渴求的形态，摆脱人性重负，以仙道重塑的真体。<br>太古时代，求道者们自建木中参悟玄旨，自诩「仙人」。他们自在无拘，将血肉众生如泥塑形。在无数次变化间，他们忘却了自己的本来面目。",
         "Stats": {
             "HP": 11.0,
             "ATK": 14.99994,
@@ -20989,8 +20917,8 @@ var _monster_2 = {
     "202303003": {
         "_id": 202303003,
         "Key": "Monster_XP_Elite02_02_Config",
-        "Name": "Phantylia",
-        "Desc": "The form craved by the members of Disciples of Sanctus Medicus, a secret organization that worships Abundance. A true appearance that cast off the burdens of humanity and has been reforged using the way of immortality.<br>In ancient times, those who sought immortality received wisdom from the Ambrosial Arbor and called themselves Celestials. They lived without restraints and molded the flesh of themselves and others at will. They have long forgotten their original appearances after countless metamorphoses.",
+        "Name": "幻胧",
+        "Desc": "崇信丰饶的秘密组织「药王秘传」信徒渴求的形态，摆脱人性重负，以仙道重塑的真体。<br>太古时代，求道者们自建木中参悟玄旨，自诩「仙人」。他们自在无拘，将血肉众生如泥塑形。在无数次变化间，他们忘却了自己的本来面目。",
         "Stats": {
             "HP": 9.0,
             "ATK": 18.0,
@@ -21031,8 +20959,8 @@ var _monster_2 = {
     "202303004": {
         "_id": 202303004,
         "Key": "Monster_XP_Elite02_02_Config",
-        "Name": "Master of the Disciples of Sanctus Medicus",
-        "Desc": "The form that the Disciples of Sanctus Medicus crave. A true appearance that cast off the burdens of humanity and has been reforged using the way of immortality.<br>In ancient times, those who sought immortality received wisdom from the Ambrosial Arbor and called themselves Celestials. They lived without restraints and molded the flesh of themselves and others at will. They have long forgotten their original appearances after countless metamorphoses.",
+        "Name": "药王秘传•魁首",
+        "Desc": "「药王秘传」信徒渴求的形态，摆脱人性重负，以仙道重塑的真体。<br>太古时代，求道者们自建木中参悟玄旨，自诩「仙人」。他们自在无拘，将血肉众生如泥塑形。在无数次变化间，他们忘却了自己的本来面目。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -21073,8 +21001,8 @@ var _monster_2 = {
     "202303005": {
         "_id": 202303005,
         "Key": "Monster_XP_Elite02_02_Config",
-        "Name": "The Ascended",
-        "Desc": "The form that the Disciples of Sanctus Medicus crave. A true appearance that cast off the burdens of humanity and has been reforged using the way of immortality.<br>In ancient times, those who sought immortality received wisdom from the Ambrosial Arbor and called themselves Celestials. They lived without restraints and molded the flesh of themselves and others at will. They have long forgotten their original appearances after countless metamorphoses.",
+        "Name": "承露天人",
+        "Desc": "「药王秘传」信徒渴求的形态，摆脱人性重负，以仙道重塑的真体。<br>太古时代，求道者们自建木中参悟玄旨，自诩「仙人」。他们自在无拘，将血肉众生如泥塑形。在无数次变化间，他们忘却了自己的本来面目。",
         "Stats": {
             "HP": 5.5,
             "ATK": 18.0,
@@ -21115,8 +21043,8 @@ var _monster_2 = {
     "202303006": {
         "_id": 202303006,
         "Key": "Monster_XP_Elite02_02_Config",
-        "Name": "The Ascended",
-        "Desc": "The form that the Disciples of Sanctus Medicus crave. A true appearance that cast off the burdens of humanity and has been reforged using the way of immortality.<br>In ancient times, those who sought immortality received wisdom from the Ambrosial Arbor and called themselves Celestials. They lived without restraints and molded the flesh of themselves and others at will. They have long forgotten their original appearances after countless metamorphoses.",
+        "Name": "承露天人",
+        "Desc": "「药王秘传」信徒渴求的形态，摆脱人性重负，以仙道重塑的真体。<br>太古时代，求道者们自建木中参悟玄旨，自诩「仙人」。他们自在无拘，将血肉众生如泥塑形。在无数次变化间，他们忘却了自己的本来面目。",
         "Stats": {
             "HP": 8.0,
             "ATK": 18.0,
@@ -21157,8 +21085,8 @@ var _monster_2 = {
     "202303007": {
         "_id": 202303007,
         "Key": "Monster_XP_Elite02_02_Config",
-        "Name": "The Ascended",
-        "Desc": "The form that the Disciples of Sanctus Medicus crave. A true appearance that cast off the burdens of humanity and has been reforged using the way of immortality.<br>In ancient times, those who sought immortality received wisdom from the Ambrosial Arbor and called themselves Celestials. They lived without restraints and molded the flesh of themselves and others at will. They have long forgotten their original appearances after countless metamorphoses.",
+        "Name": "承露天人",
+        "Desc": "「药王秘传」信徒渴求的形态，摆脱人性重负，以仙道重塑的真体。<br>太古时代，求道者们自建木中参悟玄旨，自诩「仙人」。他们自在无拘，将血肉众生如泥塑形。在无数次变化间，他们忘却了自己的本来面目。",
         "Stats": {
             "HP": 35.0,
             "ATK": 14.99994,
@@ -21199,8 +21127,8 @@ var _monster_2 = {
     "202303008": {
         "_id": 202303008,
         "Key": "Monster_XP_Elite02_02_Config",
-        "Name": "The Ascended",
-        "Desc": "The form that the Disciples of Sanctus Medicus crave. A true appearance that cast off the burdens of humanity and has been reforged using the way of immortality.<br>In ancient times, those who sought immortality received wisdom from the Ambrosial Arbor and called themselves Celestials. They lived without restraints and molded the flesh of themselves and others at will. They have long forgotten their original appearances after countless metamorphoses.",
+        "Name": "承露天人",
+        "Desc": "「药王秘传」信徒渴求的形态，摆脱人性重负，以仙道重塑的真体。<br>太古时代，求道者们自建木中参悟玄旨，自诩「仙人」。他们自在无拘，将血肉众生如泥塑形。在无数次变化间，他们忘却了自己的本来面目。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -21241,8 +21169,8 @@ var _monster_2 = {
     "202303009": {
         "_id": 202303009,
         "Key": "Monster_XP_Elite02_02_Config",
-        "Name": "The Ascended",
-        "Desc": "The form that the Disciples of Sanctus Medicus crave. A true appearance that cast off the burdens of humanity and has been reforged using the way of immortality.<br>In ancient times, those who sought immortality received wisdom from the Ambrosial Arbor and called themselves Celestials. They lived without restraints and molded the flesh of themselves and others at will. They have long forgotten their original appearances after countless metamorphoses.",
+        "Name": "承露天人",
+        "Desc": "「药王秘传」信徒渴求的形态，摆脱人性重负，以仙道重塑的真体。<br>太古时代，求道者们自建木中参悟玄旨，自诩「仙人」。他们自在无拘，将血肉众生如泥塑形。在无数次变化间，他们忘却了自己的本来面目。",
         "Stats": {
             "HP": 5.5,
             "ATK": 18.0,
@@ -21286,8 +21214,8 @@ var _monster_2 = {
     "202303010": {
         "_id": 202303010,
         "Key": "Monster_XP_Elite02_02_Config",
-        "Name": "The Ascended",
-        "Desc": "The form that the Disciples of Sanctus Medicus crave. A true appearance that cast off the burdens of humanity and has been reforged using the way of immortality.<br>In ancient times, those who sought immortality received wisdom from the Ambrosial Arbor and called themselves Celestials. They lived without restraints and molded the flesh of themselves and others at will. They have long forgotten their original appearances after countless metamorphoses.",
+        "Name": "承露天人",
+        "Desc": "「药王秘传」信徒渴求的形态，摆脱人性重负，以仙道重塑的真体。<br>太古时代，求道者们自建木中参悟玄旨，自诩「仙人」。他们自在无拘，将血肉众生如泥塑形。在无数次变化间，他们忘却了自己的本来面目。",
         "Stats": {
             "HP": 7.0,
             "ATK": 18.0,
@@ -21331,8 +21259,8 @@ var _monster_2 = {
     "202303011": {
         "_id": 202303011,
         "Key": "Monster_XP_Elite02_02_Config",
-        "Name": "The Ascended",
-        "Desc": "The form that the Disciples of Sanctus Medicus crave. A true appearance that cast off the burdens of humanity and has been reforged using the way of immortality.<br>In ancient times, those who sought immortality received wisdom from the Ambrosial Arbor and called themselves Celestials. They lived without restraints and molded the flesh of themselves and others at will. They have long forgotten their original appearances after countless metamorphoses.",
+        "Name": "承露天人",
+        "Desc": "「药王秘传」信徒渴求的形态，摆脱人性重负，以仙道重塑的真体。<br>太古时代，求道者们自建木中参悟玄旨，自诩「仙人」。他们自在无拘，将血肉众生如泥塑形。在无数次变化间，他们忘却了自己的本来面目。",
         "Stats": {
             "HP": 19.5,
             "ATK": 18.0,
@@ -21373,8 +21301,8 @@ var _monster_2 = {
     "202303012": {
         "_id": 202303012,
         "Key": "Monster_XP_Elite02_02_Config",
-        "Name": "The Ascended",
-        "Desc": "The form that the Disciples of Sanctus Medicus crave. A true appearance that cast off the burdens of humanity and has been reforged using the way of immortality.<br>In ancient times, those who sought immortality received wisdom from the Ambrosial Arbor and called themselves Celestials. They lived without restraints and molded the flesh of themselves and others at will. They have long forgotten their original appearances after countless metamorphoses.",
+        "Name": "承露天人",
+        "Desc": "「药王秘传」信徒渴求的形态，摆脱人性重负，以仙道重塑的真体。<br>太古时代，求道者们自建木中参悟玄旨，自诩「仙人」。他们自在无拘，将血肉众生如泥塑形。在无数次变化间，他们忘却了自己的本来面目。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -21418,8 +21346,8 @@ var _monster_2 = {
     "202401001": {
         "_id": 202401001,
         "Key": "Monster_W2_Xuanlu_00_Config",
-        "Name": "Abundant Ebon Deer",
-        "Desc": "An auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Name": "丰饶玄鹿",
+        "Desc": "由「建木」化生，拱卫其根系的灵瑞之兽，履迹所之，和泽滋生，枝杪郁敷。<br>自毁于太古时代的战争后，「建木」终于在星核的修补下再度生长。彼时仙人们所造的珍禽奇兽纷至沓来，宛如旧梦重临。",
         "Stats": {
             "HP": 11.0,
             "ATK": 14.99994,
@@ -21468,8 +21396,8 @@ var _monster_2 = {
     "202401002": {
         "_id": 202401002,
         "Key": "Monster_W2_Xuanlu_00_Config",
-        "Name": "Abundant Ebon Deer",
-        "Desc": "An auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Name": "丰饶玄鹿",
+        "Desc": "由「建木」化生，拱卫其根系的灵瑞之兽，履迹所之，和泽滋生，枝杪郁敷。<br>自毁于太古时代的战争后，「建木」终于在星核的修补下再度生长。彼时仙人们所造的珍禽奇兽纷至沓来，宛如旧梦重临。",
         "Stats": {
             "HP": 11.0,
             "ATK": 14.99994,
@@ -21518,8 +21446,8 @@ var _monster_2 = {
     "202401004": {
         "_id": 202401004,
         "Key": "Monster_W2_Xuanlu_00_Config",
-        "Name": "Abundant Ebon Deer",
-        "Desc": "An auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Name": "丰饶玄鹿",
+        "Desc": "由「建木」化生，拱卫其根系的灵瑞之兽，履迹所之，和泽滋生，枝杪郁敷。<br>自毁于太古时代的战争后，「建木」终于在星核的修补下再度生长。彼时仙人们所造的珍禽奇兽纷至沓来，宛如旧梦重临。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -21568,8 +21496,8 @@ var _monster_2 = {
     "202401005": {
         "_id": 202401005,
         "Key": "Monster_W2_Xuanlu_00_Config",
-        "Name": "Abundant Ebon Deer",
-        "Desc": "An auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Name": "丰饶玄鹿",
+        "Desc": "由「建木」化生，拱卫其根系的灵瑞之兽，履迹所之，和泽滋生，枝杪郁敷。<br>自毁于太古时代的战争后，「建木」终于在星核的修补下再度生长。彼时仙人们所造的珍禽奇兽纷至沓来，宛如旧梦重临。",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,
@@ -21622,8 +21550,8 @@ var _monster_2 = {
     "202401006": {
         "_id": 202401006,
         "Key": "Monster_W2_Xuanlu_00_Config",
-        "Name": "Abundant Ebon Deer",
-        "Desc": "An auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Name": "丰饶玄鹿",
+        "Desc": "由「建木」化生，拱卫其根系的灵瑞之兽，履迹所之，和泽滋生，枝杪郁敷。<br>自毁于太古时代的战争后，「建木」终于在星核的修补下再度生长。彼时仙人们所造的珍禽奇兽纷至沓来，宛如旧梦重临。",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,
@@ -21676,8 +21604,8 @@ var _monster_2 = {
     "202401201": {
         "_id": 202401201,
         "Key": "Monster_W2_Xuanlu_10_Config_RL",
-        "Name": "Abundant Ebon Deer (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is an auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Name": "丰饶玄鹿（完整）",
+        "Desc": "代码受到影响后的完整投影。参照本体为由「建木」化生，拱卫其根系的灵瑞之兽，履迹所之，和泽滋生，枝杪郁敷。<br>自毁于太古时代的战争后，「建木」终于在星核的修补下再度生长。彼时仙人们所造的珍禽奇兽纷至沓来，宛如旧梦重临。",
         "Stats": {
             "HP": 20.0,
             "ATK": 18.0,
@@ -21737,8 +21665,8 @@ var _monster_2 = {
     "202401401": {
         "_id": 202401401,
         "Key": "Monster_W2_Xuanlu_00_Config_Pingshu",
-        "Name": "Abundant Ebon Deer",
-        "Desc": "An auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Name": "丰饶玄鹿",
+        "Desc": "由「建木」化生，拱卫其根系的灵瑞之兽，履迹所之，和泽滋生，枝杪郁敷。<br>自毁于太古时代的战争后，「建木」终于在星核的修补下再度生长。彼时仙人们所造的珍禽奇兽纷至沓来，宛如旧梦重临。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -21781,8 +21709,8 @@ var _monster_2 = {
     "202401402": {
         "_id": 202401402,
         "Key": "Monster_W2_Xuanlu_00_Config_Pingshu",
-        "Name": "Abundant Ebon Deer",
-        "Desc": "An auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Name": "丰饶玄鹿",
+        "Desc": "由「建木」化生，拱卫其根系的灵瑞之兽，履迹所之，和泽滋生，枝杪郁敷。<br>自毁于太古时代的战争后，「建木」终于在星核的修补下再度生长。彼时仙人们所造的珍禽奇兽纷至沓来，宛如旧梦重临。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -21825,8 +21753,8 @@ var _monster_2 = {
     "202401403": {
         "_id": 202401403,
         "Key": "Monster_W2_Xuanlu_00_Config_Pingshu",
-        "Name": "Abundant Ebon Deer",
-        "Desc": "An auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Name": "丰饶玄鹿",
+        "Desc": "由「建木」化生，拱卫其根系的灵瑞之兽，履迹所之，和泽滋生，枝杪郁敷。<br>自毁于太古时代的战争后，「建木」终于在星核的修补下再度生长。彼时仙人们所造的珍禽奇兽纷至沓来，宛如旧梦重临。",
         "Stats": {
             "HP": 90.0,
             "ATK": 18.0,
@@ -21873,8 +21801,8 @@ var _monster_2 = {
     "202401404": {
         "_id": 202401404,
         "Key": "Monster_W2_Xuanlu_00_Config_Pingshu",
-        "Name": "Abundant Ebon Deer",
-        "Desc": "An auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Name": "丰饶玄鹿",
+        "Desc": "由「建木」化生，拱卫其根系的灵瑞之兽，履迹所之，和泽滋生，枝杪郁敷。<br>自毁于太古时代的战争后，「建木」终于在星核的修补下再度生长。彼时仙人们所造的珍禽奇兽纷至沓来，宛如旧梦重临。",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,
@@ -21921,8 +21849,8 @@ var _monster_2 = {
     "202402001": {
         "_id": 202402001,
         "Key": "Monster_W2_Fuyan_00_Config",
-        "Name": "Cirrus",
-        "Desc": "A fragment of the great heliobus, Ignamar. Gather the numerous fragments of the heliobus to recreate Ignamar's spirit.",
+        "Name": "浮烟",
+        "Desc": "大岁阳「燎原」的碎片。融聚众多岁阳碎片，试图重现「燎原」之气魄。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -21953,8 +21881,8 @@ var _monster_2 = {
     "202402002": {
         "_id": 202402002,
         "Key": "Monster_W2_Fuyan_00_Config",
-        "Name": "Cirrus",
-        "Desc": "A fragment of the great heliobus, Ignamar. Gather the numerous fragments of the heliobus to recreate Ignamar's spirit.",
+        "Name": "浮烟",
+        "Desc": "大岁阳「燎原」的碎片。融聚众多岁阳碎片，试图重现「燎原」之气魄。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -21982,8 +21910,8 @@ var _monster_2 = {
     "202402003": {
         "_id": 202402003,
         "Key": "Monster_W2_Fuyan_00_Config",
-        "Name": "Cirrus",
-        "Desc": "A fragment of the great heliobus, Ignamar. Gather the numerous fragments of the heliobus to recreate Ignamar's spirit.",
+        "Name": "浮烟",
+        "Desc": "大岁阳「燎原」的碎片。融聚众多岁阳碎片，试图重现「燎原」之气魄。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -22011,8 +21939,8 @@ var _monster_2 = {
     "202402004": {
         "_id": 202402004,
         "Key": "Monster_W2_Fuyan_00_Config",
-        "Name": "Cirrus",
-        "Desc": "A fragment of the great heliobus, Ignamar. Gather the numerous fragments of the heliobus to recreate Ignamar's spirit.",
+        "Name": "浮烟",
+        "Desc": "大岁阳「燎原」的碎片。融聚众多岁阳碎片，试图重现「燎原」之气魄。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -22040,8 +21968,8 @@ var _monster_2 = {
     "202402005": {
         "_id": 202402005,
         "Key": "Monster_W2_Fuyan_00_Config",
-        "Name": "Cirrus",
-        "Desc": "A fragment of the great heliobus, Ignamar. Gather the numerous fragments of the heliobus to recreate Ignamar's spirit.",
+        "Name": "浮烟",
+        "Desc": "大岁阳「燎原」的碎片。融聚众多岁阳碎片，试图重现「燎原」之气魄。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -22069,8 +21997,8 @@ var _monster_2 = {
     "202402006": {
         "_id": 202402006,
         "Key": "Monster_W2_Fuyan_00_Config",
-        "Name": "Cirrus",
-        "Desc": "A fragment of the great heliobus, Ignamar. Gather the numerous fragments of the heliobus to recreate Ignamar's spirit.",
+        "Name": "浮烟",
+        "Desc": "大岁阳「燎原」的碎片。融聚众多岁阳碎片，试图重现「燎原」之气魄。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -22101,8 +22029,8 @@ var _monster_2 = {
     "300101001": {
         "_id": 300101001,
         "Key": "Monster_W2_Mecha01_02_Config",
-        "Name": "Cocona's Kindness",
-        "Desc": "A kind heart that once believed that everyone is good by nature.",
+        "Name": "柯柯娜的善良",
+        "Desc": "善良之心，曾相信人人本性良善。",
         "Stats": {
             "HP": 1.0,
             "ATK": 18.0,
@@ -22137,8 +22065,8 @@ var _monster_2 = {
     "300101002": {
         "_id": 300101002,
         "Key": "Monster_W2_Mecha01_02_Config",
-        "Name": "Dreamjolt Troupe's Spring Loader",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a tool for entertainment on the card table, it is still shaking the dice in its hands after losing control, continuing the game in a crude manner.",
+        "Name": "惊梦剧团的弹簧荷官",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>本是牌桌上的娱乐道具，失控后仍在舞动着手中的骰子，用粗鲁的方式进行游戏。",
         "Stats": {
             "HP": 1.5,
             "ATK": 14.99994,
@@ -22176,8 +22104,8 @@ var _monster_2 = {
     "300101003": {
         "_id": 300101003,
         "Key": "Monster_W2_Mecha01_02_Config",
-        "Name": "Dreamjolt Troupe's Spring Loader",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a tool for entertainment on the card table, it is still shaking the dice in its hands after losing control, continuing the game in a crude manner.",
+        "Name": "惊梦剧团的弹簧荷官",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>本是牌桌上的娱乐道具，失控后仍在舞动着手中的骰子，用粗鲁的方式进行游戏。",
         "Stats": {
             "HP": 3.25,
             "ATK": 18.0,
@@ -22215,8 +22143,8 @@ var _monster_2 = {
     "300101004": {
         "_id": 300101004,
         "Key": "Monster_W2_Mecha01_02_Config",
-        "Name": "Dreamjolt Troupe's Spring Loader",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a tool for entertainment on the card table, it is still shaking the dice in its hands after losing control, continuing the game in a crude manner.",
+        "Name": "惊梦剧团的弹簧荷官",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>本是牌桌上的娱乐道具，失控后仍在舞动着手中的骰子，用粗鲁的方式进行游戏。",
         "Stats": {
             "HP": 0.5,
             "ATK": 18.0,
@@ -22254,8 +22182,8 @@ var _monster_2 = {
     "300102001": {
         "_id": 300102001,
         "Key": "Monster_XP_Minion01_04_Config",
-        "Name": "Cocona's Honesty",
-        "Desc": "A soul of honesty, who that once believed that sincerity given would be sincerity returned.",
+        "Name": "柯柯娜的诚实",
+        "Desc": "诚实之心，曾相信只要以诚对人他人便会以诚待己。",
         "Stats": {
             "HP": 1.0,
             "ATK": 18.0,
@@ -22287,8 +22215,8 @@ var _monster_2 = {
     "300102002": {
         "_id": 300102002,
         "Key": "Monster_XP_Minion01_04_Config",
-        "Name": "Dreamjolt Troupe's Birdskull",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a prop in the theater, it is still performing the farce on the stage after losing control, bringing cacophonic dance steps to every direction.",
+        "Name": "惊梦剧团的舞鸫假面",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>本是剧场中的演出道具，失控后仍在演绎台上的闹剧，将混乱的舞步带往各处。",
         "Stats": {
             "HP": 1.5,
             "ATK": 14.99994,
@@ -22320,8 +22248,8 @@ var _monster_2 = {
     "300102003": {
         "_id": 300102003,
         "Key": "Monster_XP_Minion01_04_Config",
-        "Name": "Dreamjolt Troupe's Birdskull",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a prop in the theater, it is still performing the farce on the stage after losing control, bringing cacophonic dance steps to every direction.",
+        "Name": "惊梦剧团的舞鸫假面",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>本是剧场中的演出道具，失控后仍在演绎台上的闹剧，将混乱的舞步带往各处。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -22353,8 +22281,8 @@ var _monster_2 = {
     "300102004": {
         "_id": 300102004,
         "Key": "Monster_XP_Minion01_04_Config",
-        "Name": "Dreamjolt Troupe's Birdskull",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a prop in the theater, it is still performing the farce on the stage after losing control, bringing cacophonic dance steps to every direction.",
+        "Name": "惊梦剧团的舞鸫假面",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>本是剧场中的演出道具，失控后仍在演绎台上的闹剧，将混乱的舞步带往各处。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -22386,8 +22314,8 @@ var _monster_2 = {
     "300201001": {
         "_id": 300201001,
         "Key": "Monster_W3_TV_00_Config",
-        "Name": "Dreamjolt Troupe's Mr. Domescreen (Projection)",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally an entertainer in TV shows, it is still portraying its ever-changing roles after losing control and continues to bring surprises or scares to the audience.",
+        "Name": "惊梦剧团的圆幕先生（投影）",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是电视节目中的娱乐演员，失控后仍在演绎自己多变的身份，为观众带来惊喜或是惊吓。",
         "Stats": {
             "HP": 100.0,
             "ATK": 5.9999400000000005,
@@ -22432,8 +22360,8 @@ var _monster_2 = {
     "300201002": {
         "_id": 300201002,
         "Key": "Monster_W3_TV_00_Config",
-        "Name": "Dreamjolt Troupe's Mr. Domescreen (Projection)",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally an entertainer in TV shows, it is still portraying its ever-changing roles after losing control and continues to bring surprises or scares to the audience.",
+        "Name": "惊梦剧团的圆幕先生（投影）",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是电视节目中的娱乐演员，失控后仍在演绎自己多变的身份，为观众带来惊喜或是惊吓。",
         "Stats": {
             "HP": 100.0,
             "ATK": 5.9999400000000005,
@@ -22478,8 +22406,8 @@ var _monster_2 = {
     "300201003": {
         "_id": 300201003,
         "Key": "Monster_W3_TV_00_Config",
-        "Name": "Cocona's Purity",
-        "Desc": "A kind heart that once believed that no matter how much suffering was in this world, the ending would always be a happy one.",
+        "Name": "柯柯娜的纯真",
+        "Desc": "纯真之心，曾相信这世界无论有多少苦难，结局终是美好的。",
         "Stats": {
             "HP": 2.75,
             "ATK": 18.0,
@@ -22518,8 +22446,8 @@ var _monster_2 = {
     "300201004": {
         "_id": 300201004,
         "Key": "Monster_W3_TV_00_Config",
-        "Name": "Dreamjolt Troupe's Mr. Domescreen",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally an entertainer in TV shows, it is still portraying its ever-changing roles after losing control and continues to bring surprises or scares to the audience.",
+        "Name": "惊梦剧团的圆幕先生",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是电视节目中的娱乐演员，失控后仍在演绎自己多变的身份，为观众带来惊喜或是惊吓。",
         "Stats": {
             "HP": 1.24998,
             "ATK": 18.0,
@@ -22558,8 +22486,8 @@ var _monster_2 = {
     "300201005": {
         "_id": 300201005,
         "Key": "Monster_W3_TV_00_Config",
-        "Name": "Dreamjolt Troupe's Mr. Domescreen",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally an entertainer in TV shows, it is still portraying its ever-changing roles after losing control and continues to bring surprises or scares to the audience.",
+        "Name": "惊梦剧团的圆幕先生",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是电视节目中的娱乐演员，失控后仍在演绎自己多变的身份，为观众带来惊喜或是惊吓。",
         "Stats": {
             "HP": 1.0,
             "ATK": 12.00006,
@@ -22598,8 +22526,8 @@ var _monster_2 = {
     "300201006": {
         "_id": 300201006,
         "Key": "Monster_W3_TV_00_Config",
-        "Name": "Ternary Assimilation Unit",
-        "Desc": "The supercomputer cluster that trampled mathematical principles, gaining control over countless powerful kingdoms by shaking the very foundations of the digital world's existence. They are materialized into the form of televisions during extrapolation. Even an untrained mechanic can master the control workflow of the war gear in a short period of time.",
+        "Name": "三进制同化单元",
+        "Desc": "践踏数学法则的超算机群，通过动摇数字世界存在的根本，占领了无数强大的王国。在演算中被具象为电视的形态，即使是未经训练的机修工，也能在短时间内掌握战争兵器的操作流程。",
         "Stats": {
             "HP": 100.0,
             "ATK": 5.9999400000000005,
@@ -22644,8 +22572,8 @@ var _monster_2 = {
     "300201007": {
         "_id": 300201007,
         "Key": "Monster_W3_TV_00_Config",
-        "Name": "Ternary Assimilation Unit",
-        "Desc": "The supercomputer cluster that trampled mathematical principles, gaining control over countless powerful kingdoms by shaking the very foundations of the digital world's existence. They are materialized into the form of televisions during extrapolation. Even an untrained mechanic can master the control workflow of the war gear in a short period of time.",
+        "Name": "三进制同化单元",
+        "Desc": "践踏数学法则的超算机群，通过动摇数字世界存在的根本，占领了无数强大的王国。在演算中被具象为电视的形态，即使是未经训练的机修工，也能在短时间内掌握战争兵器的操作流程。",
         "Stats": {
             "HP": 100.0,
             "ATK": 5.9999400000000005,
@@ -22690,8 +22618,8 @@ var _monster_2 = {
     "300201008": {
         "_id": 300201008,
         "Key": "Monster_W3_TV_00_Config",
-        "Name": "Dreamjolt Troupe's Mr. Domescreen",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally an entertainer in TV shows, it is still portraying its ever-changing roles after losing control and continues to bring surprises or scares to the audience.",
+        "Name": "惊梦剧团的圆幕先生",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是电视节目中的娱乐演员，失控后仍在演绎自己多变的身份，为观众带来惊喜或是惊吓。",
         "Stats": {
             "HP": 2.75,
             "ATK": 12.00006,
@@ -22730,8 +22658,8 @@ var _monster_2 = {
     "300203001": {
         "_id": 300203001,
         "Key": "Monster_W2_Beast01_03_Config",
-        "Name": "Dreamjolt Troupe's Bubble Hound",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a delivery robot of SoulGlad, it is still dispensing sweetness after losing control, inviting everyone to taste this delicacy.",
+        "Name": "惊梦剧团的气泡锂犬",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是「苏乐达」汽水的派送员，失控后仍在挥洒甜蜜，让所有人都来品尝美味的饮品。",
         "Stats": {
             "HP": 2.25,
             "ATK": 18.0,
@@ -22768,8 +22696,8 @@ var _monster_2 = {
     "300203002": {
         "_id": 300203002,
         "Key": "Monster_W2_Beast01_03_Config",
-        "Name": "Cocona's Principle",
-        "Desc": "A firm heart that once believed there were lines that could not be crossed.",
+        "Name": "柯柯娜的原则",
+        "Desc": "坚定之心，曾相信总有些底线不能被逾越。",
         "Stats": {
             "HP": 2.25,
             "ATK": 18.0,
@@ -22806,8 +22734,8 @@ var _monster_2 = {
     "300203003": {
         "_id": 300203003,
         "Key": "Monster_W2_Beast01_03_Config",
-        "Name": "Dreamjolt Troupe's Bubble Hound",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a delivery robot of SoulGlad, it is still dispensing sweetness after losing control, inviting everyone to taste this delicacy.",
+        "Name": "惊梦剧团的气泡锂犬",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是「苏乐达」汽水的派送员，失控后仍在挥洒甜蜜，让所有人都来品尝美味的饮品。",
         "Stats": {
             "HP": 0.62501,
             "ATK": 18.0,
@@ -22847,8 +22775,8 @@ var _monster_2 = {
     "300203004": {
         "_id": 300203004,
         "Key": "Monster_W2_Beast01_03_Config",
-        "Name": "Dreamjolt Troupe's Bubble Hound",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a delivery robot of SoulGlad, it is still dispensing sweetness after losing control, inviting everyone to taste this delicacy.",
+        "Name": "惊梦剧团的气泡锂犬",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是「苏乐达」汽水的派送员，失控后仍在挥洒甜蜜，让所有人都来品尝美味的饮品。",
         "Stats": {
             "HP": 2.75,
             "ATK": 18.0,
@@ -22885,8 +22813,8 @@ var _monster_2 = {
     "300203005": {
         "_id": 300203005,
         "Key": "Monster_W2_Beast01_03_Config",
-        "Name": "Dreamjolt Troupe's Bubble Hound",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a delivery robot of SoulGlad, it is still dispensing sweetness after losing control, inviting everyone to taste this delicacy.",
+        "Name": "惊梦剧团的气泡锂犬",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是「苏乐达」汽水的派送员，失控后仍在挥洒甜蜜，让所有人都来品尝美味的饮品。",
         "Stats": {
             "HP": 1.8,
             "ATK": 14.99994,
@@ -22923,8 +22851,8 @@ var _monster_2 = {
     "300203006": {
         "_id": 300203006,
         "Key": "Monster_W2_Beast01_03_Config",
-        "Name": "Dreamjolt Troupe's Bubble Hound",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a delivery robot of SoulGlad, it is still dispensing sweetness after losing control, inviting everyone to taste this delicacy.",
+        "Name": "惊梦剧团的气泡锂犬",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是「苏乐达」汽水的派送员，失控后仍在挥洒甜蜜，让所有人都来品尝美味的饮品。",
         "Stats": {
             "HP": 3.5,
             "ATK": 18.0,
@@ -22961,8 +22889,8 @@ var _monster_2 = {
     "300203007": {
         "_id": 300203007,
         "Key": "Monster_W2_Beast01_03_Config",
-        "Name": "Dreamjolt Troupe's Bubble Hound",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a delivery robot of SoulGlad, it is still dispensing sweetness after losing control, inviting everyone to taste this delicacy.",
+        "Name": "惊梦剧团的气泡锂犬",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是「苏乐达」汽水的派送员，失控后仍在挥洒甜蜜，让所有人都来品尝美味的饮品。",
         "Stats": {
             "HP": 6.0,
             "ATK": 18.0,
@@ -22999,8 +22927,8 @@ var _monster_2 = {
     "300203008": {
         "_id": 300203008,
         "Key": "Monster_W2_Beast01_03_Config",
-        "Name": "Dreamjolt Troupe's Bubble Hound",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a delivery robot of SoulGlad, it is still dispensing sweetness after losing control, inviting everyone to taste this delicacy.",
+        "Name": "惊梦剧团的气泡锂犬",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是「苏乐达」汽水的派送员，失控后仍在挥洒甜蜜，让所有人都来品尝美味的饮品。",
         "Stats": {
             "HP": 1.75,
             "ATK": 18.0,
@@ -23037,8 +22965,8 @@ var _monster_2 = {
     "300203009": {
         "_id": 300203009,
         "Key": "Monster_W2_Beast01_03_Config",
-        "Name": "Dreamjolt Troupe's Bubble Hound",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a delivery robot of SoulGlad, it is still dispensing sweetness after losing control, inviting everyone to taste this delicacy.",
+        "Name": "惊梦剧团的气泡锂犬",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是「苏乐达」汽水的派送员，失控后仍在挥洒甜蜜，让所有人都来品尝美味的饮品。",
         "Stats": {
             "HP": 2.0,
             "ATK": 12.00006,
@@ -23075,8 +23003,8 @@ var _monster_2 = {
     "300204001": {
         "_id": 300204001,
         "Key": "Monster_W3_Clock_00_Config",
-        "Name": "Dreamjolt Troupe's Winder Goon",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a waiter in The Reverie, it is still performing its duty of announcing the time after losing control, jolting dreamers awake in the most crude manner.",
+        "Name": "惊梦剧团的发条暴徒",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是「白日梦」酒店的服务生，失控后仍在履行报时的职责，用最直接的方式将睡梦惊醒。",
         "Stats": {
             "HP": 3.5,
             "ATK": 14.99994,
@@ -23110,8 +23038,8 @@ var _monster_2 = {
     "300204002": {
         "_id": 300204002,
         "Key": "Monster_W3_Clock_00_Config",
-        "Name": "Dreamjolt Troupe's Winder Goon",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a waiter in The Reverie, it is still performing its duty of announcing the time after losing control, jolting dreamers awake in the most crude manner.",
+        "Name": "惊梦剧团的发条暴徒",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是「白日梦」酒店的服务生，失控后仍在履行报时的职责，用最直接的方式将睡梦惊醒。",
         "Stats": {
             "HP": 4.0,
             "ATK": 12.00006,
@@ -23145,8 +23073,8 @@ var _monster_2 = {
     "300204003": {
         "_id": 300204003,
         "Key": "Monster_W3_Clock_00_Config",
-        "Name": "Dreamjolt Troupe's Winder Goon",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a waiter in The Reverie, it is still performing its duty of announcing the time after losing control, jolting dreamers awake in the most crude manner.",
+        "Name": "惊梦剧团的发条暴徒",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是「白日梦」酒店的服务生，失控后仍在履行报时的职责，用最直接的方式将睡梦惊醒。",
         "Stats": {
             "HP": 1.75,
             "ATK": 12.00006,
@@ -23180,8 +23108,8 @@ var _monster_2 = {
     "300205002": {
         "_id": 300205002,
         "Key": "Monster_W3_Junk_00_Config",
-        "Name": "Cocona's Honesty",
-        "Desc": "A soul of honesty, who that once believed that sincerity given would be sincerity returned.",
+        "Name": "柯柯娜的诚实",
+        "Desc": "诚实之心，曾相信只要以诚对人他人便会以诚待己。",
         "Stats": {
             "HP": 2.25,
             "ATK": 18.0,
@@ -23209,8 +23137,8 @@ var _monster_2 = {
     "300205003": {
         "_id": 300205003,
         "Key": "Monster_W3_Junk_00_Config",
-        "Name": "Lordly Trashcan",
-        "Desc": "A peculiar entity born within the realm of fiction, its story documented in the nameless chronicles: a lone and valiant trashcan bearing the mission of the Garbage King to seek formidable warriors to eliminate all waste that threatens the world.",
+        "Name": "王下一桶",
+        "Desc": "于虚构中诞生的古怪之物，它的故事记录于无名的史书：孤高悍勇的一桶承载着垃圾之王的使命，寻觅强而有力的战士，扫除危害世间的废料。",
         "Stats": {
             "HP": 4.5,
             "ATK": 18.0,
@@ -23238,8 +23166,8 @@ var _monster_2 = {
     "300205004": {
         "_id": 300205004,
         "Key": "Monster_W3_Junk_00_Config",
-        "Name": "Head Judge",
-        "Desc": "The inaugural winner of the Rumbsi culinary competition, his insurmountable culinary skills had once towered above all the trashcans of the universe. There were 666 peers who lost their confidence and wallowed in apathy after tasting his trash works. To prevent such a tragedy from happening again, the nameless king of chefs took off his apron and left the culinary battlefield, and made it his duty to teach his skills to others instead.",
+        "Name": "首席评委",
+        "Desc": "冉比希厨王争霸的首届冠军，傲然于世的厨艺一度令全宇宙的垃圾桶闻风丧胆。曾有六百六十六名同行，在品尝了他的垃圾作品后失去自信，一蹶不振。为避免这样的惨剧再度发生，无名的厨王从此卸下围裙，离开厨艺的战场，以传道授业为己任。",
         "Stats": {
             "HP": 50.0,
             "ATK": 18.0,
@@ -23264,8 +23192,8 @@ var _monster_2 = {
     "300301001": {
         "_id": 300301001,
         "Key": "Monster_W3_Dinosaur_00_Config",
-        "Name": "Dreamjolt Troupe's Beyond Overcooked",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a culinary robot, it is still breathing fire for grilling ingredients after losing control, intending to burn the diners to crisps.",
+        "Name": "惊梦剧团的十七分熟",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是烹饪食物的料理机器，失控后仍在喷吐炙烤食材的烈焰，企图将食客一同烧成焦炭。",
         "Stats": {
             "HP": 51.5,
             "ATK": 14.99994,
@@ -23307,8 +23235,8 @@ var _monster_2 = {
     "300301002": {
         "_id": 300301002,
         "Key": "Monster_W3_Dinosaur_00_Config",
-        "Name": "Dreamjolt Troupe's Beyond Overcooked",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a culinary robot, it is still breathing fire for grilling ingredients after losing control, intending to burn the diners to crisps.",
+        "Name": "惊梦剧团的十七分熟",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是烹饪食物的料理机器，失控后仍在喷吐炙烤食材的烈焰，企图将食客一同烧成焦炭。",
         "Stats": {
             "HP": 10.0,
             "ATK": 12.00006,
@@ -23353,8 +23281,8 @@ var _monster_2 = {
     "300301003": {
         "_id": 300301003,
         "Key": "Monster_W3_Dinosaur_00_Config",
-        "Name": "Dreamjolt Troupe's Beyond Overcooked",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a culinary robot, it is still breathing fire for grilling ingredients after losing control, intending to burn the diners to crisps.",
+        "Name": "惊梦剧团的十七分熟",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是烹饪食物的料理机器，失控后仍在喷吐炙烤食材的烈焰，企图将食客一同烧成焦炭。",
         "Stats": {
             "HP": 18.0,
             "ATK": 16.363619999999997,
@@ -23399,8 +23327,8 @@ var _monster_2 = {
     "300301004": {
         "_id": 300301004,
         "Key": "Monster_W3_Dinosaur_00_Config",
-        "Name": "Dreamjolt Troupe's Beyond Overcooked",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a culinary robot, it is still breathing fire for grilling ingredients after losing control, intending to burn the diners to crisps.",
+        "Name": "惊梦剧团的十七分熟",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是烹饪食物的料理机器，失控后仍在喷吐炙烤食材的烈焰，企图将食客一同烧成焦炭。",
         "Stats": {
             "HP": 6.0,
             "ATK": 18.0,
@@ -23445,8 +23373,8 @@ var _monster_2 = {
     "300301101": {
         "_id": 300301101,
         "Key": "Monster_W3_Dinosaur_00_Config_ActivityTelevision",
-        "Name": "Dreamjolt Troupe's Beyond Overcooked (Projection)",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a culinary robot, it is still breathing fire for grilling ingredients after losing control, intending to burn the diners to crisps.",
+        "Name": "惊梦剧团的十七分熟（投影）",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是烹饪食物的料理机器，失控后仍在喷吐炙烤食材的烈焰，企图将食客一同烧成焦炭。",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -23482,8 +23410,8 @@ var _monster_2 = {
     "300302001": {
         "_id": 300302001,
         "Key": "Monster_W2_Beast02_01_Config",
-        "Name": "Dreamjolt Troupe's Sweet Gorilla",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a transport robot of SoulGlad, it is still carrying the burden of the delicacy after losing control while launching its gift to guests passing by.",
+        "Name": "惊梦剧团的甜猿泰山",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是「苏乐达」汽水的运输工，失控后仍在分享背负的美味，向路过的宾客抛掷它的礼物。",
         "Stats": {
             "HP": 18.0,
             "ATK": 18.0,
@@ -23518,8 +23446,8 @@ var _monster_2 = {
     "300302002": {
         "_id": 300302002,
         "Key": "Monster_W2_Beast02_01_Config",
-        "Name": "Dreamjolt Troupe's Sweet Gorilla",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a transport robot of SoulGlad, it is still carrying the burden of the delicacy after losing control while launching its gift to guests passing by.",
+        "Name": "惊梦剧团的甜猿泰山",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是「苏乐达」汽水的运输工，失控后仍在分享背负的美味，向路过的宾客抛掷它的礼物。",
         "Stats": {
             "HP": 80.0,
             "ATK": 14.99994,
@@ -23558,8 +23486,8 @@ var _monster_2 = {
     "300302003": {
         "_id": 300302003,
         "Key": "Monster_W2_Beast02_01_Config",
-        "Name": "Dreamjolt Troupe's Sweet Gorilla",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a transport robot of SoulGlad, it is still carrying the burden of the delicacy after losing control while launching its gift to guests passing by.",
+        "Name": "惊梦剧团的甜猿泰山",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是「苏乐达」汽水的运输工，失控后仍在分享背负的美味，向路过的宾客抛掷它的礼物。",
         "Stats": {
             "HP": 6.0,
             "ATK": 18.0,
@@ -23597,8 +23525,8 @@ var _monster_2 = {
     "300302004": {
         "_id": 300302004,
         "Key": "Monster_W2_Beast02_01_Config",
-        "Name": "Dreamjolt Troupe's Sweet Gorilla",
-        "Desc": "Penacony's service machinery that got out of control due to the emotional interference in the Dreamscape.<br>Originally a transport robot of SoulGlad, it is still carrying the burden of the delicacy after losing control while launching its gift to guests passing by.",
+        "Name": "惊梦剧团的甜猿泰山",
+        "Desc": "匹诺康尼的服务器械，因梦境中的情绪干扰而陷入失控。<br>原本是「苏乐达」汽水的运输工，失控后仍在分享背负的美味，向路过的宾客抛掷它的礼物。",
         "Stats": {
             "HP": 18.0,
             "ATK": 18.0,
@@ -23633,8 +23561,8 @@ var _monster_2 = {
     "300303001": {
         "_id": 300303001,
         "Key": "Monster_W3_Figure_02_Config",
-        "Name": "\"Past Confined and Caged\"",
-        "Desc": "An artist playing the role of the prisoner in the Sweet Dreams Troupe. It should be performing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Past.\" The past is an immortal chain, its tranquil flame igniting within a cage, beckoning the jailer's authority with mere candlelight.",
+        "Name": "「身陷樊笼的往昔」",
+        "Desc": "美梦剧团中扮饰囚徒的艺者。本应于「谐乐大典」之中献演，如今却被「秩序」所缚，上演着关于「过去」的剧目。往昔是不朽的锁链，安宁的火苗在笼中点亮，以烛光招引司狱的权臣。",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -23671,8 +23599,8 @@ var _monster_2 = {
     "300303101": {
         "_id": 300303101,
         "Key": "Monster_W3_Figure_02_Config",
-        "Name": "\"Past Confined and Caged\"",
-        "Desc": "An artist playing the role of the prisoner in the Sweet Dreams Troupe. It should be performing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Past.\" The past is an immortal chain, its tranquil flame igniting within a cage, beckoning the jailer's authority with mere candlelight.",
+        "Name": "「身陷樊笼的往昔」",
+        "Desc": "美梦剧团中扮饰囚徒的艺者。本应于「谐乐大典」之中献演，如今却被「秩序」所缚，上演着关于「过去」的剧目。往昔是不朽的锁链，安宁的火苗在笼中点亮，以烛光招引司狱的权臣。",
         "Stats": {
             "HP": 17.5,
             "ATK": 18.0,
@@ -23709,8 +23637,8 @@ var _monster_2 = {
     "300304101": {
         "_id": 300304101,
         "Key": "Monster_W3_Figure_00_Config",
-        "Name": "\"Tomorrow in Harmonious Chords\"",
-        "Desc": "A musician responsible for playing the harmonious tune in the Sweet Dreams Troupe. It should be playing in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Future.\" The future is an eternal ballad, a vision of happiness strung together, calling to the composing sovereign with the melody of a harp.",
+        "Name": "「同音共律的来日」",
+        "Desc": "美梦剧团中演奏谐乐的琴师。本应于「谐乐大典」之中献奏，如今却被「秩序」所缚，上演着关于「未来」的剧目。来日是永恒的长歌，幸福的愿景汇于弦上，以琴声呼唤谱曲的君王。",
         "Stats": {
             "HP": 17.5,
             "ATK": 18.0,
@@ -23747,8 +23675,8 @@ var _monster_2 = {
     "300305001": {
         "_id": 300305001,
         "Key": "Monster_W3_Figure_01_Config",
-        "Name": "\"Present Inebriated in Revelry\"",
-        "Desc": "A waiter responsible for entertaining the guests in the Sweet Dreams Troupe. It should be serving in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Present.\" The present is a feast lasting through the night, desire for joy rippling in each cup, offering fine brews to the host who sets the banquet.",
+        "Name": "「醉于盛会的此刻」",
+        "Desc": "美梦剧团中取悦宾客的酒侍。本应于「谐乐大典」之中献杯，如今却被「秩序」所缚，上演着关于「当下」的剧目。此刻是彻夜的欢宴，喜乐的渴望在杯中荡漾，以佳酿进献设宴的主人。",
         "Stats": {
             "HP": 6.0,
             "ATK": 18.0,
@@ -23788,8 +23716,8 @@ var _monster_2 = {
     "300305002": {
         "_id": 300305002,
         "Key": "Monster_W3_Figure_01_Config",
-        "Name": "\"Present Inebriated in Revelry\"",
-        "Desc": "A waiter responsible for entertaining the guests in the Sweet Dreams Troupe. It should be serving in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Present.\" The present is a feast lasting through the night, desire for joy rippling in each cup, offering fine brews to the host who sets the banquet.",
+        "Name": "「醉于盛会的此刻」",
+        "Desc": "美梦剧团中取悦宾客的酒侍。本应于「谐乐大典」之中献杯，如今却被「秩序」所缚，上演着关于「当下」的剧目。此刻是彻夜的欢宴，喜乐的渴望在杯中荡漾，以佳酿进献设宴的主人。",
         "Stats": {
             "HP": 12.0,
             "ATK": 18.0,
@@ -23826,8 +23754,8 @@ var _monster_2 = {
     "300305101": {
         "_id": 300305101,
         "Key": "Monster_W3_Figure_01_Config",
-        "Name": "\"Present Inebriated in Revelry\"",
-        "Desc": "A waiter responsible for entertaining the guests in the Sweet Dreams Troupe. It should be serving in the Charmony Festival, but it is now bound by Order and keeps performing scenes of the \"Present.\" The present is a feast lasting through the night, desire for joy rippling in each cup, offering fine brews to the host who sets the banquet.",
+        "Name": "「醉于盛会的此刻」",
+        "Desc": "美梦剧团中取悦宾客的酒侍。本应于「谐乐大典」之中献杯，如今却被「秩序」所缚，上演着关于「当下」的剧目。此刻是彻夜的欢宴，喜乐的渴望在杯中荡漾，以佳酿进献设宴的主人。",
         "Stats": {
             "HP": 17.5,
             "ATK": 18.0,
@@ -23864,8 +23792,8 @@ var _monster_2 = {
     "300401001": {
         "_id": 300401001,
         "Key": "Monster_W3_FigureBoss_00_Config",
-        "Name": "The Past, Present, and Eternal Show",
-        "Desc": "The actors of the Sweet Dreams Troupe have accepted the grace of the Order and become puppets that declare the law. They dance under the supreme commandments, beginning a show that will welcome the coming of paradise.",
+        "Name": "昔在、今在、永在的剧目",
+        "Desc": "美梦剧团的演员们蒙受了「秩序」的恩典，化作宣明法度的傀儡。它们在至高的诫命下起舞，献演迎接乐园的剧目。",
         "Stats": {
             "HP": 52.5,
             "ATK": 18.0,
@@ -23892,8 +23820,8 @@ var _monster_2 = {
     "301201001": {
         "_id": 301201001,
         "Key": "Monster_W3_TV_01_Config",
-        "Name": "Memory Zone Meme \"Something In The Mirror\"",
-        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>Life forms use mirrors to understand the world and build their self-cognition. The shapeless memetic entity reflects in the mirror, leaving behind ever-shifting mirages.",
+        "Name": "忆域迷因「何物藏于镜中」",
+        "Desc": "蕴含特定认知的实体，由忆域中的潜意识碎片堆积而成。<br>生命通过镜像认知世界，建构自我的认知。无形的模因在镜中倒映，留下千变万化的迷影。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -23926,8 +23854,8 @@ var _monster_2 = {
     "301202001": {
         "_id": 301202001,
         "Key": "Monster_W3_Clock_01_Config",
-        "Name": "Memory Zone Meme \"Heartbreaker\"",
-        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>Life is parceled in impenetrable barriers, obstructing the intrusion of the alien. But beneath that ironclad shell, there is a region both nameless and fragile.",
+        "Name": "忆域迷因「我心支离破碎」",
+        "Desc": "蕴含特定认知的实体，由忆域中的潜意识碎片堆积而成。<br>坚不可摧的障壁包裹起生命，阻拦异己。但在那坚硬的躯壳下，却是脆弱不堪的无名地带。",
         "Stats": {
             "HP": 1.1,
             "ATK": 18.0,
@@ -23963,8 +23891,8 @@ var _monster_2 = {
     "301202002": {
         "_id": 301202002,
         "Key": "Monster_W3_Clock_01_Config",
-        "Name": "Memory Zone Meme \"Heartbreaker\"",
-        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>Life is parceled in impenetrable barriers, obstructing the intrusion of the alien. But beneath that ironclad shell, there is a region both nameless and fragile.",
+        "Name": "忆域迷因「我心支离破碎」",
+        "Desc": "蕴含特定认知的实体，由忆域中的潜意识碎片堆积而成。<br>坚不可摧的障壁包裹起生命，阻拦异己。但在那坚硬的躯壳下，却是脆弱不堪的无名地带。",
         "Stats": {
             "HP": 3.0,
             "ATK": 18.0,
@@ -24000,8 +23928,8 @@ var _monster_2 = {
     "301301001": {
         "_id": 301301001,
         "Key": "Monster_W3_Dinosaur_01_Config",
-        "Name": "Memory Zone Meme \"Shell of Faded Rage\"",
-        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>Memories of anguish burn like flames, scorching the heart. When the suffering fades away, the life born from resentment will rise from the ashes, accumulating boundless fury.",
+        "Name": "忆域迷因「狂怒褪去之壳」",
+        "Desc": "蕴含特定认知的实体，由忆域中的潜意识碎片堆积而成。<br>哀苦的回忆如炽焰灼心，当苦难褪去，怨恨化作的生命便会于灰烬中诞生，积聚无穷的盛怒。",
         "Stats": {
             "HP": 4.0,
             "ATK": 18.0,
@@ -24043,8 +23971,8 @@ var _monster_2 = {
     "301301002": {
         "_id": 301301002,
         "Key": "Monster_W3_Dinosaur_01_Config",
-        "Name": "Memory Zone Meme \"Shell of Faded Rage\"",
-        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>Memories of anguish burn like flames, scorching the heart. When the suffering fades away, the life born from resentment will rise from the ashes, accumulating boundless fury.",
+        "Name": "忆域迷因「狂怒褪去之壳」",
+        "Desc": "蕴含特定认知的实体，由忆域中的潜意识碎片堆积而成。<br>哀苦的回忆如炽焰灼心，当苦难褪去，怨恨化作的生命便会于灰烬中诞生，积聚无穷的盛怒。",
         "Stats": {
             "HP": 5.0,
             "ATK": 9.0,
@@ -24083,8 +24011,8 @@ var _monster_2 = {
     "301402001": {
         "_id": 301402001,
         "Key": "Monster_W3_Death_00_Config",
-        "Name": "Memory Zone Meme \"Something Unto Death\"",
-        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Name": "忆域迷因「何物朝向死亡」",
+        "Desc": "蕴含特定认知的实体，由忆域中的潜意识碎片堆积而成。<br>神秘危险的忆域迷因，被视作梦中不应存在的「死亡」。它的邪影游荡于十二时分，所及之处必有不测之祸，以利刃散布噩耗，以死荫笼罩美梦。",
         "Stats": {
             "HP": 20.0,
             "ATK": 18.0,
@@ -24135,8 +24063,8 @@ var _monster_2 = {
     "301402002": {
         "_id": 301402002,
         "Key": "Monster_W3_Death_00_Config",
-        "Name": "Memory Zone Meme \"Something Unto Death\"",
-        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Name": "忆域迷因「何物朝向死亡」",
+        "Desc": "蕴含特定认知的实体，由忆域中的潜意识碎片堆积而成。<br>神秘危险的忆域迷因，被视作梦中不应存在的「死亡」。它的邪影游荡于十二时分，所及之处必有不测之祸，以利刃散布噩耗，以死荫笼罩美梦。",
         "Stats": {
             "HP": 25.0,
             "ATK": 18.0,
@@ -24187,8 +24115,8 @@ var _monster_2 = {
     "301402003": {
         "_id": 301402003,
         "Key": "Monster_W3_Death_00_Config",
-        "Name": "Memory Zone Meme \"Something Unto Death\"",
-        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Name": "忆域迷因「何物朝向死亡」",
+        "Desc": "蕴含特定认知的实体，由忆域中的潜意识碎片堆积而成。<br>神秘危险的忆域迷因，被视作梦中不应存在的「死亡」。它的邪影游荡于十二时分，所及之处必有不测之祸，以利刃散布噩耗，以死荫笼罩美梦。",
         "Stats": {
             "HP": 22.0,
             "ATK": 18.0,
@@ -24239,8 +24167,8 @@ var _monster_2 = {
     "301402004": {
         "_id": 301402004,
         "Key": "Monster_W3_Death_00_Config",
-        "Name": "Memory Zone Meme \"Something Unto Death\"",
-        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Name": "忆域迷因「何物朝向死亡」",
+        "Desc": "蕴含特定认知的实体，由忆域中的潜意识碎片堆积而成。<br>神秘危险的忆域迷因，被视作梦中不应存在的「死亡」。它的邪影游荡于十二时分，所及之处必有不测之祸，以利刃散布噩耗，以死荫笼罩美梦。",
         "Stats": {
             "HP": 22.0,
             "ATK": 18.0,
@@ -24291,8 +24219,8 @@ var _monster_2 = {
     "301402005": {
         "_id": 301402005,
         "Key": "Monster_W3_Death_00_Config",
-        "Name": "Memory Zone Meme \"Something Unto Death\"",
-        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Name": "忆域迷因「何物朝向死亡」",
+        "Desc": "蕴含特定认知的实体，由忆域中的潜意识碎片堆积而成。<br>神秘危险的忆域迷因，被视作梦中不应存在的「死亡」。它的邪影游荡于十二时分，所及之处必有不测之祸，以利刃散布噩耗，以死荫笼罩美梦。",
         "Stats": {
             "HP": 28.0,
             "ATK": 18.0,
@@ -24346,8 +24274,8 @@ var _monster_2 = {
     "301402006": {
         "_id": 301402006,
         "Key": "Monster_W3_Death_00_Config",
-        "Name": "Memory Zone Meme \"Something Unto Death\"",
-        "Desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Name": "忆域迷因「何物朝向死亡」",
+        "Desc": "蕴含特定认知的实体，由忆域中的潜意识碎片堆积而成。<br>神秘危险的忆域迷因，被视作梦中不应存在的「死亡」。它的邪影游荡于十二时分，所及之处必有不测之祸，以利刃散布噩耗，以死荫笼罩美梦。",
         "Stats": {
             "HP": 22.0,
             "ATK": 18.0,
@@ -24398,8 +24326,8 @@ var _monster_2 = {
     "301402201": {
         "_id": 301402201,
         "Key": "Monster_W3_Death_00_Config_RLBoss",
-        "Name": "Memory Zone Meme \"Something Unto Death\" (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is one that is imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.<br>A mysterious and dangerous Memory Zone Meme, seen as the \"Death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+        "Name": "忆域迷因「何物朝向死亡」（完整）",
+        "Desc": "代码受到影响后的完整投影。参照本体为蕴含特定认知的实体，由忆域中的潜意识碎片堆积而成。<br>神秘危险的忆域迷因，被视作梦中不应存在的「死亡」。它的邪影游荡于十二时分，所及之处必有不测之祸，以利刃散布噩耗，以死荫笼罩美梦。",
         "Stats": {
             "HP": 30.0,
             "ATK": 18.0,
@@ -24448,8 +24376,8 @@ var _monster_2 = {
     "302102001": {
         "_id": 302102001,
         "Key": "Monster_W2_ArgentiTotem_01_Config",
-        "Name": "\"The Honored\"",
-        "Desc": "A statue of \"The Honored.\" Legend has it that there was once a rose kissed by the Beauty, imbuing it with everlasting appeal.",
+        "Name": "「授勋」",
+        "Desc": "「授勋」的雕塑：传言曾有一朵被女神亲吻过的玫瑰，它的美永不凋零。",
         "Stats": {
             "HP": 2.75,
             "ATK": 18.0,
@@ -24485,8 +24413,8 @@ var _monster_2 = {
     "302102002": {
         "_id": 302102002,
         "Key": "Monster_W2_ArgentiTotem_01_Config",
-        "Name": "\"The Honored\"",
-        "Desc": "A statue of \"The Honored.\" Legend has it that there was once a rose kissed by the Beauty, imbuing it with everlasting appeal.",
+        "Name": "「授勋」",
+        "Desc": "「授勋」的雕塑：传言曾有一朵被女神亲吻过的玫瑰，它的美永不凋零。",
         "Stats": {
             "HP": 2.75,
             "ATK": 18.0,
@@ -24525,8 +24453,8 @@ var _monster_2 = {
     "302103001": {
         "_id": 302103001,
         "Key": "Monster_W2_ArgentiTotem_00_Config",
-        "Name": "\"Speartip\"",
-        "Desc": "A statue of \"The Spear.\" Encircling the Soul of the Beauty, the Spear and Shield are interdependent, and the Spear stands for the courage to pierce through the darkness.",
+        "Name": "「枪尖」",
+        "Desc": "「枪」的雕塑；萦绕着纯美灵魂，枪与盾相依，枪是击破黯淡的勇气。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -24559,8 +24487,8 @@ var _monster_2 = {
     "302103002": {
         "_id": 302103002,
         "Key": "Monster_W2_ArgentiTotem_00_Config",
-        "Name": "\"Speartip\"",
-        "Desc": "A statue of \"The Spear.\" Encircling the Soul of the Beauty, the Spear and Shield are interdependent, and the Spear stands for the courage to pierce through the darkness.",
+        "Name": "「枪尖」",
+        "Desc": "「枪」的雕塑；萦绕着纯美灵魂，枪与盾相依，枪是击破黯淡的勇气。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -24593,8 +24521,8 @@ var _monster_2 = {
     "302104001": {
         "_id": 302104001,
         "Key": "Monster_W2_ArgentiTotem_02_Config",
-        "Name": "\"The Shield\"",
-        "Desc": "A statue of \"The Shield.\" Encircling the Soul of the Beauty, the Spear and Shield are interdependent, and the Shield stands for the determination to defend the living.",
+        "Name": "「盾」",
+        "Desc": "「盾」的雕塑；萦绕着纯美灵魂，枪与盾相依，盾是捍卫生灵的决心。",
         "Stats": {
             "HP": 1.9,
             "ATK": 18.0,
@@ -24630,8 +24558,8 @@ var _monster_2 = {
     "302104002": {
         "_id": 302104002,
         "Key": "Monster_W2_ArgentiTotem_02_Config",
-        "Name": "\"The Shield\"",
-        "Desc": "A statue of \"The Shield.\" Encircling the Soul of the Beauty, the Spear and Shield are interdependent, and the Shield stands for the determination to defend the living.",
+        "Name": "「盾」",
+        "Desc": "「盾」的雕塑；萦绕着纯美灵魂，枪与盾相依，盾是捍卫生灵的决心。",
         "Stats": {
             "HP": 1.9,
             "ATK": 18.0,
@@ -24670,8 +24598,8 @@ var _monster_2 = {
     "302401001": {
         "_id": 302401001,
         "Key": "Monster_W2_Argenti_00_Config",
-        "Name": "Argenti",
-        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the Cosmos espousing the virtues of Idrila's good name.",
+        "Name": "银枝",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
         "Stats": {
             "HP": 15.0,
             "ATK": 16.363619999999997,
@@ -24715,8 +24643,8 @@ var _monster_2 = {
     "302401002": {
         "_id": 302401002,
         "Key": "Monster_W2_Argenti_00_Config",
-        "Name": "Argenti",
-        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the Cosmos espousing the virtues of Idrila's good name.",
+        "Name": "银枝",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
         "Stats": {
             "HP": 20.0,
             "ATK": 18.0,
@@ -24760,8 +24688,8 @@ var _monster_2 = {
     "302401003": {
         "_id": 302401003,
         "Key": "Monster_W2_Argenti_00_Config",
-        "Name": "Argenti",
-        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the Cosmos espousing the virtues of Idrila's good name.",
+        "Name": "银枝",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
         "Stats": {
             "HP": 12.5,
             "ATK": 16.363619999999997,
@@ -24805,8 +24733,8 @@ var _monster_2 = {
     "302401004": {
         "_id": 302401004,
         "Key": "Monster_W2_Argenti_00_Config",
-        "Name": "Argenti",
-        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the Cosmos espousing the virtues of Idrila's good name.",
+        "Name": "银枝",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -24850,8 +24778,8 @@ var _monster_2 = {
     "302401005": {
         "_id": 302401005,
         "Key": "Monster_W2_Argenti_00_Config",
-        "Name": "Argenti",
-        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the Cosmos espousing the virtues of Idrila's good name.",
+        "Name": "银枝",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
         "Stats": {
             "HP": 20.0,
             "ATK": 18.0,
@@ -24899,8 +24827,8 @@ var _monster_2 = {
     "302401006": {
         "_id": 302401006,
         "Key": "Monster_W2_Argenti_00_Config",
-        "Name": "Argenti",
-        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the Cosmos espousing the virtues of Idrila's good name.",
+        "Name": "银枝",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -24947,8 +24875,8 @@ var _monster_2 = {
     "302401007": {
         "_id": 302401007,
         "Key": "Monster_W2_Argenti_00_Config",
-        "Name": "Argenti",
-        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the Cosmos espousing the virtues of Idrila's good name.",
+        "Name": "银枝",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
         "Stats": {
             "HP": 22.5,
             "ATK": 18.0,
@@ -24996,8 +24924,8 @@ var _monster_2 = {
     "302401008": {
         "_id": 302401008,
         "Key": "Monster_W2_Argenti_00_Config",
-        "Name": "Argenti",
-        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the Cosmos espousing the virtues of Idrila's good name.",
+        "Name": "银枝",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,
@@ -25045,8 +24973,8 @@ var _monster_2 = {
     "302401101": {
         "_id": 302401101,
         "Key": "Monster_W2_Argenti_00_Config_RL",
-        "Name": "Argenti (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is a paragon among the Knights of Beauty.",
+        "Name": "银枝（完整）",
+        "Desc": "代码受到影响后的完整投影。参照本体为「纯美骑士团」的古典骑士。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -25094,8 +25022,8 @@ var _monster_2 = {
     "302401201": {
         "_id": 302401201,
         "Key": "Monster_W2_Argenti_00_Config_Pingshu",
-        "Name": "Argenti",
-        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Name": "银枝",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
         "Stats": {
             "HP": 41.5,
             "ATK": 18.0,
@@ -25134,8 +25062,8 @@ var _monster_2 = {
     "302401202": {
         "_id": 302401202,
         "Key": "Monster_W2_Argenti_00_Config_Pingshu",
-        "Name": "Argenti",
-        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Name": "银枝",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
         "Stats": {
             "HP": 22.5,
             "ATK": 18.0,
@@ -25178,8 +25106,8 @@ var _monster_2 = {
     "302401203": {
         "_id": 302401203,
         "Key": "Monster_W2_Argenti_00_Config_Pingshu",
-        "Name": "Argenti",
-        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Name": "银枝",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
         "Stats": {
             "HP": 35.0,
             "ATK": 18.0,
@@ -25218,8 +25146,8 @@ var _monster_2 = {
     "302401301": {
         "_id": 302401301,
         "Key": "Monster_W2_Argenti_00_Config_IF",
-        "Name": "Silver Knight of Virtuous Gallantry",
-        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Name": "芒寒色正的银骑士",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
         "Stats": {
             "HP": 62.5,
             "ATK": 18.0,
@@ -25281,8 +25209,8 @@ var _monster_2 = {
     "302401302": {
         "_id": 302401302,
         "Key": "Monster_W2_Argenti_00_Config_IF",
-        "Name": "Silver Knight of Virtuous Gallantry",
-        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Name": "芒寒色正的银骑士",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
         "Stats": {
             "HP": 62.5,
             "ATK": 18.0,
@@ -25344,68 +25272,8 @@ var _monster_2 = {
     "302401303": {
         "_id": 302401303,
         "Key": "Monster_W2_Argenti_00_Config_IF",
-        "Name": "Silver Knight of Virtuous Gallantry",
-        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
-        "Stats": {
-            "HP": 62.5,
-            "ATK": 18.0,
-            "DEF": 1.0,
-            "SPD": 105.0,
-            "Stance": 28.0
-        },
-        "Weak": [
-            "Phys",
-            "Fire",
-            "Ice",
-            "Imaginary"
-        ],
-        "RESBase": {
-            "Elec": 0.2,
-            "Wind": 0.2,
-            "Quantum": 0.2
-        },
-        "StatusRESBase": 0.3,
-        "DebuffRES": {
-            "CTRL": 1.0
-        },
-        "HPCount": 2,
-        "Skills": [
-            302401301,
-            302401302,
-            302401305,
-            302401311,
-            302401312,
-            302401313,
-            302401314,
-            302401315,
-            302401316,
-            302401317,
-            302401319,
-            302401303,
-            302401304,
-            302401306,
-            302401307,
-            302401308,
-            302401310,
-            302401318,
-            302401320,
-            302401321,
-            302401322,
-            302401323,
-            302401324,
-            302401325,
-            302401326
-        ],
-        "Rank": "LittleBoss",
-        "Camp": 0,
-        "Icon": "mostericon/Monster_3024010.png",
-        "Figure": "monsterfigure/Monster_3024010.png"
-    },
-    "302401304": {
-        "_id": 302401304,
-        "Key": "Monster_W2_Argenti_00_Config_IF",
-        "Name": "Silver Knight of Virtuous Gallantry",
-        "Desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.<br>Forthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+        "Name": "芒寒色正的银骑士",
+        "Desc": "「纯美骑士团」的古典骑士，虔诚地仰慕着已失踪的「纯美」星神伊德莉拉。<br>为人正直、光明磊落，于宇宙中漫游，宣扬伊德莉拉美名。",
         "Stats": {
             "HP": 62.5,
             "ATK": 18.0,
@@ -25464,8 +25332,8 @@ var _monster_2 = {
     "302402001": {
         "_id": 302402001,
         "Key": "Monster_W3_Sam_00_Config",
-        "Name": "Stellaron Hunter: Sam",
-        "Desc": "One of the Stellaron Hunters, a mysterious warrior donning formidable armor. The mech suit wields the power to unleash fiery onslaughts, engulfing the battlefield in flames.",
+        "Name": "「星核猎手」萨姆",
+        "Desc": "「星核猎手」的一员，身着沉重装甲的神秘战士。他的铁甲能够释放炽焰，点燃战场，发动烈火般的攻势。",
         "Stats": {
             "HP": 22.5,
             "ATK": 18.0,
@@ -25512,8 +25380,8 @@ var _monster_2 = {
     "302402002": {
         "_id": 302402002,
         "Key": "Monster_W3_Sam_00_Config",
-        "Name": "Stellaron Hunter: Sam",
-        "Desc": "One of the Stellaron Hunters, a mysterious warrior donning formidable armor. The mech suit wields the power to unleash fiery onslaughts, engulfing the battlefield in flames.",
+        "Name": "「星核猎手」萨姆",
+        "Desc": "「星核猎手」的一员，身着沉重装甲的神秘战士。他的铁甲能够释放炽焰，点燃战场，发动烈火般的攻势。",
         "Stats": {
             "HP": 73.0,
             "ATK": 14.99994,
@@ -25560,8 +25428,8 @@ var _monster_2 = {
     "302402003": {
         "_id": 302402003,
         "Key": "Monster_W3_Sam_00_Config",
-        "Name": "Stellaron Hunter: Sam",
-        "Desc": "One of the Stellaron Hunters, a mysterious warrior donning formidable armor. The mech suit wields the power to unleash fiery onslaughts, engulfing the battlefield in flames.",
+        "Name": "「星核猎手」萨姆",
+        "Desc": "「星核猎手」的一员，身着沉重装甲的神秘战士。他的铁甲能够释放炽焰，点燃战场，发动烈火般的攻势。",
         "Stats": {
             "HP": 50.0,
             "ATK": 18.0,
@@ -25611,8 +25479,8 @@ var _monster_2 = {
     "302402004": {
         "_id": 302402004,
         "Key": "Monster_W3_Sam_00_Config",
-        "Name": "Stellaron Hunter: Sam",
-        "Desc": "One of the Stellaron Hunters, a mysterious warrior donning formidable armor. The mech suit wields the power to unleash fiery onslaughts, engulfing the battlefield in flames.",
+        "Name": "「星核猎手」萨姆",
+        "Desc": "「星核猎手」的一员，身着沉重装甲的神秘战士。他的铁甲能够释放炽焰，点燃战场，发动烈火般的攻势。",
         "Stats": {
             "HP": 44.0,
             "ATK": 18.0,
@@ -25659,8 +25527,8 @@ var _monster_2 = {
     "302402201": {
         "_id": 302402201,
         "Key": "Monster_W3_Sam_00_Config_SP",
-        "Name": "Stellaron Hunter: Sam",
-        "Desc": "One of the Stellaron Hunters, a mysterious warrior donning formidable armor. The mech suit wields the power to unleash fiery onslaughts, engulfing the battlefield in flames.",
+        "Name": "「星核猎手」萨姆",
+        "Desc": "「星核猎手」的一员，身着沉重装甲的神秘战士。他的铁甲能够释放炽焰，点燃战场，发动烈火般的攻势。",
         "Stats": {
             "HP": 90.0,
             "ATK": 18.0,
@@ -25705,8 +25573,8 @@ var _monster_2 = {
     "302501001": {
         "_id": 302501001,
         "Key": "Monster_W3_Sunday_00_Config",
-        "Name": "\"Embryo of Philosophy\" Sunday",
-        "Desc": "Using the Harmonious Choir as a foundation, the power of Order and Harmony intertwine to form the shell of an egg, within which the newborn god slumbers. The metaphysical embryo mumbles the olden dreams of childhood as the fetal movement of Paths throbs in the long night, futilely resisting the rising dawn.",
+        "Name": "「哲学的胎儿」星期日",
+        "Desc": "以「齐响诗班」为基质，「秩序」与「同谐」的力量交织形成卵壳，新生的神安眠于其中。形而上的胎儿喃喃着童年的旧梦，命途于长夜胎动，徒劳抗拒显著的黎明。",
         "Stats": {
             "HP": 60.0,
             "ATK": 19.565279999999998,
@@ -25757,8 +25625,8 @@ var _monster_2 = {
     "800101001": {
         "_id": 800101001,
         "Key": "Monster_XP_Minion01_00_Config",
-        "Name": "Flamespawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird emitting intense heat, burning everything in its path.",
+        "Name": "炎华造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如放射高热，猛烈燃烧的鸟类生命。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -25793,8 +25661,8 @@ var _monster_2 = {
     "800101002": {
         "_id": 800101002,
         "Key": "Monster_XP_Minion01_00_Config",
-        "Name": "Flamespawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird emitting intense heat, burning everything in its path.",
+        "Name": "炎华造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如放射高热，猛烈燃烧的鸟类生命。",
         "Stats": {
             "HP": 0.4,
             "ATK": 18.0,
@@ -25832,8 +25700,8 @@ var _monster_2 = {
     "800101003": {
         "_id": 800101003,
         "Key": "Monster_XP_Minion01_00_Config",
-        "Name": "Flamespawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird emitting intense heat, burning everything in its path.",
+        "Name": "炎华造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如放射高热，猛烈燃烧的鸟类生命。",
         "Stats": {
             "HP": 0.9,
             "ATK": 30.00006,
@@ -25868,8 +25736,8 @@ var _monster_2 = {
     "800101004": {
         "_id": 800101004,
         "Key": "Monster_XP_Minion01_00_Config",
-        "Name": "Flamespawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird emitting intense heat, burning everything in its path.",
+        "Name": "炎华造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如放射高热，猛烈燃烧的鸟类生命。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -25907,8 +25775,8 @@ var _monster_2 = {
     "800101005": {
         "_id": 800101005,
         "Key": "Monster_XP_Minion01_00_Config",
-        "Name": "Flamespawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird emitting intense heat, burning everything in its path.",
+        "Name": "炎华造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如放射高热，猛烈燃烧的鸟类生命。",
         "Stats": {
             "HP": 0.4,
             "ATK": 18.0,
@@ -25946,8 +25814,8 @@ var _monster_2 = {
     "800101006": {
         "_id": 800101006,
         "Key": "Monster_XP_Minion01_00_Config",
-        "Name": "Flamespawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird emitting intense heat, burning everything in its path.",
+        "Name": "炎华造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如放射高热，猛烈燃烧的鸟类生命。",
         "Stats": {
             "HP": 1.65,
             "ATK": 18.0,
@@ -25985,8 +25853,8 @@ var _monster_2 = {
     "800101007": {
         "_id": 800101007,
         "Key": "Monster_XP_Minion01_00_Config",
-        "Name": "Flamespawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird emitting intense heat, burning everything in its path.",
+        "Name": "炎华造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如放射高热，猛烈燃烧的鸟类生命。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -26024,8 +25892,8 @@ var _monster_2 = {
     "800101008": {
         "_id": 800101008,
         "Key": "Monster_XP_Minion01_00_Config",
-        "Name": "Flamespawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird emitting intense heat, burning everything in its path.",
+        "Name": "炎华造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如放射高热，猛烈燃烧的鸟类生命。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -26060,8 +25928,8 @@ var _monster_2 = {
     "800101009": {
         "_id": 800101009,
         "Key": "Monster_XP_Minion01_00_Config",
-        "Name": "Flamespawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird emitting intense heat, burning everything in its path.",
+        "Name": "炎华造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如放射高热，猛烈燃烧的鸟类生命。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -26096,8 +25964,8 @@ var _monster_2 = {
     "800101010": {
         "_id": 800101010,
         "Key": "Monster_XP_Minion01_00_Config",
-        "Name": "Flamespawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird emitting intense heat, burning everything in its path.",
+        "Name": "炎华造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如放射高热，猛烈燃烧的鸟类生命。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -26132,8 +26000,8 @@ var _monster_2 = {
     "800101011": {
         "_id": 800101011,
         "Key": "Monster_XP_Minion01_00_Config",
-        "Name": "Flamespawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird emitting intense heat, burning everything in its path.",
+        "Name": "炎华造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如放射高热，猛烈燃烧的鸟类生命。",
         "Stats": {
             "HP": 1.0,
             "ATK": 18.0,
@@ -26168,8 +26036,8 @@ var _monster_2 = {
     "800101012": {
         "_id": 800101012,
         "Key": "Monster_XP_Minion01_00_Config",
-        "Name": "Flamespawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird emitting intense heat, burning everything in its path.",
+        "Name": "炎华造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如放射高热，猛烈燃烧的鸟类生命。",
         "Stats": {
             "HP": 4.5,
             "ATK": 7.2,
@@ -26204,8 +26072,8 @@ var _monster_2 = {
     "800101013": {
         "_id": 800101013,
         "Key": "Monster_XP_Minion01_00_Config",
-        "Name": "Flamespawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird emitting intense heat, burning everything in its path.",
+        "Name": "炎华造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如放射高热，猛烈燃烧的鸟类生命。",
         "Stats": {
             "HP": 1.0,
             "ATK": 18.0,
@@ -26240,8 +26108,8 @@ var _monster_2 = {
     "800101014": {
         "_id": 800101014,
         "Key": "Monster_XP_Minion01_00_Config",
-        "Name": "Flamespawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird emitting intense heat, burning everything in its path.",
+        "Name": "炎华造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如放射高热，猛烈燃烧的鸟类生命。",
         "Stats": {
             "HP": 4.5,
             "ATK": 7.2,
@@ -26279,8 +26147,8 @@ var _monster_2 = {
     "800101015": {
         "_id": 800101015,
         "Key": "Monster_XP_Minion01_00_Config",
-        "Name": "Flamespawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird emitting intense heat, burning everything in its path.",
+        "Name": "炎华造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如放射高热，猛烈燃烧的鸟类生命。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -26315,8 +26183,8 @@ var _monster_2 = {
     "800101016": {
         "_id": 800101016,
         "Key": "Monster_XP_Minion01_00_Config",
-        "Name": "Flamespawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird emitting intense heat, burning everything in its path.",
+        "Name": "炎华造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如放射高热，猛烈燃烧的鸟类生命。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -26351,8 +26219,8 @@ var _monster_2 = {
     "800101017": {
         "_id": 800101017,
         "Key": "Monster_XP_Minion01_00_Config",
-        "Name": "Flamespawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird emitting intense heat, burning everything in its path.",
+        "Name": "炎华造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如放射高热，猛烈燃烧的鸟类生命。",
         "Stats": {
             "HP": 0.9,
             "ATK": 18.0,
@@ -26387,8 +26255,8 @@ var _monster_2 = {
     "800101018": {
         "_id": 800101018,
         "Key": "Monster_XP_Minion01_00_Config",
-        "Name": "Flamespawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird emitting intense heat, burning everything in its path.",
+        "Name": "炎华造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如放射高热，猛烈燃烧的鸟类生命。",
         "Stats": {
             "HP": 0.25,
             "ATK": 18.0,
@@ -26423,8 +26291,8 @@ var _monster_2 = {
     "800102001": {
         "_id": 800102001,
         "Key": "Monster_XP_Minion01_01_Config",
-        "Name": "Frostspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird releasing eerily low temperatures, freezing everything around it.",
+        "Name": "霜晶造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如带来低温，冻结周遭环境的鸟类生命。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -26459,8 +26327,8 @@ var _monster_2 = {
     "800102002": {
         "_id": 800102002,
         "Key": "Monster_XP_Minion01_01_Config",
-        "Name": "Frostspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird releasing eerily low temperatures, freezing everything around it.",
+        "Name": "霜晶造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如带来低温，冻结周遭环境的鸟类生命。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -26498,8 +26366,8 @@ var _monster_2 = {
     "800102003": {
         "_id": 800102003,
         "Key": "Monster_XP_Minion01_01_Config",
-        "Name": "Frostspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird releasing eerily low temperatures, freezing everything around it.",
+        "Name": "霜晶造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如带来低温，冻结周遭环境的鸟类生命。",
         "Stats": {
             "HP": 0.4,
             "ATK": 18.0,
@@ -26537,8 +26405,8 @@ var _monster_2 = {
     "800102004": {
         "_id": 800102004,
         "Key": "Monster_XP_Minion01_01_Config",
-        "Name": "Frostspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird releasing eerily low temperatures, freezing everything around it.",
+        "Name": "霜晶造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如带来低温，冻结周遭环境的鸟类生命。",
         "Stats": {
             "HP": 1.1,
             "ATK": 30.00006,
@@ -26573,8 +26441,8 @@ var _monster_2 = {
     "800102005": {
         "_id": 800102005,
         "Key": "Monster_XP_Minion01_01_Config",
-        "Name": "Frostspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird releasing eerily low temperatures, freezing everything around it.",
+        "Name": "霜晶造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如带来低温，冻结周遭环境的鸟类生命。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -26612,8 +26480,8 @@ var _monster_2 = {
     "800102006": {
         "_id": 800102006,
         "Key": "Monster_XP_Minion01_01_Config",
-        "Name": "Frostspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird releasing eerily low temperatures, freezing everything around it.",
+        "Name": "霜晶造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如带来低温，冻结周遭环境的鸟类生命。",
         "Stats": {
             "HP": 0.4,
             "ATK": 18.0,
@@ -26651,8 +26519,8 @@ var _monster_2 = {
     "800102007": {
         "_id": 800102007,
         "Key": "Monster_XP_Minion01_01_Config",
-        "Name": "Frostspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird releasing eerily low temperatures, freezing everything around it.",
+        "Name": "霜晶造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如带来低温，冻结周遭环境的鸟类生命。",
         "Stats": {
             "HP": 1.4,
             "ATK": 18.0,
@@ -26687,8 +26555,8 @@ var _monster_2 = {
     "800102008": {
         "_id": 800102008,
         "Key": "Monster_XP_Minion01_01_Config",
-        "Name": "Frostspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird releasing eerily low temperatures, freezing everything around it.",
+        "Name": "霜晶造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如带来低温，冻结周遭环境的鸟类生命。",
         "Stats": {
             "HP": 1.65,
             "ATK": 18.0,
@@ -26726,8 +26594,8 @@ var _monster_2 = {
     "800102009": {
         "_id": 800102009,
         "Key": "Monster_XP_Minion01_01_Config",
-        "Name": "Frostspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird releasing eerily low temperatures, freezing everything around it.",
+        "Name": "霜晶造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如带来低温，冻结周遭环境的鸟类生命。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -26765,8 +26633,8 @@ var _monster_2 = {
     "800102010": {
         "_id": 800102010,
         "Key": "Monster_XP_Minion01_01_Config",
-        "Name": "Frostspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird releasing eerily low temperatures, freezing everything around it.",
+        "Name": "霜晶造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如带来低温，冻结周遭环境的鸟类生命。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -26801,8 +26669,8 @@ var _monster_2 = {
     "800102011": {
         "_id": 800102011,
         "Key": "Monster_XP_Minion01_01_Config",
-        "Name": "Frostspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird releasing eerily low temperatures, freezing everything around it.",
+        "Name": "霜晶造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如带来低温，冻结周遭环境的鸟类生命。",
         "Stats": {
             "HP": 1.0,
             "ATK": 18.0,
@@ -26837,8 +26705,8 @@ var _monster_2 = {
     "800102012": {
         "_id": 800102012,
         "Key": "Monster_XP_Minion01_01_Config",
-        "Name": "Frostspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird releasing eerily low temperatures, freezing everything around it.",
+        "Name": "霜晶造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如带来低温，冻结周遭环境的鸟类生命。",
         "Stats": {
             "HP": 2.75,
             "ATK": 12.00006,
@@ -26876,8 +26744,8 @@ var _monster_2 = {
     "800102013": {
         "_id": 800102013,
         "Key": "Monster_XP_Minion01_01_Config",
-        "Name": "Frostspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird releasing eerily low temperatures, freezing everything around it.",
+        "Name": "霜晶造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如带来低温，冻结周遭环境的鸟类生命。",
         "Stats": {
             "HP": 0.9,
             "ATK": 10.00008,
@@ -26912,8 +26780,8 @@ var _monster_2 = {
     "800102014": {
         "_id": 800102014,
         "Key": "Monster_XP_Minion01_01_Config",
-        "Name": "Frostspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird releasing eerily low temperatures, freezing everything around it.",
+        "Name": "霜晶造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如带来低温，冻结周遭环境的鸟类生命。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -26948,8 +26816,8 @@ var _monster_2 = {
     "800102015": {
         "_id": 800102015,
         "Key": "Monster_XP_Minion01_01_Config",
-        "Name": "Frostspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird releasing eerily low temperatures, freezing everything around it.",
+        "Name": "霜晶造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如带来低温，冻结周遭环境的鸟类生命。",
         "Stats": {
             "HP": 0.9,
             "ATK": 18.0,
@@ -26984,8 +26852,8 @@ var _monster_2 = {
     "800102016": {
         "_id": 800102016,
         "Key": "Monster_XP_Minion01_01_Config",
-        "Name": "Frostspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird releasing eerily low temperatures, freezing everything around it.",
+        "Name": "霜晶造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如带来低温，冻结周遭环境的鸟类生命。",
         "Stats": {
             "HP": 1.0,
             "ATK": 18.0,
@@ -27020,8 +26888,8 @@ var _monster_2 = {
     "800102017": {
         "_id": 800102017,
         "Key": "Monster_XP_Minion01_01_Config",
-        "Name": "Frostspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird releasing eerily low temperatures, freezing everything around it.",
+        "Name": "霜晶造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如带来低温，冻结周遭环境的鸟类生命。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -27056,8 +26924,8 @@ var _monster_2 = {
     "800103001": {
         "_id": 800103001,
         "Key": "Monster_XP_Minion03_00_Config",
-        "Name": "Mask of No Thought",
-        "Desc": "Victims of Fragmentum corrosion pieced together into one bizarre creature, their numb faces forming a sphere without thought or emotion. Any part that was once human has since vanished.",
+        "Name": "无想面具",
+        "Desc": "裂界侵蚀的受害者们拼接成的奇怪造物。麻木的面孔循环罗列，无有思想，无有情绪，曾名之为人的部分已尽数流逝。",
         "Stats": {
             "HP": 1.0,
             "ATK": 18.0,
@@ -27097,8 +26965,8 @@ var _monster_2 = {
     "800103002": {
         "_id": 800103002,
         "Key": "Monster_XP_Minion03_00_Config",
-        "Name": "Mask of No Thought",
-        "Desc": "Victims of Fragmentum corrosion pieced together into one bizarre creature, their numb faces forming a sphere without thought or emotion. Any part that was once human has since vanished.",
+        "Name": "无想面具",
+        "Desc": "裂界侵蚀的受害者们拼接成的奇怪造物。麻木的面孔循环罗列，无有思想，无有情绪，曾名之为人的部分已尽数流逝。",
         "Stats": {
             "HP": 0.375,
             "ATK": 18.0,
@@ -27138,8 +27006,8 @@ var _monster_2 = {
     "800103003": {
         "_id": 800103003,
         "Key": "Monster_XP_Minion03_00_Config",
-        "Name": "Mask of No Thought",
-        "Desc": "Victims of Fragmentum corrosion pieced together into one bizarre creature, their numb faces forming a sphere without thought or emotion. Any part that was once human has since vanished.",
+        "Name": "无想面具",
+        "Desc": "裂界侵蚀的受害者们拼接成的奇怪造物。麻木的面孔循环罗列，无有思想，无有情绪，曾名之为人的部分已尽数流逝。",
         "Stats": {
             "HP": 0.375,
             "ATK": 18.0,
@@ -27176,8 +27044,8 @@ var _monster_2 = {
     "800103004": {
         "_id": 800103004,
         "Key": "Monster_XP_Minion03_00_Config",
-        "Name": "Mask of No Thought",
-        "Desc": "Victims of Fragmentum corrosion pieced together into one bizarre creature, their numb faces forming a sphere without thought or emotion. Any part that was once human has since vanished.",
+        "Name": "无想面具",
+        "Desc": "裂界侵蚀的受害者们拼接成的奇怪造物。麻木的面孔循环罗列，无有思想，无有情绪，曾名之为人的部分已尽数流逝。",
         "Stats": {
             "HP": 0.4,
             "ATK": 18.0,
@@ -27214,8 +27082,8 @@ var _monster_2 = {
     "800103005": {
         "_id": 800103005,
         "Key": "Monster_XP_Minion03_00_Config",
-        "Name": "Mask of No Thought",
-        "Desc": "Victims of Fragmentum corrosion pieced together into one bizarre creature, their numb faces forming a sphere without thought or emotion. Any part that was once human has since vanished.",
+        "Name": "无想面具",
+        "Desc": "裂界侵蚀的受害者们拼接成的奇怪造物。麻木的面孔循环罗列，无有思想，无有情绪，曾名之为人的部分已尽数流逝。",
         "Stats": {
             "HP": 0.05,
             "ATK": 18.0,
@@ -27252,8 +27120,8 @@ var _monster_2 = {
     "800103006": {
         "_id": 800103006,
         "Key": "Monster_XP_Minion03_00_Config",
-        "Name": "Mask of No Thought",
-        "Desc": "Victims of Fragmentum corrosion pieced together into one bizarre creature, their numb faces forming a sphere without thought or emotion. Any part that was once human has since vanished.",
+        "Name": "无想面具",
+        "Desc": "裂界侵蚀的受害者们拼接成的奇怪造物。麻木的面孔循环罗列，无有思想，无有情绪，曾名之为人的部分已尽数流逝。",
         "Stats": {
             "HP": 0.05,
             "ATK": 18.0,
@@ -27290,8 +27158,8 @@ var _monster_2 = {
     "800103007": {
         "_id": 800103007,
         "Key": "Monster_XP_Minion03_00_Config",
-        "Name": "Mask of No Thought",
-        "Desc": "Victims of Fragmentum corrosion pieced together into one bizarre creature, their numb faces forming a sphere without thought or emotion. Any part that was once human has since vanished.",
+        "Name": "无想面具",
+        "Desc": "裂界侵蚀的受害者们拼接成的奇怪造物。麻木的面孔循环罗列，无有思想，无有情绪，曾名之为人的部分已尽数流逝。",
         "Stats": {
             "HP": 0.05,
             "ATK": 18.0,
@@ -27328,8 +27196,8 @@ var _monster_2 = {
     "800103008": {
         "_id": 800103008,
         "Key": "Monster_XP_Minion03_00_Config",
-        "Name": "Mask of No Thought",
-        "Desc": "Victims of Fragmentum corrosion pieced together into one bizarre creature, their numb faces forming a sphere without thought or emotion. Any part that was once human has since vanished.",
+        "Name": "无想面具",
+        "Desc": "裂界侵蚀的受害者们拼接成的奇怪造物。麻木的面孔循环罗列，无有思想，无有情绪，曾名之为人的部分已尽数流逝。",
         "Stats": {
             "HP": 0.05,
             "ATK": 18.0,
@@ -27366,8 +27234,8 @@ var _monster_2 = {
     "800104001": {
         "_id": 800104001,
         "Key": "Monster_XP_Minion01_03_Config",
-        "Name": "Thunderspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird brimming with electricity, releasing thunderclaps in all directions.",
+        "Name": "鸣雷造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如负载电荷，喷薄雷霆的鸟类生命。",
         "Stats": {
             "HP": 1.65,
             "ATK": 18.0,
@@ -27408,8 +27276,8 @@ var _monster_2 = {
     "800104002": {
         "_id": 800104002,
         "Key": "Monster_XP_Minion01_03_Config",
-        "Name": "Thunderspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird brimming with electricity, releasing thunderclaps in all directions.",
+        "Name": "鸣雷造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如负载电荷，喷薄雷霆的鸟类生命。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -27450,8 +27318,8 @@ var _monster_2 = {
     "800104003": {
         "_id": 800104003,
         "Key": "Monster_XP_Minion01_03_Config",
-        "Name": "Thunderspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird brimming with electricity, releasing thunderclaps in all directions.",
+        "Name": "鸣雷造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如负载电荷，喷薄雷霆的鸟类生命。",
         "Stats": {
             "HP": 0.9,
             "ATK": 10.00008,
@@ -27489,8 +27357,8 @@ var _monster_2 = {
     "800105001": {
         "_id": 800105001,
         "Key": "Monster_XP_Minion01_02_Config",
-        "Name": "Windspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird engulfed in twisting winds, raging on like a tornado.",
+        "Name": "巽风造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如气流缠绕，驰翔疾风的鸟类生命。",
         "Stats": {
             "HP": 1.65,
             "ATK": 18.0,
@@ -27531,8 +27399,8 @@ var _monster_2 = {
     "800105002": {
         "_id": 800105002,
         "Key": "Monster_XP_Minion01_02_Config",
-        "Name": "Windspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird engulfed in twisting winds, raging on like a tornado.",
+        "Name": "巽风造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如气流缠绕，驰翔疾风的鸟类生命。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -27573,8 +27441,8 @@ var _monster_2 = {
     "800105003": {
         "_id": 800105003,
         "Key": "Monster_XP_Minion01_02_Config",
-        "Name": "Windspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird engulfed in twisting winds, raging on like a tornado.",
+        "Name": "巽风造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如气流缠绕，驰翔疾风的鸟类生命。",
         "Stats": {
             "HP": 0.9,
             "ATK": 10.00008,
@@ -27612,8 +27480,8 @@ var _monster_2 = {
     "800105004": {
         "_id": 800105004,
         "Key": "Monster_XP_Minion01_02_Config",
-        "Name": "Windspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird engulfed in twisting winds, raging on like a tornado.",
+        "Name": "巽风造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如气流缠绕，驰翔疾风的鸟类生命。",
         "Stats": {
             "HP": 0.25,
             "ATK": 18.0,
@@ -27654,8 +27522,8 @@ var _monster_2 = {
     "800105005": {
         "_id": 800105005,
         "Key": "Monster_XP_Minion01_02_Config",
-        "Name": "Windspawn",
-        "Desc": "Crystallized elements with only the simplest intelligence. It drifts in the Fragmentum in the form of a bird engulfed in twisting winds, raging on like a tornado.",
+        "Name": "巽风造物",
+        "Desc": "游荡在裂界中的晶体元素，只有最简单的智能，其形态犹如气流缠绕，驰翔疾风的鸟类生命。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -27696,8 +27564,8 @@ var _monster_2 = {
     "800201001": {
         "_id": 800201001,
         "Key": "Monster_XP_Minion02_00_Config",
-        "Name": "Imaginary Weaver",
-        "Desc": "Strange beings that do not belong to this world. Passing through countless barriers, they arrive from the other side of the vast, dark, starry sky. Their bodies are like diseased branches breaching into reality, using Imaginary power to twist reality at will.",
+        "Name": "虚数织叶者",
+        "Desc": "不属此世的怪异生命，自深黯星空的彼端，透过重重帷幕而来。其身躯犹如病态的枝叶探入现实中，使用虚数的力量肆意改造现实。",
         "Stats": {
             "HP": 1.5,
             "ATK": 12.00006,
@@ -27735,8 +27603,8 @@ var _monster_2 = {
     "800201002": {
         "_id": 800201002,
         "Key": "Monster_XP_Minion02_00_Config",
-        "Name": "Imaginary Weaver",
-        "Desc": "Strange beings that do not belong to this world. Passing through countless barriers, they arrive from the other side of the vast, dark, starry sky. Their bodies are like diseased branches breaching into reality, using Imaginary power to twist reality at will.",
+        "Name": "虚数织叶者",
+        "Desc": "不属此世的怪异生命，自深黯星空的彼端，透过重重帷幕而来。其身躯犹如病态的枝叶探入现实中，使用虚数的力量肆意改造现实。",
         "Stats": {
             "HP": 1.9,
             "ATK": 12.00006,
@@ -27774,8 +27642,8 @@ var _monster_2 = {
     "800201003": {
         "_id": 800201003,
         "Key": "Monster_XP_Minion02_00_Config",
-        "Name": "Imaginary Weaver",
-        "Desc": "Strange beings that do not belong to this world. Passing through countless barriers, they arrive from the other side of the vast, dark, starry sky. Their bodies are like diseased branches breaching into reality, using Imaginary power to twist reality at will.",
+        "Name": "虚数织叶者",
+        "Desc": "不属此世的怪异生命，自深黯星空的彼端，透过重重帷幕而来。其身躯犹如病态的枝叶探入现实中，使用虚数的力量肆意改造现实。",
         "Stats": {
             "HP": 1.9,
             "ATK": 18.0,
@@ -27815,8 +27683,8 @@ var _monster_2 = {
     "800201004": {
         "_id": 800201004,
         "Key": "Monster_XP_Minion02_00_Config",
-        "Name": "Imaginary Weaver",
-        "Desc": "Strange beings that do not belong to this world. Passing through countless barriers, they arrive from the other side of the vast, dark, starry sky. Their bodies are like diseased branches breaching into reality, using Imaginary power to twist reality at will.",
+        "Name": "虚数织叶者",
+        "Desc": "不属此世的怪异生命，自深黯星空的彼端，透过重重帷幕而来。其身躯犹如病态的枝叶探入现实中，使用虚数的力量肆意改造现实。",
         "Stats": {
             "HP": 1.9,
             "ATK": 18.0,
@@ -27856,8 +27724,8 @@ var _monster_2 = {
     "800201005": {
         "_id": 800201005,
         "Key": "Monster_XP_Minion02_00_Config",
-        "Name": "Imaginary Weaver",
-        "Desc": "Strange beings that do not belong to this world. Passing through countless barriers, they arrive from the other side of the vast, dark, starry sky. Their bodies are like diseased branches breaching into reality, using Imaginary power to twist reality at will.",
+        "Name": "虚数织叶者",
+        "Desc": "不属此世的怪异生命，自深黯星空的彼端，透过重重帷幕而来。其身躯犹如病态的枝叶探入现实中，使用虚数的力量肆意改造现实。",
         "Stats": {
             "HP": 2.4,
             "ATK": 23.99994,
@@ -27898,8 +27766,8 @@ var _monster_2 = {
     "800201006": {
         "_id": 800201006,
         "Key": "Monster_XP_Minion02_00_Config",
-        "Name": "Imaginary Weaver",
-        "Desc": "Strange beings that do not belong to this world. Passing through countless barriers, they arrive from the other side of the vast, dark, starry sky. Their bodies are like diseased branches breaching into reality, using Imaginary power to twist reality at will.",
+        "Name": "虚数织叶者",
+        "Desc": "不属此世的怪异生命，自深黯星空的彼端，透过重重帷幕而来。其身躯犹如病态的枝叶探入现实中，使用虚数的力量肆意改造现实。",
         "Stats": {
             "HP": 1.9,
             "ATK": 18.0,
@@ -27937,8 +27805,8 @@ var _monster_2 = {
     "800201007": {
         "_id": 800201007,
         "Key": "Monster_XP_Minion02_00_Config",
-        "Name": "Imaginary Weaver",
-        "Desc": "Strange beings that do not belong to this world. Passing through countless barriers, they arrive from the other side of the vast, dark, starry sky. Their bodies are like diseased branches breaching into reality, using Imaginary power to twist reality at will.",
+        "Name": "虚数织叶者",
+        "Desc": "不属此世的怪异生命，自深黯星空的彼端，透过重重帷幕而来。其身躯犹如病态的枝叶探入现实中，使用虚数的力量肆意改造现实。",
         "Stats": {
             "HP": 1.9,
             "ATK": 18.0,
@@ -27976,8 +27844,8 @@ var _monster_2 = {
     "800201008": {
         "_id": 800201008,
         "Key": "Monster_XP_Minion02_00_Config",
-        "Name": "Imaginary Weaver",
-        "Desc": "Strange beings that do not belong to this world. Passing through countless barriers, they arrive from the other side of the vast, dark, starry sky. Their bodies are like diseased branches breaching into reality, using Imaginary power to twist reality at will.",
+        "Name": "虚数织叶者",
+        "Desc": "不属此世的怪异生命，自深黯星空的彼端，透过重重帷幕而来。其身躯犹如病态的枝叶探入现实中，使用虚数的力量肆意改造现实。",
         "Stats": {
             "HP": 1.9,
             "ATK": 12.00006,
@@ -28015,8 +27883,8 @@ var _monster_2 = {
     "800201009": {
         "_id": 800201009,
         "Key": "Monster_XP_Minion02_00_Config",
-        "Name": "Imaginary Weaver",
-        "Desc": "Strange beings that do not belong to this world. Passing through countless barriers, they arrive from the other side of the vast, dark, starry sky. Their bodies are like diseased branches breaching into reality, using Imaginary power to twist reality at will.",
+        "Name": "虚数织叶者",
+        "Desc": "不属此世的怪异生命，自深黯星空的彼端，透过重重帷幕而来。其身躯犹如病态的枝叶探入现实中，使用虚数的力量肆意改造现实。",
         "Stats": {
             "HP": 2.5,
             "ATK": 18.0,
@@ -28057,8 +27925,8 @@ var _monster_2 = {
     "800201012": {
         "_id": 800201012,
         "Key": "Monster_XP_Minion02_00_Config",
-        "Name": "Imaginary Weaver",
-        "Desc": "Strange beings that do not belong to this world. Passing through countless barriers, they arrive from the other side of the vast, dark, starry sky. Their bodies are like diseased branches breaching into reality, using Imaginary power to twist reality at will.",
+        "Name": "虚数织叶者",
+        "Desc": "不属此世的怪异生命，自深黯星空的彼端，透过重重帷幕而来。其身躯犹如病态的枝叶探入现实中，使用虚数的力量肆意改造现实。",
         "Stats": {
             "HP": 1.9,
             "ATK": 10.00008,
@@ -28099,8 +27967,8 @@ var _monster_2 = {
     "800201015": {
         "_id": 800201015,
         "Key": "Monster_XP_Minion02_00_Config",
-        "Name": "Imaginary Weaver",
-        "Desc": "Strange beings that do not belong to this world. Passing through countless barriers, they arrive from the other side of the vast, dark, starry sky. Their bodies are like diseased branches breaching into reality, using Imaginary power to twist reality at will.",
+        "Name": "虚数织叶者",
+        "Desc": "不属此世的怪异生命，自深黯星空的彼端，透过重重帷幕而来。其身躯犹如病态的枝叶探入现实中，使用虚数的力量肆意改造现实。",
         "Stats": {
             "HP": 1.9,
             "ATK": 18.0,
@@ -28138,8 +28006,8 @@ var _monster_2 = {
     "800201016": {
         "_id": 800201016,
         "Key": "Monster_XP_Minion02_00_Config",
-        "Name": "Imaginary Weaver",
-        "Desc": "Strange beings that do not belong to this world. Passing through countless barriers, they arrive from the other side of the vast, dark, starry sky. Their bodies are like diseased branches breaching into reality, using Imaginary power to twist reality at will.",
+        "Name": "虚数织叶者",
+        "Desc": "不属此世的怪异生命，自深黯星空的彼端，透过重重帷幕而来。其身躯犹如病态的枝叶探入现实中，使用虚数的力量肆意改造现实。",
         "Stats": {
             "HP": 1.9,
             "ATK": 18.0,
@@ -28177,8 +28045,8 @@ var _monster_2 = {
     "800204001": {
         "_id": 800204001,
         "Key": "Monster_XP_Minion04_00_Config",
-        "Name": "Warp Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "次元扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -28215,8 +28083,8 @@ var _monster_2 = {
     "800204002": {
         "_id": 800204002,
         "Key": "Monster_XP_Minion04_00_Config",
-        "Name": "Warp Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "次元扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -28253,8 +28121,8 @@ var _monster_2 = {
     "800204003": {
         "_id": 800204003,
         "Key": "Monster_XP_Minion04_00_Config",
-        "Name": "Warp Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "次元扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.0,
             "ATK": 18.0,
@@ -28288,8 +28156,8 @@ var _monster_2 = {
     "800204004": {
         "_id": 800204004,
         "Key": "Monster_XP_Minion04_00_Config",
-        "Name": "Warp Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "次元扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -28323,8 +28191,8 @@ var _monster_2 = {
     "800205001": {
         "_id": 800205001,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 1.4,
             "ATK": 18.0,
@@ -28361,8 +28229,8 @@ var _monster_2 = {
     "800205002": {
         "_id": 800205002,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 1.68001,
             "ATK": 18.0,
@@ -28400,8 +28268,8 @@ var _monster_2 = {
     "800205003": {
         "_id": 800205003,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.4,
             "ATK": 18.0,
@@ -28438,8 +28306,8 @@ var _monster_2 = {
     "800205004": {
         "_id": 800205004,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.4,
             "ATK": 18.0,
@@ -28476,8 +28344,8 @@ var _monster_2 = {
     "800205005": {
         "_id": 800205005,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.4,
             "ATK": 18.0,
@@ -28514,8 +28382,8 @@ var _monster_2 = {
     "800205006": {
         "_id": 800205006,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.4,
             "ATK": 18.0,
@@ -28552,8 +28420,8 @@ var _monster_2 = {
     "800205007": {
         "_id": 800205007,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.4,
             "ATK": 18.0,
@@ -28590,8 +28458,8 @@ var _monster_2 = {
     "800205008": {
         "_id": 800205008,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.4,
             "ATK": 18.0,
@@ -28628,8 +28496,8 @@ var _monster_2 = {
     "800205009": {
         "_id": 800205009,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.4,
             "ATK": 18.0,
@@ -28666,8 +28534,8 @@ var _monster_2 = {
     "800205010": {
         "_id": 800205010,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.4,
             "ATK": 18.0,
@@ -28704,8 +28572,8 @@ var _monster_2 = {
     "800205011": {
         "_id": 800205011,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.8,
             "ATK": 18.0,
@@ -28742,8 +28610,8 @@ var _monster_2 = {
     "800205012": {
         "_id": 800205012,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -28780,8 +28648,8 @@ var _monster_2 = {
     "800205013": {
         "_id": 800205013,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -28818,8 +28686,8 @@ var _monster_2 = {
     "800205014": {
         "_id": 800205014,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -28856,8 +28724,8 @@ var _monster_2 = {
     "800205015": {
         "_id": 800205015,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -28894,8 +28762,8 @@ var _monster_2 = {
     "800205016": {
         "_id": 800205016,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -28932,8 +28800,8 @@ var _monster_2 = {
     "800205017": {
         "_id": 800205017,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -28970,8 +28838,8 @@ var _monster_2 = {
     "800205018": {
         "_id": 800205018,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -29008,8 +28876,8 @@ var _monster_2 = {
     "800205019": {
         "_id": 800205019,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -29046,8 +28914,8 @@ var _monster_2 = {
     "800205020": {
         "_id": 800205020,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.4,
             "ATK": 18.0,
@@ -29084,8 +28952,8 @@ var _monster_2 = {
     "800205021": {
         "_id": 800205021,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.4,
             "ATK": 18.0,
@@ -29122,8 +28990,8 @@ var _monster_2 = {
     "800205022": {
         "_id": 800205022,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.4,
             "ATK": 18.0,
@@ -29160,8 +29028,8 @@ var _monster_2 = {
     "800205023": {
         "_id": 800205023,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.4,
             "ATK": 18.0,
@@ -29198,8 +29066,8 @@ var _monster_2 = {
     "800205024": {
         "_id": 800205024,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.4,
             "ATK": 18.0,
@@ -29236,8 +29104,8 @@ var _monster_2 = {
     "800205025": {
         "_id": 800205025,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.4,
             "ATK": 18.0,
@@ -29274,8 +29142,8 @@ var _monster_2 = {
     "800205026": {
         "_id": 800205026,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.4,
             "ATK": 18.0,
@@ -29312,8 +29180,8 @@ var _monster_2 = {
     "800205027": {
         "_id": 800205027,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.4,
             "ATK": 18.0,
@@ -29350,8 +29218,8 @@ var _monster_2 = {
     "800205028": {
         "_id": 800205028,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -29388,8 +29256,8 @@ var _monster_2 = {
     "800205029": {
         "_id": 800205029,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -29426,8 +29294,8 @@ var _monster_2 = {
     "800205030": {
         "_id": 800205030,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -29464,8 +29332,8 @@ var _monster_2 = {
     "800205031": {
         "_id": 800205031,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -29502,8 +29370,8 @@ var _monster_2 = {
     "800205032": {
         "_id": 800205032,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -29540,8 +29408,8 @@ var _monster_2 = {
     "800205033": {
         "_id": 800205033,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -29578,8 +29446,8 @@ var _monster_2 = {
     "800205034": {
         "_id": 800205034,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -29616,8 +29484,8 @@ var _monster_2 = {
     "800205035": {
         "_id": 800205035,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -29654,8 +29522,8 @@ var _monster_2 = {
     "800205036": {
         "_id": 800205036,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -29692,8 +29560,8 @@ var _monster_2 = {
     "800205037": {
         "_id": 800205037,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -29730,8 +29598,8 @@ var _monster_2 = {
     "800205038": {
         "_id": 800205038,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -29768,8 +29636,8 @@ var _monster_2 = {
     "800205039": {
         "_id": 800205039,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -29806,8 +29674,8 @@ var _monster_2 = {
     "800205040": {
         "_id": 800205040,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -29844,8 +29712,8 @@ var _monster_2 = {
     "800205041": {
         "_id": 800205041,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -29882,8 +29750,8 @@ var _monster_2 = {
     "800205042": {
         "_id": 800205042,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -29920,8 +29788,8 @@ var _monster_2 = {
     "800205043": {
         "_id": 800205043,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -29958,8 +29826,8 @@ var _monster_2 = {
     "800205044": {
         "_id": 800205044,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.4,
             "ATK": 18.0,
@@ -29997,8 +29865,8 @@ var _monster_2 = {
     "800205045": {
         "_id": 800205045,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.8,
             "ATK": 18.0,
@@ -30032,8 +29900,8 @@ var _monster_2 = {
     "800205046": {
         "_id": 800205046,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.8,
             "ATK": 18.0,
@@ -30067,8 +29935,8 @@ var _monster_2 = {
     "800205047": {
         "_id": 800205047,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.8,
             "ATK": 18.0,
@@ -30102,8 +29970,8 @@ var _monster_2 = {
     "800205048": {
         "_id": 800205048,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.8,
             "ATK": 18.0,
@@ -30137,8 +30005,8 @@ var _monster_2 = {
     "800205049": {
         "_id": 800205049,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.8,
             "ATK": 18.0,
@@ -30172,8 +30040,8 @@ var _monster_2 = {
     "800205050": {
         "_id": 800205050,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.8,
             "ATK": 18.0,
@@ -30207,8 +30075,8 @@ var _monster_2 = {
     "800205051": {
         "_id": 800205051,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.8,
             "ATK": 18.0,
@@ -30242,8 +30110,8 @@ var _monster_2 = {
     "800205052": {
         "_id": 800205052,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.8,
             "ATK": 18.0,
@@ -30277,8 +30145,8 @@ var _monster_2 = {
     "800205053": {
         "_id": 800205053,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.8,
             "ATK": 18.0,
@@ -30315,8 +30183,8 @@ var _monster_2 = {
     "800205054": {
         "_id": 800205054,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.8,
             "ATK": 18.0,
@@ -30353,8 +30221,8 @@ var _monster_2 = {
     "800205055": {
         "_id": 800205055,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.8,
             "ATK": 18.0,
@@ -30391,8 +30259,8 @@ var _monster_2 = {
     "800205056": {
         "_id": 800205056,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -30429,8 +30297,8 @@ var _monster_2 = {
     "800205057": {
         "_id": 800205057,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -30467,8 +30335,8 @@ var _monster_2 = {
     "800205058": {
         "_id": 800205058,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -30505,8 +30373,8 @@ var _monster_2 = {
     "800205059": {
         "_id": 800205059,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -30543,8 +30411,8 @@ var _monster_2 = {
     "800205060": {
         "_id": 800205060,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -30581,8 +30449,8 @@ var _monster_2 = {
     "800205061": {
         "_id": 800205061,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -30619,8 +30487,8 @@ var _monster_2 = {
     "800205062": {
         "_id": 800205062,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -30657,8 +30525,8 @@ var _monster_2 = {
     "800205063": {
         "_id": 800205063,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 2.8,
             "ATK": 18.0,
@@ -30695,8 +30563,8 @@ var _monster_2 = {
     "800205064": {
         "_id": 800205064,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.8,
             "ATK": 18.0,
@@ -30730,8 +30598,8 @@ var _monster_2 = {
     "800205065": {
         "_id": 800205065,
         "Key": "Monster_XP_Minion04_01_Config",
-        "Name": "Sequence Trotter",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "序列扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 4.8,
             "ATK": 18.0,
@@ -30765,8 +30633,8 @@ var _monster_2 = {
     "800206101": {
         "_id": 800206101,
         "Key": "Monster_XP_Minion04_02_Config",
-        "Name": "Trotter of Destruction",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "毁灭扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 3.6,
             "ATK": 18.0,
@@ -30799,8 +30667,8 @@ var _monster_2 = {
     "800208101": {
         "_id": 800208101,
         "Key": "Monster_XP_Minion04_04_Config",
-        "Name": "Trotter of Preservation",
-        "Desc": "An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible. Spends most of its life feeding and fleeing. Travelers who encounter these creatures see them as good omens.",
+        "Name": "存护扑满",
+        "Desc": "迷失在群星中的跨维度生物，性温，味甘，不可食用。一生中大部分时间花在进食和逃跑上。偶遇它的旅行者视之为吉兆。",
         "Stats": {
             "HP": 1.8,
             "ATK": 18.0,
@@ -30840,8 +30708,8 @@ var _monster_2 = {
     "800301001": {
         "_id": 800301001,
         "Key": "Monster_XP_Elite01_01_Config",
-        "Name": "Ice Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum brought by the Stellaron, it feeds upon this world's root structures to obtain energy. Its armor reflects the gloomy and profound starry sky.<br>In combat, the Ice Out of Space will freeze targets it touches.",
+        "Name": "外宇宙之冰",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上倒映着幽深黯淡的星空。<br>战斗中，外宇宙之冰能轻易将敌人冻结凝固。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -30886,8 +30754,8 @@ var _monster_2 = {
     "800301002": {
         "_id": 800301002,
         "Key": "Monster_XP_Elite01_01_Config",
-        "Name": "Ice Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum brought by the Stellaron, it feeds upon this world's root structures to obtain energy. Its armor reflects the gloomy and profound starry sky.<br>In combat, the Ice Out of Space will freeze targets it touches.",
+        "Name": "外宇宙之冰",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上倒映着幽深黯淡的星空。<br>战斗中，外宇宙之冰能轻易将敌人冻结凝固。",
         "Stats": {
             "HP": 8.0,
             "ATK": 30.00006,
@@ -30931,8 +30799,8 @@ var _monster_2 = {
     "800301003": {
         "_id": 800301003,
         "Key": "Monster_XP_Elite01_01_Config",
-        "Name": "Ice Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum brought by the Stellaron, it feeds upon this world's root structures to obtain energy. Its armor reflects the gloomy and profound starry sky.<br>In combat, the Ice Out of Space will freeze targets it touches.",
+        "Name": "外宇宙之冰",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上倒映着幽深黯淡的星空。<br>战斗中，外宇宙之冰能轻易将敌人冻结凝固。",
         "Stats": {
             "HP": 16.5,
             "ATK": 18.0,
@@ -30974,8 +30842,8 @@ var _monster_2 = {
     "800301004": {
         "_id": 800301004,
         "Key": "Monster_XP_Elite01_01_Config",
-        "Name": "Ice Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum brought by the Stellaron, it feeds upon this world's root structures to obtain energy. Its armor reflects the gloomy and profound starry sky.<br>In combat, the Ice Out of Space will freeze targets it touches.",
+        "Name": "外宇宙之冰",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上倒映着幽深黯淡的星空。<br>战斗中，外宇宙之冰能轻易将敌人冻结凝固。",
         "Stats": {
             "HP": 36.0,
             "ATK": 19.99998,
@@ -31017,8 +30885,8 @@ var _monster_2 = {
     "800301005": {
         "_id": 800301005,
         "Key": "Monster_XP_Elite01_01_Config",
-        "Name": "Ice Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum brought by the Stellaron, it feeds upon this world's root structures to obtain energy. Its armor reflects the gloomy and profound starry sky.<br>In combat, the Ice Out of Space will freeze targets it touches.",
+        "Name": "外宇宙之冰",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上倒映着幽深黯淡的星空。<br>战斗中，外宇宙之冰能轻易将敌人冻结凝固。",
         "Stats": {
             "HP": 40.0,
             "ATK": 18.0,
@@ -31060,8 +30928,8 @@ var _monster_2 = {
     "800301006": {
         "_id": 800301006,
         "Key": "Monster_XP_Elite01_01_Config",
-        "Name": "Ice Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum brought by the Stellaron, it feeds upon this world's root structures to obtain energy. Its armor reflects the gloomy and profound starry sky.<br>In combat, the Ice Out of Space will freeze targets it touches.",
+        "Name": "外宇宙之冰",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上倒映着幽深黯淡的星空。<br>战斗中，外宇宙之冰能轻易将敌人冻结凝固。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -31106,8 +30974,8 @@ var _monster_2 = {
     "800301007": {
         "_id": 800301007,
         "Key": "Monster_XP_Elite01_01_Config",
-        "Name": "Ice Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum brought by the Stellaron, it feeds upon this world's root structures to obtain energy. Its armor reflects the gloomy and profound starry sky.<br>In combat, the Ice Out of Space will freeze targets it touches.",
+        "Name": "外宇宙之冰",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上倒映着幽深黯淡的星空。<br>战斗中，外宇宙之冰能轻易将敌人冻结凝固。",
         "Stats": {
             "HP": 4.5,
             "ATK": 14.4,
@@ -31152,8 +31020,8 @@ var _monster_2 = {
     "800301008": {
         "_id": 800301008,
         "Key": "Monster_XP_Elite01_01_Config",
-        "Name": "Ice Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum brought by the Stellaron, it feeds upon this world's root structures to obtain energy. Its armor reflects the gloomy and profound starry sky.<br>In combat, the Ice Out of Space will freeze targets it touches.",
+        "Name": "外宇宙之冰",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上倒映着幽深黯淡的星空。<br>战斗中，外宇宙之冰能轻易将敌人冻结凝固。",
         "Stats": {
             "HP": 5.0,
             "ATK": 14.99994,
@@ -31199,8 +31067,8 @@ var _monster_2 = {
     "800301009": {
         "_id": 800301009,
         "Key": "Monster_XP_Elite01_01_Config",
-        "Name": "Ice Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum brought by the Stellaron, it feeds upon this world's root structures to obtain energy. Its armor reflects the gloomy and profound starry sky.<br>In combat, the Ice Out of Space will freeze targets it touches.",
+        "Name": "外宇宙之冰",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上倒映着幽深黯淡的星空。<br>战斗中，外宇宙之冰能轻易将敌人冻结凝固。",
         "Stats": {
             "HP": 12.0,
             "ATK": 14.4,
@@ -31242,8 +31110,8 @@ var _monster_2 = {
     "800301010": {
         "_id": 800301010,
         "Key": "Monster_XP_Elite01_01_Config",
-        "Name": "Ice Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum brought by the Stellaron, it feeds upon this world's root structures to obtain energy. Its armor reflects the gloomy and profound starry sky.<br>In combat, the Ice Out of Space will freeze targets it touches.",
+        "Name": "外宇宙之冰",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上倒映着幽深黯淡的星空。<br>战斗中，外宇宙之冰能轻易将敌人冻结凝固。",
         "Stats": {
             "HP": 7.5,
             "ATK": 14.4,
@@ -31288,8 +31156,8 @@ var _monster_2 = {
     "800301011": {
         "_id": 800301011,
         "Key": "Monster_XP_Elite01_01_Config",
-        "Name": "Ice Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum brought by the Stellaron, it feeds upon this world's root structures to obtain energy. Its armor reflects the gloomy and profound starry sky.<br>In combat, the Ice Out of Space will freeze targets it touches.",
+        "Name": "外宇宙之冰",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上倒映着幽深黯淡的星空。<br>战斗中，外宇宙之冰能轻易将敌人冻结凝固。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -31335,8 +31203,8 @@ var _monster_2 = {
     "800301012": {
         "_id": 800301012,
         "Key": "Monster_XP_Elite01_01_Config",
-        "Name": "Ice Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum brought by the Stellaron, it feeds upon this world's root structures to obtain energy. Its armor reflects the gloomy and profound starry sky.<br>In combat, the Ice Out of Space will freeze targets it touches.",
+        "Name": "外宇宙之冰",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上倒映着幽深黯淡的星空。<br>战斗中，外宇宙之冰能轻易将敌人冻结凝固。",
         "Stats": {
             "HP": 10.0,
             "ATK": 11.25,
@@ -31382,8 +31250,8 @@ var _monster_2 = {
     "800301013": {
         "_id": 800301013,
         "Key": "Monster_XP_Elite01_01_Config",
-        "Name": "Ice Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum brought by the Stellaron, it feeds upon this world's root structures to obtain energy. Its armor reflects the gloomy and profound starry sky.<br>In combat, the Ice Out of Space will freeze targets it touches.",
+        "Name": "外宇宙之冰",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上倒映着幽深黯淡的星空。<br>战斗中，外宇宙之冰能轻易将敌人冻结凝固。",
         "Stats": {
             "HP": 16.0,
             "ATK": 18.0,
@@ -31428,8 +31296,8 @@ var _monster_2 = {
     "800301014": {
         "_id": 800301014,
         "Key": "Monster_XP_Elite01_01_Config",
-        "Name": "Ice Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum brought by the Stellaron, it feeds upon this world's root structures to obtain energy. Its armor reflects the gloomy and profound starry sky.<br>In combat, the Ice Out of Space will freeze targets it touches.",
+        "Name": "外宇宙之冰",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上倒映着幽深黯淡的星空。<br>战斗中，外宇宙之冰能轻易将敌人冻结凝固。",
         "Stats": {
             "HP": 85.0,
             "ATK": 18.0,
@@ -31471,8 +31339,8 @@ var _monster_2 = {
     "800301015": {
         "_id": 800301015,
         "Key": "Monster_XP_Elite01_01_Config",
-        "Name": "Ice Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum brought by the Stellaron, it feeds upon this world's root structures to obtain energy. Its armor reflects the gloomy and profound starry sky.<br>In combat, the Ice Out of Space will freeze targets it touches.",
+        "Name": "外宇宙之冰",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上倒映着幽深黯淡的星空。<br>战斗中，外宇宙之冰能轻易将敌人冻结凝固。",
         "Stats": {
             "HP": 7.5,
             "ATK": 30.00006,
@@ -31518,8 +31386,8 @@ var _monster_2 = {
     "800301016": {
         "_id": 800301016,
         "Key": "Monster_XP_Elite01_01_Config",
-        "Name": "Ice Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum brought by the Stellaron, it feeds upon this world's root structures to obtain energy. Its armor reflects the gloomy and profound starry sky.<br>In combat, the Ice Out of Space will freeze targets it touches.",
+        "Name": "外宇宙之冰",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上倒映着幽深黯淡的星空。<br>战斗中，外宇宙之冰能轻易将敌人冻结凝固。",
         "Stats": {
             "HP": 7.0,
             "ATK": 18.0,
@@ -31565,8 +31433,8 @@ var _monster_2 = {
     "800301101": {
         "_id": 800301101,
         "Key": "Monster_XP_Elite01_01_Config_A",
-        "Name": "Ice Out of Space (Bug)",
-        "Desc": "A false projection produced by compromised codes. The original referent entity is an alien life form that was born out of the Fragmentum brought by a Stellaron and feeds on this world's energy. Its armor reflects the gloomy and profound starry sky.<br>In combat, the Ice Out of Space (Bug) will freeze targets it touches and delay their actions.",
+        "Name": "外宇宙之冰（错误）",
+        "Desc": "代码受到影响后的错误投影。参照本体为不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上倒映着幽深黯淡的星空。<br>战斗中，外宇宙之冰能轻易将敌人冻结凝固并使其行动推迟。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -31610,8 +31478,8 @@ var _monster_2 = {
     "800302001": {
         "_id": 800302001,
         "Key": "Monster_XP_Elite01_00_Config",
-        "Name": "Blaze Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Name": "外宇宙之炎",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎能轻易将敌人焚作灰烬。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -31656,8 +31524,8 @@ var _monster_2 = {
     "800302002": {
         "_id": 800302002,
         "Key": "Monster_XP_Elite01_00_Config",
-        "Name": "Blaze Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Name": "外宇宙之炎",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎能轻易将敌人焚作灰烬。",
         "Stats": {
             "HP": 3.75,
             "ATK": 30.00006,
@@ -31702,8 +31570,8 @@ var _monster_2 = {
     "800302003": {
         "_id": 800302003,
         "Key": "Monster_XP_Elite01_00_Config",
-        "Name": "Blaze Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Name": "外宇宙之炎",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎能轻易将敌人焚作灰烬。",
         "Stats": {
             "HP": 10.5,
             "ATK": 30.00006,
@@ -31745,8 +31613,8 @@ var _monster_2 = {
     "800302004": {
         "_id": 800302004,
         "Key": "Monster_XP_Elite01_00_Config",
-        "Name": "Blaze Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Name": "外宇宙之炎",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎能轻易将敌人焚作灰烬。",
         "Stats": {
             "HP": 40.0,
             "ATK": 18.0,
@@ -31788,8 +31656,8 @@ var _monster_2 = {
     "800302005": {
         "_id": 800302005,
         "Key": "Monster_XP_Elite01_00_Config",
-        "Name": "Blaze Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Name": "外宇宙之炎",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎能轻易将敌人焚作灰烬。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -31831,8 +31699,8 @@ var _monster_2 = {
     "800302006": {
         "_id": 800302006,
         "Key": "Monster_XP_Elite01_00_Config",
-        "Name": "Blaze Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Name": "外宇宙之炎",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎能轻易将敌人焚作灰烬。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -31874,8 +31742,8 @@ var _monster_2 = {
     "800302007": {
         "_id": 800302007,
         "Key": "Monster_XP_Elite01_00_Config",
-        "Name": "Blaze Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Name": "外宇宙之炎",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎能轻易将敌人焚作灰烬。",
         "Stats": {
             "HP": 10.0,
             "ATK": 12.00006,
@@ -31920,8 +31788,8 @@ var _monster_2 = {
     "800302008": {
         "_id": 800302008,
         "Key": "Monster_XP_Elite01_00_Config",
-        "Name": "Blaze Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Name": "外宇宙之炎",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎能轻易将敌人焚作灰烬。",
         "Stats": {
             "HP": 6.75,
             "ATK": 18.0,
@@ -31963,8 +31831,8 @@ var _monster_2 = {
     "800302009": {
         "_id": 800302009,
         "Key": "Monster_XP_Elite01_00_Config",
-        "Name": "Blaze Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Name": "外宇宙之炎",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎能轻易将敌人焚作灰烬。",
         "Stats": {
             "HP": 4.0,
             "ATK": 30.00006,
@@ -32009,8 +31877,8 @@ var _monster_2 = {
     "800302010": {
         "_id": 800302010,
         "Key": "Monster_XP_Elite01_00_Config",
-        "Name": "Blaze Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Name": "外宇宙之炎",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎能轻易将敌人焚作灰烬。",
         "Stats": {
             "HP": 8.5,
             "ATK": 7.2,
@@ -32055,8 +31923,8 @@ var _monster_2 = {
     "800302011": {
         "_id": 800302011,
         "Key": "Monster_XP_Elite01_00_Config",
-        "Name": "Blaze Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Name": "外宇宙之炎",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎能轻易将敌人焚作灰烬。",
         "Stats": {
             "HP": 15.0,
             "ATK": 12.00006,
@@ -32101,8 +31969,8 @@ var _monster_2 = {
     "800302012": {
         "_id": 800302012,
         "Key": "Monster_XP_Elite01_00_Config",
-        "Name": "Blaze Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Name": "外宇宙之炎",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎能轻易将敌人焚作灰烬。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -32147,8 +32015,8 @@ var _monster_2 = {
     "800302013": {
         "_id": 800302013,
         "Key": "Monster_XP_Elite01_00_Config",
-        "Name": "Blaze Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Name": "外宇宙之炎",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎能轻易将敌人焚作灰烬。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -32193,8 +32061,8 @@ var _monster_2 = {
     "800302014": {
         "_id": 800302014,
         "Key": "Monster_XP_Elite01_00_Config",
-        "Name": "Blaze Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Name": "外宇宙之炎",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎能轻易将敌人焚作灰烬。",
         "Stats": {
             "HP": 10.0,
             "ATK": 12.00006,
@@ -32236,8 +32104,8 @@ var _monster_2 = {
     "800302015": {
         "_id": 800302015,
         "Key": "Monster_XP_Elite01_00_Config",
-        "Name": "Blaze Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Name": "外宇宙之炎",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎能轻易将敌人焚作灰烬。",
         "Stats": {
             "HP": 2.0,
             "ATK": 12.00006,
@@ -32282,8 +32150,8 @@ var _monster_2 = {
     "800302016": {
         "_id": 800302016,
         "Key": "Monster_XP_Elite01_00_Config",
-        "Name": "Blaze Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Name": "外宇宙之炎",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎能轻易将敌人焚作灰烬。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -32329,8 +32197,8 @@ var _monster_2 = {
     "800302017": {
         "_id": 800302017,
         "Key": "Monster_XP_Elite01_00_Config",
-        "Name": "Blaze Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Name": "外宇宙之炎",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎能轻易将敌人焚作灰烬。",
         "Stats": {
             "HP": 10.0,
             "ATK": 12.00006,
@@ -32372,8 +32240,8 @@ var _monster_2 = {
     "800302019": {
         "_id": 800302019,
         "Key": "Monster_XP_Elite01_00_Config",
-        "Name": "Blaze Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Name": "外宇宙之炎",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎能轻易将敌人焚作灰烬。",
         "Stats": {
             "HP": 13.0,
             "ATK": 14.99994,
@@ -32418,8 +32286,8 @@ var _monster_2 = {
     "800302020": {
         "_id": 800302020,
         "Key": "Monster_XP_Elite01_00_Config",
-        "Name": "Blaze Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Name": "外宇宙之炎",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎能轻易将敌人焚作灰烬。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -32464,8 +32332,8 @@ var _monster_2 = {
     "800302021": {
         "_id": 800302021,
         "Key": "Monster_XP_Elite01_00_Config",
-        "Name": "Blaze Out of Space",
-        "Desc": "A strange being that does not belong to this world. Nurtured in the Fragmentum created by the Stellaron, it parasitize upon this world's root structures to obtain energy. Its armor burns with the blazing flames in the core of stars.<br>In combat, the Blaze Out of Space will incinerate anything it touches.",
+        "Name": "外宇宙之炎",
+        "Desc": "不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎能轻易将敌人焚作灰烬。",
         "Stats": {
             "HP": 5.0,
             "ATK": 18.0,
@@ -32507,8 +32375,8 @@ var _monster_2 = {
     "800302101": {
         "_id": 800302101,
         "Key": "Monster_XP_Elite01_00_Config_A",
-        "Name": "Blaze Out of Space (Bug)",
-        "Desc": "A false projection produced by compromised codes. The original referent entity is an alien life form that was born out of the Fragmentum brought by a Stellaron and feeds on this world's energy. Its armor carries the flames taken from the core of a star.<br>In combat, the Blaze Out of Space (Bug) will incinerate anything it touches.",
+        "Name": "外宇宙之炎（错误）",
+        "Desc": "代码受到影响后的错误投影。参照本体为不属此世的怪异生命，自星核带来的裂界中成长，寄生在世界的根基结构中汲取能量，其甲胄外壳上燃烧着星辰内核的烈焰。<br>在战斗中，外宇宙之炎（错误）能轻易将敌人焚作灰烬。",
         "Stats": {
             "HP": 16.0,
             "ATK": 18.0,
@@ -32552,8 +32420,8 @@ var _monster_2 = {
     "800303001": {
         "_id": 800303001,
         "Key": "Monster_XP_Elite02_00_Config",
-        "Name": "Guardian Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. This energy wanders around aimlessly, acting only when executing the will of its master.",
+        "Name": "守护者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。这股力量四处徘徊，漫无目的，直到感受到其主的意志才会听令行事。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -32602,8 +32470,8 @@ var _monster_2 = {
     "800303002": {
         "_id": 800303002,
         "Key": "Monster_XP_Elite02_00_Config",
-        "Name": "Guardian Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. This energy wanders around aimlessly, acting only when executing the will of its master.",
+        "Name": "守护者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。这股力量四处徘徊，漫无目的，直到感受到其主的意志才会听令行事。",
         "Stats": {
             "HP": 6.0,
             "ATK": 12.00006,
@@ -32652,8 +32520,8 @@ var _monster_2 = {
     "800303003": {
         "_id": 800303003,
         "Key": "Monster_XP_Elite02_00_Config",
-        "Name": "Guardian Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. This energy wanders around aimlessly, acting only when executing the will of its master.",
+        "Name": "守护者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。这股力量四处徘徊，漫无目的，直到感受到其主的意志才会听令行事。",
         "Stats": {
             "HP": 60.0,
             "ATK": 18.0,
@@ -32702,8 +32570,8 @@ var _monster_2 = {
     "800303004": {
         "_id": 800303004,
         "Key": "Monster_XP_Elite02_00_Config",
-        "Name": "Cyrille",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. This energy wanders around aimlessly, acting only when executing the will of its master.",
+        "Name": "希莉儿",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。这股力量四处徘徊，漫无目的，直到感受到其主的意志才会听令行事。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -32749,8 +32617,8 @@ var _monster_2 = {
     "800303005": {
         "_id": 800303005,
         "Key": "Monster_XP_Elite02_00_Config",
-        "Name": "Guardian Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. This energy wanders around aimlessly, acting only when executing the will of its master.",
+        "Name": "守护者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。这股力量四处徘徊，漫无目的，直到感受到其主的意志才会听令行事。",
         "Stats": {
             "HP": 21.0,
             "ATK": 19.99998,
@@ -32796,8 +32664,8 @@ var _monster_2 = {
     "800303006": {
         "_id": 800303006,
         "Key": "Monster_XP_Elite02_00_Config",
-        "Name": "Guardian Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. This energy wanders around aimlessly, acting only when executing the will of its master.",
+        "Name": "守护者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。这股力量四处徘徊，漫无目的，直到感受到其主的意志才会听令行事。",
         "Stats": {
             "HP": 38.0,
             "ATK": 19.99998,
@@ -32843,8 +32711,8 @@ var _monster_2 = {
     "800303007": {
         "_id": 800303007,
         "Key": "Monster_XP_Elite02_00_Config",
-        "Name": "Guardian Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. This energy wanders around aimlessly, acting only when executing the will of its master.",
+        "Name": "守护者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。这股力量四处徘徊，漫无目的，直到感受到其主的意志才会听令行事。",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -32893,8 +32761,8 @@ var _monster_2 = {
     "800303008": {
         "_id": 800303008,
         "Key": "Monster_XP_Elite02_00_Config",
-        "Name": "Guardian Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. This energy wanders around aimlessly, acting only when executing the will of its master.",
+        "Name": "守护者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。这股力量四处徘徊，漫无目的，直到感受到其主的意志才会听令行事。",
         "Stats": {
             "HP": 6.75004,
             "ATK": 18.0,
@@ -32943,8 +32811,8 @@ var _monster_2 = {
     "800303009": {
         "_id": 800303009,
         "Key": "Monster_XP_Elite02_00_Config",
-        "Name": "Guardian Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. This energy wanders around aimlessly, acting only when executing the will of its master.",
+        "Name": "守护者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。这股力量四处徘徊，漫无目的，直到感受到其主的意志才会听令行事。",
         "Stats": {
             "HP": 4.8,
             "ATK": 23.99994,
@@ -32990,8 +32858,8 @@ var _monster_2 = {
     "800303010": {
         "_id": 800303010,
         "Key": "Monster_XP_Elite02_00_Config",
-        "Name": "Guardian Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. This energy wanders around aimlessly, acting only when executing the will of its master.",
+        "Name": "守护者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。这股力量四处徘徊，漫无目的，直到感受到其主的意志才会听令行事。",
         "Stats": {
             "HP": 11.0,
             "ATK": 12.00006,
@@ -33037,8 +32905,8 @@ var _monster_2 = {
     "800303011": {
         "_id": 800303011,
         "Key": "Monster_XP_Elite02_00_Config",
-        "Name": "Guardian Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. This energy wanders around aimlessly, acting only when executing the will of its master.",
+        "Name": "守护者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。这股力量四处徘徊，漫无目的，直到感受到其主的意志才会听令行事。",
         "Stats": {
             "HP": 11.0,
             "ATK": 12.00006,
@@ -33088,8 +32956,8 @@ var _monster_2 = {
     "800303012": {
         "_id": 800303012,
         "Key": "Monster_XP_Elite02_00_Config",
-        "Name": "Guardian Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. This energy wanders around aimlessly, acting only when executing the will of its master.",
+        "Name": "守护者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。这股力量四处徘徊，漫无目的，直到感受到其主的意志才会听令行事。",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -33138,8 +33006,8 @@ var _monster_2 = {
     "800303014": {
         "_id": 800303014,
         "Key": "Monster_XP_Elite02_00_Config",
-        "Name": "Guardian Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. This energy wanders around aimlessly, acting only when executing the will of its master.",
+        "Name": "守护者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。这股力量四处徘徊，漫无目的，直到感受到其主的意志才会听令行事。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -33188,8 +33056,8 @@ var _monster_2 = {
     "800303015": {
         "_id": 800303015,
         "Key": "Monster_XP_Elite02_00_Config",
-        "Name": "Guardian Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. This energy wanders around aimlessly, acting only when executing the will of its master.",
+        "Name": "守护者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。这股力量四处徘徊，漫无目的，直到感受到其主的意志才会听令行事。",
         "Stats": {
             "HP": 5.5,
             "ATK": 18.0,
@@ -33238,8 +33106,8 @@ var _monster_2 = {
     "800303016": {
         "_id": 800303016,
         "Key": "Monster_XP_Elite02_00_Config",
-        "Name": "Guardian Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. This energy wanders around aimlessly, acting only when executing the will of its master.",
+        "Name": "守护者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。这股力量四处徘徊，漫无目的，直到感受到其主的意志才会听令行事。",
         "Stats": {
             "HP": 13.0,
             "ATK": 18.0,
@@ -33288,8 +33156,8 @@ var _monster_2 = {
     "800303017": {
         "_id": 800303017,
         "Key": "Monster_XP_Elite02_00_Config",
-        "Name": "Guardian Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. This energy wanders around aimlessly, acting only when executing the will of its master.",
+        "Name": "守护者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。这股力量四处徘徊，漫无目的，直到感受到其主的意志才会听令行事。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -33335,8 +33203,8 @@ var _monster_2 = {
     "800303018": {
         "_id": 800303018,
         "Key": "Monster_XP_Elite02_00_Config",
-        "Name": "Guardian Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. This energy wanders around aimlessly, acting only when executing the will of its master.",
+        "Name": "守护者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。这股力量四处徘徊，漫无目的，直到感受到其主的意志才会听令行事。",
         "Stats": {
             "HP": 4.0,
             "ATK": 7.2,
@@ -33386,8 +33254,8 @@ var _monster_2 = {
     "800303101": {
         "_id": 800303101,
         "Key": "Monster_XP_Elite02_00_Config",
-        "Name": "Guardian Shadow (Bug)",
-        "Desc": "A false projection produced by compromised codes. The original referent entity is a shadow manifested by the power of Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A physical manifestation of the desires of intelligent life in the Fragmentum, like a pearl created from a single grain of sand. This force wanders around aimlessly, acting only when executing the will of its master.",
+        "Name": "守护者之影（错误）",
+        "Desc": "代码受到影响后的错误投影。参照本体为由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。这股力量四处徘徊，漫无目的，直到感受到其主的意志才会听令行事。",
         "Stats": {
             "HP": 6.5,
             "ATK": 18.0,
@@ -33435,8 +33303,8 @@ var _monster_2 = {
     "800303102": {
         "_id": 800303102,
         "Key": "Monster_XP_Elite02_00_Config",
-        "Name": "Guardian Shadow (Bug)",
-        "Desc": "A false projection produced by compromised codes. The original referent entity is a shadow manifested by the power of Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A physical manifestation of the desires of intelligent life in the Fragmentum, like a pearl created from a single grain of sand. This force wanders around aimlessly, acting only when executing the will of its master.",
+        "Name": "守护者之影（错误）",
+        "Desc": "代码受到影响后的错误投影。参照本体为由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。这股力量四处徘徊，漫无目的，直到感受到其主的意志才会听令行事。",
         "Stats": {
             "HP": 13.0,
             "ATK": 18.0,
@@ -33481,8 +33349,8 @@ var _monster_2 = {
     "800304001": {
         "_id": 800304001,
         "Key": "Monster_XP_Elite02_01_Config",
-        "Name": "Decaying Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. However, the desire that drove it has long since been twisted and distorted.",
+        "Name": "蚕食者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。然而驱动它的这股欲望早已扭曲，模糊不清。",
         "Stats": {
             "HP": 6.0,
             "ATK": 12.00006,
@@ -33527,8 +33395,8 @@ var _monster_2 = {
     "800304002": {
         "_id": 800304002,
         "Key": "Monster_XP_Elite02_01_Config",
-        "Name": "Decaying Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. However, the desire that drove it has long since been twisted and distorted.",
+        "Name": "蚕食者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。然而驱动它的这股欲望早已扭曲，模糊不清。",
         "Stats": {
             "HP": 5.1,
             "ATK": 14.99994,
@@ -33573,8 +33441,8 @@ var _monster_2 = {
     "800304003": {
         "_id": 800304003,
         "Key": "Monster_XP_Elite02_01_Config",
-        "Name": "Decaying Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. However, the desire that drove it has long since been twisted and distorted.",
+        "Name": "蚕食者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。然而驱动它的这股欲望早已扭曲，模糊不清。",
         "Stats": {
             "HP": 28.0,
             "ATK": 25.71426,
@@ -33619,8 +33487,8 @@ var _monster_2 = {
     "800304004": {
         "_id": 800304004,
         "Key": "Monster_XP_Elite02_01_Config",
-        "Name": "Decaying Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. However, the desire that drove it has long since been twisted and distorted.",
+        "Name": "蚕食者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。然而驱动它的这股欲望早已扭曲，模糊不清。",
         "Stats": {
             "HP": 24.5,
             "ATK": 18.0,
@@ -33662,8 +33530,8 @@ var _monster_2 = {
     "800304005": {
         "_id": 800304005,
         "Key": "Monster_XP_Elite02_01_Config",
-        "Name": "Decaying Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. However, the desire that drove it has long since been twisted and distorted.",
+        "Name": "蚕食者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。然而驱动它的这股欲望早已扭曲，模糊不清。",
         "Stats": {
             "HP": 20.0,
             "ATK": 19.99998,
@@ -33708,8 +33576,8 @@ var _monster_2 = {
     "800304006": {
         "_id": 800304006,
         "Key": "Monster_XP_Elite02_01_Config",
-        "Name": "Decaying Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. However, the desire that drove it has long since been twisted and distorted.",
+        "Name": "蚕食者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。然而驱动它的这股欲望早已扭曲，模糊不清。",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -33754,8 +33622,8 @@ var _monster_2 = {
     "800304007": {
         "_id": 800304007,
         "Key": "Monster_XP_Elite02_01_Config",
-        "Name": "Decaying Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. However, the desire that drove it has long since been twisted and distorted.",
+        "Name": "蚕食者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。然而驱动它的这股欲望早已扭曲，模糊不清。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -33800,8 +33668,8 @@ var _monster_2 = {
     "800304008": {
         "_id": 800304008,
         "Key": "Monster_XP_Elite02_01_Config",
-        "Name": "Decaying Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. However, the desire that drove it has long since been twisted and distorted.",
+        "Name": "蚕食者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。然而驱动它的这股欲望早已扭曲，模糊不清。",
         "Stats": {
             "HP": 7.7,
             "ATK": 12.00006,
@@ -33846,8 +33714,8 @@ var _monster_2 = {
     "800304009": {
         "_id": 800304009,
         "Key": "Monster_XP_Elite02_01_Config",
-        "Name": "Decaying Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. However, the desire that drove it has long since been twisted and distorted.",
+        "Name": "蚕食者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。然而驱动它的这股欲望早已扭曲，模糊不清。",
         "Stats": {
             "HP": 10.0,
             "ATK": 11.25,
@@ -33893,8 +33761,8 @@ var _monster_2 = {
     "800304010": {
         "_id": 800304010,
         "Key": "Monster_XP_Elite02_01_Config",
-        "Name": "Decaying Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. However, the desire that drove it has long since been twisted and distorted.",
+        "Name": "蚕食者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。然而驱动它的这股欲望早已扭曲，模糊不清。",
         "Stats": {
             "HP": 5.0,
             "ATK": 18.0,
@@ -33940,8 +33808,8 @@ var _monster_2 = {
     "800304011": {
         "_id": 800304011,
         "Key": "Monster_XP_Elite02_01_Config",
-        "Name": "Decaying Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. However, the desire that drove it has long since been twisted and distorted.",
+        "Name": "蚕食者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。然而驱动它的这股欲望早已扭曲，模糊不清。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -33983,8 +33851,8 @@ var _monster_2 = {
     "800304012": {
         "_id": 800304012,
         "Key": "Monster_XP_Elite02_01_Config",
-        "Name": "Decaying Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. However, the desire that drove it has long since been twisted and distorted.",
+        "Name": "蚕食者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。然而驱动它的这股欲望早已扭曲，模糊不清。",
         "Stats": {
             "HP": 6.0,
             "ATK": 18.0,
@@ -34029,8 +33897,8 @@ var _monster_2 = {
     "800304013": {
         "_id": 800304013,
         "Key": "Monster_XP_Elite02_01_Config",
-        "Name": "Decaying Shadow",
-        "Desc": "A shadow manifested by the power of a Stellaron, carrying out the Fragmentum's unceasing will to expand.<br>A living being of energy born from the projection of the desires of sentient lifeforms into the Fragmentum, akin to a pearl created from a single grain of sand. However, the desire that drove it has long since been twisted and distorted.",
+        "Name": "蚕食者之影",
+        "Desc": "由星核力量幻造而成的虚影，执行着令裂界不断扩张的意志。<br>智慧生命的欲求在裂界中投影形成的活体能量，犹如一颗沙砾在蚌壳中凝成了珠贝。然而驱动它的这股欲望早已扭曲，模糊不清。",
         "Stats": {
             "HP": 10.0,
             "ATK": 18.0,
@@ -34072,8 +33940,8 @@ var _monster_2 = {
     "800305001": {
         "_id": 800305001,
         "Key": "Monster_AML_Elite01_01_Config",
-        "Name": "Stormbringer",
-        "Desc": "Monsters that have experienced corrosion as the Fragmentum expanded. They now have a more nimble way of fighting after the source of their power mutated.<br>Stormbringers utilize the power of the wind to aid them in battle, enabling them to fire arrows more rapidly.",
+        "Name": "兴风者",
+        "Desc": "在裂界延展中遭遇侵蚀的怪物，在力量的本源发生畸变后拥有了更为灵活的战斗方式。<br>兴风者会利用风的力量协助自己战斗，借助风向射出更为迅猛的箭矢。",
         "Stats": {
             "HP": 60.0,
             "ATK": 18.0,
@@ -34118,8 +33986,8 @@ var _monster_2 = {
     "800305002": {
         "_id": 800305002,
         "Key": "Monster_AML_Elite01_01_Config",
-        "Name": "Stormbringer",
-        "Desc": "Monsters that have experienced corrosion as the Fragmentum expanded. They now have a more nimble way of fighting after the source of their power mutated.<br>Stormbringers utilize the power of the wind to aid them in battle, enabling them to fire arrows more rapidly.",
+        "Name": "兴风者",
+        "Desc": "在裂界延展中遭遇侵蚀的怪物，在力量的本源发生畸变后拥有了更为灵活的战斗方式。<br>兴风者会利用风的力量协助自己战斗，借助风向射出更为迅猛的箭矢。",
         "Stats": {
             "HP": 6.3,
             "ATK": 18.0,
@@ -34164,8 +34032,8 @@ var _monster_2 = {
     "800305003": {
         "_id": 800305003,
         "Key": "Monster_AML_Elite01_01_Config",
-        "Name": "Stormbringer",
-        "Desc": "Monsters that have experienced corrosion as the Fragmentum expanded. They now have a more nimble way of fighting after the source of their power mutated.<br>Stormbringers utilize the power of the wind to aid them in battle, enabling them to fire arrows more rapidly.",
+        "Name": "兴风者",
+        "Desc": "在裂界延展中遭遇侵蚀的怪物，在力量的本源发生畸变后拥有了更为灵活的战斗方式。<br>兴风者会利用风的力量协助自己战斗，借助风向射出更为迅猛的箭矢。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -34210,8 +34078,8 @@ var _monster_2 = {
     "800305004": {
         "_id": 800305004,
         "Key": "Monster_AML_Elite01_01_Config",
-        "Name": "Stormbringer",
-        "Desc": "Monsters that have experienced corrosion as the Fragmentum expanded. They now have a more nimble way of fighting after the source of their power mutated.<br>Stormbringers utilize the power of the wind to aid them in battle, enabling them to fire arrows more rapidly.",
+        "Name": "兴风者",
+        "Desc": "在裂界延展中遭遇侵蚀的怪物，在力量的本源发生畸变后拥有了更为灵活的战斗方式。<br>兴风者会利用风的力量协助自己战斗，借助风向射出更为迅猛的箭矢。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -34255,8 +34123,8 @@ var _monster_2 = {
     "800305005": {
         "_id": 800305005,
         "Key": "Monster_AML_Elite01_01_Config",
-        "Name": "Stormbringer",
-        "Desc": "Monsters that have experienced corrosion as the Fragmentum expanded. They now have a more nimble way of fighting after the source of their power mutated.<br>Stormbringers utilize the power of the wind to aid them in battle, enabling them to fire arrows more rapidly.",
+        "Name": "兴风者",
+        "Desc": "在裂界延展中遭遇侵蚀的怪物，在力量的本源发生畸变后拥有了更为灵活的战斗方式。<br>兴风者会利用风的力量协助自己战斗，借助风向射出更为迅猛的箭矢。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -34300,8 +34168,8 @@ var _monster_2 = {
     "800305006": {
         "_id": 800305006,
         "Key": "Monster_AML_Elite01_01_Config",
-        "Name": "Stormbringer",
-        "Desc": "Monsters that have experienced corrosion as the Fragmentum expanded. They now have a more nimble way of fighting after the source of their power mutated.<br>Stormbringers utilize the power of the wind to aid them in battle, enabling them to fire arrows more rapidly.",
+        "Name": "兴风者",
+        "Desc": "在裂界延展中遭遇侵蚀的怪物，在力量的本源发生畸变后拥有了更为灵活的战斗方式。<br>兴风者会利用风的力量协助自己战斗，借助风向射出更为迅猛的箭矢。",
         "Stats": {
             "HP": 7.5,
             "ATK": 12.00006,
@@ -34346,8 +34214,8 @@ var _monster_2 = {
     "800305007": {
         "_id": 800305007,
         "Key": "Monster_AML_Elite01_01_Config",
-        "Name": "Stormbringer",
-        "Desc": "Monsters that have experienced corrosion as the Fragmentum expanded. They now have a more nimble way of fighting after the source of their power mutated.<br>Stormbringers utilize the power of the wind to aid them in battle, enabling them to fire arrows more rapidly.",
+        "Name": "兴风者",
+        "Desc": "在裂界延展中遭遇侵蚀的怪物，在力量的本源发生畸变后拥有了更为灵活的战斗方式。<br>兴风者会利用风的力量协助自己战斗，借助风向射出更为迅猛的箭矢。",
         "Stats": {
             "HP": 5.5,
             "ATK": 18.0,
@@ -34389,8 +34257,8 @@ var _monster_2 = {
     "800305008": {
         "_id": 800305008,
         "Key": "Monster_AML_Elite01_01_Config",
-        "Name": "Stormbringer",
-        "Desc": "Monsters that have experienced corrosion as the Fragmentum expanded. They now have a more nimble way of fighting after the source of their power mutated.<br>Stormbringers utilize the power of the wind to aid them in battle, enabling them to fire arrows more rapidly.",
+        "Name": "兴风者",
+        "Desc": "在裂界延展中遭遇侵蚀的怪物，在力量的本源发生畸变后拥有了更为灵活的战斗方式。<br>兴风者会利用风的力量协助自己战斗，借助风向射出更为迅猛的箭矢。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -34435,8 +34303,8 @@ var _monster_2 = {
     "800305009": {
         "_id": 800305009,
         "Key": "Monster_AML_Elite01_01_Config",
-        "Name": "Stormbringer",
-        "Desc": "Monsters that have experienced corrosion as the Fragmentum expanded. They now have a more nimble way of fighting after the source of their power mutated.<br>Stormbringers utilize the power of the wind to aid them in battle, enabling them to fire arrows more rapidly.",
+        "Name": "兴风者",
+        "Desc": "在裂界延展中遭遇侵蚀的怪物，在力量的本源发生畸变后拥有了更为灵活的战斗方式。<br>兴风者会利用风的力量协助自己战斗，借助风向射出更为迅猛的箭矢。",
         "Stats": {
             "HP": 11.0,
             "ATK": 10.00008,
@@ -34482,8 +34350,8 @@ var _monster_2 = {
     "800305010": {
         "_id": 800305010,
         "Key": "Monster_AML_Elite01_01_Config",
-        "Name": "Stormbringer",
-        "Desc": "Monsters that have experienced corrosion as the Fragmentum expanded. They now have a more nimble way of fighting after the source of their power mutated.<br>Stormbringers utilize the power of the wind to aid them in battle, enabling them to fire arrows more rapidly.",
+        "Name": "兴风者",
+        "Desc": "在裂界延展中遭遇侵蚀的怪物，在力量的本源发生畸变后拥有了更为灵活的战斗方式。<br>兴风者会利用风的力量协助自己战斗，借助风向射出更为迅猛的箭矢。",
         "Stats": {
             "HP": 15.0,
             "ATK": 18.0,
@@ -34528,8 +34396,8 @@ var _monster_2 = {
     "800305011": {
         "_id": 800305011,
         "Key": "Monster_AML_Elite01_01_Config",
-        "Name": "Stormbringer",
-        "Desc": "Monsters that have experienced corrosion as the Fragmentum expanded. They now have a more nimble way of fighting after the source of their power mutated.<br>Stormbringers utilize the power of the wind to aid them in battle, enabling them to fire arrows more rapidly.",
+        "Name": "兴风者",
+        "Desc": "在裂界延展中遭遇侵蚀的怪物，在力量的本源发生畸变后拥有了更为灵活的战斗方式。<br>兴风者会利用风的力量协助自己战斗，借助风向射出更为迅猛的箭矢。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -34574,8 +34442,8 @@ var _monster_2 = {
     "800305012": {
         "_id": 800305012,
         "Key": "Monster_AML_Elite01_01_Config",
-        "Name": "Stormbringer",
-        "Desc": "Monsters that have experienced corrosion as the Fragmentum expanded. They now have a more nimble way of fighting after the source of their power mutated.<br>Stormbringers utilize the power of the wind to aid them in battle, enabling them to fire arrows more rapidly.",
+        "Name": "兴风者",
+        "Desc": "在裂界延展中遭遇侵蚀的怪物，在力量的本源发生畸变后拥有了更为灵活的战斗方式。<br>兴风者会利用风的力量协助自己战斗，借助风向射出更为迅猛的箭矢。",
         "Stats": {
             "HP": 5.24997,
             "ATK": 18.0,
@@ -34620,8 +34488,8 @@ var _monster_2 = {
     "800305015": {
         "_id": 800305015,
         "Key": "Monster_AML_Elite01_01_Config",
-        "Name": "Stormbringer",
-        "Desc": "Monsters that have experienced corrosion as the Fragmentum expanded. They now have a more nimble way of fighting after the source of their power mutated.<br>Stormbringers utilize the power of the wind to aid them in battle, enabling them to fire arrows more rapidly.",
+        "Name": "兴风者",
+        "Desc": "在裂界延展中遭遇侵蚀的怪物，在力量的本源发生畸变后拥有了更为灵活的战斗方式。<br>兴风者会利用风的力量协助自己战斗，借助风向射出更为迅猛的箭矢。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -34663,8 +34531,8 @@ var _monster_2 = {
     "800305016": {
         "_id": 800305016,
         "Key": "Monster_AML_Elite01_01_Config",
-        "Name": "Stormbringer",
-        "Desc": "Monsters that have experienced corrosion as the Fragmentum expanded. They now have a more nimble way of fighting after the source of their power mutated.<br>Stormbringers utilize the power of the wind to aid them in battle, enabling them to fire arrows more rapidly.",
+        "Name": "兴风者",
+        "Desc": "在裂界延展中遭遇侵蚀的怪物，在力量的本源发生畸变后拥有了更为灵活的战斗方式。<br>兴风者会利用风的力量协助自己战斗，借助风向射出更为迅猛的箭矢。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -34706,8 +34574,8 @@ var _monster_2 = {
     "800305017": {
         "_id": 800305017,
         "Key": "Monster_AML_Elite01_01_Config",
-        "Name": "Stormbringer",
-        "Desc": "Monsters that have experienced corrosion as the Fragmentum expanded. They now have a more nimble way of fighting after the source of their power mutated.<br>Stormbringers utilize the power of the wind to aid them in battle, enabling them to fire arrows more rapidly.",
+        "Name": "兴风者",
+        "Desc": "在裂界延展中遭遇侵蚀的怪物，在力量的本源发生畸变后拥有了更为灵活的战斗方式。<br>兴风者会利用风的力量协助自己战斗，借助风向射出更为迅猛的箭矢。",
         "Stats": {
             "HP": 5.5,
             "ATK": 18.0,
@@ -34752,8 +34620,8 @@ var _monster_2 = {
     "800305018": {
         "_id": 800305018,
         "Key": "Monster_AML_Elite01_01_Config",
-        "Name": "Stormbringer",
-        "Desc": "Monsters that have experienced corrosion as the Fragmentum expanded. They now have a more nimble way of fighting after the source of their power mutated.<br>Stormbringers utilize the power of the wind to aid them in battle, enabling them to fire arrows more rapidly.",
+        "Name": "兴风者",
+        "Desc": "在裂界延展中遭遇侵蚀的怪物，在力量的本源发生畸变后拥有了更为灵活的战斗方式。<br>兴风者会利用风的力量协助自己战斗，借助风向射出更为迅猛的箭矢。",
         "Stats": {
             "HP": 15.0,
             "ATK": 22.5,
@@ -34799,8 +34667,8 @@ var _monster_2 = {
     "801101001": {
         "_id": 801101001,
         "Key": "Monster_AML_Minion01_00_Config",
-        "Name": "Baryon",
-        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Baryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Name": "重子",
+        "Desc": "「反物质军团」为防止反粒子逸散发生湮灭，制造了两种用于运输的小型离子阱，统称「重子」与「反重子」。<br>「重子」具备基本的智能，能在战场上回应「虚卒」的意志与召唤，为其开辟道路。",
         "Stats": {
             "HP": 0.46,
             "ATK": 10.00008,
@@ -34832,8 +34700,8 @@ var _monster_2 = {
     "801101002": {
         "_id": 801101002,
         "Key": "Monster_AML_Minion01_00_Config",
-        "Name": "Baryon",
-        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Baryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Name": "重子",
+        "Desc": "「反物质军团」为防止反粒子逸散发生湮灭，制造了两种用于运输的小型离子阱，统称「重子」与「反重子」。<br>「重子」具备基本的智能，能在战场上回应「虚卒」的意志与召唤，为其开辟道路。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -34865,8 +34733,8 @@ var _monster_2 = {
     "801101003": {
         "_id": 801101003,
         "Key": "Monster_AML_Minion01_00_Config",
-        "Name": "Baryon",
-        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Baryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Name": "重子",
+        "Desc": "「反物质军团」为防止反粒子逸散发生湮灭，制造了两种用于运输的小型离子阱，统称「重子」与「反重子」。<br>「重子」具备基本的智能，能在战场上回应「虚卒」的意志与召唤，为其开辟道路。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -34898,8 +34766,8 @@ var _monster_2 = {
     "801101004": {
         "_id": 801101004,
         "Key": "Monster_AML_Minion01_00_Config",
-        "Name": "Baryon",
-        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Baryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Name": "重子",
+        "Desc": "「反物质军团」为防止反粒子逸散发生湮灭，制造了两种用于运输的小型离子阱，统称「重子」与「反重子」。<br>「重子」具备基本的智能，能在战场上回应「虚卒」的意志与召唤，为其开辟道路。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -34931,8 +34799,8 @@ var _monster_2 = {
     "801101005": {
         "_id": 801101005,
         "Key": "Monster_AML_Minion01_00_Config",
-        "Name": "Baryon",
-        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Baryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Name": "重子",
+        "Desc": "「反物质军团」为防止反粒子逸散发生湮灭，制造了两种用于运输的小型离子阱，统称「重子」与「反重子」。<br>「重子」具备基本的智能，能在战场上回应「虚卒」的意志与召唤，为其开辟道路。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -34967,8 +34835,8 @@ var _monster_2 = {
     "801101006": {
         "_id": 801101006,
         "Key": "Monster_AML_Minion01_00_Config",
-        "Name": "Baryon",
-        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Baryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Name": "重子",
+        "Desc": "「反物质军团」为防止反粒子逸散发生湮灭，制造了两种用于运输的小型离子阱，统称「重子」与「反重子」。<br>「重子」具备基本的智能，能在战场上回应「虚卒」的意志与召唤，为其开辟道路。",
         "Stats": {
             "HP": 1.75,
             "ATK": 12.00006,
@@ -35000,8 +34868,8 @@ var _monster_2 = {
     "801101007": {
         "_id": 801101007,
         "Key": "Monster_AML_Minion01_00_Config",
-        "Name": "Baryon",
-        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Baryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Name": "重子",
+        "Desc": "「反物质军团」为防止反粒子逸散发生湮灭，制造了两种用于运输的小型离子阱，统称「重子」与「反重子」。<br>「重子」具备基本的智能，能在战场上回应「虚卒」的意志与召唤，为其开辟道路。",
         "Stats": {
             "HP": 0.5,
             "ATK": 8.18172,
@@ -35033,8 +34901,8 @@ var _monster_2 = {
     "801101008": {
         "_id": 801101008,
         "Key": "Monster_AML_Minion01_00_Config",
-        "Name": "Baryon",
-        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Baryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Name": "重子",
+        "Desc": "「反物质军团」为防止反粒子逸散发生湮灭，制造了两种用于运输的小型离子阱，统称「重子」与「反重子」。<br>「重子」具备基本的智能，能在战场上回应「虚卒」的意志与召唤，为其开辟道路。",
         "Stats": {
             "HP": 0.39,
             "ATK": 10.00008,
@@ -35066,8 +34934,8 @@ var _monster_2 = {
     "801101009": {
         "_id": 801101009,
         "Key": "Monster_AML_Minion01_00_Config",
-        "Name": "Baryon",
-        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Baryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Name": "重子",
+        "Desc": "「反物质军团」为防止反粒子逸散发生湮灭，制造了两种用于运输的小型离子阱，统称「重子」与「反重子」。<br>「重子」具备基本的智能，能在战场上回应「虚卒」的意志与召唤，为其开辟道路。",
         "Stats": {
             "HP": 0.7,
             "ATK": 18.0,
@@ -35099,8 +34967,8 @@ var _monster_2 = {
     "801102001": {
         "_id": 801102001,
         "Key": "Monster_AML_Minion01_01_Config",
-        "Name": "Antibaryon",
-        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Antibaryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Name": "反重子",
+        "Desc": "「反物质军团」为防止反粒子逸散发生湮灭，制造了两种用于运输的小型离子阱，统称「重子」与「反重子」。<br>「反重子」具备基本的智能，能在战场上回应「虚卒」的意志与召唤，为其开辟道路。",
         "Stats": {
             "HP": 0.46,
             "ATK": 10.00008,
@@ -35132,8 +35000,8 @@ var _monster_2 = {
     "801102002": {
         "_id": 801102002,
         "Key": "Monster_AML_Minion01_01_Config",
-        "Name": "Antibaryon",
-        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Antibaryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Name": "反重子",
+        "Desc": "「反物质军团」为防止反粒子逸散发生湮灭，制造了两种用于运输的小型离子阱，统称「重子」与「反重子」。<br>「反重子」具备基本的智能，能在战场上回应「虚卒」的意志与召唤，为其开辟道路。",
         "Stats": {
             "HP": 0.5,
             "ATK": 18.0,
@@ -35168,8 +35036,8 @@ var _monster_2 = {
     "801102003": {
         "_id": 801102003,
         "Key": "Monster_AML_Minion01_01_Config",
-        "Name": "Antibaryon",
-        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Antibaryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Name": "反重子",
+        "Desc": "「反物质军团」为防止反粒子逸散发生湮灭，制造了两种用于运输的小型离子阱，统称「重子」与「反重子」。<br>「反重子」具备基本的智能，能在战场上回应「虚卒」的意志与召唤，为其开辟道路。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -35201,8 +35069,8 @@ var _monster_2 = {
     "801102004": {
         "_id": 801102004,
         "Key": "Monster_AML_Minion01_01_Config",
-        "Name": "Antibaryon",
-        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Antibaryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Name": "反重子",
+        "Desc": "「反物质军团」为防止反粒子逸散发生湮灭，制造了两种用于运输的小型离子阱，统称「重子」与「反重子」。<br>「反重子」具备基本的智能，能在战场上回应「虚卒」的意志与召唤，为其开辟道路。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -35234,8 +35102,8 @@ var _monster_2 = {
     "801102005": {
         "_id": 801102005,
         "Key": "Monster_AML_Minion01_01_Config",
-        "Name": "Antibaryon",
-        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Antibaryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Name": "反重子",
+        "Desc": "「反物质军团」为防止反粒子逸散发生湮灭，制造了两种用于运输的小型离子阱，统称「重子」与「反重子」。<br>「反重子」具备基本的智能，能在战场上回应「虚卒」的意志与召唤，为其开辟道路。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -35270,8 +35138,8 @@ var _monster_2 = {
     "801102007": {
         "_id": 801102007,
         "Key": "Monster_AML_Minion01_01_Config",
-        "Name": "Antibaryon",
-        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Antibaryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Name": "反重子",
+        "Desc": "「反物质军团」为防止反粒子逸散发生湮灭，制造了两种用于运输的小型离子阱，统称「重子」与「反重子」。<br>「反重子」具备基本的智能，能在战场上回应「虚卒」的意志与召唤，为其开辟道路。",
         "Stats": {
             "HP": 0.305,
             "ATK": 18.0,
@@ -35303,8 +35171,8 @@ var _monster_2 = {
     "801102008": {
         "_id": 801102008,
         "Key": "Monster_AML_Minion01_01_Config",
-        "Name": "Antibaryon",
-        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Antibaryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Name": "反重子",
+        "Desc": "「反物质军团」为防止反粒子逸散发生湮灭，制造了两种用于运输的小型离子阱，统称「重子」与「反重子」。<br>「反重子」具备基本的智能，能在战场上回应「虚卒」的意志与召唤，为其开辟道路。",
         "Stats": {
             "HP": 0.4,
             "ATK": 18.0,
@@ -35336,8 +35204,8 @@ var _monster_2 = {
     "801102009": {
         "_id": 801102009,
         "Key": "Monster_AML_Minion01_01_Config",
-        "Name": "Antibaryon",
-        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Antibaryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Name": "反重子",
+        "Desc": "「反物质军团」为防止反粒子逸散发生湮灭，制造了两种用于运输的小型离子阱，统称「重子」与「反重子」。<br>「反重子」具备基本的智能，能在战场上回应「虚卒」的意志与召唤，为其开辟道路。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -35368,8 +35236,8 @@ var _monster_2 = {
     "801102011": {
         "_id": 801102011,
         "Key": "Monster_AML_Minion01_01_Config",
-        "Name": "Antibaryon",
-        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Antibaryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Name": "反重子",
+        "Desc": "「反物质军团」为防止反粒子逸散发生湮灭，制造了两种用于运输的小型离子阱，统称「重子」与「反重子」。<br>「反重子」具备基本的智能，能在战场上回应「虚卒」的意志与召唤，为其开辟道路。",
         "Stats": {
             "HP": 0.9,
             "ATK": 7.2,
@@ -35404,8 +35272,8 @@ var _monster_2 = {
     "801102012": {
         "_id": 801102012,
         "Key": "Monster_AML_Minion01_01_Config",
-        "Name": "Antibaryon",
-        "Desc": "In order to prevent antiparticles from dissipating and annihilating normal matter, the Antimatter Legion created two types of miniature ion traps for transportation, collectively referred to as Baryons and Antibaryons.<br>Antibaryons have basic intelligence, and can clear the path according to the commands and summons of Voidrangers on the battlefield.",
+        "Name": "反重子",
+        "Desc": "「反物质军团」为防止反粒子逸散发生湮灭，制造了两种用于运输的小型离子阱，统称「重子」与「反重子」。<br>「反重子」具备基本的智能，能在战场上回应「虚卒」的意志与召唤，为其开辟道路。",
         "Stats": {
             "HP": 1.1,
             "ATK": 4.5,
@@ -35440,8 +35308,8 @@ var _monster_2 = {
     "801201001": {
         "_id": 801201001,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -35478,8 +35346,8 @@ var _monster_2 = {
     "801201002": {
         "_id": 801201002,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 2.07499,
             "ATK": 10.00008,
@@ -35516,8 +35384,8 @@ var _monster_2 = {
     "801201003": {
         "_id": 801201003,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 2.07499,
             "ATK": 10.00008,
@@ -35554,8 +35422,8 @@ var _monster_2 = {
     "801201004": {
         "_id": 801201004,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -35592,8 +35460,8 @@ var _monster_2 = {
     "801201005": {
         "_id": 801201005,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -35634,8 +35502,8 @@ var _monster_2 = {
     "801201006": {
         "_id": 801201006,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 1.6,
             "ATK": 5.14278,
@@ -35672,8 +35540,8 @@ var _monster_2 = {
     "801201007": {
         "_id": 801201007,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 1.5,
             "ATK": 7.2,
@@ -35713,8 +35581,8 @@ var _monster_2 = {
     "801201008": {
         "_id": 801201008,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 1.5,
             "ATK": 12.00006,
@@ -35751,8 +35619,8 @@ var _monster_2 = {
     "801201009": {
         "_id": 801201009,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 1.8,
             "ATK": 18.0,
@@ -35789,8 +35657,8 @@ var _monster_2 = {
     "801201010": {
         "_id": 801201010,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 2.5,
             "ATK": 9.0,
@@ -35830,8 +35698,8 @@ var _monster_2 = {
     "801201011": {
         "_id": 801201011,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 0.6,
             "ATK": 14.99994,
@@ -35868,8 +35736,8 @@ var _monster_2 = {
     "801201012": {
         "_id": 801201012,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -35906,8 +35774,8 @@ var _monster_2 = {
     "801201013": {
         "_id": 801201013,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -35944,8 +35812,8 @@ var _monster_2 = {
     "801201014": {
         "_id": 801201014,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -35985,8 +35853,8 @@ var _monster_2 = {
     "801201015": {
         "_id": 801201015,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 1.5,
             "ATK": 12.00006,
@@ -36026,8 +35894,8 @@ var _monster_2 = {
     "801201016": {
         "_id": 801201016,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 2.5,
             "ATK": 9.0,
@@ -36067,8 +35935,8 @@ var _monster_2 = {
     "801201017": {
         "_id": 801201017,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 1.5,
             "ATK": 9.0,
@@ -36108,8 +35976,8 @@ var _monster_2 = {
     "801201018": {
         "_id": 801201018,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 1.2,
             "ATK": 18.0,
@@ -36146,8 +36014,8 @@ var _monster_2 = {
     "801201019": {
         "_id": 801201019,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 1.25,
             "ATK": 12.00006,
@@ -36184,8 +36052,8 @@ var _monster_2 = {
     "801201020": {
         "_id": 801201020,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 3.5,
             "ATK": 12.00006,
@@ -36222,8 +36090,8 @@ var _monster_2 = {
     "801201021": {
         "_id": 801201021,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 1.2,
             "ATK": 18.0,
@@ -36260,8 +36128,8 @@ var _monster_2 = {
     "801201023": {
         "_id": 801201023,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -36298,8 +36166,8 @@ var _monster_2 = {
     "801201024": {
         "_id": 801201024,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 0.86,
             "ATK": 10.00008,
@@ -36336,8 +36204,8 @@ var _monster_2 = {
     "801201025": {
         "_id": 801201025,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 0.61,
             "ATK": 12.00006,
@@ -36374,8 +36242,8 @@ var _monster_2 = {
     "801201026": {
         "_id": 801201026,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 0.6,
             "ATK": 18.0,
@@ -36415,8 +36283,8 @@ var _monster_2 = {
     "801201027": {
         "_id": 801201027,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -36453,8 +36321,8 @@ var _monster_2 = {
     "801201028": {
         "_id": 801201028,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 1.75,
             "ATK": 18.0,
@@ -36491,8 +36359,8 @@ var _monster_2 = {
     "801201029": {
         "_id": 801201029,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 1.75,
             "ATK": 18.0,
@@ -36530,8 +36398,8 @@ var _monster_2 = {
     "801201030": {
         "_id": 801201030,
         "Key": "Monster_AML_Minion02_00_Config",
-        "Name": "Voidranger: Reaver",
-        "Desc": "Warriors yet to perish were recast in the Warforge and gained Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.<br>Violently aggressive, they embody the will of Destruction and are basic combat units of the Antimatter Legion, acting only according to their destructive instincts.",
+        "Name": "虚卒•掠夺者",
+        "Desc": "尚未死灭的战士经「战争熔炉」的重铸获得了名为「毁灭」的力量，反物质补足了他们的残躯，负粒子在其躯体中震荡。<br>「反物质军团」的基本作战单元，「毁灭」意志的具现化，遵从破坏本能行事，具有强烈的攻击性。",
         "Stats": {
             "HP": 1.0,
             "ATK": 12.00006,
@@ -36568,8 +36436,8 @@ var _monster_2 = {
     "801202001": {
         "_id": 801202001,
         "Key": "Monster_AML_Minion03_00_Config",
-        "Name": "Voidranger: Distorter",
-        "Desc": "A Voidranger that has successfully survived particle annihilation, the positive and negative particles in its body have temporarily achieved a strange balance, granting them more power than ordinary reavers.<br>Basic combat units of the Antimatter Legion. They possess some intelligence and are able to control reavers within a small surrounding area.",
+        "Name": "虚卒•篡改者",
+        "Desc": "成功挺受住湮灭效应的 「虚卒」，正反粒子以诡异的形态在其身上达成了短暂的平衡，比「掠夺者」拥有更加特殊的力量。<br>「反物质军团」的基本作战单元，拥有智能，能够在小范围内控制「掠夺者」的行动。",
         "Stats": {
             "HP": 1.8,
             "ATK": 18.0,
@@ -36605,8 +36473,8 @@ var _monster_2 = {
     "801202002": {
         "_id": 801202002,
         "Key": "Monster_AML_Minion03_00_Config",
-        "Name": "Voidranger: Distorter",
-        "Desc": "A Voidranger that has successfully survived particle annihilation, the positive and negative particles in its body have temporarily achieved a strange balance, granting them more power than ordinary reavers.<br>Basic combat units of the Antimatter Legion. They possess some intelligence and are able to control reavers within a small surrounding area.",
+        "Name": "虚卒•篡改者",
+        "Desc": "成功挺受住湮灭效应的 「虚卒」，正反粒子以诡异的形态在其身上达成了短暂的平衡，比「掠夺者」拥有更加特殊的力量。<br>「反物质军团」的基本作战单元，拥有智能，能够在小范围内控制「掠夺者」的行动。",
         "Stats": {
             "HP": 0.69,
             "ATK": 10.00008,
@@ -36642,8 +36510,8 @@ var _monster_2 = {
     "801202003": {
         "_id": 801202003,
         "Key": "Monster_AML_Minion03_00_Config",
-        "Name": "Voidranger: Distorter",
-        "Desc": "A Voidranger that has successfully survived particle annihilation, the positive and negative particles in its body have temporarily achieved a strange balance, granting them more power than ordinary reavers.<br>Basic combat units of the Antimatter Legion. They possess some intelligence and are able to control reavers within a small surrounding area.",
+        "Name": "虚卒•篡改者",
+        "Desc": "成功挺受住湮灭效应的 「虚卒」，正反粒子以诡异的形态在其身上达成了短暂的平衡，比「掠夺者」拥有更加特殊的力量。<br>「反物质军团」的基本作战单元，拥有智能，能够在小范围内控制「掠夺者」的行动。",
         "Stats": {
             "HP": 1.8,
             "ATK": 22.5,
@@ -36679,8 +36547,8 @@ var _monster_2 = {
     "801202004": {
         "_id": 801202004,
         "Key": "Monster_AML_Minion03_00_Config",
-        "Name": "Voidranger: Distorter",
-        "Desc": "A Voidranger that has successfully survived particle annihilation, the positive and negative particles in its body have temporarily achieved a strange balance, granting them more power than ordinary reavers.<br>Basic combat units of the Antimatter Legion. They possess some intelligence and are able to control reavers within a small surrounding area.",
+        "Name": "虚卒•篡改者",
+        "Desc": "成功挺受住湮灭效应的 「虚卒」，正反粒子以诡异的形态在其身上达成了短暂的平衡，比「掠夺者」拥有更加特殊的力量。<br>「反物质军团」的基本作战单元，拥有智能，能够在小范围内控制「掠夺者」的行动。",
         "Stats": {
             "HP": 1.8,
             "ATK": 5.9999400000000005,
@@ -36716,8 +36584,8 @@ var _monster_2 = {
     "801202005": {
         "_id": 801202005,
         "Key": "Monster_AML_Minion03_00_Config",
-        "Name": "Distortion",
-        "Desc": "\"Memory\" is similar to \"photographs\". Even though it appears to record \"reality,\" it actually invades, alienates, and alters \"reality.\" Perhaps removing the \"distortion\" will make it reliable, or perhaps not.",
+        "Name": "失真",
+        "Desc": "「记忆」和「照片」很相似。它看似记录了「真实」，但却在侵入「真实」、异化「真实」、篡改「真实」。也许清除其中的「失真」会使它变得可靠，也许不会。",
         "Stats": {
             "HP": 1.8,
             "ATK": 18.0,
@@ -36753,8 +36621,8 @@ var _monster_2 = {
     "801202006": {
         "_id": 801202006,
         "Key": "Monster_AML_Minion03_00_Config",
-        "Name": "Voidranger: Distorter",
-        "Desc": "A Voidranger that has successfully survived particle annihilation, the positive and negative particles in its body have temporarily achieved a strange balance, granting them more power than ordinary reavers.<br>Basic combat units of the Antimatter Legion. They possess some intelligence and are able to control reavers within a small surrounding area.",
+        "Name": "虚卒•篡改者",
+        "Desc": "成功挺受住湮灭效应的 「虚卒」，正反粒子以诡异的形态在其身上达成了短暂的平衡，比「掠夺者」拥有更加特殊的力量。<br>「反物质军团」的基本作战单元，拥有智能，能够在小范围内控制「掠夺者」的行动。",
         "Stats": {
             "HP": 1.8,
             "ATK": 12.00006,
@@ -36790,8 +36658,8 @@ var _monster_2 = {
     "801202007": {
         "_id": 801202007,
         "Key": "Monster_AML_Minion03_00_Config",
-        "Name": "Voidranger: Distorter",
-        "Desc": "A Voidranger that has successfully survived particle annihilation, the positive and negative particles in its body have temporarily achieved a strange balance, granting them more power than ordinary reavers.<br>Basic combat units of the Antimatter Legion. They possess some intelligence and are able to control reavers within a small surrounding area.",
+        "Name": "虚卒•篡改者",
+        "Desc": "成功挺受住湮灭效应的 「虚卒」，正反粒子以诡异的形态在其身上达成了短暂的平衡，比「掠夺者」拥有更加特殊的力量。<br>「反物质军团」的基本作战单元，拥有智能，能够在小范围内控制「掠夺者」的行动。",
         "Stats": {
             "HP": 2.5,
             "ATK": 14.99994,
@@ -36830,8 +36698,8 @@ var _monster_2 = {
     "801202008": {
         "_id": 801202008,
         "Key": "Monster_AML_Minion03_00_Config",
-        "Name": "Voidranger: Distorter",
-        "Desc": "A Voidranger that has successfully survived particle annihilation, the positive and negative particles in its body have temporarily achieved a strange balance, granting them more power than ordinary reavers.<br>Basic combat units of the Antimatter Legion. They possess some intelligence and are able to control reavers within a small surrounding area.",
+        "Name": "虚卒•篡改者",
+        "Desc": "成功挺受住湮灭效应的 「虚卒」，正反粒子以诡异的形态在其身上达成了短暂的平衡，比「掠夺者」拥有更加特殊的力量。<br>「反物质军团」的基本作战单元，拥有智能，能够在小范围内控制「掠夺者」的行动。",
         "Stats": {
             "HP": 2.0,
             "ATK": 9.0,
@@ -36870,8 +36738,8 @@ var _monster_2 = {
     "801202009": {
         "_id": 801202009,
         "Key": "Monster_AML_Minion03_00_Config",
-        "Name": "Voidranger: Distorter",
-        "Desc": "A Voidranger that has successfully survived particle annihilation, the positive and negative particles in its body have temporarily achieved a strange balance, granting them more power than ordinary reavers.<br>Basic combat units of the Antimatter Legion. They possess some intelligence and are able to control reavers within a small surrounding area.",
+        "Name": "虚卒•篡改者",
+        "Desc": "成功挺受住湮灭效应的 「虚卒」，正反粒子以诡异的形态在其身上达成了短暂的平衡，比「掠夺者」拥有更加特殊的力量。<br>「反物质军团」的基本作战单元，拥有智能，能够在小范围内控制「掠夺者」的行动。",
         "Stats": {
             "HP": 1.5,
             "ATK": 18.0,
@@ -36907,8 +36775,8 @@ var _monster_2 = {
     "801202010": {
         "_id": 801202010,
         "Key": "Monster_AML_Minion03_00_Config",
-        "Name": "Voidranger: Distorter",
-        "Desc": "A Voidranger that has successfully survived particle annihilation, the positive and negative particles in its body have temporarily achieved a strange balance, granting them more power than ordinary reavers.<br>Basic combat units of the Antimatter Legion. They possess some intelligence and are able to control reavers within a small surrounding area.",
+        "Name": "虚卒•篡改者",
+        "Desc": "成功挺受住湮灭效应的 「虚卒」，正反粒子以诡异的形态在其身上达成了短暂的平衡，比「掠夺者」拥有更加特殊的力量。<br>「反物质军团」的基本作战单元，拥有智能，能够在小范围内控制「掠夺者」的行动。",
         "Stats": {
             "HP": 1.8,
             "ATK": 18.0,
@@ -36947,8 +36815,8 @@ var _monster_2 = {
     "801202011": {
         "_id": 801202011,
         "Key": "Monster_AML_Minion03_00_Config",
-        "Name": "Voidranger: Distorter",
-        "Desc": "A Voidranger that has successfully survived particle annihilation, the positive and negative particles in its body have temporarily achieved a strange balance, granting them more power than ordinary reavers.<br>Basic combat units of the Antimatter Legion. They possess some intelligence and are able to control reavers within a small surrounding area.",
+        "Name": "虚卒•篡改者",
+        "Desc": "成功挺受住湮灭效应的 「虚卒」，正反粒子以诡异的形态在其身上达成了短暂的平衡，比「掠夺者」拥有更加特殊的力量。<br>「反物质军团」的基本作战单元，拥有智能，能够在小范围内控制「掠夺者」的行动。",
         "Stats": {
             "HP": 3.0,
             "ATK": 12.00006,
@@ -36984,8 +36852,8 @@ var _monster_2 = {
     "801202012": {
         "_id": 801202012,
         "Key": "Monster_AML_Minion03_00_Config",
-        "Name": "Voidranger: Distorter",
-        "Desc": "A Voidranger that has successfully survived particle annihilation, the positive and negative particles in its body have temporarily achieved a strange balance, granting them more power than ordinary reavers.<br>Basic combat units of the Antimatter Legion. They possess some intelligence and are able to control reavers within a small surrounding area.",
+        "Name": "虚卒•篡改者",
+        "Desc": "成功挺受住湮灭效应的 「虚卒」，正反粒子以诡异的形态在其身上达成了短暂的平衡，比「掠夺者」拥有更加特殊的力量。<br>「反物质军团」的基本作战单元，拥有智能，能够在小范围内控制「掠夺者」的行动。",
         "Stats": {
             "HP": 1.8,
             "ATK": 18.0,
@@ -37021,8 +36889,8 @@ var _monster_2 = {
     "801202013": {
         "_id": 801202013,
         "Key": "Monster_AML_Minion03_00_Config",
-        "Name": "Voidranger: Distorter",
-        "Desc": "A Voidranger that has successfully survived particle annihilation, the positive and negative particles in its body have temporarily achieved a strange balance, granting them more power than ordinary reavers.<br>Basic combat units of the Antimatter Legion. They possess some intelligence and are able to control reavers within a small surrounding area.",
+        "Name": "虚卒•篡改者",
+        "Desc": "成功挺受住湮灭效应的 「虚卒」，正反粒子以诡异的形态在其身上达成了短暂的平衡，比「掠夺者」拥有更加特殊的力量。<br>「反物质军团」的基本作战单元，拥有智能，能够在小范围内控制「掠夺者」的行动。",
         "Stats": {
             "HP": 1.8,
             "ATK": 12.00006,
@@ -37058,8 +36926,8 @@ var _monster_2 = {
     "801202101": {
         "_id": 801202101,
         "Key": "Monster_AML_Minion03_00_Config",
-        "Name": "Voidranger: Distorter",
-        "Desc": "A Voidranger that has successfully survived particle annihilation, the positive and negative particles in its body have temporarily achieved a strange balance, granting them more power than ordinary reavers.<br>Basic combat units of the Antimatter Legion. They possess some intelligence and are able to control reavers within a small surrounding area.",
+        "Name": "虚卒•篡改者",
+        "Desc": "成功挺受住湮灭效应的 「虚卒」，正反粒子以诡异的形态在其身上达成了短暂的平衡，比「掠夺者」拥有更加特殊的力量。<br>「反物质军团」的基本作战单元，拥有智能，能够在小范围内控制「掠夺者」的行动。",
         "Stats": {
             "HP": 0.69,
             "ATK": 10.00008,
@@ -37097,8 +36965,8 @@ var _monster_2 = {
     "801202102": {
         "_id": 801202102,
         "Key": "Monster_AML_Minion03_00_Config",
-        "Name": "Voidranger: Distorter",
-        "Desc": "A Voidranger that has successfully survived particle annihilation, the positive and negative particles in its body have temporarily achieved a strange balance, granting them more power than ordinary reavers.<br>Basic combat units of the Antimatter Legion. They possess some intelligence and are able to control reavers within a small surrounding area.",
+        "Name": "虚卒•篡改者",
+        "Desc": "成功挺受住湮灭效应的 「虚卒」，正反粒子以诡异的形态在其身上达成了短暂的平衡，比「掠夺者」拥有更加特殊的力量。<br>「反物质军团」的基本作战单元，拥有智能，能够在小范围内控制「掠夺者」的行动。",
         "Stats": {
             "HP": 1.8,
             "ATK": 18.0,
@@ -37136,8 +37004,8 @@ var _monster_2 = {
     "801202103": {
         "_id": 801202103,
         "Key": "Monster_AML_Minion03_00_Config",
-        "Name": "Voidranger: Distorter",
-        "Desc": "A Voidranger that has successfully survived particle annihilation, the positive and negative particles in its body have temporarily achieved a strange balance, granting them more power than ordinary reavers.<br>Basic combat units of the Antimatter Legion. They possess some intelligence and are able to control reavers within a small surrounding area.",
+        "Name": "虚卒•篡改者",
+        "Desc": "成功挺受住湮灭效应的 「虚卒」，正反粒子以诡异的形态在其身上达成了短暂的平衡，比「掠夺者」拥有更加特殊的力量。<br>「反物质军团」的基本作战单元，拥有智能，能够在小范围内控制「掠夺者」的行动。",
         "Stats": {
             "HP": 1.8,
             "ATK": 18.0,
@@ -37172,8 +37040,8 @@ var _monster_2 = {
     "801202104": {
         "_id": 801202104,
         "Key": "Monster_AML_Minion03_00_Config",
-        "Name": "Voidranger: Distorter",
-        "Desc": "A Voidranger that has successfully survived particle annihilation, the positive and negative particles in its body have temporarily achieved a strange balance, granting them more power than ordinary reavers.<br>Basic combat units of the Antimatter Legion. They possess some intelligence and are able to control reavers within a small surrounding area.",
+        "Name": "虚卒•篡改者",
+        "Desc": "成功挺受住湮灭效应的 「虚卒」，正反粒子以诡异的形态在其身上达成了短暂的平衡，比「掠夺者」拥有更加特殊的力量。<br>「反物质军团」的基本作战单元，拥有智能，能够在小范围内控制「掠夺者」的行动。",
         "Stats": {
             "HP": 4.0,
             "ATK": 9.0,
@@ -37208,8 +37076,8 @@ var _monster_2 = {
     "801203001": {
         "_id": 801203001,
         "Key": "Monster_AML_Minion04_00_Config",
-        "Name": "Voidranger: Eliminator",
-        "Desc": "Bodies that continued to be corroded by the Fragmentum after death. While their vital signs have changed, they continue to carry out their orders to eliminate.<br>Voidranger: Eliminators will mark enemies they hit, causing them to take extra damage when attacked.",
+        "Name": "虚卒•抹消者",
+        "Desc": "死亡之后遭遇裂界侵蚀的躯壳残骸，其生命体征虽发生改变，但依然在执行抹消的指令。<br>虚卒•抹消者会对命中的敌人添加标记，使其在攻击中受到额外的伤害。",
         "Stats": {
             "HP": 3.6,
             "ATK": 9.0,
@@ -37246,8 +37114,8 @@ var _monster_2 = {
     "801203002": {
         "_id": 801203002,
         "Key": "Monster_AML_Minion04_00_Config",
-        "Name": "Voidranger: Eliminator",
-        "Desc": "Bodies that continued to be corroded by the Fragmentum after death. While their vital signs have changed, they continue to carry out their orders to eliminate.<br>Voidranger: Eliminators will mark enemies they hit, causing them to take extra damage when attacked.",
+        "Name": "虚卒•抹消者",
+        "Desc": "死亡之后遭遇裂界侵蚀的躯壳残骸，其生命体征虽发生改变，但依然在执行抹消的指令。<br>虚卒•抹消者会对命中的敌人添加标记，使其在攻击中受到额外的伤害。",
         "Stats": {
             "HP": 3.6,
             "ATK": 9.0,
@@ -37284,8 +37152,8 @@ var _monster_2 = {
     "801203003": {
         "_id": 801203003,
         "Key": "Monster_AML_Minion04_00_Config",
-        "Name": "Voidranger: Eliminator",
-        "Desc": "Bodies that continued to be corroded by the Fragmentum after death. While their vital signs have changed, they continue to carry out their orders to eliminate.<br>Voidranger: Eliminators will mark enemies they hit, causing them to take extra damage when attacked.",
+        "Name": "虚卒•抹消者",
+        "Desc": "死亡之后遭遇裂界侵蚀的躯壳残骸，其生命体征虽发生改变，但依然在执行抹消的指令。<br>虚卒•抹消者会对命中的敌人添加标记，使其在攻击中受到额外的伤害。",
         "Stats": {
             "HP": 2.1,
             "ATK": 7.2,
@@ -37325,8 +37193,8 @@ var _monster_2 = {
     "801203004": {
         "_id": 801203004,
         "Key": "Monster_AML_Minion04_00_Config",
-        "Name": "Distortion",
-        "Desc": "\"Memory\" is similar to \"photographs\". Even though it appears to record \"reality,\" it actually invades, alienates, and alters \"reality.\" Perhaps removing the \"distortion\" will make it reliable, or perhaps not.",
+        "Name": "失真",
+        "Desc": "「记忆」和「照片」很相似。它看似记录了「真实」，但却在侵入「真实」、异化「真实」、篡改「真实」。也许清除其中的「失真」会使它变得可靠，也许不会。",
         "Stats": {
             "HP": 2.1,
             "ATK": 18.0,
@@ -37363,8 +37231,8 @@ var _monster_2 = {
     "801203005": {
         "_id": 801203005,
         "Key": "Monster_AML_Minion04_00_Config",
-        "Name": "Voidranger: Eliminator",
-        "Desc": "Bodies that continued to be corroded by the Fragmentum after death. While their vital signs have changed, they continue to carry out their orders to eliminate.<br>Voidranger: Eliminators will mark enemies they hit, causing them to take extra damage when attacked.",
+        "Name": "虚卒•抹消者",
+        "Desc": "死亡之后遭遇裂界侵蚀的躯壳残骸，其生命体征虽发生改变，但依然在执行抹消的指令。<br>虚卒•抹消者会对命中的敌人添加标记，使其在攻击中受到额外的伤害。",
         "Stats": {
             "HP": 2.1,
             "ATK": 12.00006,
@@ -37401,8 +37269,8 @@ var _monster_2 = {
     "801203006": {
         "_id": 801203006,
         "Key": "Monster_AML_Minion04_00_Config",
-        "Name": "Voidranger: Eliminator",
-        "Desc": "Bodies that continued to be corroded by the Fragmentum after death. While their vital signs have changed, they continue to carry out their orders to eliminate.<br>Voidranger: Eliminators will mark enemies they hit, causing them to take extra damage when attacked.",
+        "Name": "虚卒•抹消者",
+        "Desc": "死亡之后遭遇裂界侵蚀的躯壳残骸，其生命体征虽发生改变，但依然在执行抹消的指令。<br>虚卒•抹消者会对命中的敌人添加标记，使其在攻击中受到额外的伤害。",
         "Stats": {
             "HP": 1.75,
             "ATK": 18.0,
@@ -37442,8 +37310,8 @@ var _monster_2 = {
     "801203007": {
         "_id": 801203007,
         "Key": "Monster_AML_Minion04_00_Config",
-        "Name": "Voidranger: Eliminator",
-        "Desc": "Bodies that continued to be corroded by the Fragmentum after death. While their vital signs have changed, they continue to carry out their orders to eliminate.<br>Voidranger: Eliminators will mark enemies they hit, causing them to take extra damage when attacked.",
+        "Name": "虚卒•抹消者",
+        "Desc": "死亡之后遭遇裂界侵蚀的躯壳残骸，其生命体征虽发生改变，但依然在执行抹消的指令。<br>虚卒•抹消者会对命中的敌人添加标记，使其在攻击中受到额外的伤害。",
         "Stats": {
             "HP": 2.1,
             "ATK": 18.0,
@@ -37480,8 +37348,8 @@ var _monster_2 = {
     "801203008": {
         "_id": 801203008,
         "Key": "Monster_AML_Minion04_00_Config",
-        "Name": "Voidranger: Eliminator",
-        "Desc": "Bodies that continued to be corroded by the Fragmentum after death. While their vital signs have changed, they continue to carry out their orders to eliminate.<br>Voidranger: Eliminators will mark enemies they hit, causing them to take extra damage when attacked.",
+        "Name": "虚卒•抹消者",
+        "Desc": "死亡之后遭遇裂界侵蚀的躯壳残骸，其生命体征虽发生改变，但依然在执行抹消的指令。<br>虚卒•抹消者会对命中的敌人添加标记，使其在攻击中受到额外的伤害。",
         "Stats": {
             "HP": 1.4,
             "ATK": 18.0,
@@ -37521,8 +37389,8 @@ var _monster_2 = {
     "801203009": {
         "_id": 801203009,
         "Key": "Monster_AML_Minion04_00_Config",
-        "Name": "Voidranger: Eliminator",
-        "Desc": "Bodies that continued to be corroded by the Fragmentum after death. While their vital signs have changed, they continue to carry out their orders to eliminate.<br>Voidranger: Eliminators will mark enemies they hit, causing them to take extra damage when attacked.",
+        "Name": "虚卒•抹消者",
+        "Desc": "死亡之后遭遇裂界侵蚀的躯壳残骸，其生命体征虽发生改变，但依然在执行抹消的指令。<br>虚卒•抹消者会对命中的敌人添加标记，使其在攻击中受到额外的伤害。",
         "Stats": {
             "HP": 2.0,
             "ATK": 12.00006,
@@ -37559,8 +37427,8 @@ var _monster_2 = {
     "801301001": {
         "_id": 801301001,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "虚卒•践踏者",
+        "Desc": "「反物质军团」利用「战争熔炉」将战士与古兽的残片融合重铸后的产物。<br> 虽数量相对稀少，但兼具战士的智能与古兽的力量与机动性，其嘶鸣能够将大量虚卒召唤而来。",
         "Stats": {
             "HP": 9.0,
             "ATK": 18.0,
@@ -37600,8 +37468,8 @@ var _monster_2 = {
     "801301002": {
         "_id": 801301002,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "虚卒•践踏者",
+        "Desc": "「反物质军团」利用「战争熔炉」将战士与古兽的残片融合重铸后的产物。<br> 虽数量相对稀少，但兼具战士的智能与古兽的力量与机动性，其嘶鸣能够将大量虚卒召唤而来。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -37641,8 +37509,8 @@ var _monster_2 = {
     "801301003": {
         "_id": 801301003,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "虚卒•践踏者",
+        "Desc": "「反物质军团」利用「战争熔炉」将战士与古兽的残片融合重铸后的产物。<br> 虽数量相对稀少，但兼具战士的智能与古兽的力量与机动性，其嘶鸣能够将大量虚卒召唤而来。",
         "Stats": {
             "HP": 60.0,
             "ATK": 18.0,
@@ -37682,8 +37550,8 @@ var _monster_2 = {
     "801301004": {
         "_id": 801301004,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "虚卒•践踏者",
+        "Desc": "「反物质军团」利用「战争熔炉」将战士与古兽的残片融合重铸后的产物。<br> 虽数量相对稀少，但兼具战士的智能与古兽的力量与机动性，其嘶鸣能够将大量虚卒召唤而来。",
         "Stats": {
             "HP": 3.25006,
             "ATK": 18.0,
@@ -37723,8 +37591,8 @@ var _monster_2 = {
     "801301005": {
         "_id": 801301005,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "虚卒•践踏者",
+        "Desc": "「反物质军团」利用「战争熔炉」将战士与古兽的残片融合重铸后的产物。<br> 虽数量相对稀少，但兼具战士的智能与古兽的力量与机动性，其嘶鸣能够将大量虚卒召唤而来。",
         "Stats": {
             "HP": 5.0,
             "ATK": 8.18172,
@@ -37764,8 +37632,8 @@ var _monster_2 = {
     "801301006": {
         "_id": 801301006,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "虚卒•践踏者",
+        "Desc": "「反物质军团」利用「战争熔炉」将战士与古兽的残片融合重铸后的产物。<br> 虽数量相对稀少，但兼具战士的智能与古兽的力量与机动性，其嘶鸣能够将大量虚卒召唤而来。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -37805,8 +37673,8 @@ var _monster_2 = {
     "801301007": {
         "_id": 801301007,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "虚卒•践踏者",
+        "Desc": "「反物质军团」利用「战争熔炉」将战士与古兽的残片融合重铸后的产物。<br> 虽数量相对稀少，但兼具战士的智能与古兽的力量与机动性，其嘶鸣能够将大量虚卒召唤而来。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -37846,8 +37714,8 @@ var _monster_2 = {
     "801301008": {
         "_id": 801301008,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Distortion",
-        "Desc": "\"Memory\" is similar to \"photographs\". Even though it appears to record \"reality,\" it actually invades, alienates, and alters \"reality.\" Perhaps removing the \"distortion\" will make it reliable, or perhaps not.",
+        "Name": "失真",
+        "Desc": "「记忆」和「照片」很相似。它看似记录了「真实」，但却在侵入「真实」、异化「真实」、篡改「真实」。也许清除其中的「失真」会使它变得可靠，也许不会。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -37887,8 +37755,8 @@ var _monster_2 = {
     "801301009": {
         "_id": 801301009,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "虚卒•践踏者",
+        "Desc": "「反物质军团」利用「战争熔炉」将战士与古兽的残片融合重铸后的产物。<br> 虽数量相对稀少，但兼具战士的智能与古兽的力量与机动性，其嘶鸣能够将大量虚卒召唤而来。",
         "Stats": {
             "HP": 8.0,
             "ATK": 8.18172,
@@ -37928,8 +37796,8 @@ var _monster_2 = {
     "801301010": {
         "_id": 801301010,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "虚卒•践踏者",
+        "Desc": "「反物质军团」利用「战争熔炉」将战士与古兽的残片融合重铸后的产物。<br> 虽数量相对稀少，但兼具战士的智能与古兽的力量与机动性，其嘶鸣能够将大量虚卒召唤而来。",
         "Stats": {
             "HP": 5.24997,
             "ATK": 12.00006,
@@ -37969,8 +37837,8 @@ var _monster_2 = {
     "801301011": {
         "_id": 801301011,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "虚卒•践踏者",
+        "Desc": "「反物质军团」利用「战争熔炉」将战士与古兽的残片融合重铸后的产物。<br> 虽数量相对稀少，但兼具战士的智能与古兽的力量与机动性，其嘶鸣能够将大量虚卒召唤而来。",
         "Stats": {
             "HP": 22.5,
             "ATK": 12.00006,
@@ -38014,8 +37882,8 @@ var _monster_2 = {
     "801301012": {
         "_id": 801301012,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "虚卒•践踏者",
+        "Desc": "「反物质军团」利用「战争熔炉」将战士与古兽的残片融合重铸后的产物。<br> 虽数量相对稀少，但兼具战士的智能与古兽的力量与机动性，其嘶鸣能够将大量虚卒召唤而来。",
         "Stats": {
             "HP": 22.5,
             "ATK": 12.00006,
@@ -38058,8 +37926,8 @@ var _monster_2 = {
     "801301013": {
         "_id": 801301013,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "虚卒•践踏者",
+        "Desc": "「反物质军团」利用「战争熔炉」将战士与古兽的残片融合重铸后的产物。<br> 虽数量相对稀少，但兼具战士的智能与古兽的力量与机动性，其嘶鸣能够将大量虚卒召唤而来。",
         "Stats": {
             "HP": 11.0,
             "ATK": 12.00006,
@@ -38103,8 +37971,8 @@ var _monster_2 = {
     "801301014": {
         "_id": 801301014,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "虚卒•践踏者",
+        "Desc": "「反物质军团」利用「战争熔炉」将战士与古兽的残片融合重铸后的产物。<br> 虽数量相对稀少，但兼具战士的智能与古兽的力量与机动性，其嘶鸣能够将大量虚卒召唤而来。",
         "Stats": {
             "HP": 11.0,
             "ATK": 10.00008,
@@ -38148,8 +38016,8 @@ var _monster_2 = {
     "801301015": {
         "_id": 801301015,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "虚卒•践踏者",
+        "Desc": "「反物质军团」利用「战争熔炉」将战士与古兽的残片融合重铸后的产物。<br> 虽数量相对稀少，但兼具战士的智能与古兽的力量与机动性，其嘶鸣能够将大量虚卒召唤而来。",
         "Stats": {
             "HP": 7.5,
             "ATK": 12.00006,
@@ -38192,8 +38060,8 @@ var _monster_2 = {
     "801301017": {
         "_id": 801301017,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "虚卒•践踏者",
+        "Desc": "「反物质军团」利用「战争熔炉」将战士与古兽的残片融合重铸后的产物。<br> 虽数量相对稀少，但兼具战士的智能与古兽的力量与机动性，其嘶鸣能够将大量虚卒召唤而来。",
         "Stats": {
             "HP": 11.0,
             "ATK": 18.0,
@@ -38236,8 +38104,8 @@ var _monster_2 = {
     "801301018": {
         "_id": 801301018,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "虚卒•践踏者",
+        "Desc": "「反物质军团」利用「战争熔炉」将战士与古兽的残片融合重铸后的产物。<br> 虽数量相对稀少，但兼具战士的智能与古兽的力量与机动性，其嘶鸣能够将大量虚卒召唤而来。",
         "Stats": {
             "HP": 24.5,
             "ATK": 18.0,
@@ -38277,8 +38145,8 @@ var _monster_2 = {
     "801301019": {
         "_id": 801301019,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "虚卒•践踏者",
+        "Desc": "「反物质军团」利用「战争熔炉」将战士与古兽的残片融合重铸后的产物。<br> 虽数量相对稀少，但兼具战士的智能与古兽的力量与机动性，其嘶鸣能够将大量虚卒召唤而来。",
         "Stats": {
             "HP": 5.5,
             "ATK": 18.0,
@@ -38321,8 +38189,8 @@ var _monster_2 = {
     "801301021": {
         "_id": 801301021,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "虚卒•践踏者",
+        "Desc": "「反物质军团」利用「战争熔炉」将战士与古兽的残片融合重铸后的产物。<br> 虽数量相对稀少，但兼具战士的智能与古兽的力量与机动性，其嘶鸣能够将大量虚卒召唤而来。",
         "Stats": {
             "HP": 6.0,
             "ATK": 18.0,
@@ -38365,8 +38233,8 @@ var _monster_2 = {
     "801301022": {
         "_id": 801301022,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "虚卒•践踏者",
+        "Desc": "「反物质军团」利用「战争熔炉」将战士与古兽的残片融合重铸后的产物。<br> 虽数量相对稀少，但兼具战士的智能与古兽的力量与机动性，其嘶鸣能够将大量虚卒召唤而来。",
         "Stats": {
             "HP": 5.5,
             "ATK": 18.0,
@@ -38409,8 +38277,8 @@ var _monster_2 = {
     "801301023": {
         "_id": 801301023,
         "Key": "Monster_AML_Elite01_00_Config",
-        "Name": "Voidranger: Trampler",
-        "Desc": "A product of the Antimatter Legion utilizing the Warforge to recast and fuse remnants of fallen warriors and Leviathans.<br>Though relatively rare, they possess both the intelligence of a warrior and the power and mobility of a Leviathan. Its screech can summon a large number of Voidrangers.",
+        "Name": "虚卒•践踏者",
+        "Desc": "「反物质军团」利用「战争熔炉」将战士与古兽的残片融合重铸后的产物。<br> 虽数量相对稀少，但兼具战士的智能与古兽的力量与机动性，其嘶鸣能够将大量虚卒召唤而来。",
         "Stats": {
             "HP": 18.0,
             "ATK": 18.0,
@@ -38450,8 +38318,8 @@ var _monster_2 = {
     "802201001": {
         "_id": 802201001,
         "Key": "Monster_SW_Minion01_00_Config",
-        "Name": "Juvenile Sting",
-        "Desc": "The youngling of a True Sting. Based on their growth stage, young True Stings can be further divided into Juvenile Stings and Lesser Stings.",
+        "Name": "幼蛰虫",
+        "Desc": "真蛰虫幼体；「真蛰虫」幼体依据生长程度可被划分为「幼蛰虫」与「次蛰虫」。",
         "Stats": {
             "HP": 0.2,
             "ATK": 18.0,
@@ -38492,8 +38360,8 @@ var _monster_2 = {
     "802202001": {
         "_id": 802202001,
         "Key": "Monster_SW_Minion01_01_Config",
-        "Name": "Lesser Sting",
-        "Desc": "The youngling of a True Sting. Based on their growth stage, young True Stings can be further divided into Juvenile Stings and Lesser Stings.",
+        "Name": "次蛰虫",
+        "Desc": "真蛰虫幼体；「真蛰虫」幼体依据生长程度可被划分为「幼蛰虫」与「次蛰虫」。",
         "Stats": {
             "HP": 3.15,
             "ATK": 18.0,
@@ -38538,8 +38406,8 @@ var _monster_2 = {
     "802202002": {
         "_id": 802202002,
         "Key": "Monster_SW_Minion01_01_Config",
-        "Name": "Lesser Sting",
-        "Desc": "The youngling of a True Sting. Based on their growth stage, young True Stings can be further divided into Juvenile Stings and Lesser Stings.",
+        "Name": "次蛰虫",
+        "Desc": "真蛰虫幼体；「真蛰虫」幼体依据生长程度可被划分为「幼蛰虫」与「次蛰虫」。",
         "Stats": {
             "HP": 2.5,
             "ATK": 18.0,
@@ -38581,8 +38449,8 @@ var _monster_2 = {
     "802202003": {
         "_id": 802202003,
         "Key": "Monster_SW_Minion01_01_Config",
-        "Name": "Lesser Sting",
-        "Desc": "The youngling of a True Sting. Based on their growth stage, young True Stings can be further divided into Juvenile Stings and Lesser Stings.",
+        "Name": "次蛰虫",
+        "Desc": "真蛰虫幼体；「真蛰虫」幼体依据生长程度可被划分为「幼蛰虫」与「次蛰虫」。",
         "Stats": {
             "HP": 0.5,
             "ATK": 18.0,
@@ -38624,8 +38492,8 @@ var _monster_2 = {
     "802401101": {
         "_id": 802401101,
         "Key": "Monster_SW_Boss_00_Normal_Config",
-        "Name": "Swarm: True Sting",
-        "Desc": "Mature True Sting. Sir Duroy, a member of the Intelligentsia Guild, explored the starry seas and authored the thirty-volume of the <i>Chronicles of Interdimensional Insects</i>. The book provides detailed records of over a dozen confirmed species of lepisma and countless subspecies spanning across the stars.",
+        "Name": "虫群•真蛰虫",
+        "Desc": "成熟体的真蛰虫；博识学会的杜卢伊爵士遨游星海，曾写下三十卷《诸界异虫札记》。书中详实记载了迄今为止被确认的十几种蠹虫种类，以及星系间数之不尽的亚种。",
         "Stats": {
             "HP": 18.0,
             "ATK": 18.0,
@@ -38673,8 +38541,8 @@ var _monster_2 = {
     "802401102": {
         "_id": 802401102,
         "Key": "Monster_SW_Boss_00_Normal_Config",
-        "Name": "Swarm: True Sting",
-        "Desc": "Mature True Sting. Sir Duroy, a member of the Intelligentsia Guild, explored the starry seas and authored the thirty-volume of the <i>Chronicles of Interdimensional Insects</i>. The book provides detailed records of over a dozen confirmed species of lepisma and countless subspecies spanning across the stars.",
+        "Name": "虫群•真蛰虫",
+        "Desc": "成熟体的真蛰虫；博识学会的杜卢伊爵士遨游星海，曾写下三十卷《诸界异虫札记》。书中详实记载了迄今为止被确认的十几种蠹虫种类，以及星系间数之不尽的亚种。",
         "Stats": {
             "HP": 18.0,
             "ATK": 18.0,
@@ -38722,8 +38590,8 @@ var _monster_2 = {
     "802501001": {
         "_id": 802501001,
         "Key": "Monster_SW_Boss_01_Config",
-        "Name": "Starcrusher Swarm King: Skaracabaz (Synthetic)",
-        "Desc": "The replica of the Emanator of Propagation cultivated by Ruan Mei, briefly manifesting in the world in an incomplete form. Its original form is a giant lepisma that inherited the mandibles of the Imperator Insectorum. It can collect in its mouthparts the death ray that fragmented celestial bodies, and make shattered stars incubators for procreating offspring. It was once one of the nightmares across multiple worlds during the Swarm Disaster.",
+        "Name": "碎星王虫•斯喀拉卡巴兹（拟造）",
+        "Desc": "阮•梅培育的「繁育」令使复制体，以残缺的姿态短暂现世。原型为继承虫皇之颚的巨蠹，能以口器凝聚裂解天体的死光，将破碎的群星作为诞育子嗣的温床，曾是寰宇蝗灾中的诸界噩梦之一。",
         "Stats": {
             "HP": 18.0,
             "ATK": 16.363619999999997,
@@ -38767,8 +38635,8 @@ var _monster_2 = {
     "803201001": {
         "_id": 803201001,
         "Key": "Monster_W1_Soldier02_01_Config",
-        "Name": "Grunt: Field Personnel",
-        "Desc": "An Interastral Peace Corporation grunt worker whose job mainly deals with shady \"business oversights.\" With a meager salary, the only lodging they can afford is a shared room on one of the IPC's enterprise ships.",
+        "Name": "基层员工•外勤",
+        "Desc": "「星际和平公司」的基层员工，主要负责处理上不得台面的「业务疏漏」。工资不高，只能在公司旗下的企业舰上合租房间。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -38805,8 +38673,8 @@ var _monster_2 = {
     "803201002": {
         "_id": 803201002,
         "Key": "Monster_W1_Soldier02_01_Config",
-        "Name": "Grunt: Field Personnel",
-        "Desc": "An Interastral Peace Corporation grunt worker whose job mainly deals with shady \"business oversights.\" With a meager salary, the only lodging they can afford is a shared room on one of the IPC's enterprise ships.",
+        "Name": "基层员工•外勤",
+        "Desc": "「星际和平公司」的基层员工，主要负责处理上不得台面的「业务疏漏」。工资不高，只能在公司旗下的企业舰上合租房间。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -38843,8 +38711,8 @@ var _monster_2 = {
     "803201003": {
         "_id": 803201003,
         "Key": "Monster_W1_Soldier02_01_Config",
-        "Name": "Grunt: Field Personnel (Illusion)",
-        "Desc": "An Interastral Peace Corporation grunt worker whose job mainly deals with shady \"business oversights.\" With a meager salary, the only lodging they can afford is a shared room on one of the IPC's enterprise ships. The version appearing here is a phantom simulated from your memories.",
+        "Name": "基层员工•外勤（幻象）",
+        "Desc": "「星际和平公司」的基层员工，主要负责处理上不得台面的「业务疏漏」。工资不高，只能在公司旗下的企业舰上合租房间。出现于此的是基于你的记忆模拟出的幻影。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -38882,8 +38750,8 @@ var _monster_2 = {
     "803201004": {
         "_id": 803201004,
         "Key": "Monster_W1_Soldier02_01_Config",
-        "Name": "Grunt: Field Personnel (Illusion)",
-        "Desc": "An Interastral Peace Corporation grunt worker whose job mainly deals with shady \"business oversights.\" With a meager salary, the only lodging they can afford is a shared room on one of the IPC's enterprise ships. The version appearing here is a phantom simulated from your memories.",
+        "Name": "基层员工•外勤（幻象）",
+        "Desc": "「星际和平公司」的基层员工，主要负责处理上不得台面的「业务疏漏」。工资不高，只能在公司旗下的企业舰上合租房间。出现于此的是基于你的记忆模拟出的幻影。",
         "Stats": {
             "HP": 0.7,
             "ATK": 18.0,
@@ -38921,8 +38789,8 @@ var _monster_2 = {
     "803201005": {
         "_id": 803201005,
         "Key": "Monster_W1_Soldier02_01_Config",
-        "Name": "Grunt: Field Personnel",
-        "Desc": "An Interastral Peace Corporation grunt worker whose job mainly deals with shady \"business oversights.\" With a meager salary, the only lodging they can afford is a shared room on one of the IPC's enterprise ships.",
+        "Name": "基层员工•外勤",
+        "Desc": "「星际和平公司」的基层员工，主要负责处理上不得台面的「业务疏漏」。工资不高，只能在公司旗下的企业舰上合租房间。",
         "Stats": {
             "HP": 2.0,
             "ATK": 14.99994,
@@ -38963,8 +38831,8 @@ var _monster_2 = {
     "803201006": {
         "_id": 803201006,
         "Key": "Monster_W1_Soldier02_01_Config",
-        "Name": "Grunt: Field Personnel",
-        "Desc": "An Interastral Peace Corporation grunt worker whose job mainly deals with shady \"business oversights.\" With a meager salary, the only lodging they can afford is a shared room on one of the IPC's enterprise ships.",
+        "Name": "基层员工•外勤",
+        "Desc": "「星际和平公司」的基层员工，主要负责处理上不得台面的「业务疏漏」。工资不高，只能在公司旗下的企业舰上合租房间。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -39001,8 +38869,8 @@ var _monster_2 = {
     "803201007": {
         "_id": 803201007,
         "Key": "Monster_W1_Soldier02_01_Config",
-        "Name": "Grunt: Field Personnel",
-        "Desc": "An Interastral Peace Corporation grunt worker whose job mainly deals with shady \"business oversights.\" With a meager salary, the only lodging they can afford is a shared room on one of the IPC's enterprise ships.",
+        "Name": "基层员工•外勤",
+        "Desc": "「星际和平公司」的基层员工，主要负责处理上不得台面的「业务疏漏」。工资不高，只能在公司旗下的企业舰上合租房间。",
         "Stats": {
             "HP": 1.6,
             "ATK": 18.0,
@@ -39039,8 +38907,8 @@ var _monster_2 = {
     "803202001": {
         "_id": 803202001,
         "Key": "Monster_W1_Soldier01_04_Config",
-        "Name": "Grunt: Security Personnel",
-        "Desc": "An Interastral Peace Corporation grunt worker whose job mainly involves maintaining order in locations ruled by the IPC. With a meager salary, the only lodging they can afford is a shared room on one of the IPC's enterprise ships.",
+        "Name": "基层员工•安保",
+        "Desc": "「星际和平公司」的基层员工，主要负责维持公司管辖地区的治安秩序。工资不高，只能在公司旗下的企业舰上合租房间。",
         "Stats": {
             "HP": 2.2,
             "ATK": 18.0,
@@ -39077,8 +38945,8 @@ var _monster_2 = {
     "803202002": {
         "_id": 803202002,
         "Key": "Monster_W1_Soldier01_04_Config",
-        "Name": "Grunt: Security Personnel",
-        "Desc": "An Interastral Peace Corporation grunt worker whose job mainly involves maintaining order in locations ruled by the IPC. With a meager salary, the only lodging they can afford is a shared room on one of the IPC's enterprise ships.",
+        "Name": "基层员工•安保",
+        "Desc": "「星际和平公司」的基层员工，主要负责维持公司管辖地区的治安秩序。工资不高，只能在公司旗下的企业舰上合租房间。",
         "Stats": {
             "HP": 2.2,
             "ATK": 18.0,
@@ -39115,8 +38983,8 @@ var _monster_2 = {
     "803202003": {
         "_id": 803202003,
         "Key": "Monster_W1_Soldier01_04_Config",
-        "Name": "Grunt: Security Personnel (Illusion)",
-        "Desc": "An Interastral Peace Corporation grunt worker whose job mainly involves maintaining order in locations ruled by the IPC. With a meager salary, the only lodging they can afford is a shared room on one of the IPC's enterprise ships. The version appearing here is a phantom simulated from your memories.",
+        "Name": "基层员工•安保（幻象）",
+        "Desc": "「星际和平公司」的基层员工，主要负责维持公司管辖地区的治安秩序。工资不高，只能在公司旗下的企业舰上合租房间。出现于此的是基于你的记忆模拟出的幻影。",
         "Stats": {
             "HP": 2.2,
             "ATK": 18.0,
@@ -39154,8 +39022,8 @@ var _monster_2 = {
     "803202004": {
         "_id": 803202004,
         "Key": "Monster_W1_Soldier01_04_Config",
-        "Name": "Grunt: Security Personnel",
-        "Desc": "An Interastral Peace Corporation grunt worker whose job mainly involves maintaining order in locations ruled by the IPC. With a meager salary, the only lodging they can afford is a shared room on one of the IPC's enterprise ships.",
+        "Name": "基层员工•安保",
+        "Desc": "「星际和平公司」的基层员工，主要负责维持公司管辖地区的治安秩序。工资不高，只能在公司旗下的企业舰上合租房间。",
         "Stats": {
             "HP": 0.8,
             "ATK": 18.0,
@@ -39192,8 +39060,8 @@ var _monster_2 = {
     "803202005": {
         "_id": 803202005,
         "Key": "Monster_W1_Soldier01_04_Config",
-        "Name": "Grunt: Security Personnel",
-        "Desc": "An Interastral Peace Corporation grunt worker whose job mainly involves maintaining order in locations ruled by the IPC. With a meager salary, the only lodging they can afford is a shared room on one of the IPC's enterprise ships.",
+        "Name": "基层员工•安保",
+        "Desc": "「星际和平公司」的基层员工，主要负责维持公司管辖地区的治安秩序。工资不高，只能在公司旗下的企业舰上合租房间。",
         "Stats": {
             "HP": 2.0,
             "ATK": 14.99994,
@@ -39233,8 +39101,8 @@ var _monster_2 = {
     "803202006": {
         "_id": 803202006,
         "Key": "Monster_W1_Soldier01_04_Config",
-        "Name": "Grunt: Security Personnel",
-        "Desc": "An Interastral Peace Corporation grunt worker whose job mainly involves maintaining order in locations ruled by the IPC. With a meager salary, the only lodging they can afford is a shared room on one of the IPC's enterprise ships.",
+        "Name": "基层员工•安保",
+        "Desc": "「星际和平公司」的基层员工，主要负责维持公司管辖地区的治安秩序。工资不高，只能在公司旗下的企业舰上合租房间。",
         "Stats": {
             "HP": 2.2,
             "ATK": 18.0,
@@ -39271,8 +39139,8 @@ var _monster_2 = {
     "803202007": {
         "_id": 803202007,
         "Key": "Monster_W1_Soldier01_04_Config",
-        "Name": "Grunt: Security Personnel",
-        "Desc": "An Interastral Peace Corporation grunt worker whose job mainly involves maintaining order in locations ruled by the IPC. With a meager salary, the only lodging they can afford is a shared room on one of the IPC's enterprise ships.",
+        "Name": "基层员工•安保",
+        "Desc": "「星际和平公司」的基层员工，主要负责维持公司管辖地区的治安秩序。工资不高，只能在公司旗下的企业舰上合租房间。",
         "Stats": {
             "HP": 2.2,
             "ATK": 18.0,
@@ -39312,8 +39180,8 @@ var _monster_2 = {
     "803301001": {
         "_id": 803301001,
         "Key": "Monster_W1_Mecha03_02_Config",
-        "Name": "Senior Staff: Team Leader",
-        "Desc": "An Interastral Peace Corporation senior staff member with a minimal rank of project team leader. The mech they drive belongs to the IPC. If damaged, its repair fees have to be paid out-of-pocket. With a half-decent salary, they can at least afford to rent a one-bedroom apartment on one of the IPC's enterprise ships.",
+        "Name": "资深员工•组长",
+        "Desc": "「星际和平公司」的资深员工，级别至少是项目组的小组长。驾驶的机甲属于公有资产，一旦损坏需要自费赔偿。工资尚可，足够在公司旗下的企业舰上租下一室一厅的单间。",
         "Stats": {
             "HP": 14.0,
             "ATK": 18.0,
@@ -39354,8 +39222,8 @@ var _monster_2 = {
     "803301002": {
         "_id": 803301002,
         "Key": "Monster_W1_Mecha03_02_Config",
-        "Name": "Senior Staff: Team Leader (Illusion)",
-        "Desc": "An Interastral Peace Corporation senior staff member with a minimal rank of project team leader. The mech they drive belongs to the IPC. If damaged, its repair fees have to be paid out-of-pocket. With a half-decent salary, they can at least afford to rent a one-bedroom apartment on one of the IPC's enterprise ships. The version appearing here is a phantom simulated from your memories.",
+        "Name": "资深员工•组长（幻象）",
+        "Desc": "「星际和平公司」的资深员工，级别至少是项目组的小组长。驾驶的机甲属于公有资产，一旦损坏需要自费赔偿。工资尚可，足够在公司旗下的企业舰上租下一室一厅的单间。出现于此的是基于你的记忆模拟出的幻影。",
         "Stats": {
             "HP": 6.0,
             "ATK": 18.0,
@@ -39400,8 +39268,8 @@ var _monster_2 = {
     "803301003": {
         "_id": 803301003,
         "Key": "Monster_W1_Mecha03_02_Config",
-        "Name": "Senior Staff: Team Leader",
-        "Desc": "An Interastral Peace Corporation senior staff member with a minimal rank of project team leader. The mech they drive belongs to the IPC. If damaged, its repair fees have to be paid out-of-pocket. With a half-decent salary, they can at least afford to rent a one-bedroom apartment on one of the IPC's enterprise ships.",
+        "Name": "资深员工•组长",
+        "Desc": "「星际和平公司」的资深员工，级别至少是项目组的小组长。驾驶的机甲属于公有资产，一旦损坏需要自费赔偿。工资尚可，足够在公司旗下的企业舰上租下一室一厅的单间。",
         "Stats": {
             "HP": 20.0,
             "ATK": 18.0,
@@ -39445,8 +39313,8 @@ var _monster_2 = {
     "803301004": {
         "_id": 803301004,
         "Key": "Monster_W1_Mecha03_02_Config",
-        "Name": "Senior Staff: Team Leader",
-        "Desc": "An Interastral Peace Corporation senior staff member with a minimal rank of project team leader. The mech they drive belongs to the IPC. If damaged, its repair fees have to be paid out-of-pocket. With a half-decent salary, they can at least afford to rent a one-bedroom apartment on one of the IPC's enterprise ships.",
+        "Name": "资深员工•组长",
+        "Desc": "「星际和平公司」的资深员工，级别至少是项目组的小组长。驾驶的机甲属于公有资产，一旦损坏需要自费赔偿。工资尚可，足够在公司旗下的企业舰上租下一室一厅的单间。",
         "Stats": {
             "HP": 7.5,
             "ATK": 14.99994,
@@ -39491,8 +39359,8 @@ var _monster_2 = {
     "803301005": {
         "_id": 803301005,
         "Key": "Monster_W1_Mecha03_02_Config",
-        "Name": "Senior Staff: Team Leader",
-        "Desc": "An Interastral Peace Corporation senior staff member with a minimal rank of project team leader. The mech they drive belongs to the IPC. If damaged, its repair fees have to be paid out-of-pocket. With a half-decent salary, they can at least afford to rent a one-bedroom apartment on one of the IPC's enterprise ships.",
+        "Name": "资深员工•组长",
+        "Desc": "「星际和平公司」的资深员工，级别至少是项目组的小组长。驾驶的机甲属于公有资产，一旦损坏需要自费赔偿。工资尚可，足够在公司旗下的企业舰上租下一室一厅的单间。",
         "Stats": {
             "HP": 8.0,
             "ATK": 18.0,
@@ -39533,8 +39401,8 @@ var _monster_2 = {
     "803301006": {
         "_id": 803301006,
         "Key": "Monster_W1_Mecha03_02_Config",
-        "Name": "Senior Staff: Team Leader",
-        "Desc": "An Interastral Peace Corporation senior staff member with a minimal rank of project team leader. The mech they drive belongs to the IPC. If damaged, its repair fees have to be paid out-of-pocket. With a half-decent salary, they can at least afford to rent a one-bedroom apartment on one of the IPC's enterprise ships.",
+        "Name": "资深员工•组长",
+        "Desc": "「星际和平公司」的资深员工，级别至少是项目组的小组长。驾驶的机甲属于公有资产，一旦损坏需要自费赔偿。工资尚可，足够在公司旗下的企业舰上租下一室一厅的单间。",
         "Stats": {
             "HP": 16.0,
             "ATK": 18.0,
@@ -39578,8 +39446,8 @@ var _monster_2 = {
     "803301101": {
         "_id": 803301101,
         "Key": "Monster_W1_Mecha03_02_Config_RLElite",
-        "Name": "Senior Staff: Team Leader (Bug)",
-        "Desc": "A false projection produced by compromised codes. The original reference entity is an Interastral Peace Corporation senior staff member with a minimal rank of project team leader. The mech they drive belongs to the IPC. If damaged, its repair fees have to be paid out-of-pocket. With a half-decent salary, they can at least afford to rent a one-bedroom apartment on one of the IPC's enterprise ships.",
+        "Name": "资深员工•组长（错误）",
+        "Desc": "代码受到影响后的错误投影。参照本体为「星际和平公司」的资深员工，级别至少是项目组的小组长。驾驶的机甲属于公有资产，一旦损坏需要自费赔偿。工资尚可，足够在公司旗下的企业舰上租下一室一厅的单间。",
         "Stats": {
             "HP": 19.0,
             "ATK": 18.0,
@@ -39624,8 +39492,8 @@ var _monster_2 = {
     "803301202": {
         "_id": 803301202,
         "Key": "Monster_W1_Mecha03_IF_02_Config",
-        "Name": "Senior Staff: Team Leader (Illusion)",
-        "Desc": "An Interastral Peace Corporation senior staff member with a minimal rank of project team leader. The mech they drive belongs to the IPC. If damaged, its repair fees have to be paid out-of-pocket. With a half-decent salary, they can at least afford to rent a one-bedroom apartment on one of the IPC's enterprise ships. The version appearing here is a phantom simulated from your memories.",
+        "Name": "资深员工•组长（幻象）",
+        "Desc": "「星际和平公司」的资深员工，级别至少是项目组的小组长。驾驶的机甲属于公有资产，一旦损坏需要自费赔偿。工资尚可，足够在公司旗下的企业舰上租下一室一厅的单间。出现于此的是基于你的记忆模拟出的幻影。",
         "Stats": {
             "HP": 14.0,
             "ATK": 18.0,
@@ -39667,8 +39535,8 @@ var _monster_2 = {
     "803401001": {
         "_id": 803401001,
         "Key": "Monster_W3_Aventurine_00_Config",
-        "Name": "Ten Stonehearts: Aventurine of Stratagems",
-        "Desc": "A senior manager in the IPC Strategic Investment Department and one of the Ten Stonehearts. Using his Cornerstone, he obtained a share of the authority of an Emanator of Preservation. He throws his own body into the game as a die, ready to face death in order to walk away alive.",
+        "Name": "「石心十人」诡弈砂金",
+        "Desc": "星际和平公司「战略投资部」的高级干部，「石心十人」之一。借由基石分得「存护」令使的权能，以身作骰，置之死地而后生。",
         "Stats": {
             "HP": 36.0,
             "ATK": 18.0,
@@ -39711,8 +39579,8 @@ var _monster_2 = {
     "803401002": {
         "_id": 803401002,
         "Key": "Monster_W3_Aventurine_00_Config",
-        "Name": "Ten Stonehearts: Aventurine of Stratagems",
-        "Desc": "A senior manager in the IPC Strategic Investment Department and one of the Ten Stonehearts. Using his Cornerstone, he obtained a share of the authority of an Emanator of Preservation. He throws his own body into the game as a die, ready to face death in order to walk away alive.",
+        "Name": "「石心十人」诡弈砂金",
+        "Desc": "星际和平公司「战略投资部」的高级干部，「石心十人」之一。借由基石分得「存护」令使的权能，以身作骰，置之死地而后生。",
         "Stats": {
             "HP": 25.0,
             "ATK": 18.0,
@@ -39759,8 +39627,8 @@ var _monster_2 = {
     "803401003": {
         "_id": 803401003,
         "Key": "Monster_W3_Aventurine_00_Config",
-        "Name": "Ten Stonehearts: Aventurine of Stratagems",
-        "Desc": "A senior manager in the IPC Strategic Investment Department and one of the Ten Stonehearts. Using his Cornerstone, he obtained a share of the authority of an Emanator of Preservation. He throws his own body into the game as a die, ready to face death in order to walk away alive.",
+        "Name": "「石心十人」诡弈砂金",
+        "Desc": "星际和平公司「战略投资部」的高级干部，「石心十人」之一。借由基石分得「存护」令使的权能，以身作骰，置之死地而后生。",
         "Stats": {
             "HP": 75.0,
             "ATK": 18.0,

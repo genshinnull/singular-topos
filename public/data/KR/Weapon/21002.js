@@ -1,7 +1,7 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "21002": "<i>\"So happy I got to see Pom-Pom in new clothes today! I like it~\"<br>\"Today's my birthday! I'm still as cute as ever.\"<br>\"Today, I finally finally finally have a junior! Isn't that right, Trailblazer?\"</i><br><br>We click the shutter many times without thinking.<br>Do we do that to capture the happiness at that moment?<br>Or to capture ourselves at that moment?"
+    "21002": "<i>\"So happy I got to see Pom-Pom in new clothes today! I like it~\"<br>\"Today's my birthday! I'm still as cute as ever.\"<br>\"Today, I finally finally finally have a junior! Isn't that right, {NICKNAME}?\"</i><br><br>We click the shutter many times without thinking.<br>Do we do that to capture the happiness at that moment?<br>Or to capture ourselves at that moment?"
 }
 
 var _weaponskill_ = {

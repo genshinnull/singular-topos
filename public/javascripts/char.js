@@ -338,7 +338,7 @@ $(function () {
     function renderCL(v) {
         $('.cl_data').empty()
         var vn = cl_vers[v]
-        var vo = cl_vers[v - 1]
+        var vo = cl_vers[v - 1] ? cl_vers[v - 1] : "v1"
         _diff_avatar.forEach(function (i, j) {
             var tname = _avatar[_search_avatar[i]].Name
             var tcolor = _avatar[_search_avatar[i]].Element
