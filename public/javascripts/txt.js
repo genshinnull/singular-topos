@@ -203,6 +203,14 @@ var txt = {
         "CH": "每轮输出（群攻）：",
         "EN": "DPC (AoE): "
     },
+    "DPC_S_A": {
+        "CH": "总血量（单体）：",
+        "EN": "Total HP (Single): "
+    },
+    "DPC_M_A": {
+        "CH": "总血量（群攻）：",
+        "EN": "Total HP (AoE): "
+    },
     "Cycle": {
         "CH": "总轮数：",
         "EN": "Total Cycles: "
@@ -274,6 +282,12 @@ var txt = {
     "Chart_Title_": {
         "CH": "第#层总血量演化",
         "EN": "Floor # Total HP Trend"
+    },
+    "Choose_One": {
+        "CH": "选择一个祝福",
+        "EN": "Choose 1 blessing",
+        "JP": "Choose 1 blessing",
+        "KR": "Choose 1 blessing",
     },
     "Chart_Subtitle": {
         "CH": "玉衡杯数据库 homdgcat.wiki",
@@ -477,8 +491,8 @@ var txt = {
     "N_A": {
         "CH": "末日幻影",
         "EN": "Apocalyptic Shadow",
-        "JP": "",
-        "KR": ""
+        "JP": "Apocalyptic Shadow",
+        "KR": "Apocalyptic Shadow"
     },
 }
 
