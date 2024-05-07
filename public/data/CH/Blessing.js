@@ -4,7 +4,7 @@ var _blessing = [
     {
         "_id": 612030,
         "Path": 120,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueKnight01.png",
         "Name": "神性构筑 • 谐振传递",
         "Desc": [
@@ -22,7 +22,7 @@ var _blessing = [
     {
         "_id": 612031,
         "Path": 120,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueKnight01.png",
         "Name": "神性构筑 • 超静定场",
         "Desc": [
@@ -40,7 +40,7 @@ var _blessing = [
     {
         "_id": 612032,
         "Path": 120,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueKnight02.png",
         "Name": "神性构筑 • 宏观偏析",
         "Desc": [
@@ -56,7 +56,7 @@ var _blessing = [
     {
         "_id": 612040,
         "Path": 120,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueKnight01.png",
         "Name": "星间构筑 • 切变结构",
         "Desc": [
@@ -74,7 +74,7 @@ var _blessing = [
     {
         "_id": 612041,
         "Path": 120,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueKnight01.png",
         "Name": "星间构筑 • 迸裂晶格",
         "Desc": [
@@ -92,7 +92,7 @@ var _blessing = [
     {
         "_id": 612042,
         "Path": 120,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueKnight01.png",
         "Name": "星间构筑 • 固溶强化",
         "Desc": [
@@ -110,7 +110,7 @@ var _blessing = [
     {
         "_id": 612043,
         "Path": 120,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueKnight01.png",
         "Name": "星间构筑 • 安全载荷",
         "Desc": [
@@ -126,7 +126,7 @@ var _blessing = [
     {
         "_id": 612044,
         "Path": 120,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueKnight02.png",
         "Name": "星间构筑 • 回馈庇护",
         "Desc": [
@@ -142,7 +142,7 @@ var _blessing = [
     {
         "_id": 612045,
         "Path": 120,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueKnight02.png",
         "Name": "星间构筑 • 四棱锥体",
         "Desc": [
@@ -158,7 +158,7 @@ var _blessing = [
     {
         "_id": 612046,
         "Path": 120,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueKnight02.png",
         "Name": "星间构筑 • 亚共晶体",
         "Desc": [
@@ -174,7 +174,7 @@ var _blessing = [
     {
         "_id": 612050,
         "Path": 120,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
         "Name": "构筑 • 聚塑",
         "Desc": [
@@ -190,7 +190,7 @@ var _blessing = [
     {
         "_id": 612051,
         "Path": 120,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
         "Name": "构筑 • 哨戒",
         "Desc": [
@@ -206,7 +206,7 @@ var _blessing = [
     {
         "_id": 612052,
         "Path": 120,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
         "Name": "构筑 • 弥合",
         "Desc": [
@@ -222,7 +222,7 @@ var _blessing = [
     {
         "_id": 612053,
         "Path": 120,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
         "Name": "构筑 • 补偿",
         "Desc": [
@@ -238,7 +238,7 @@ var _blessing = [
     {
         "_id": 612054,
         "Path": 120,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
         "Name": "构筑 • 坚定",
         "Desc": [
@@ -254,7 +254,7 @@ var _blessing = [
     {
         "_id": 612055,
         "Path": 120,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
         "Name": "构筑 • 回转",
         "Desc": [
@@ -270,7 +270,7 @@ var _blessing = [
     {
         "_id": 612056,
         "Path": 120,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueKnight01.png",
         "Name": "构筑 • 迸发",
         "Desc": [
@@ -286,7 +286,7 @@ var _blessing = [
     {
         "_id": 612057,
         "Path": 120,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueKnight01.png",
         "Name": "构筑 • 专注",
         "Desc": [
@@ -302,7 +302,7 @@ var _blessing = [
     {
         "_id": 612230,
         "Path": 122,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarlock04.png",
         "Name": "感官追奉者的葬礼",
         "Desc": [
@@ -320,7 +320,7 @@ var _blessing = [
     {
         "_id": 612231,
         "Path": 122,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarlock04.png",
         "Name": "被装在套子里的人",
         "Desc": [
@@ -338,7 +338,7 @@ var _blessing = [
     {
         "_id": 612232,
         "Path": 122,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarlock04.png",
         "Name": "为何一切尚未消失",
         "Desc": [
@@ -354,7 +354,7 @@ var _blessing = [
     {
         "_id": 612240,
         "Path": 122,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarlock05.png",
         "Name": "开端与终结",
         "Desc": [
@@ -372,7 +372,7 @@ var _blessing = [
     {
         "_id": 612241,
         "Path": 122,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarlock05.png",
         "Name": "自欺咖啡馆",
         "Desc": [
@@ -390,7 +390,7 @@ var _blessing = [
     {
         "_id": 612242,
         "Path": 122,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarlock04.png",
         "Name": "旷野的呼告",
         "Desc": [
@@ -408,7 +408,7 @@ var _blessing = [
     {
         "_id": 612243,
         "Path": 122,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarlock03.png",
         "Name": "火堆外的夜",
         "Desc": [
@@ -424,7 +424,7 @@ var _blessing = [
     {
         "_id": 612244,
         "Path": 122,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarlock05.png",
         "Name": "他人即地狱",
         "Desc": [
@@ -440,7 +440,7 @@ var _blessing = [
     {
         "_id": 612245,
         "Path": 122,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarlock04.png",
         "Name": "存在的黄昏",
         "Desc": [
@@ -456,7 +456,7 @@ var _blessing = [
     {
         "_id": 612246,
         "Path": 122,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarlock04.png",
         "Name": "无根据颂歌",
         "Desc": [
@@ -472,7 +472,7 @@ var _blessing = [
     {
         "_id": 612250,
         "Path": 122,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarlock01.png",
         "Name": "漠视主义",
         "Desc": [
@@ -488,7 +488,7 @@ var _blessing = [
     {
         "_id": 612251,
         "Path": 122,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarlock03.png",
         "Name": "意义质询",
         "Desc": [
@@ -504,7 +504,7 @@ var _blessing = [
     {
         "_id": 612252,
         "Path": 122,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarlock04.png",
         "Name": "盲目视界",
         "Desc": [
@@ -520,7 +520,7 @@ var _blessing = [
     {
         "_id": 612253,
         "Path": 122,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarlock04.png",
         "Name": "悲剧讲座",
         "Desc": [
@@ -536,7 +536,7 @@ var _blessing = [
     {
         "_id": 612254,
         "Path": 122,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarlock04.png",
         "Name": "知觉迷墙",
         "Desc": [
@@ -552,7 +552,7 @@ var _blessing = [
     {
         "_id": 612255,
         "Path": 122,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarlock04.png",
         "Name": "情绪舍离",
         "Desc": [
@@ -568,7 +568,7 @@ var _blessing = [
     {
         "_id": 612256,
         "Path": 122,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarlock02.png",
         "Name": "虚妄供品",
         "Desc": [
@@ -584,7 +584,7 @@ var _blessing = [
     {
         "_id": 612257,
         "Path": 122,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarlock03.png",
         "Name": "日出之前",
         "Desc": [
@@ -600,7 +600,7 @@ var _blessing = [
     {
         "_id": 612330,
         "Path": 123,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePirest01.png",
         "Name": "葳蕤繁祉，延彼遐龄",
         "Desc": [
@@ -618,7 +618,7 @@ var _blessing = [
     {
         "_id": 612331,
         "Path": 123,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePirest01.png",
         "Name": "若罪若福，施诸愿印",
         "Desc": [
@@ -636,7 +636,7 @@ var _blessing = [
     {
         "_id": 612332,
         "Path": 123,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePirest02.png",
         "Name": "丰饶众生，一法界心",
         "Desc": [
@@ -652,7 +652,7 @@ var _blessing = [
     {
         "_id": 612340,
         "Path": 123,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePirest02.png",
         "Name": "灭罪累生善",
         "Desc": [
@@ -670,7 +670,7 @@ var _blessing = [
     {
         "_id": 612341,
         "Path": 123,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePirest05.png",
         "Name": "天人不动众",
         "Desc": [
@@ -688,7 +688,7 @@ var _blessing = [
     {
         "_id": 612342,
         "Path": 123,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePirest02.png",
         "Name": "慧海度慈航",
         "Desc": [
@@ -706,7 +706,7 @@ var _blessing = [
     {
         "_id": 612343,
         "Path": 123,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePirest01.png",
         "Name": "宝光烛日月",
         "Desc": [
@@ -722,7 +722,7 @@ var _blessing = [
     {
         "_id": 612344,
         "Path": 123,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePirest01.png",
         "Name": "厌离邪秽苦",
         "Desc": [
@@ -738,7 +738,7 @@ var _blessing = [
     {
         "_id": 612345,
         "Path": 123,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePirest02.png",
         "Name": "明澈琉璃身",
         "Desc": [
@@ -754,7 +754,7 @@ var _blessing = [
     {
         "_id": 612346,
         "Path": 123,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePirest02.png",
         "Name": "大愿般若船",
         "Desc": [
@@ -770,7 +770,7 @@ var _blessing = [
     {
         "_id": 612350,
         "Path": 123,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
         "Name": "法雨",
         "Desc": [
@@ -786,7 +786,7 @@ var _blessing = [
     {
         "_id": 612351,
         "Path": 123,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
         "Name": "甘露",
         "Desc": [
@@ -802,7 +802,7 @@ var _blessing = [
     {
         "_id": 612352,
         "Path": 123,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
         "Name": "延寿",
         "Desc": [
@@ -818,7 +818,7 @@ var _blessing = [
     {
         "_id": 612353,
         "Path": 123,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
         "Name": "愿印",
         "Desc": [
@@ -834,7 +834,7 @@ var _blessing = [
     {
         "_id": 612354,
         "Path": 123,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
         "Name": "禳灾",
         "Desc": [
@@ -850,7 +850,7 @@ var _blessing = [
     {
         "_id": 612355,
         "Path": 123,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
         "Name": "回生",
         "Desc": [
@@ -866,7 +866,7 @@ var _blessing = [
     {
         "_id": 612356,
         "Path": 123,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePirest03.png",
         "Name": "胜军",
         "Desc": [
@@ -882,7 +882,7 @@ var _blessing = [
     {
         "_id": 612357,
         "Path": 123,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePirest03.png",
         "Name": "加持",
         "Desc": [
@@ -898,7 +898,7 @@ var _blessing = [
     {
         "_id": 612430,
         "Path": 124,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueRogue03.png",
         "Name": "帝星君临制穹桑",
         "Desc": [
@@ -916,7 +916,7 @@ var _blessing = [
     {
         "_id": 612431,
         "Path": 124,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueRogue03.png",
         "Name": "帝车超光所向捷",
         "Desc": [
@@ -934,7 +934,7 @@ var _blessing = [
     {
         "_id": 612432,
         "Path": 124,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueRogue03.png",
         "Name": "帝弓断空彻太清",
         "Desc": [
@@ -950,7 +950,7 @@ var _blessing = [
     {
         "_id": 612440,
         "Path": 124,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueRogue03.png",
         "Name": "天舟缴夙敌",
         "Desc": [
@@ -968,7 +968,7 @@ var _blessing = [
     {
         "_id": 612441,
         "Path": 124,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueRogue02.png",
         "Name": "白矢决射御",
         "Desc": [
@@ -986,7 +986,7 @@ var _blessing = [
     {
         "_id": 612442,
         "Path": 124,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueRogue05.png",
         "Name": "序师执迟彝",
         "Desc": [
@@ -1004,7 +1004,7 @@ var _blessing = [
     {
         "_id": 612443,
         "Path": 124,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueRogue01.png",
         "Name": "流岚追孽物",
         "Desc": [
@@ -1020,7 +1020,7 @@ var _blessing = [
     {
         "_id": 612444,
         "Path": 124,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueRogue03.png",
         "Name": "景星助狩月",
         "Desc": [
@@ -1036,7 +1036,7 @@ var _blessing = [
     {
         "_id": 612445,
         "Path": 124,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueRogue03.png",
         "Name": "云镝逐步离",
         "Desc": [
@@ -1052,7 +1052,7 @@ var _blessing = [
     {
         "_id": 612446,
         "Path": 124,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueRogue02.png",
         "Name": "飞虹诛凿齿",
         "Desc": [
@@ -1068,7 +1068,7 @@ var _blessing = [
     {
         "_id": 612450,
         "Path": 124,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueRogue03.png",
         "Name": "彤弓素矰",
         "Desc": [
@@ -1084,7 +1084,7 @@ var _blessing = [
     {
         "_id": 612451,
         "Path": 124,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueRogue01.png",
         "Name": "背生击死",
         "Desc": [
@@ -1100,7 +1100,7 @@ var _blessing = [
     {
         "_id": 612452,
         "Path": 124,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueRogue01.png",
         "Name": "背孤击虚",
         "Desc": [
@@ -1116,7 +1116,7 @@ var _blessing = [
     {
         "_id": 612453,
         "Path": 124,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueRogue04.png",
         "Name": "雷车动地",
         "Desc": [
@@ -1132,7 +1132,7 @@ var _blessing = [
     {
         "_id": 612454,
         "Path": 124,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueRogue03.png",
         "Name": "电射牛斗",
         "Desc": [
@@ -1148,7 +1148,7 @@ var _blessing = [
     {
         "_id": 612455,
         "Path": 124,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueRogue03.png",
         "Name": "天棓步危",
         "Desc": [
@@ -1164,7 +1164,7 @@ var _blessing = [
     {
         "_id": 612456,
         "Path": 124,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueRogue03.png",
         "Name": "桑弧蓬矢",
         "Desc": [
@@ -1180,7 +1180,7 @@ var _blessing = [
     {
         "_id": 612457,
         "Path": 124,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueRogue01.png",
         "Name": "乌号綦箭",
         "Desc": [
@@ -1196,7 +1196,7 @@ var _blessing = [
     {
         "_id": 612530,
         "Path": 125,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarrior03.png",
         "Name": "反物质非逆方程",
         "Desc": [
@@ -1214,7 +1214,7 @@ var _blessing = [
     {
         "_id": 612531,
         "Path": 125,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarrior03.png",
         "Name": "寰宇热寂特征数",
         "Desc": [
@@ -1232,7 +1232,7 @@ var _blessing = [
     {
         "_id": 612532,
         "Path": 125,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarrior02.png",
         "Name": "湮灭回归不等式",
         "Desc": [
@@ -1248,7 +1248,7 @@ var _blessing = [
     {
         "_id": 612540,
         "Path": 125,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarrior01.png",
         "Name": "递增性末日",
         "Desc": [
@@ -1266,7 +1266,7 @@ var _blessing = [
     {
         "_id": 612541,
         "Path": 125,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarrior01.png",
         "Name": "灾难性共振",
         "Desc": [
@@ -1284,7 +1284,7 @@ var _blessing = [
     {
         "_id": 612542,
         "Path": 125,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarrior02.png",
         "Name": "预兆性景深",
         "Desc": [
@@ -1302,7 +1302,7 @@ var _blessing = [
     {
         "_id": 612543,
         "Path": 125,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarrior01.png",
         "Name": "毁灭性吸积",
         "Desc": [
@@ -1318,7 +1318,7 @@ var _blessing = [
     {
         "_id": 612544,
         "Path": 125,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarrior01.png",
         "Name": "破坏性耀发",
         "Desc": [
@@ -1334,7 +1334,7 @@ var _blessing = [
     {
         "_id": 612545,
         "Path": 125,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarrior02.png",
         "Name": "戒律性闪变",
         "Desc": [
@@ -1350,7 +1350,7 @@ var _blessing = [
     {
         "_id": 612546,
         "Path": 125,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarrior02.png",
         "Name": "危害性余光",
         "Desc": [
@@ -1366,7 +1366,7 @@ var _blessing = [
     {
         "_id": 612550,
         "Path": 125,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarrior01.png",
         "Name": "原生黑洞",
         "Desc": [
@@ -1382,7 +1382,7 @@ var _blessing = [
     {
         "_id": 612551,
         "Path": 125,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarrior02.png",
         "Name": "回光效应",
         "Desc": [
@@ -1398,7 +1398,7 @@ var _blessing = [
     {
         "_id": 612552,
         "Path": 125,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarrior02.png",
         "Name": "轨道红移",
         "Desc": [
@@ -1414,7 +1414,7 @@ var _blessing = [
     {
         "_id": 612553,
         "Path": 125,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarrior03.png",
         "Name": "不稳定带",
         "Desc": [
@@ -1430,7 +1430,7 @@ var _blessing = [
     {
         "_id": 612554,
         "Path": 125,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarrior02.png",
         "Name": "储备度规",
         "Desc": [
@@ -1446,7 +1446,7 @@ var _blessing = [
     {
         "_id": 612555,
         "Path": 125,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarrior02.png",
         "Name": "哨戒卫星",
         "Desc": [
@@ -1462,7 +1462,7 @@ var _blessing = [
     {
         "_id": 612556,
         "Path": 125,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarrior02.png",
         "Name": "偏振受体",
         "Desc": [
@@ -1478,7 +1478,7 @@ var _blessing = [
     {
         "_id": 612557,
         "Path": 125,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarrior03.png",
         "Name": "永坍缩体",
         "Desc": [
@@ -1494,7 +1494,7 @@ var _blessing = [
     {
         "_id": 612130,
         "Path": 121,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMemory04.png",
         "Name": "完美体验：浮黎",
         "Desc": [
@@ -1512,7 +1512,7 @@ var _blessing = [
     {
         "_id": 612131,
         "Path": 121,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMemory04.png",
         "Name": "完美体验：纯真",
         "Desc": [
@@ -1530,7 +1530,7 @@ var _blessing = [
     {
         "_id": 612132,
         "Path": 121,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMemory04.png",
         "Name": "完美体验：缄默",
         "Desc": [
@@ -1546,7 +1546,7 @@ var _blessing = [
     {
         "_id": 612140,
         "Path": 121,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMemory04.png",
         "Name": "极端体验：怅然若失",
         "Desc": [
@@ -1564,7 +1564,7 @@ var _blessing = [
     {
         "_id": 612141,
         "Path": 121,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMemory04.png",
         "Name": "极端体验：头晕目眩",
         "Desc": [
@@ -1582,7 +1582,7 @@ var _blessing = [
     {
         "_id": 612142,
         "Path": 121,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMemory04.png",
         "Name": "极端体验：麻木不仁",
         "Desc": [
@@ -1600,7 +1600,7 @@ var _blessing = [
     {
         "_id": 612143,
         "Path": 121,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMemory01.png",
         "Name": "极端体验：多愁善感",
         "Desc": [
@@ -1616,7 +1616,7 @@ var _blessing = [
     {
         "_id": 612144,
         "Path": 121,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMemory04.png",
         "Name": "极端体验：沦浃肌髓",
         "Desc": [
@@ -1632,7 +1632,7 @@ var _blessing = [
     {
         "_id": 612145,
         "Path": 121,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMemory05.png",
         "Name": "极端体验：不寒而栗",
         "Desc": [
@@ -1648,7 +1648,7 @@ var _blessing = [
     {
         "_id": 612146,
         "Path": 121,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMemory04.png",
         "Name": "极端体验：特立独行",
         "Desc": [
@@ -1664,7 +1664,7 @@ var _blessing = [
     {
         "_id": 612150,
         "Path": 121,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMemory04.png",
         "Name": "体验：难言的羞耻",
         "Desc": [
@@ -1680,7 +1680,7 @@ var _blessing = [
     {
         "_id": 612151,
         "Path": 121,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMemory03.png",
         "Name": "体验：疏离的煎熬",
         "Desc": [
@@ -1696,7 +1696,7 @@ var _blessing = [
     {
         "_id": 612152,
         "Path": 121,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMemory04.png",
         "Name": "体验：丢失的记忆",
         "Desc": [
@@ -1712,7 +1712,7 @@ var _blessing = [
     {
         "_id": 612153,
         "Path": 121,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMemory01.png",
         "Name": "体验：决绝的痛恨",
         "Desc": [
@@ -1728,7 +1728,7 @@ var _blessing = [
     {
         "_id": 612154,
         "Path": 121,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMemory01.png",
         "Name": "体验：病痛的折磨",
         "Desc": [
@@ -1744,7 +1744,7 @@ var _blessing = [
     {
         "_id": 612155,
         "Path": 121,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMemory04.png",
         "Name": "体验：原初的苦衷",
         "Desc": [
@@ -1760,7 +1760,7 @@ var _blessing = [
     {
         "_id": 612156,
         "Path": 121,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMemory03.png",
         "Name": "体验：攀升的刺激",
         "Desc": [
@@ -1776,7 +1776,7 @@ var _blessing = [
     {
         "_id": 612157,
         "Path": 121,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMemory02.png",
         "Name": "体验：回应的兴奋",
         "Desc": [
@@ -1792,7 +1792,7 @@ var _blessing = [
     {
         "_id": 612630,
         "Path": 126,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueJoy01.png",
         "Name": "《自动口琴 • 茫茫白夜》",
         "Desc": [
@@ -1810,7 +1810,7 @@ var _blessing = [
     {
         "_id": 612631,
         "Path": 126,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueJoy01.png",
         "Name": "《四号屠场 • 众生安眠》",
         "Desc": [
@@ -1828,7 +1828,7 @@ var _blessing = [
     {
         "_id": 612632,
         "Path": 126,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueJoy01.png",
         "Name": "《冠军晚餐 • 猫的摇篮》",
         "Desc": [
@@ -1844,7 +1844,7 @@ var _blessing = [
     {
         "_id": 612640,
         "Path": 126,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueJoy01.png",
         "Name": "《燃烧男子的肖像》",
         "Desc": [
@@ -1862,7 +1862,7 @@ var _blessing = [
     {
         "_id": 612641,
         "Path": 126,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueJoy04.png",
         "Name": "《流吧，你的眼泪》",
         "Desc": [
@@ -1880,7 +1880,7 @@ var _blessing = [
     {
         "_id": 612642,
         "Path": 126,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueJoy04.png",
         "Name": "《砂时镜下的幼园》",
         "Desc": [
@@ -1898,7 +1898,7 @@ var _blessing = [
     {
         "_id": 612643,
         "Path": 126,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueJoy01.png",
         "Name": "《被涂污的信天翁》",
         "Desc": [
@@ -1914,7 +1914,7 @@ var _blessing = [
     {
         "_id": 612644,
         "Path": 126,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueJoy01.png",
         "Name": "《十二猴子与怒汉》",
         "Desc": [
@@ -1930,7 +1930,7 @@ var _blessing = [
     {
         "_id": 612645,
         "Path": 126,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueJoy04.png",
         "Name": "《利尔他引力之虹》",
         "Desc": [
@@ -1946,7 +1946,7 @@ var _blessing = [
     {
         "_id": 612646,
         "Path": 126,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueJoy03.png",
         "Name": "《第二十一条军规》",
         "Desc": [
@@ -1962,7 +1962,7 @@ var _blessing = [
     {
         "_id": 612650,
         "Path": 126,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueJoy01.png",
         "Name": "《操行满分》",
         "Desc": [
@@ -1978,7 +1978,7 @@ var _blessing = [
     {
         "_id": 612651,
         "Path": 126,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueJoy03.png",
         "Name": "《基本有害》",
         "Desc": [
@@ -1994,7 +1994,7 @@ var _blessing = [
     {
         "_id": 612652,
         "Path": 126,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueJoy01.png",
         "Name": "《阴风阵阵》",
         "Desc": [
@@ -2010,7 +2010,7 @@ var _blessing = [
     {
         "_id": 612653,
         "Path": 126,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueJoy01.png",
         "Name": "《灰暗的火》",
         "Desc": [
@@ -2026,7 +2026,7 @@ var _blessing = [
     {
         "_id": 612654,
         "Path": 126,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueJoy03.png",
         "Name": "《回灯塔去》",
         "Desc": [
@@ -2042,7 +2042,7 @@ var _blessing = [
     {
         "_id": 612655,
         "Path": 126,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueJoy02.png",
         "Name": "《奇爱医生》",
         "Desc": [
@@ -2058,7 +2058,7 @@ var _blessing = [
     {
         "_id": 612656,
         "Path": 126,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueJoy02.png",
         "Name": "《铂金时代》",
         "Desc": [
@@ -2074,7 +2074,7 @@ var _blessing = [
     {
         "_id": 612657,
         "Path": 126,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueJoy03.png",
         "Name": "《发条苹果》",
         "Desc": [
@@ -2090,7 +2090,7 @@ var _blessing = [
     {
         "_id": 612020,
         "Path": 120,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/BgPathsKnight.png",
         "Name": "命途回响：「存护」",
         "Desc": [
@@ -2104,7 +2104,7 @@ var _blessing = [
     {
         "_id": 612021,
         "Path": 120,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueKnight01.png",
         "Name": "回响构音：零维强化",
         "Desc": [
@@ -2118,7 +2118,7 @@ var _blessing = [
     {
         "_id": 612022,
         "Path": 120,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueKnight02.png",
         "Name": "回响构音：共晶反应",
         "Desc": [
@@ -2134,7 +2134,7 @@ var _blessing = [
     {
         "_id": 612023,
         "Path": 120,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueKnight05.png",
         "Name": "回响构音：均晶转变",
         "Desc": [
@@ -2148,7 +2148,7 @@ var _blessing = [
     {
         "_id": 612220,
         "Path": 122,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/BgPathsWarlock.png",
         "Name": "命途回响：「虚无」",
         "Desc": [
@@ -2162,7 +2162,7 @@ var _blessing = [
     {
         "_id": 612221,
         "Path": 122,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarlock05.png",
         "Name": "回响构音：怀疑的四重根",
         "Desc": [
@@ -2176,7 +2176,7 @@ var _blessing = [
     {
         "_id": 612222,
         "Path": 122,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarlock04.png",
         "Name": "回响构音：苦难与阳光",
         "Desc": [
@@ -2193,7 +2193,7 @@ var _blessing = [
     {
         "_id": 612223,
         "Path": 122,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarlock05.png",
         "Name": "回响构音：局外人",
         "Desc": [
@@ -2207,7 +2207,7 @@ var _blessing = [
     {
         "_id": 612320,
         "Path": 123,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/BgPathsPirest.png",
         "Name": "命途回响：「丰饶」",
         "Desc": [
@@ -2221,7 +2221,7 @@ var _blessing = [
     {
         "_id": 612321,
         "Path": 123,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePirest02.png",
         "Name": "回响构音：无余涅槃",
         "Desc": [
@@ -2235,7 +2235,7 @@ var _blessing = [
     {
         "_id": 612322,
         "Path": 123,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePirest05.png",
         "Name": "回响构音：诸行无常",
         "Desc": [
@@ -2251,7 +2251,7 @@ var _blessing = [
     {
         "_id": 612323,
         "Path": 123,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePirest05.png",
         "Name": "回响构音：诸法无我",
         "Desc": [
@@ -2265,7 +2265,7 @@ var _blessing = [
     {
         "_id": 612420,
         "Path": 124,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/BgPathsRogue.png",
         "Name": "命途回响：「巡猎」",
         "Desc": [
@@ -2279,7 +2279,7 @@ var _blessing = [
     {
         "_id": 612421,
         "Path": 124,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueRogue03.png",
         "Name": "回响构音：狩星巡日",
         "Desc": [
@@ -2295,7 +2295,7 @@ var _blessing = [
     {
         "_id": 612422,
         "Path": 124,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueRogue01.png",
         "Name": "回响构音：柘弓危矢",
         "Desc": [
@@ -2309,7 +2309,7 @@ var _blessing = [
     {
         "_id": 612423,
         "Path": 124,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueRogue05.png",
         "Name": "回响构音：射不主皮",
         "Desc": [
@@ -2323,7 +2323,7 @@ var _blessing = [
     {
         "_id": 612520,
         "Path": 125,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/BgPathsWarrior.png",
         "Name": "命途回响：「毁灭」",
         "Desc": [
@@ -2337,7 +2337,7 @@ var _blessing = [
     {
         "_id": 612521,
         "Path": 125,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarrior01.png",
         "Name": "回响构音：激变变星",
         "Desc": [
@@ -2351,7 +2351,7 @@ var _blessing = [
     {
         "_id": 612522,
         "Path": 125,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarrior04.png",
         "Name": "回响构音：极端氦闪",
         "Desc": [
@@ -2367,7 +2367,7 @@ var _blessing = [
     {
         "_id": 612523,
         "Path": 125,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarrior05.png",
         "Name": "回响构音：事件视界",
         "Desc": [
@@ -2381,7 +2381,7 @@ var _blessing = [
     {
         "_id": 612120,
         "Path": 121,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/BgPathsMemory.png",
         "Name": "命途回响：「记忆」",
         "Desc": [
@@ -2395,7 +2395,7 @@ var _blessing = [
     {
         "_id": 612121,
         "Path": 121,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMemory04.png",
         "Name": "回响构音：全面回忆",
         "Desc": [
@@ -2409,7 +2409,7 @@ var _blessing = [
     {
         "_id": 612122,
         "Path": 121,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMemory04.png",
         "Name": "回响构音：体验的富翁",
         "Desc": [
@@ -2425,7 +2425,7 @@ var _blessing = [
     {
         "_id": 612123,
         "Path": 121,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMemory05.png",
         "Name": "回响构音：第二次初恋",
         "Desc": [
@@ -2439,7 +2439,7 @@ var _blessing = [
     {
         "_id": 612620,
         "Path": 126,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/BgPathsJoy.png",
         "Name": "命途回响：「欢愉」",
         "Desc": [
@@ -2453,7 +2453,7 @@ var _blessing = [
     {
         "_id": 612621,
         "Path": 126,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueJoy04.png",
         "Name": "回响构音：末日狂欢",
         "Desc": [
@@ -2469,7 +2469,7 @@ var _blessing = [
     {
         "_id": 612622,
         "Path": 126,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueJoy01.png",
         "Name": "回响构音：树苗长高舞",
         "Desc": [
@@ -2483,7 +2483,7 @@ var _blessing = [
     {
         "_id": 612623,
         "Path": 126,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueJoy05.png",
         "Name": "回响构音：开盖有奖",
         "Desc": [
@@ -2497,7 +2497,7 @@ var _blessing = [
     {
         "_id": 612720,
         "Path": 127,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/BgPathsPropagation.png",
         "Name": "命途回响：「繁育」",
         "Desc": [
@@ -2513,7 +2513,7 @@ var _blessing = [
     {
         "_id": 612721,
         "Path": 127,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePropagation05.png",
         "Name": "回响构音：刺吸口器",
         "Desc": [
@@ -2529,7 +2529,7 @@ var _blessing = [
     {
         "_id": 612722,
         "Path": 127,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePropagation05.png",
         "Name": "回响构音：酚类物质",
         "Desc": [
@@ -2543,7 +2543,7 @@ var _blessing = [
     {
         "_id": 612723,
         "Path": 127,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePropagation01.png",
         "Name": "回响构音：结晶螯刺",
         "Desc": [
@@ -2560,7 +2560,7 @@ var _blessing = [
     {
         "_id": 612730,
         "Path": 127,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePropagation05.png",
         "Name": "子囊释放",
         "Desc": [
@@ -2578,7 +2578,7 @@ var _blessing = [
     {
         "_id": 612731,
         "Path": 127,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePropagation05.png",
         "Name": "菌种脓疱",
         "Desc": [
@@ -2596,7 +2596,7 @@ var _blessing = [
     {
         "_id": 612732,
         "Path": 127,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePropagation01.png",
         "Name": "镰刀肢足",
         "Desc": [
@@ -2612,7 +2612,7 @@ var _blessing = [
     {
         "_id": 612740,
         "Path": 127,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePropagation05.png",
         "Name": "腐殖疮",
         "Desc": [
@@ -2630,7 +2630,7 @@ var _blessing = [
     {
         "_id": 612741,
         "Path": 127,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePropagation01.png",
         "Name": "裂解酶",
         "Desc": [
@@ -2648,7 +2648,7 @@ var _blessing = [
     {
         "_id": 612742,
         "Path": 127,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePropagation05.png",
         "Name": "代谢腔",
         "Desc": [
@@ -2666,7 +2666,7 @@ var _blessing = [
     {
         "_id": 612743,
         "Path": 127,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePropagation05.png",
         "Name": "兴奋腺",
         "Desc": [
@@ -2682,7 +2682,7 @@ var _blessing = [
     {
         "_id": 612744,
         "Path": 127,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePropagation05.png",
         "Name": "裸脑质",
         "Desc": [
@@ -2698,7 +2698,7 @@ var _blessing = [
     {
         "_id": 612745,
         "Path": 127,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePropagation02.png",
         "Name": "节间膜",
         "Desc": [
@@ -2714,7 +2714,7 @@ var _blessing = [
     {
         "_id": 612746,
         "Path": 127,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePropagation01.png",
         "Name": "催化剂",
         "Desc": [
@@ -2730,7 +2730,7 @@ var _blessing = [
     {
         "_id": 612750,
         "Path": 127,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePropagation01.png",
         "Name": "骨刃",
         "Desc": [
@@ -2746,7 +2746,7 @@ var _blessing = [
     {
         "_id": 612751,
         "Path": 127,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePropagation01.png",
         "Name": "脊刺",
         "Desc": [
@@ -2762,7 +2762,7 @@ var _blessing = [
     {
         "_id": 612752,
         "Path": 127,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePropagation01.png",
         "Name": "槽针",
         "Desc": [
@@ -2778,7 +2778,7 @@ var _blessing = [
     {
         "_id": 612753,
         "Path": 127,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePropagation02.png",
         "Name": "结膜",
         "Desc": [
@@ -2794,7 +2794,7 @@ var _blessing = [
     {
         "_id": 612754,
         "Path": 127,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePropagation03.png",
         "Name": "鳞翅",
         "Desc": [
@@ -2810,7 +2810,7 @@ var _blessing = [
     {
         "_id": 612755,
         "Path": 127,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePropagation05.png",
         "Name": "复眼",
         "Desc": [
@@ -2826,7 +2826,7 @@ var _blessing = [
     {
         "_id": 612756,
         "Path": 127,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePropagation05.png",
         "Name": "孢夹",
         "Desc": [
@@ -2842,7 +2842,7 @@ var _blessing = [
     {
         "_id": 612757,
         "Path": 127,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePropagation05.png",
         "Name": "液囊",
         "Desc": [
@@ -2858,7 +2858,7 @@ var _blessing = [
     {
         "_id": 612024,
         "Path": 120,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueKnight06.png",
         "Name": "回响交错：披锋效应",
         "Desc": [
@@ -2872,7 +2872,7 @@ var _blessing = [
     {
         "_id": 612025,
         "Path": 120,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueKnight07.png",
         "Name": "回响交错：冷脆现象",
         "Desc": [
@@ -2888,7 +2888,7 @@ var _blessing = [
     {
         "_id": 612124,
         "Path": 121,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMemory07.png",
         "Name": "回响交错：脸庞，村庄",
         "Desc": [
@@ -2902,7 +2902,7 @@ var _blessing = [
     {
         "_id": 612125,
         "Path": 121,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMemory06.png",
         "Name": "回响交错：雾中风景",
         "Desc": [
@@ -2916,7 +2916,7 @@ var _blessing = [
     {
         "_id": 612224,
         "Path": 122,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarlock06.png",
         "Name": "回响交错：林中路",
         "Desc": [
@@ -2930,7 +2930,7 @@ var _blessing = [
     {
         "_id": 612225,
         "Path": 122,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarlock07.png",
         "Name": "回响交错：白夜",
         "Desc": [
@@ -2944,7 +2944,7 @@ var _blessing = [
     {
         "_id": 612324,
         "Path": 123,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePirest07.png",
         "Name": "回响交错：先照高山",
         "Desc": [
@@ -2958,7 +2958,7 @@ var _blessing = [
     {
         "_id": 612325,
         "Path": 123,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePirest06.png",
         "Name": "回响交错：旃檀薪尽",
         "Desc": [
@@ -2972,7 +2972,7 @@ var _blessing = [
     {
         "_id": 612424,
         "Path": 124,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueRogue07.png",
         "Name": "回响交错：足逸惊飙",
         "Desc": [
@@ -2986,7 +2986,7 @@ var _blessing = [
     {
         "_id": 612425,
         "Path": 124,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueRogue06.png",
         "Name": "回响交错：火驰星流",
         "Desc": [
@@ -3000,7 +3000,7 @@ var _blessing = [
     {
         "_id": 612524,
         "Path": 125,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarrior07.png",
         "Name": "回响交错：次行星带",
         "Desc": [
@@ -3014,7 +3014,7 @@ var _blessing = [
     {
         "_id": 612525,
         "Path": 125,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarrior06.png",
         "Name": "回响交错：零龄主序",
         "Desc": [
@@ -3028,7 +3028,7 @@ var _blessing = [
     {
         "_id": 612624,
         "Path": 126,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueJoy07.png",
         "Name": "回响交错：安康鱼之味",
         "Desc": [
@@ -3042,7 +3042,7 @@ var _blessing = [
     {
         "_id": 612625,
         "Path": 126,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueJoy06.png",
         "Name": "回响交错：冰棺与豚鼠",
         "Desc": [
@@ -3056,7 +3056,7 @@ var _blessing = [
     {
         "_id": 612724,
         "Path": 127,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePropagation07.png",
         "Name": "回响交错： 重叠象眼",
         "Desc": [
@@ -3070,7 +3070,7 @@ var _blessing = [
     {
         "_id": 612725,
         "Path": 127,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePropagation06.png",
         "Name": "回响交错： 附着菌毯",
         "Desc": [
@@ -3084,7 +3084,7 @@ var _blessing = [
     {
         "_id": 612820,
         "Path": 128,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/BgPathsnMage.png",
         "Name": "命途回响：「智识」",
         "Desc": [
@@ -3100,7 +3100,7 @@ var _blessing = [
     {
         "_id": 612821,
         "Path": 128,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMage01.png",
         "Name": "回响构音：核心熔毁",
         "Desc": [
@@ -3116,7 +3116,7 @@ var _blessing = [
     {
         "_id": 612822,
         "Path": 128,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMage01.png",
         "Name": "回响构音：连带传染",
         "Desc": [
@@ -3132,7 +3132,7 @@ var _blessing = [
     {
         "_id": 612823,
         "Path": 128,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMage03.png",
         "Name": "回响构音：模因逆推",
         "Desc": [
@@ -3146,7 +3146,7 @@ var _blessing = [
     {
         "_id": 612830,
         "Path": 128,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMage03.png",
         "Name": "BCI -34 型灰质",
         "Desc": [
@@ -3164,7 +3164,7 @@ var _blessing = [
     {
         "_id": 612831,
         "Path": 128,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMage03.png",
         "Name": "SMR-2型杏仁核",
         "Desc": [
@@ -3182,7 +3182,7 @@ var _blessing = [
     {
         "_id": 612832,
         "Path": 128,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMage01.png",
         "Name": "VEP -18 型枕叶",
         "Desc": [
@@ -3198,7 +3198,7 @@ var _blessing = [
     {
         "_id": 612840,
         "Path": 128,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMage01.png",
         "Name": "附加：前庭系统",
         "Desc": [
@@ -3216,7 +3216,7 @@ var _blessing = [
     {
         "_id": 612841,
         "Path": 128,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMage03.png",
         "Name": "模仿：递质合成",
         "Desc": [
@@ -3234,7 +3234,7 @@ var _blessing = [
     {
         "_id": 612842,
         "Path": 128,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMage02.png",
         "Name": "植入：外显记忆",
         "Desc": [
@@ -3252,7 +3252,7 @@ var _blessing = [
     {
         "_id": 612843,
         "Path": 128,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMage01.png",
         "Name": "拟态：触觉通路",
         "Desc": [
@@ -3268,7 +3268,7 @@ var _blessing = [
     {
         "_id": 612844,
         "Path": 128,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMage01.png",
         "Name": "分析：阈下知觉",
         "Desc": [
@@ -3284,7 +3284,7 @@ var _blessing = [
     {
         "_id": 612845,
         "Path": 128,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMage01.png",
         "Name": "装载：纹状皮层",
         "Desc": [
@@ -3302,7 +3302,7 @@ var _blessing = [
     {
         "_id": 612846,
         "Path": 128,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMage04.png",
         "Name": "激发：跳跃传导",
         "Desc": [
@@ -3318,7 +3318,7 @@ var _blessing = [
     {
         "_id": 612850,
         "Path": 128,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMage01.png",
         "Name": "齿轮啮合的王座",
         "Desc": [
@@ -3334,7 +3334,7 @@ var _blessing = [
     {
         "_id": 612851,
         "Path": 128,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMage01.png",
         "Name": "导线弯绕的指环",
         "Desc": [
@@ -3350,7 +3350,7 @@ var _blessing = [
     {
         "_id": 612852,
         "Path": 128,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMage01.png",
         "Name": "能量变矩的权杖",
         "Desc": [
@@ -3366,7 +3366,7 @@ var _blessing = [
     {
         "_id": 612853,
         "Path": 128,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMage01.png",
         "Name": "偏时引燃的炬火",
         "Desc": [
@@ -3382,7 +3382,7 @@ var _blessing = [
     {
         "_id": 612854,
         "Path": 128,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMage01.png",
         "Name": "延迟衍射的烛光",
         "Desc": [
@@ -3400,7 +3400,7 @@ var _blessing = [
     {
         "_id": 612855,
         "Path": 128,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMage02.png",
         "Name": "金属斑驳的华盖",
         "Desc": [
@@ -3418,7 +3418,7 @@ var _blessing = [
     {
         "_id": 612856,
         "Path": 128,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMage02.png",
         "Name": "线圈编织的罗绮",
         "Desc": [
@@ -3434,7 +3434,7 @@ var _blessing = [
     {
         "_id": 612857,
         "Path": 128,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMage02.png",
         "Name": "管道交错的桂冠",
         "Desc": [
@@ -3450,7 +3450,7 @@ var _blessing = [
     {
         "_id": 612026,
         "Path": 120,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueKnight08.png",
         "Name": "回响交错：逆淬火",
         "Desc": [
@@ -3464,7 +3464,7 @@ var _blessing = [
     {
         "_id": 612027,
         "Path": 120,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueKnight09.png",
         "Name": "回响交错：位错攀移",
         "Desc": [
@@ -3478,7 +3478,7 @@ var _blessing = [
     {
         "_id": 612126,
         "Path": 121,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMemory08.png",
         "Name": "回响交错：呼喊与细语",
         "Desc": [
@@ -3492,7 +3492,7 @@ var _blessing = [
     {
         "_id": 612127,
         "Path": 121,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMemory09.png",
         "Name": "回响交错：犹在镜中",
         "Desc": [
@@ -3508,7 +3508,7 @@ var _blessing = [
     {
         "_id": 612226,
         "Path": 122,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarlock08.png",
         "Name": "回响交错：钥匙的统治",
         "Desc": [
@@ -3522,7 +3522,7 @@ var _blessing = [
     {
         "_id": 612227,
         "Path": 122,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarlock09.png",
         "Name": "回响交错：恐惧与颤栗",
         "Desc": [
@@ -3536,7 +3536,7 @@ var _blessing = [
     {
         "_id": 612326,
         "Path": 123,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePirest08.png",
         "Name": "回响交错：般舟三昧",
         "Desc": [
@@ -3550,7 +3550,7 @@ var _blessing = [
     {
         "_id": 612327,
         "Path": 123,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePirest09.png",
         "Name": "回响交错：生即无生",
         "Desc": [
@@ -3564,7 +3564,7 @@ var _blessing = [
     {
         "_id": 612426,
         "Path": 124,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueRogue08.png",
         "Name": "回响交错：肃肃罝罗",
         "Desc": [
@@ -3578,7 +3578,7 @@ var _blessing = [
     {
         "_id": 612427,
         "Path": 124,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueRogue09.png",
         "Name": "回响交错：张弓以待",
         "Desc": [
@@ -3592,7 +3592,7 @@ var _blessing = [
     {
         "_id": 612526,
         "Path": 125,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarrior08.png",
         "Name": "回响交错：核区坍缩",
         "Desc": [
@@ -3606,7 +3606,7 @@ var _blessing = [
     {
         "_id": 612527,
         "Path": 125,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarrior09.png",
         "Name": "回响交错：恒星胚胎",
         "Desc": [
@@ -3620,7 +3620,7 @@ var _blessing = [
     {
         "_id": 612626,
         "Path": 126,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueJoy08.png",
         "Name": "回响交错：夜以继夜",
         "Desc": [
@@ -3634,7 +3634,7 @@ var _blessing = [
     {
         "_id": 612627,
         "Path": 126,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueJoy09.png",
         "Name": "回响交错：深坑、钟摆",
         "Desc": [
@@ -3648,7 +3648,7 @@ var _blessing = [
     {
         "_id": 612726,
         "Path": 127,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePropagation08.png",
         "Name": "回响交错：复大孢子",
         "Desc": [
@@ -3662,7 +3662,7 @@ var _blessing = [
     {
         "_id": 612727,
         "Path": 127,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePropagation09.png",
         "Name": "回响交错：冷凝腔体",
         "Desc": [
@@ -3678,7 +3678,7 @@ var _blessing = [
     {
         "_id": 612826,
         "Path": 128,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMage06.png",
         "Name": "回响交错：全盘扫描",
         "Desc": [
@@ -3694,7 +3694,7 @@ var _blessing = [
     {
         "_id": 612827,
         "Path": 128,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMage07.png",
         "Name": "回响交错：数据加固",
         "Desc": [

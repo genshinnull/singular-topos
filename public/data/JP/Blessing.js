@@ -4,7 +4,7 @@ var _blessing = [
     {
         "_id": 612030,
         "Path": 120,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueKnight01.png",
         "Name": "Divine Construct: Resonance Transfer",
         "Desc": [
@@ -22,7 +22,7 @@ var _blessing = [
     {
         "_id": 612031,
         "Path": 120,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueKnight01.png",
         "Name": "Divine Construct: Metastatic Field",
         "Desc": [
@@ -40,7 +40,7 @@ var _blessing = [
     {
         "_id": 612032,
         "Path": 120,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueKnight02.png",
         "Name": "Divine Construct: Macrosegregation",
         "Desc": [
@@ -56,7 +56,7 @@ var _blessing = [
     {
         "_id": 612040,
         "Path": 120,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueKnight01.png",
         "Name": "Interstellar Construct: Shear Structure",
         "Desc": [
@@ -74,7 +74,7 @@ var _blessing = [
     {
         "_id": 612041,
         "Path": 120,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueKnight01.png",
         "Name": "Interstellar Construct: Burst Lattice",
         "Desc": [
@@ -92,7 +92,7 @@ var _blessing = [
     {
         "_id": 612042,
         "Path": 120,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueKnight01.png",
         "Name": "Interstellar Construct: Solid Solution",
         "Desc": [
@@ -110,7 +110,7 @@ var _blessing = [
     {
         "_id": 612043,
         "Path": 120,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueKnight01.png",
         "Name": "Interstellar Construct: Safe Load",
         "Desc": [
@@ -126,7 +126,7 @@ var _blessing = [
     {
         "_id": 612044,
         "Path": 120,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueKnight02.png",
         "Name": "Interstellar Construct: Sanctuary",
         "Desc": [
@@ -142,7 +142,7 @@ var _blessing = [
     {
         "_id": 612045,
         "Path": 120,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueKnight02.png",
         "Name": "Interstellar Construct: Quadrangular Pyramid",
         "Desc": [
@@ -158,7 +158,7 @@ var _blessing = [
     {
         "_id": 612046,
         "Path": 120,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueKnight02.png",
         "Name": "Interstellar Construct: Hypoeutectoid",
         "Desc": [
@@ -174,7 +174,7 @@ var _blessing = [
     {
         "_id": 612050,
         "Path": 120,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
         "Name": "Construct: Assemble",
         "Desc": [
@@ -190,7 +190,7 @@ var _blessing = [
     {
         "_id": 612051,
         "Path": 120,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
         "Name": "Construct: Sentinel",
         "Desc": [
@@ -206,7 +206,7 @@ var _blessing = [
     {
         "_id": 612052,
         "Path": 120,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
         "Name": "Construct: Patch",
         "Desc": [
@@ -222,7 +222,7 @@ var _blessing = [
     {
         "_id": 612053,
         "Path": 120,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
         "Name": "Construct: Compensation",
         "Desc": [
@@ -238,7 +238,7 @@ var _blessing = [
     {
         "_id": 612054,
         "Path": 120,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
         "Name": "Construct: Firmness",
         "Desc": [
@@ -254,7 +254,7 @@ var _blessing = [
     {
         "_id": 612055,
         "Path": 120,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueKnight02.png",
         "Name": "Construct: Rotation",
         "Desc": [
@@ -270,7 +270,7 @@ var _blessing = [
     {
         "_id": 612056,
         "Path": 120,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueKnight01.png",
         "Name": "Construct: Burst",
         "Desc": [
@@ -286,7 +286,7 @@ var _blessing = [
     {
         "_id": 612057,
         "Path": 120,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueKnight01.png",
         "Name": "Construct: Concentration",
         "Desc": [
@@ -302,7 +302,7 @@ var _blessing = [
     {
         "_id": 612230,
         "Path": 122,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarlock04.png",
         "Name": "Funeral of Sensory Pursuivant",
         "Desc": [
@@ -320,7 +320,7 @@ var _blessing = [
     {
         "_id": 612231,
         "Path": 122,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarlock04.png",
         "Name": "The Man in the Cover",
         "Desc": [
@@ -338,7 +338,7 @@ var _blessing = [
     {
         "_id": 612232,
         "Path": 122,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarlock04.png",
         "Name": "Why Hasn't Everything Already Disappeared?",
         "Desc": [
@@ -354,7 +354,7 @@ var _blessing = [
     {
         "_id": 612240,
         "Path": 122,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarlock05.png",
         "Name": "Beginning and End",
         "Desc": [
@@ -372,7 +372,7 @@ var _blessing = [
     {
         "_id": 612241,
         "Path": 122,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarlock05.png",
         "Name": "Café Self-Deceit",
         "Desc": [
@@ -390,7 +390,7 @@ var _blessing = [
     {
         "_id": 612242,
         "Path": 122,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarlock04.png",
         "Name": "Call of the Wilderness",
         "Desc": [
@@ -408,7 +408,7 @@ var _blessing = [
     {
         "_id": 612243,
         "Path": 122,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarlock03.png",
         "Name": "Night Beyond Pyre",
         "Desc": [
@@ -424,7 +424,7 @@ var _blessing = [
     {
         "_id": 612244,
         "Path": 122,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarlock05.png",
         "Name": "Hell is Other People",
         "Desc": [
@@ -440,7 +440,7 @@ var _blessing = [
     {
         "_id": 612245,
         "Path": 122,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarlock04.png",
         "Name": "Twilight of Existence",
         "Desc": [
@@ -456,7 +456,7 @@ var _blessing = [
     {
         "_id": 612246,
         "Path": 122,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarlock04.png",
         "Name": "All Things are Possible",
         "Desc": [
@@ -472,7 +472,7 @@ var _blessing = [
     {
         "_id": 612250,
         "Path": 122,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarlock01.png",
         "Name": "Ignosticism",
         "Desc": [
@@ -488,7 +488,7 @@ var _blessing = [
     {
         "_id": 612251,
         "Path": 122,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarlock03.png",
         "Name": "Questioning of Purpose",
         "Desc": [
@@ -504,7 +504,7 @@ var _blessing = [
     {
         "_id": 612252,
         "Path": 122,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarlock04.png",
         "Name": "Blind Vision",
         "Desc": [
@@ -520,7 +520,7 @@ var _blessing = [
     {
         "_id": 612253,
         "Path": 122,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarlock04.png",
         "Name": "Tragic Lecture",
         "Desc": [
@@ -536,7 +536,7 @@ var _blessing = [
     {
         "_id": 612254,
         "Path": 122,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarlock04.png",
         "Name": "Sensory Labyrinth",
         "Desc": [
@@ -552,7 +552,7 @@ var _blessing = [
     {
         "_id": 612255,
         "Path": 122,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarlock04.png",
         "Name": "Emotional Decluttering",
         "Desc": [
@@ -568,7 +568,7 @@ var _blessing = [
     {
         "_id": 612256,
         "Path": 122,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarlock02.png",
         "Name": "Offerings of Deception",
         "Desc": [
@@ -584,7 +584,7 @@ var _blessing = [
     {
         "_id": 612257,
         "Path": 122,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarlock03.png",
         "Name": "Before Sunrise",
         "Desc": [
@@ -600,7 +600,7 @@ var _blessing = [
     {
         "_id": 612330,
         "Path": 123,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePirest01.png",
         "Name": "Prosperity, Longevity",
         "Desc": [
@@ -618,7 +618,7 @@ var _blessing = [
     {
         "_id": 612331,
         "Path": 123,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePirest01.png",
         "Name": "Mudra of Blessing",
         "Desc": [
@@ -636,7 +636,7 @@ var _blessing = [
     {
         "_id": 612332,
         "Path": 123,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePirest02.png",
         "Name": "Being of Abundance, Becoming One Mind",
         "Desc": [
@@ -652,7 +652,7 @@ var _blessing = [
     {
         "_id": 612340,
         "Path": 123,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePirest02.png",
         "Name": "Good Deeds Come After Old Sins",
         "Desc": [
@@ -670,7 +670,7 @@ var _blessing = [
     {
         "_id": 612341,
         "Path": 123,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePirest05.png",
         "Name": "Mortals of the Buddha-Field",
         "Desc": [
@@ -688,7 +688,7 @@ var _blessing = [
     {
         "_id": 612342,
         "Path": 123,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePirest02.png",
         "Name": "Salvation From Damnation",
         "Desc": [
@@ -706,7 +706,7 @@ var _blessing = [
     {
         "_id": 612343,
         "Path": 123,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePirest01.png",
         "Name": "Precious Moon-Like Candlelight",
         "Desc": [
@@ -722,7 +722,7 @@ var _blessing = [
     {
         "_id": 612344,
         "Path": 123,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePirest01.png",
         "Name": "Aversion to Suffering",
         "Desc": [
@@ -738,7 +738,7 @@ var _blessing = [
     {
         "_id": 612345,
         "Path": 123,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePirest02.png",
         "Name": "Clear Lucite Body",
         "Desc": [
@@ -754,7 +754,7 @@ var _blessing = [
     {
         "_id": 612346,
         "Path": 123,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePirest02.png",
         "Name": "Prajna Boat",
         "Desc": [
@@ -770,7 +770,7 @@ var _blessing = [
     {
         "_id": 612350,
         "Path": 123,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
         "Name": "Rain of Truth",
         "Desc": [
@@ -786,7 +786,7 @@ var _blessing = [
     {
         "_id": 612351,
         "Path": 123,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
         "Name": "Sweet Dew",
         "Desc": [
@@ -802,7 +802,7 @@ var _blessing = [
     {
         "_id": 612352,
         "Path": 123,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
         "Name": "Extended Life",
         "Desc": [
@@ -818,7 +818,7 @@ var _blessing = [
     {
         "_id": 612353,
         "Path": 123,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
         "Name": "Seal",
         "Desc": [
@@ -834,7 +834,7 @@ var _blessing = [
     {
         "_id": 612354,
         "Path": 123,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
         "Name": "Dispel Disaster",
         "Desc": [
@@ -850,7 +850,7 @@ var _blessing = [
     {
         "_id": 612355,
         "Path": 123,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePirest02.png",
         "Name": "Rebirth",
         "Desc": [
@@ -866,7 +866,7 @@ var _blessing = [
     {
         "_id": 612356,
         "Path": 123,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePirest03.png",
         "Name": "Victorious Force",
         "Desc": [
@@ -882,7 +882,7 @@ var _blessing = [
     {
         "_id": 612357,
         "Path": 123,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePirest03.png",
         "Name": "Blessing",
         "Desc": [
@@ -898,7 +898,7 @@ var _blessing = [
     {
         "_id": 612430,
         "Path": 124,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueRogue03.png",
         "Name": "Imperial Reign",
         "Desc": [
@@ -916,7 +916,7 @@ var _blessing = [
     {
         "_id": 612431,
         "Path": 124,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueRogue03.png",
         "Name": "Imperishable Victory",
         "Desc": [
@@ -934,7 +934,7 @@ var _blessing = [
     {
         "_id": 612432,
         "Path": 124,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueRogue03.png",
         "Name": "Celestial Annihilation",
         "Desc": [
@@ -950,7 +950,7 @@ var _blessing = [
     {
         "_id": 612440,
         "Path": 124,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueRogue03.png",
         "Name": "Battle Against the Old Foe",
         "Desc": [
@@ -968,7 +968,7 @@ var _blessing = [
     {
         "_id": 612441,
         "Path": 124,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueRogue02.png",
         "Name": "Archery Duel",
         "Desc": [
@@ -986,7 +986,7 @@ var _blessing = [
     {
         "_id": 612442,
         "Path": 124,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueRogue05.png",
         "Name": "Adept's Bow",
         "Desc": [
@@ -1004,7 +1004,7 @@ var _blessing = [
     {
         "_id": 612443,
         "Path": 124,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueRogue01.png",
         "Name": "Flowing Mist",
         "Desc": [
@@ -1020,7 +1020,7 @@ var _blessing = [
     {
         "_id": 612444,
         "Path": 124,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueRogue03.png",
         "Name": "Auspicious Star",
         "Desc": [
@@ -1036,7 +1036,7 @@ var _blessing = [
     {
         "_id": 612445,
         "Path": 124,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueRogue03.png",
         "Name": "Ejecting the Borisin",
         "Desc": [
@@ -1052,7 +1052,7 @@ var _blessing = [
     {
         "_id": 612446,
         "Path": 124,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueRogue02.png",
         "Name": "Monster-Expelling Rainbow",
         "Desc": [
@@ -1068,7 +1068,7 @@ var _blessing = [
     {
         "_id": 612450,
         "Path": 124,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueRogue03.png",
         "Name": "Vermeil Bow and White Arrow",
         "Desc": [
@@ -1084,7 +1084,7 @@ var _blessing = [
     {
         "_id": 612451,
         "Path": 124,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueRogue01.png",
         "Name": "Skirting Life and Death",
         "Desc": [
@@ -1100,7 +1100,7 @@ var _blessing = [
     {
         "_id": 612452,
         "Path": 124,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueRogue01.png",
         "Name": "Shrewd Arrangement",
         "Desc": [
@@ -1116,7 +1116,7 @@ var _blessing = [
     {
         "_id": 612453,
         "Path": 124,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueRogue04.png",
         "Name": "Thundering Chariot",
         "Desc": [
@@ -1132,7 +1132,7 @@ var _blessing = [
     {
         "_id": 612454,
         "Path": 124,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueRogue03.png",
         "Name": "Constellation Surge",
         "Desc": [
@@ -1148,7 +1148,7 @@ var _blessing = [
     {
         "_id": 612455,
         "Path": 124,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueRogue03.png",
         "Name": "Catastrophic Constellation",
         "Desc": [
@@ -1164,7 +1164,7 @@ var _blessing = [
     {
         "_id": 612456,
         "Path": 124,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueRogue03.png",
         "Name": "Vaulting Ambition",
         "Desc": [
@@ -1180,7 +1180,7 @@ var _blessing = [
     {
         "_id": 612457,
         "Path": 124,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueRogue01.png",
         "Name": "Blessed Bow and Arrow",
         "Desc": [
@@ -1196,7 +1196,7 @@ var _blessing = [
     {
         "_id": 612530,
         "Path": 125,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarrior03.png",
         "Name": "Non-Inverse Antimatter Equation",
         "Desc": [
@@ -1214,7 +1214,7 @@ var _blessing = [
     {
         "_id": 612531,
         "Path": 125,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarrior03.png",
         "Name": "Universal Heat Death Characteristic",
         "Desc": [
@@ -1232,7 +1232,7 @@ var _blessing = [
     {
         "_id": 612532,
         "Path": 125,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarrior02.png",
         "Name": "Regression Inequality of Annihilation",
         "Desc": [
@@ -1248,7 +1248,7 @@ var _blessing = [
     {
         "_id": 612540,
         "Path": 125,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarrior01.png",
         "Name": "Incremental Doomsday",
         "Desc": [
@@ -1266,7 +1266,7 @@ var _blessing = [
     {
         "_id": 612541,
         "Path": 125,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarrior01.png",
         "Name": "Catastrophic Resonance",
         "Desc": [
@@ -1284,7 +1284,7 @@ var _blessing = [
     {
         "_id": 612542,
         "Path": 125,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarrior02.png",
         "Name": "Indicative Depth of Field",
         "Desc": [
@@ -1302,7 +1302,7 @@ var _blessing = [
     {
         "_id": 612543,
         "Path": 125,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarrior01.png",
         "Name": "Devastating Accretion",
         "Desc": [
@@ -1318,7 +1318,7 @@ var _blessing = [
     {
         "_id": 612544,
         "Path": 125,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarrior01.png",
         "Name": "Destructive Flare",
         "Desc": [
@@ -1334,7 +1334,7 @@ var _blessing = [
     {
         "_id": 612545,
         "Path": 125,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarrior02.png",
         "Name": "Disciplinary Flicker",
         "Desc": [
@@ -1350,7 +1350,7 @@ var _blessing = [
     {
         "_id": 612546,
         "Path": 125,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueWarrior02.png",
         "Name": "Hazardous Lucent Residue",
         "Desc": [
@@ -1366,7 +1366,7 @@ var _blessing = [
     {
         "_id": 612550,
         "Path": 125,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarrior01.png",
         "Name": "Primordial Black Hole",
         "Desc": [
@@ -1382,7 +1382,7 @@ var _blessing = [
     {
         "_id": 612551,
         "Path": 125,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarrior02.png",
         "Name": "Reflection",
         "Desc": [
@@ -1398,7 +1398,7 @@ var _blessing = [
     {
         "_id": 612552,
         "Path": 125,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarrior02.png",
         "Name": "Orbital Redshift",
         "Desc": [
@@ -1414,7 +1414,7 @@ var _blessing = [
     {
         "_id": 612553,
         "Path": 125,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarrior03.png",
         "Name": "Instability Strip",
         "Desc": [
@@ -1430,7 +1430,7 @@ var _blessing = [
     {
         "_id": 612554,
         "Path": 125,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarrior02.png",
         "Name": "Metric Reservation",
         "Desc": [
@@ -1446,7 +1446,7 @@ var _blessing = [
     {
         "_id": 612555,
         "Path": 125,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarrior02.png",
         "Name": "Sentinel Satellite",
         "Desc": [
@@ -1462,7 +1462,7 @@ var _blessing = [
     {
         "_id": 612556,
         "Path": 125,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarrior02.png",
         "Name": "Polarization Receptor",
         "Desc": [
@@ -1478,7 +1478,7 @@ var _blessing = [
     {
         "_id": 612557,
         "Path": 125,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueWarrior03.png",
         "Name": "Eternally Collapsing Object",
         "Desc": [
@@ -1494,7 +1494,7 @@ var _blessing = [
     {
         "_id": 612130,
         "Path": 121,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMemory04.png",
         "Name": "Perfect Experience: Fuli",
         "Desc": [
@@ -1512,7 +1512,7 @@ var _blessing = [
     {
         "_id": 612131,
         "Path": 121,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMemory04.png",
         "Name": "Perfect Experience: Innocence",
         "Desc": [
@@ -1530,7 +1530,7 @@ var _blessing = [
     {
         "_id": 612132,
         "Path": 121,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMemory04.png",
         "Name": "Perfect Experience: Reticence",
         "Desc": [
@@ -1546,7 +1546,7 @@ var _blessing = [
     {
         "_id": 612140,
         "Path": 121,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMemory04.png",
         "Name": "Ultimate Experience: Melancholia",
         "Desc": [
@@ -1564,7 +1564,7 @@ var _blessing = [
     {
         "_id": 612141,
         "Path": 121,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMemory04.png",
         "Name": "Ultimate Experience: Dizziness",
         "Desc": [
@@ -1582,7 +1582,7 @@ var _blessing = [
     {
         "_id": 612142,
         "Path": 121,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMemory04.png",
         "Name": "Ultimate Experience: Insensitivity",
         "Desc": [
@@ -1600,7 +1600,7 @@ var _blessing = [
     {
         "_id": 612143,
         "Path": 121,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMemory01.png",
         "Name": "Ultimate Experience: Sentimentality",
         "Desc": [
@@ -1616,7 +1616,7 @@ var _blessing = [
     {
         "_id": 612144,
         "Path": 121,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMemory04.png",
         "Name": "Ultimate Experience: Indelibility",
         "Desc": [
@@ -1632,7 +1632,7 @@ var _blessing = [
     {
         "_id": 612145,
         "Path": 121,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMemory05.png",
         "Name": "Ultimate Experience: Shudder",
         "Desc": [
@@ -1648,7 +1648,7 @@ var _blessing = [
     {
         "_id": 612146,
         "Path": 121,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMemory04.png",
         "Name": "Ultimate Experience: Maverick",
         "Desc": [
@@ -1664,7 +1664,7 @@ var _blessing = [
     {
         "_id": 612150,
         "Path": 121,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMemory04.png",
         "Name": "Experience: Unspeakable Shame",
         "Desc": [
@@ -1680,7 +1680,7 @@ var _blessing = [
     {
         "_id": 612151,
         "Path": 121,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMemory03.png",
         "Name": "Experience: The Torment of Alienation",
         "Desc": [
@@ -1696,7 +1696,7 @@ var _blessing = [
     {
         "_id": 612152,
         "Path": 121,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMemory04.png",
         "Name": "Experience: Lost Memory",
         "Desc": [
@@ -1712,7 +1712,7 @@ var _blessing = [
     {
         "_id": 612153,
         "Path": 121,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMemory01.png",
         "Name": "Experience: Stone Cold Hatred",
         "Desc": [
@@ -1728,7 +1728,7 @@ var _blessing = [
     {
         "_id": 612154,
         "Path": 121,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMemory01.png",
         "Name": "Experience: Pain & Suffering",
         "Desc": [
@@ -1744,7 +1744,7 @@ var _blessing = [
     {
         "_id": 612155,
         "Path": 121,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMemory04.png",
         "Name": "Experience: Primordial Hardship",
         "Desc": [
@@ -1760,7 +1760,7 @@ var _blessing = [
     {
         "_id": 612156,
         "Path": 121,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMemory03.png",
         "Name": "Experience: Thrill of Escalation",
         "Desc": [
@@ -1776,7 +1776,7 @@ var _blessing = [
     {
         "_id": 612157,
         "Path": 121,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMemory02.png",
         "Name": "Experience: Responsive Excitement",
         "Desc": [
@@ -1792,7 +1792,7 @@ var _blessing = [
     {
         "_id": 612630,
         "Path": 126,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueJoy01.png",
         "Name": "<i>Auto-Harmonica: Whitest Night</i>",
         "Desc": [
@@ -1810,7 +1810,7 @@ var _blessing = [
     {
         "_id": 612631,
         "Path": 126,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueJoy01.png",
         "Name": "<i>Slaughterhouse No. 4: Rest in Peace</i>",
         "Desc": [
@@ -1828,7 +1828,7 @@ var _blessing = [
     {
         "_id": 612632,
         "Path": 126,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueJoy01.png",
         "Name": "<i>Champion's Dinner: Cat's Cradle</i>",
         "Desc": [
@@ -1844,7 +1844,7 @@ var _blessing = [
     {
         "_id": 612640,
         "Path": 126,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueJoy01.png",
         "Name": "<i>Portrait of A Man On Fire</i>",
         "Desc": [
@@ -1862,7 +1862,7 @@ var _blessing = [
     {
         "_id": 612641,
         "Path": 126,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueJoy04.png",
         "Name": "<i>Just Keep on Crying!</i>",
         "Desc": [
@@ -1880,7 +1880,7 @@ var _blessing = [
     {
         "_id": 612642,
         "Path": 126,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueJoy04.png",
         "Name": "<i>The Hourglass Kindergarten</i>",
         "Desc": [
@@ -1898,7 +1898,7 @@ var _blessing = [
     {
         "_id": 612643,
         "Path": 126,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueJoy01.png",
         "Name": "<i>The Painted Albatross</i>",
         "Desc": [
@@ -1914,7 +1914,7 @@ var _blessing = [
     {
         "_id": 612644,
         "Path": 126,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueJoy01.png",
         "Name": " 12  Monkeys and Angry Men",
         "Desc": [
@@ -1930,7 +1930,7 @@ var _blessing = [
     {
         "_id": 612645,
         "Path": 126,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueJoy04.png",
         "Name": "<i>Aiden Gravitational Rainbow</i>",
         "Desc": [
@@ -1946,7 +1946,7 @@ var _blessing = [
     {
         "_id": 612646,
         "Path": 126,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueJoy03.png",
         "Name": "<i>Twenty-First Military Rule</i>",
         "Desc": [
@@ -1962,7 +1962,7 @@ var _blessing = [
     {
         "_id": 612650,
         "Path": 126,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueJoy01.png",
         "Name": "<i>Exemplary Conduct</i>",
         "Desc": [
@@ -1978,7 +1978,7 @@ var _blessing = [
     {
         "_id": 612651,
         "Path": 126,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueJoy03.png",
         "Name": "<i>Mostly Harmful</i>",
         "Desc": [
@@ -1994,7 +1994,7 @@ var _blessing = [
     {
         "_id": 612652,
         "Path": 126,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueJoy01.png",
         "Name": "<i>Suspiria</i>",
         "Desc": [
@@ -2010,7 +2010,7 @@ var _blessing = [
     {
         "_id": 612653,
         "Path": 126,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueJoy01.png",
         "Name": "<i>Pale Fire</i>",
         "Desc": [
@@ -2026,7 +2026,7 @@ var _blessing = [
     {
         "_id": 612654,
         "Path": 126,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueJoy03.png",
         "Name": "<i>Back to the Lighthouse</i>",
         "Desc": [
@@ -2042,7 +2042,7 @@ var _blessing = [
     {
         "_id": 612655,
         "Path": 126,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueJoy02.png",
         "Name": "<i>Doctor of Love</i>",
         "Desc": [
@@ -2058,7 +2058,7 @@ var _blessing = [
     {
         "_id": 612656,
         "Path": 126,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueJoy02.png",
         "Name": "<i>Platinum Age</i>",
         "Desc": [
@@ -2074,7 +2074,7 @@ var _blessing = [
     {
         "_id": 612657,
         "Path": 126,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueJoy03.png",
         "Name": "<i>Clockwork Apple</i>",
         "Desc": [
@@ -2090,7 +2090,7 @@ var _blessing = [
     {
         "_id": 612020,
         "Path": 120,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/BgPathsKnight.png",
         "Name": "Path Resonance: Preservation",
         "Desc": [
@@ -2104,7 +2104,7 @@ var _blessing = [
     {
         "_id": 612021,
         "Path": 120,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueKnight01.png",
         "Name": "Resonance Formation: Zero-Dimensional Reinforcement",
         "Desc": [
@@ -2118,7 +2118,7 @@ var _blessing = [
     {
         "_id": 612022,
         "Path": 120,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueKnight02.png",
         "Name": "Resonance Formation: Eutectic Reaction",
         "Desc": [
@@ -2134,7 +2134,7 @@ var _blessing = [
     {
         "_id": 612023,
         "Path": 120,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueKnight05.png",
         "Name": "Resonance Formation: Isomorphous Reaction",
         "Desc": [
@@ -2148,7 +2148,7 @@ var _blessing = [
     {
         "_id": 612220,
         "Path": 122,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/BgPathsWarlock.png",
         "Name": "Path Resonance: Nihility",
         "Desc": [
@@ -2162,7 +2162,7 @@ var _blessing = [
     {
         "_id": 612221,
         "Path": 122,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarlock05.png",
         "Name": "Resonance Formation: The Doubtful Fourfold Root",
         "Desc": [
@@ -2176,7 +2176,7 @@ var _blessing = [
     {
         "_id": 612222,
         "Path": 122,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarlock04.png",
         "Name": "Resonance Formation: Suffering and Sunshine",
         "Desc": [
@@ -2193,7 +2193,7 @@ var _blessing = [
     {
         "_id": 612223,
         "Path": 122,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarlock05.png",
         "Name": "Resonance Formation: Outsider",
         "Desc": [
@@ -2207,7 +2207,7 @@ var _blessing = [
     {
         "_id": 612320,
         "Path": 123,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/BgPathsPirest.png",
         "Name": "Path Resonance: Abundance",
         "Desc": [
@@ -2221,7 +2221,7 @@ var _blessing = [
     {
         "_id": 612321,
         "Path": 123,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePirest02.png",
         "Name": "Resonance Formation: Terminal Nirvana",
         "Desc": [
@@ -2235,7 +2235,7 @@ var _blessing = [
     {
         "_id": 612322,
         "Path": 123,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePirest05.png",
         "Name": "Resonance Formation: Anicca",
         "Desc": [
@@ -2251,7 +2251,7 @@ var _blessing = [
     {
         "_id": 612323,
         "Path": 123,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePirest05.png",
         "Name": "Resonance Formation: Anatta",
         "Desc": [
@@ -2265,7 +2265,7 @@ var _blessing = [
     {
         "_id": 612420,
         "Path": 124,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/BgPathsRogue.png",
         "Name": "Path Resonance: The Hunt",
         "Desc": [
@@ -2279,7 +2279,7 @@ var _blessing = [
     {
         "_id": 612421,
         "Path": 124,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueRogue03.png",
         "Name": "Resonance Formation: Star Hunter",
         "Desc": [
@@ -2295,7 +2295,7 @@ var _blessing = [
     {
         "_id": 612422,
         "Path": 124,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueRogue01.png",
         "Name": "Resonance Formation: Bow and Arrow",
         "Desc": [
@@ -2309,7 +2309,7 @@ var _blessing = [
     {
         "_id": 612423,
         "Path": 124,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueRogue05.png",
         "Name": "Resonance Formation: Perfect Aim",
         "Desc": [
@@ -2323,7 +2323,7 @@ var _blessing = [
     {
         "_id": 612520,
         "Path": 125,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/BgPathsWarrior.png",
         "Name": "Path Resonance: Destruction",
         "Desc": [
@@ -2337,7 +2337,7 @@ var _blessing = [
     {
         "_id": 612521,
         "Path": 125,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarrior01.png",
         "Name": "Resonance Formation: Cataclysmic Variable",
         "Desc": [
@@ -2351,7 +2351,7 @@ var _blessing = [
     {
         "_id": 612522,
         "Path": 125,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarrior04.png",
         "Name": "Resonance Formation: Extreme Helium Flash",
         "Desc": [
@@ -2367,7 +2367,7 @@ var _blessing = [
     {
         "_id": 612523,
         "Path": 125,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarrior05.png",
         "Name": "Resonance Formation: Event Horizon",
         "Desc": [
@@ -2381,7 +2381,7 @@ var _blessing = [
     {
         "_id": 612120,
         "Path": 121,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/BgPathsMemory.png",
         "Name": "Path Resonance: Remembrance",
         "Desc": [
@@ -2395,7 +2395,7 @@ var _blessing = [
     {
         "_id": 612121,
         "Path": 121,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMemory04.png",
         "Name": "Resonance Formation: Total Recall",
         "Desc": [
@@ -2409,7 +2409,7 @@ var _blessing = [
     {
         "_id": 612122,
         "Path": 121,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMemory04.png",
         "Name": "Resonance Formation: Rich Experience",
         "Desc": [
@@ -2425,7 +2425,7 @@ var _blessing = [
     {
         "_id": 612123,
         "Path": 121,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMemory05.png",
         "Name": "Resonance Formation: First Love Once More",
         "Desc": [
@@ -2439,7 +2439,7 @@ var _blessing = [
     {
         "_id": 612620,
         "Path": 126,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/BgPathsJoy.png",
         "Name": "Path Resonance: Elation",
         "Desc": [
@@ -2453,7 +2453,7 @@ var _blessing = [
     {
         "_id": 612621,
         "Path": 126,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueJoy04.png",
         "Name": "Resonance Formation: Doomsday Carnival",
         "Desc": [
@@ -2469,7 +2469,7 @@ var _blessing = [
     {
         "_id": 612622,
         "Path": 126,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueJoy01.png",
         "Name": "Resonance Formation: Dance of Growth",
         "Desc": [
@@ -2483,7 +2483,7 @@ var _blessing = [
     {
         "_id": 612623,
         "Path": 126,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueJoy05.png",
         "Name": "Resonance Formation: Instant Win",
         "Desc": [
@@ -2497,7 +2497,7 @@ var _blessing = [
     {
         "_id": 612720,
         "Path": 127,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/BgPathsPropagation.png",
         "Name": "Path Resonance: Propagation",
         "Desc": [
@@ -2513,7 +2513,7 @@ var _blessing = [
     {
         "_id": 612721,
         "Path": 127,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePropagation05.png",
         "Name": "Resonance Formation: Proboscis",
         "Desc": [
@@ -2529,7 +2529,7 @@ var _blessing = [
     {
         "_id": 612722,
         "Path": 127,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePropagation05.png",
         "Name": "Resonance Formation: Phenol Compounds",
         "Desc": [
@@ -2543,7 +2543,7 @@ var _blessing = [
     {
         "_id": 612723,
         "Path": 127,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePropagation01.png",
         "Name": "Resonance Formation: Crystal Pincers",
         "Desc": [
@@ -2560,7 +2560,7 @@ var _blessing = [
     {
         "_id": 612730,
         "Path": 127,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePropagation05.png",
         "Name": "Spore Discharge",
         "Desc": [
@@ -2578,7 +2578,7 @@ var _blessing = [
     {
         "_id": 612731,
         "Path": 127,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePropagation05.png",
         "Name": "Fungal Pustule",
         "Desc": [
@@ -2596,7 +2596,7 @@ var _blessing = [
     {
         "_id": 612732,
         "Path": 127,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePropagation01.png",
         "Name": "Scythe Limbs",
         "Desc": [
@@ -2612,7 +2612,7 @@ var _blessing = [
     {
         "_id": 612740,
         "Path": 127,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePropagation05.png",
         "Name": "Putrefaction Ulcer",
         "Desc": [
@@ -2630,7 +2630,7 @@ var _blessing = [
     {
         "_id": 612741,
         "Path": 127,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePropagation01.png",
         "Name": "Lytic Enzyme",
         "Desc": [
@@ -2648,7 +2648,7 @@ var _blessing = [
     {
         "_id": 612742,
         "Path": 127,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePropagation05.png",
         "Name": "Metabolic Cavity",
         "Desc": [
@@ -2666,7 +2666,7 @@ var _blessing = [
     {
         "_id": 612743,
         "Path": 127,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePropagation05.png",
         "Name": "Excitatory Gland",
         "Desc": [
@@ -2682,7 +2682,7 @@ var _blessing = [
     {
         "_id": 612744,
         "Path": 127,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePropagation05.png",
         "Name": "Exposed Brain Matter",
         "Desc": [
@@ -2698,7 +2698,7 @@ var _blessing = [
     {
         "_id": 612745,
         "Path": 127,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePropagation02.png",
         "Name": "Intersegmental Membrane",
         "Desc": [
@@ -2714,7 +2714,7 @@ var _blessing = [
     {
         "_id": 612746,
         "Path": 127,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRoguePropagation01.png",
         "Name": "Catalyst",
         "Desc": [
@@ -2730,7 +2730,7 @@ var _blessing = [
     {
         "_id": 612750,
         "Path": 127,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePropagation01.png",
         "Name": "Osseus Blade",
         "Desc": [
@@ -2746,7 +2746,7 @@ var _blessing = [
     {
         "_id": 612751,
         "Path": 127,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePropagation01.png",
         "Name": "Spinal Spur",
         "Desc": [
@@ -2762,7 +2762,7 @@ var _blessing = [
     {
         "_id": 612752,
         "Path": 127,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePropagation01.png",
         "Name": "Channeled Needle",
         "Desc": [
@@ -2778,7 +2778,7 @@ var _blessing = [
     {
         "_id": 612753,
         "Path": 127,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePropagation02.png",
         "Name": "Conjunctiva",
         "Desc": [
@@ -2794,7 +2794,7 @@ var _blessing = [
     {
         "_id": 612754,
         "Path": 127,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePropagation03.png",
         "Name": "Scaled Wing",
         "Desc": [
@@ -2810,7 +2810,7 @@ var _blessing = [
     {
         "_id": 612755,
         "Path": 127,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePropagation05.png",
         "Name": "Compound Eye",
         "Desc": [
@@ -2826,7 +2826,7 @@ var _blessing = [
     {
         "_id": 612756,
         "Path": 127,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePropagation05.png",
         "Name": "Sporangium",
         "Desc": [
@@ -2842,7 +2842,7 @@ var _blessing = [
     {
         "_id": 612757,
         "Path": 127,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRoguePropagation05.png",
         "Name": "Vesicle",
         "Desc": [
@@ -2858,7 +2858,7 @@ var _blessing = [
     {
         "_id": 612024,
         "Path": 120,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueKnight06.png",
         "Name": "Resonance Interplay: Spiked Armor",
         "Desc": [
@@ -2872,7 +2872,7 @@ var _blessing = [
     {
         "_id": 612025,
         "Path": 120,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueKnight07.png",
         "Name": "Resonance Interplay: Cold Snap",
         "Desc": [
@@ -2888,7 +2888,7 @@ var _blessing = [
     {
         "_id": 612124,
         "Path": 121,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMemory07.png",
         "Name": "Resonance Interplay: Faces Places",
         "Desc": [
@@ -2902,7 +2902,7 @@ var _blessing = [
     {
         "_id": 612125,
         "Path": 121,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMemory06.png",
         "Name": "Resonance Interplay: Landscape in the Mist",
         "Desc": [
@@ -2916,7 +2916,7 @@ var _blessing = [
     {
         "_id": 612224,
         "Path": 122,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarlock06.png",
         "Name": "Resonance Interplay: Off the Beaten Track",
         "Desc": [
@@ -2930,7 +2930,7 @@ var _blessing = [
     {
         "_id": 612225,
         "Path": 122,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarlock07.png",
         "Name": "Resonance Interplay: White Nights",
         "Desc": [
@@ -2944,7 +2944,7 @@ var _blessing = [
     {
         "_id": 612324,
         "Path": 123,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePirest07.png",
         "Name": "Resonance Interplay: Mountain High",
         "Desc": [
@@ -2958,7 +2958,7 @@ var _blessing = [
     {
         "_id": 612325,
         "Path": 123,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePirest06.png",
         "Name": "Resonance Interplay: Nullifying Ardor",
         "Desc": [
@@ -2972,7 +2972,7 @@ var _blessing = [
     {
         "_id": 612424,
         "Path": 124,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueRogue07.png",
         "Name": "Resonance Interplay: Startling Breeze",
         "Desc": [
@@ -2986,7 +2986,7 @@ var _blessing = [
     {
         "_id": 612425,
         "Path": 124,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueRogue06.png",
         "Name": "Resonance Interplay: Shooting Starfire",
         "Desc": [
@@ -3000,7 +3000,7 @@ var _blessing = [
     {
         "_id": 612524,
         "Path": 125,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarrior07.png",
         "Name": "Resonance Interplay: Substellar Belt",
         "Desc": [
@@ -3014,7 +3014,7 @@ var _blessing = [
     {
         "_id": 612525,
         "Path": 125,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarrior06.png",
         "Name": "Resonance Interplay: Zero Age Main Sequence",
         "Desc": [
@@ -3028,7 +3028,7 @@ var _blessing = [
     {
         "_id": 612624,
         "Path": 126,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueJoy07.png",
         "Name": "Resonance Interplay: The Taste of Anglerfish",
         "Desc": [
@@ -3042,7 +3042,7 @@ var _blessing = [
     {
         "_id": 612625,
         "Path": 126,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueJoy06.png",
         "Name": "Resonance Interplay: Guinea Pig in Ice Coffin",
         "Desc": [
@@ -3056,7 +3056,7 @@ var _blessing = [
     {
         "_id": 612724,
         "Path": 127,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePropagation07.png",
         "Name": "Resonance Interplay: Superposition Eye",
         "Desc": [
@@ -3070,7 +3070,7 @@ var _blessing = [
     {
         "_id": 612725,
         "Path": 127,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePropagation06.png",
         "Name": "Resonance Interplay: Adherent Microbial Mat",
         "Desc": [
@@ -3084,7 +3084,7 @@ var _blessing = [
     {
         "_id": 612820,
         "Path": 128,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/BgPathsnMage.png",
         "Name": "Path Resonance: \"Erudition\"",
         "Desc": [
@@ -3100,7 +3100,7 @@ var _blessing = [
     {
         "_id": 612821,
         "Path": 128,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMage01.png",
         "Name": "Resonance Formation: Melt Core",
         "Desc": [
@@ -3116,7 +3116,7 @@ var _blessing = [
     {
         "_id": 612822,
         "Path": 128,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMage01.png",
         "Name": "Resonance Formation: Chain Contagion",
         "Desc": [
@@ -3132,7 +3132,7 @@ var _blessing = [
     {
         "_id": 612823,
         "Path": 128,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMage03.png",
         "Name": "Resonance Formation: Memetic Inversion",
         "Desc": [
@@ -3146,7 +3146,7 @@ var _blessing = [
     {
         "_id": 612830,
         "Path": 128,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMage03.png",
         "Name": "BCI -34  Gray Matter",
         "Desc": [
@@ -3164,7 +3164,7 @@ var _blessing = [
     {
         "_id": 612831,
         "Path": 128,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMage03.png",
         "Name": "SMR-2 Amygdala",
         "Desc": [
@@ -3182,7 +3182,7 @@ var _blessing = [
     {
         "_id": 612832,
         "Path": 128,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMage01.png",
         "Name": "VEP -18  Occipital Lobe",
         "Desc": [
@@ -3198,7 +3198,7 @@ var _blessing = [
     {
         "_id": 612840,
         "Path": 128,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMage01.png",
         "Name": "Attachment: Vestibular System",
         "Desc": [
@@ -3216,7 +3216,7 @@ var _blessing = [
     {
         "_id": 612841,
         "Path": 128,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMage03.png",
         "Name": "Imitation: Transmitter Synthesis",
         "Desc": [
@@ -3234,7 +3234,7 @@ var _blessing = [
     {
         "_id": 612842,
         "Path": 128,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMage02.png",
         "Name": "Implant: Explicit Memory",
         "Desc": [
@@ -3252,7 +3252,7 @@ var _blessing = [
     {
         "_id": 612843,
         "Path": 128,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMage01.png",
         "Name": "Mimesis: Tactile Pathway",
         "Desc": [
@@ -3268,7 +3268,7 @@ var _blessing = [
     {
         "_id": 612844,
         "Path": 128,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMage01.png",
         "Name": "Analysis: Subliminal Sensation",
         "Desc": [
@@ -3284,7 +3284,7 @@ var _blessing = [
     {
         "_id": 612845,
         "Path": 128,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMage01.png",
         "Name": "Load: Striated Cortex",
         "Desc": [
@@ -3302,7 +3302,7 @@ var _blessing = [
     {
         "_id": 612846,
         "Path": 128,
-        "Rarity": 4,
+        "Rarity": 2,
         "Icon": "/IconRogueMage04.png",
         "Name": "Stimulation: Saltatory Conduction",
         "Desc": [
@@ -3318,7 +3318,7 @@ var _blessing = [
     {
         "_id": 612850,
         "Path": 128,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMage01.png",
         "Name": "Throne of Engaged Gears",
         "Desc": [
@@ -3334,7 +3334,7 @@ var _blessing = [
     {
         "_id": 612851,
         "Path": 128,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMage01.png",
         "Name": "Ring of Bent Wires",
         "Desc": [
@@ -3350,7 +3350,7 @@ var _blessing = [
     {
         "_id": 612852,
         "Path": 128,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMage01.png",
         "Name": "Scepter of Energy Torque",
         "Desc": [
@@ -3366,7 +3366,7 @@ var _blessing = [
     {
         "_id": 612853,
         "Path": 128,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMage01.png",
         "Name": "Torch of Anti-Lag Ignition",
         "Desc": [
@@ -3382,7 +3382,7 @@ var _blessing = [
     {
         "_id": 612854,
         "Path": 128,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMage01.png",
         "Name": "Candle of Delayed Diffraction",
         "Desc": [
@@ -3400,7 +3400,7 @@ var _blessing = [
     {
         "_id": 612855,
         "Path": 128,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMage02.png",
         "Name": "Canopy of Mottled Metal",
         "Desc": [
@@ -3418,7 +3418,7 @@ var _blessing = [
     {
         "_id": 612856,
         "Path": 128,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMage02.png",
         "Name": "Garment of Coiled Wires",
         "Desc": [
@@ -3434,7 +3434,7 @@ var _blessing = [
     {
         "_id": 612857,
         "Path": 128,
-        "Rarity": 2,
+        "Rarity": 1,
         "Icon": "/IconRogueMage02.png",
         "Name": "Wreath of Interlaced Pipes",
         "Desc": [
@@ -3450,7 +3450,7 @@ var _blessing = [
     {
         "_id": 612026,
         "Path": 120,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueKnight08.png",
         "Name": "Resonance Interplay: Reverse Quenching",
         "Desc": [
@@ -3464,7 +3464,7 @@ var _blessing = [
     {
         "_id": 612027,
         "Path": 120,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueKnight09.png",
         "Name": "Resonance Interplay: Displaced Ascent",
         "Desc": [
@@ -3478,7 +3478,7 @@ var _blessing = [
     {
         "_id": 612126,
         "Path": 121,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMemory08.png",
         "Name": "Resonance Interplay: Roar and Rustle",
         "Desc": [
@@ -3492,7 +3492,7 @@ var _blessing = [
     {
         "_id": 612127,
         "Path": 121,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMemory09.png",
         "Name": "Resonance Interplay: Seemingly Mirrored",
         "Desc": [
@@ -3508,7 +3508,7 @@ var _blessing = [
     {
         "_id": 612226,
         "Path": 122,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarlock08.png",
         "Name": "Resonance Interplay: Reign of Keys",
         "Desc": [
@@ -3522,7 +3522,7 @@ var _blessing = [
     {
         "_id": 612227,
         "Path": 122,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarlock09.png",
         "Name": "Resonance Interplay: Terror and Tremble",
         "Desc": [
@@ -3536,7 +3536,7 @@ var _blessing = [
     {
         "_id": 612326,
         "Path": 123,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePirest08.png",
         "Name": "Resonance Interplay: Fleeting Samadhi",
         "Desc": [
@@ -3550,7 +3550,7 @@ var _blessing = [
     {
         "_id": 612327,
         "Path": 123,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePirest09.png",
         "Name": "Resonance Interplay: Destined Death",
         "Desc": [
@@ -3564,7 +3564,7 @@ var _blessing = [
     {
         "_id": 612426,
         "Path": 124,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueRogue08.png",
         "Name": "Resonance Interplay: Solemn Snare",
         "Desc": [
@@ -3578,7 +3578,7 @@ var _blessing = [
     {
         "_id": 612427,
         "Path": 124,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueRogue09.png",
         "Name": "Resonance Interplay: Waiting with Drawn Bow",
         "Desc": [
@@ -3592,7 +3592,7 @@ var _blessing = [
     {
         "_id": 612526,
         "Path": 125,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarrior08.png",
         "Name": "Resonance Interplay: Nuclear Implosion",
         "Desc": [
@@ -3606,7 +3606,7 @@ var _blessing = [
     {
         "_id": 612527,
         "Path": 125,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueWarrior09.png",
         "Name": "Resonance Interplay: Protostar",
         "Desc": [
@@ -3620,7 +3620,7 @@ var _blessing = [
     {
         "_id": 612626,
         "Path": 126,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueJoy08.png",
         "Name": "Resonance Interplay: Unending Night",
         "Desc": [
@@ -3634,7 +3634,7 @@ var _blessing = [
     {
         "_id": 612627,
         "Path": 126,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueJoy09.png",
         "Name": "Resonance Interplay: Pit and Pendulum",
         "Desc": [
@@ -3648,7 +3648,7 @@ var _blessing = [
     {
         "_id": 612726,
         "Path": 127,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePropagation08.png",
         "Name": "Resonance Interplay: Compounded Macrospore",
         "Desc": [
@@ -3662,7 +3662,7 @@ var _blessing = [
     {
         "_id": 612727,
         "Path": 127,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRoguePropagation09.png",
         "Name": "Resonance Interplay: Condensation Cavity",
         "Desc": [
@@ -3678,7 +3678,7 @@ var _blessing = [
     {
         "_id": 612826,
         "Path": 128,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMage06.png",
         "Name": "Resonance Interplay: Full Scan",
         "Desc": [
@@ -3694,7 +3694,7 @@ var _blessing = [
     {
         "_id": 612827,
         "Path": 128,
-        "Rarity": 6,
+        "Rarity": 3,
         "Icon": "/IconRogueMage07.png",
         "Name": "Resonance Interplay: Data Reinforcement",
         "Desc": [
