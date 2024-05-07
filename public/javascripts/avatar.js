@@ -931,7 +931,7 @@ $(function () {
             div: {
                 div: [
                     {
-                        p: this_avatar.Name,
+                        p: this_avatar.Name + ' ' + VER_GI,
                         style: {
                             'text-align': 'center',
                             margin: '0px auto 15px',
