@@ -23,7 +23,7 @@ var _event = [
         "Desc": "You witnessed the truth that Aventurine spoke of — the truth that could overturn Penacony. And now, you wonder what kind of show will play next...",
         "Story": "Trailblaze Mission Available",
         "Reward": [],
-        "Ver": "2.3"
+        "Ver": "2.2"
     },
     {
         "_id": 80005,
