@@ -7576,7 +7576,10 @@ var _changelog2 = {
     "1310": [
         "The direct DMG that Sam deals do not count as Break DMG. Super Break DMG counts as Break DMG. The relic set Iron Cavalry Against the Scourge will only let Sam's ordinary Break DMG and Super Break DMG ignore DEF."
     ],
-    "1314": []
+    "1314": [
+        "The HP consumption of the Debt Collector is only triggered once per attack, regardless of the number of targets attacked or the number of instances of DMG dealt.",
+        "If Jade is under Crowd Control, the Passive's follow-up attack will not be triggered. If Charges reach the cap then the follow-up attack will be triggered immediately after the Control debuff is gone.<br>Charges can exceed the cap, and the follow-up attack will only consume the cap number of Charges. The Charges exceeding the cap will be retained."
+    ]
 }
 
 var _notes = {}
