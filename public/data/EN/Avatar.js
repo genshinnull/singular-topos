@@ -4031,110 +4031,11 @@ var _search_relic = {
 }
 
 var _changelog_avatar = {
-    "1310": "",
-    "1314": ""
+    "1310": {},
+    "1314": {}
 }
 
 var _changelog_veradd = {
-    "v2": [
-        {
-            "Name": "MoC Turbulence",
-            "Notes": [
-                "``Phase 2`Max Stacks 4 → 5"
-            ]
-        },
-        {
-            "Name": "Weekly Boss",
-            "Notes": [
-                "``Phase 1 & 2`DMG decreased.",
-                "``Phase 3`Toughness increased. Shield strength increased. (The Shield given to all characters after breaking Weakness)"
-            ]
-        },
-        {
-            "Name": "The Past, Present, and Eternal Show",
-            "Notes": [
-                "HP: 36 → 33<br>(Unit: Mask of No Thought, a Fragmentum enemy)"
-            ]
-        },
-        {
-            "Name": "\"Past Confined and Caged\"",
-            "Notes": [
-                "SPD: 132 → 119"
-            ]
-        },
-        {
-            "Name": "\"Tomorrow in Harmonious Chords\"",
-            "Notes": [
-                "SPD: 132 → 119"
-            ]
-        },
-        {
-            "Name": "\"Present Inebriated in Revelry\"",
-            "Notes": [
-                "SPD: 158 → 145"
-            ]
-        },
-        {
-            "Name": "Memory Zone Meme \"Insatiable Vanity\"",
-            "Notes": [
-                "Toughness: 1 → 3"
-            ]
-        }
-    ],
-    "v4": [
-        {
-            "HP": [
-                33.0,
-                11.0
-            ],
-            "Name": "\"Past Confined and Caged\"",
-            "_id": 3003031,
-            "Rank": 0
-        },
-        {
-            "HP": [
-                33.0,
-                11.0
-            ],
-            "Name": "\"Tomorrow in Harmonious Chords\"",
-            "_id": 3003041,
-            "Rank": 0
-        },
-        {
-            "HP": [
-                33.0,
-                11.0
-            ],
-            "Name": "\"Present Inebriated in Revelry\"",
-            "_id": 3003051,
-            "Rank": 0
-        }
-    ],
-    "v5": [
-        {
-            "Stance": [
-                [
-                    8.0,
-                    [
-                        "Fire",
-                        "Elec",
-                        "Imaginary"
-                    ]
-                ],
-                [
-                    6.0,
-                    [
-                        "Fire",
-                        "Elec",
-                        "Imaginary"
-                    ]
-                ]
-            ],
-            "Name": "Penacony Boss",
-            "_id": 3025012,
-            "Rank": 1
-        }
-    ],
     "v1": [
         {
             "HP": [
@@ -7672,7 +7573,9 @@ var _voice = {
 }
 
 var _changelog2 = {
-    "1310": [],
+    "1310": [
+        "The direct DMG that Sam deals do not count as Break DMG. Super Break DMG counts as Break DMG. The relic set Iron Cavalry Against the Scourge will only let Sam's ordinary Break DMG and Super Break DMG ignore DEF."
+    ],
     "1314": []
 }
 
