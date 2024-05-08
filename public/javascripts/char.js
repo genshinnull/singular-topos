@@ -852,7 +852,7 @@ $(function () {
                                 class: 'head_left_',
                             },
                             {
-                                p: tname + plus(t.length),
+                                p: tname + `<span style='white-space:pre;'>${plus(t.length)}</span>`,
                                 style: {
                                     color: tcolor ? ('#' + elemcolor[tcolor]) : '',
                                     'margin-left': '10px'
