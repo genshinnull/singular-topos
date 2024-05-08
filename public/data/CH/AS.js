@@ -70,38 +70,6 @@ var _chaos = [
                             ]
                         ]
                     }
-                ],
-                "Buff": {
-                    "Name": "末法余烬",
-                    "Desc": "拥有<color style='color:#f29e38;'>【坚防守备】</color>的敌方单位被<color style='color:#f29e38;'>弱点击破</color>时，使我方全体恢复战技点并激活终结技。<br>敌方全体受到的弱点击破伤害提高<color style='color:#f29e38;'> 25.0% </color>，超击破伤害额外提高<color style='color:#f29e38;'> 25.0% </color>。"
-                },
-                "UB": [
-                    {
-                        "Name": "破碎乐土",
-                        "Desc": "我方全体击破特攻提高<color style='color:#f29e38;'> 50.0% </color>。对敌方造成击破伤害或超击破伤害后，速度提高<color style='color:#f29e38;'> 50.0% </color>，持续<color style='color:#f29e38;'> 1.0 </color>回合。"
-                    },
-                    {
-                        "Name": "终结之刻",
-                        "Desc": "我方全体终结技造成的伤害提高<color style='color:#f29e38;'> 50.0% </color>。消灭敌方目标后，攻击者行动立刻提前<color style='color:#f29e38;'> 25.0% </color>。"
-                    },
-                    {
-                        "Name": "持续腐化",
-                        "Desc": "敌方首领目标被弱点击破后，会基于击破前受到的持续伤害总量，受到<color style='color:#f29e38;'> 170.0% </color>的附加伤害。"
-                    }
-                ],
-                "LB": [
-                    {
-                        "Name": "破碎乐土",
-                        "Desc": "我方全体击破特攻提高<color style='color:#f29e38;'> 50.0% </color>。对敌方造成击破伤害或超击破伤害后，速度提高<color style='color:#f29e38;'> 50.0% </color>，持续<color style='color:#f29e38;'> 1.0 </color>回合。"
-                    },
-                    {
-                        "Name": "灰色战场",
-                        "Desc": "我方全体普攻、战技造成的伤害提高<color style='color:#f29e38;'> 50.0% </color>。消灭敌方目标后，攻击者行动立刻提前<color style='color:#f29e38;'> 25.0% </color>。"
-                    },
-                    {
-                        "Name": "末日追击",
-                        "Desc": "敌方首领目标被弱点击破后，会基于击破前受到的追加伤害总量，受到<color style='color:#f29e38;'> 170.0% </color>的附加伤害。"
-                    }
                 ]
             },
             {
@@ -167,38 +135,6 @@ var _chaos = [
                                 }
                             ]
                         ]
-                    }
-                ],
-                "Buff": {
-                    "Name": "末法余烬",
-                    "Desc": "拥有<color style='color:#f29e38;'>【坚防守备】</color>的敌方单位被<color style='color:#f29e38;'>弱点击破</color>时，使我方全体恢复战技点并激活终结技。<br>敌方全体受到的弱点击破伤害提高<color style='color:#f29e38;'> 25.0% </color>，超击破伤害额外提高<color style='color:#f29e38;'> 25.0% </color>。"
-                },
-                "UB": [
-                    {
-                        "Name": "破碎乐土",
-                        "Desc": "我方全体击破特攻提高<color style='color:#f29e38;'> 50.0% </color>。对敌方造成击破伤害或超击破伤害后，速度提高<color style='color:#f29e38;'> 50.0% </color>，持续<color style='color:#f29e38;'> 1.0 </color>回合。"
-                    },
-                    {
-                        "Name": "终结之刻",
-                        "Desc": "我方全体终结技造成的伤害提高<color style='color:#f29e38;'> 50.0% </color>。消灭敌方目标后，攻击者行动立刻提前<color style='color:#f29e38;'> 25.0% </color>。"
-                    },
-                    {
-                        "Name": "持续腐化",
-                        "Desc": "敌方首领目标被弱点击破后，会基于击破前受到的持续伤害总量，受到<color style='color:#f29e38;'> 170.0% </color>的附加伤害。"
-                    }
-                ],
-                "LB": [
-                    {
-                        "Name": "破碎乐土",
-                        "Desc": "我方全体击破特攻提高<color style='color:#f29e38;'> 50.0% </color>。对敌方造成击破伤害或超击破伤害后，速度提高<color style='color:#f29e38;'> 50.0% </color>，持续<color style='color:#f29e38;'> 1.0 </color>回合。"
-                    },
-                    {
-                        "Name": "灰色战场",
-                        "Desc": "我方全体普攻、战技造成的伤害提高<color style='color:#f29e38;'> 50.0% </color>。消灭敌方目标后，攻击者行动立刻提前<color style='color:#f29e38;'> 25.0% </color>。"
-                    },
-                    {
-                        "Name": "末日追击",
-                        "Desc": "敌方首领目标被弱点击破后，会基于击破前受到的追加伤害总量，受到<color style='color:#f29e38;'> 170.0% </color>的附加伤害。"
                     }
                 ]
             },
@@ -269,38 +205,6 @@ var _chaos = [
                             ]
                         ]
                     }
-                ],
-                "Buff": {
-                    "Name": "末法余烬",
-                    "Desc": "拥有<color style='color:#f29e38;'>【坚防守备】</color>的敌方单位被<color style='color:#f29e38;'>弱点击破</color>时，使我方全体恢复战技点并激活终结技。<br>敌方全体受到的弱点击破伤害提高<color style='color:#f29e38;'> 25.0% </color>，超击破伤害额外提高<color style='color:#f29e38;'> 25.0% </color>。"
-                },
-                "UB": [
-                    {
-                        "Name": "破碎乐土",
-                        "Desc": "我方全体击破特攻提高<color style='color:#f29e38;'> 50.0% </color>。对敌方造成击破伤害或超击破伤害后，速度提高<color style='color:#f29e38;'> 50.0% </color>，持续<color style='color:#f29e38;'> 1.0 </color>回合。"
-                    },
-                    {
-                        "Name": "终结之刻",
-                        "Desc": "我方全体终结技造成的伤害提高<color style='color:#f29e38;'> 50.0% </color>。消灭敌方目标后，攻击者行动立刻提前<color style='color:#f29e38;'> 25.0% </color>。"
-                    },
-                    {
-                        "Name": "持续腐化",
-                        "Desc": "敌方首领目标被弱点击破后，会基于击破前受到的持续伤害总量，受到<color style='color:#f29e38;'> 170.0% </color>的附加伤害。"
-                    }
-                ],
-                "LB": [
-                    {
-                        "Name": "破碎乐土",
-                        "Desc": "我方全体击破特攻提高<color style='color:#f29e38;'> 50.0% </color>。对敌方造成击破伤害或超击破伤害后，速度提高<color style='color:#f29e38;'> 50.0% </color>，持续<color style='color:#f29e38;'> 1.0 </color>回合。"
-                    },
-                    {
-                        "Name": "灰色战场",
-                        "Desc": "我方全体普攻、战技造成的伤害提高<color style='color:#f29e38;'> 50.0% </color>。消灭敌方目标后，攻击者行动立刻提前<color style='color:#f29e38;'> 25.0% </color>。"
-                    },
-                    {
-                        "Name": "末日追击",
-                        "Desc": "敌方首领目标被弱点击破后，会基于击破前受到的追加伤害总量，受到<color style='color:#f29e38;'> 170.0% </color>的附加伤害。"
-                    }
                 ]
             },
             {
@@ -365,39 +269,75 @@ var _chaos = [
                             ]
                         ]
                     }
-                ],
-                "Buff": {
-                    "Name": "末法余烬",
-                    "Desc": "拥有<color style='color:#f29e38;'>【坚防守备】</color>的敌方单位被<color style='color:#f29e38;'>弱点击破</color>时，使我方全体恢复战技点并激活终结技。<br>敌方全体受到的弱点击破伤害提高<color style='color:#f29e38;'> 25.0% </color>，超击破伤害额外提高<color style='color:#f29e38;'> 25.0% </color>。"
-                },
-                "UB": [
-                    {
-                        "Name": "破碎乐土",
-                        "Desc": "我方全体击破特攻提高<color style='color:#f29e38;'> 50.0% </color>。对敌方造成击破伤害或超击破伤害后，速度提高<color style='color:#f29e38;'> 50.0% </color>，持续<color style='color:#f29e38;'> 1.0 </color>回合。"
-                    },
-                    {
-                        "Name": "终结之刻",
-                        "Desc": "我方全体终结技造成的伤害提高<color style='color:#f29e38;'> 50.0% </color>。消灭敌方目标后，攻击者行动立刻提前<color style='color:#f29e38;'> 25.0% </color>。"
-                    },
-                    {
-                        "Name": "持续腐化",
-                        "Desc": "敌方首领目标被弱点击破后，会基于击破前受到的持续伤害总量，受到<color style='color:#f29e38;'> 170.0% </color>的附加伤害。"
-                    }
-                ],
-                "LB": [
-                    {
-                        "Name": "破碎乐土",
-                        "Desc": "我方全体击破特攻提高<color style='color:#f29e38;'> 50.0% </color>。对敌方造成击破伤害或超击破伤害后，速度提高<color style='color:#f29e38;'> 50.0% </color>，持续<color style='color:#f29e38;'> 1.0 </color>回合。"
-                    },
-                    {
-                        "Name": "灰色战场",
-                        "Desc": "我方全体普攻、战技造成的伤害提高<color style='color:#f29e38;'> 50.0% </color>。消灭敌方目标后，攻击者行动立刻提前<color style='color:#f29e38;'> 25.0% </color>。"
-                    },
-                    {
-                        "Name": "末日追击",
-                        "Desc": "敌方首领目标被弱点击破后，会基于击破前受到的追加伤害总量，受到<color style='color:#f29e38;'> 170.0% </color>的附加伤害。"
-                    }
                 ]
+            }
+        ],
+        "Buff": {
+            "Name": "末法余烬",
+            "Desc": "拥有<color style='color:#f29e38;'>【坚防守备】</color>的敌方单位被<color style='color:#f29e38;'>弱点击破</color>时，使我方全体恢复战技点并激活终结技。<br>敌方全体受到的弱点击破伤害提高<color style='color:#f29e38;'> 25.0% </color>，超击破伤害额外提高<color style='color:#f29e38;'> 25.0% </color>。"
+        },
+        "UB": [
+            {
+                "Name": "破碎乐土",
+                "Desc": "我方全体击破特攻提高<color style='color:#f29e38;'> 50.0% </color>。对敌方造成击破伤害或超击破伤害后，速度提高<color style='color:#f29e38;'> 50.0% </color>，持续<color style='color:#f29e38;'> 1.0 </color>回合。"
+            },
+            {
+                "Name": "终结之刻",
+                "Desc": "我方全体终结技造成的伤害提高<color style='color:#f29e38;'> 50.0% </color>。消灭敌方目标后，攻击者行动立刻提前<color style='color:#f29e38;'> 25.0% </color>。"
+            },
+            {
+                "Name": "持续腐化",
+                "Desc": "敌方首领目标被弱点击破后，会基于击破前受到的持续伤害总量，受到<color style='color:#f29e38;'> 170.0% </color>的附加伤害。"
+            }
+        ],
+        "LB": [
+            {
+                "Name": "破碎乐土",
+                "Desc": "我方全体击破特攻提高<color style='color:#f29e38;'> 50.0% </color>。对敌方造成击破伤害或超击破伤害后，速度提高<color style='color:#f29e38;'> 50.0% </color>，持续<color style='color:#f29e38;'> 1.0 </color>回合。"
+            },
+            {
+                "Name": "灰色战场",
+                "Desc": "我方全体普攻、战技造成的伤害提高<color style='color:#f29e38;'> 50.0% </color>。消灭敌方目标后，攻击者行动立刻提前<color style='color:#f29e38;'> 25.0% </color>。"
+            },
+            {
+                "Name": "末日追击",
+                "Desc": "敌方首领目标被弱点击破后，会基于击破前受到的追加伤害总量，受到<color style='color:#f29e38;'> 170.0% </color>的附加伤害。"
+            }
+        ],
+        "UC": [
+            {
+                "Name": "坚防守备",
+                "Desc": "首领幻影受到的伤害降低<color style='color:#f29e38;'> 60.0% </color>。<color style='color:#f29e38;'>弱点击破</color>后，行动额外延后<color style='color:#f29e38;'> 125.0% </color>，受到的伤害额外提高<color style='color:#f29e38;'> 100.0% </color>。"
+            },
+            {
+                "Name": "阵地转移",
+                "Desc": "杰帕德会加入战斗并为首领幻影提供保护。首领幻影会将自身弱点属性<color style='color:#f29e38;'><u>转移</u></color>给召唤物，但当召唤物被消灭时，自身韧性值受到额外削减。<br><b>转移</b><br>将弱点属性转移给目标，弱点属性会在目标被消灭后返回，并造成额外韧性值削减。"
+            },
+            {
+                "Name": "逃无可逃",
+                "Desc": "首领幻影的召唤物会标记1个我方单位，首领幻影施放单体技能后会对被标记的我方单位<color style='color:#f29e38;'><u>追加施放</u></color>。<br><b>追加施放</b><br>在施放单体技能后，会重新选择目标并再次使用该技能。"
+            },
+            {
+                "Name": "坚韧之志",
+                "Desc": "敌方全体受到的伤害降低。但每拥有1个<color style='color:#f29e38;'>弱点属性</color>，受到的伤害提高。"
+            }
+        ],
+        "LC": [
+            {
+                "Name": "坚防守备",
+                "Desc": "首领幻影受到的伤害降低<color style='color:#f29e38;'> 60.0% </color>。<color style='color:#f29e38;'>弱点击破</color>后，行动额外延后<color style='color:#f29e38;'> 125.0% </color>，受到的伤害额外提高<color style='color:#f29e38;'> 100.0% </color>。"
+            },
+            {
+                "Name": "攻守易型",
+                "Desc": "首领幻影会在战斗中切换自身<color style='color:#f29e38;'><u>战斗姿态</u></color>，召唤不同雕塑进行战斗；我方消灭处于【灵魂释放】状态的雕塑时，会使本次战斗中我方全体造成的伤害提高。<br><b>战斗姿态</b><br>芒寒色正的银骑士会随着战斗改变自身的状态：<br>【骑士之怒】：召唤【枪尖】的雕塑，自身受到的所有伤害降低，有4个雕塑在场时自身进入韧性保护状态。<br>【黄金奉还】：召唤【盾】的雕塑，自身造成的所有伤害提高。<br>【瑰丽之勋】：召唤【授勋】的雕塑，有雕塑存在时，自身不可被选中。"
+            },
+            {
+                "Name": "绝境逆转",
+                "Desc": "首领幻影第二阶段施加【灵魂释放】时，会选择<color style='color:#f29e38;'>所有</color>雕塑作为目标。"
+            },
+            {
+                "Name": "众星拱卫",
+                "Desc": "除首领幻影外，每多存在1个<color style='color:#f29e38;'>敌方单位</color>，敌方全体受到的伤害降低，造成的伤害提高。"
             }
         ]
     }

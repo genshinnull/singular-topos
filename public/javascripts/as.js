@@ -151,10 +151,74 @@ $(function () {
                                     {
                                         div: '',
                                         class: 'u_m'
+                                    }
+                                ],
+                                class: 'u'
+                            },
+                            {
+                                div: '',
+                                class: 'u u_b',
+                                style: {
+                                    'border': 'none',
+                                    'background-color': '#27363E',
+                                    'color': '#dddddd'
+                                }
+                            },
+                            {
+                                div: '',
+                                class: 'u u_b_b',
+                                style: {
+                                    'border': 'none',
+                                    'background-color': '#27363E',
+                                    'color': '#dddddd'
+                                }
+                            },
+                            {
+                                div: [
+                                    {
+                                        div: '',
+                                        class: 'l_r'
                                     },
                                     {
                                         div: '',
-                                        class: 'u_b'
+                                        class: 'l_m'
+                                    },
+                                ],
+                                class: 'l'
+                            },
+                            {
+                                div: '',
+                                class: 'l l_b',
+                                style: {
+                                    'border': 'none',
+                                    'background-color': '#27363E',
+                                    'color': '#dddddd'
+                                }
+                            },
+                            {
+                                div: '',
+                                class: 'l l_b_b',
+                                style: {
+                                    'border': 'none',
+                                    'background-color': '#27363E',
+                                    'color': '#dddddd'
+                                }
+                            }
+                        ],
+                        class: 'u_l',
+                        when: (window.innerWidth <= 800)
+                    },
+                    {
+                        div: [
+                            {
+                                div: [
+                                    {
+                                        div: '',
+                                        class: 'u_r'
+                                    },
+                                    {
+                                        div: '',
+                                        class: 'u_m'
                                     }
                                 ],
                                 class: 'u'
@@ -169,15 +233,48 @@ $(function () {
                                         div: '',
                                         class: 'l_m'
                                     },
-                                    {
-                                        div: '',
-                                        class: 'l_b'
-                                    }
                                 ],
                                 class: 'l'
+                            },
+                            {
+                                div: '',
+                                class: 'u u_b',
+                                style: {
+                                    'border': 'none',
+                                    'background-color': '#27363E',
+                                    'color': '#dddddd'
+                                }
+                            },
+                            {
+                                div: '',
+                                class: 'l l_b',
+                                style: {
+                                    'border': 'none',
+                                    'background-color': '#27363E',
+                                    'color': '#dddddd'
+                                }
+                            },
+                            {
+                                div: '',
+                                class: 'u u_b_b',
+                                style: {
+                                    'border': 'none',
+                                    'background-color': '#27363E',
+                                    'color': '#dddddd'
+                                }
+                            },
+                            {
+                                div: '',
+                                class: 'l l_b_b',
+                                style: {
+                                    'border': 'none',
+                                    'background-color': '#27363E',
+                                    'color': '#dddddd'
+                                }
                             }
                         ],
-                        class: 'u_l'
+                        class: 'u_l',
+                        when: (window.innerWidth > 800)
                     },
                     {
                         div: {
@@ -342,6 +439,7 @@ $(function () {
     }
 
     function writeData() {
+        cur_phase_data = _chaos[mod(cur_index, max_index)]
         cur_floor_data = lm(_chaos[mod(cur_index, max_index)].Floors, cur_floor)
         $('.dpc').html(txt.DPC_S_A[lang] + '<b><color style="color:#f29e38;">' + cur_floor_data.HPSingle + '</color></b>' + '<br>' + txt.DPC_M_A[lang] + '<b><color style="color:#f29e38;">' + cur_floor_data.HPMulti + '</color></b>')
         $('.f_text').html(cur_floor_data.Floor)
@@ -452,44 +550,82 @@ $(function () {
             template: Lineup(cur_floor_data.Lower)
         })
         $('.u_b').empty()
-        cur_floor_data.UB.forEach(function (v) {
+        $('.u_b').render({
+            p: txt.AS_Mechanics[lang3],
+            style: {
+                'line-height': '1.7',
+                'margin-bottom': '0',
+                'font-weight': 'bold',
+            },
+            class: 'buff_name'
+        })
+        cur_phase_data.UC.forEach(function (v) {
             $('.u_b').render({
-                p: '<b>' + v.Name + '</b><br>' + v.Desc.replaceAll("#f29e38", "#c00"),
+                p: '<b>' + v.Name + '</b><br>' + v.Desc,
                 style: {
-                    'line-height': '1.5',
+                    'line-height': '1.7',
                     'margin-bottom': '0',
                     'font-size': '0.9em'
                 }
             })
         })
-        $('.u_b').render({
+        $('.u_b_b').render({
             p: txt.Choose_One[lang3],
             style: {
-                'line-height': '1.5',
+                'line-height': '1.7',
                 'margin-bottom': '0',
                 'font-weight': 'bold',
-                'font-size': '0.8em'
-            }
+            },
+            class: 'buff_name'
+        })
+        cur_phase_data.UB.forEach(function (v) {
+            $('.u_b_b').render({
+                p: '<b>' + v.Name + '</b><br>' + v.Desc,
+                style: {
+                    'line-height': '1.7',
+                    'margin-bottom': '0',
+                    'font-size': '0.9em'
+                }
+            })
         })
         $('.l_b').empty()
-        cur_floor_data.LB.forEach(function (v) {
+        $('.l_b').render({
+            p: txt.AS_Mechanics[lang3],
+            style: {
+                'line-height': '1.7',
+                'margin-bottom': '0',
+                'font-weight': 'bold',
+            },
+            class: 'buff_name'
+        })
+        cur_phase_data.LC.forEach(function (v) {
             $('.l_b').render({
-                p: '<b>' + v.Name + '</b><br>' + v.Desc.replaceAll("#f29e38", "#c00"),
+                p: '<b>' + v.Name + '</b><br>' + v.Desc,
                 style: {
-                    'line-height': '1.5',
+                    'line-height': '1.7',
                     'margin-bottom': '0',
                     'font-size': '0.9em'
                 }
             })
         })
-        $('.l_b').render({
+        $('.l_b_b').render({
             p: txt.Choose_One[lang3],
             style: {
-                'line-height': '1.5',
+                'line-height': '1.7',
                 'margin-bottom': '0',
                 'font-weight': 'bold',
-                'font-size': '0.8em'
-            }
+            },
+            class: 'buff_name'
+        })
+        cur_phase_data.LB.forEach(function (v) {
+            $('.l_b_b').render({
+                p: '<b>' + v.Name + '</b><br>' + v.Desc,
+                style: {
+                    'line-height': '1.7',
+                    'margin-bottom': '0',
+                    'font-size': '0.9em'
+                }
+            })
         })
 
         var floor_name = $('.f_text').html()

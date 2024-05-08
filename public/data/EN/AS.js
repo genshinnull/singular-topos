@@ -70,38 +70,6 @@ var _chaos = [
                             ]
                         ]
                     }
-                ],
-                "Buff": {
-                    "Name": "Ruinous Embers",
-                    "Desc": "When an enemy with <color style='color:#f29e38;'>Fortification</color> is <color style='color:#f29e38;'>Weakness Broken</color>, recovers Skill Points for all allies and activates their Ultimates.<br>All enemies receive <color style='color:#f29e38;'>25.0%</color> extra Weakness Break DMG and <color style='color:#f29e38;'>25.0%</color> extra Super Break DMG."
-                },
-                "UB": [
-                    {
-                        "Name": "Sundered Paradise",
-                        "Desc": "Increases all allies' Break Effect by <color style='color:#f29e38;'>50.0%</color>. After dealing Break DMG or Super Break DMG to enemies, increases SPD by <color style='color:#f29e38;'>50.0%</color> for <color style='color:#f29e38;'>1.0</color> turn(s)."
-                    },
-                    {
-                        "Name": "Moment of Termination",
-                        "Desc": "DMG caused by all allies' Ultimates increase by <color style='color:#f29e38;'>50.0%</color>. After defeating an enemy target the attack's action is immediately Advanced Forward by <color style='color:#f29e38;'>25.0%</color>."
-                    },
-                    {
-                        "Name": "Persistence of Decay",
-                        "Desc": "After the Boss enemy is Weakness Broken, they will receive <color style='color:#f29e38;'>170.0%</color> Additional DMG based on the total amount of DoT they received before they were Broken."
-                    }
-                ],
-                "LB": [
-                    {
-                        "Name": "Sundered Paradise",
-                        "Desc": "Increases all allies' Break Effect by <color style='color:#f29e38;'>50.0%</color>. After dealing Break DMG or Super Break DMG to enemies, increases SPD by <color style='color:#f29e38;'>50.0%</color> for <color style='color:#f29e38;'>1.0</color> turn(s)."
-                    },
-                    {
-                        "Name": "Ashen Battleground",
-                        "Desc": "DMG caused by all allies' Basic ATK and Skills increase by <color style='color:#f29e38;'>50.0%</color>. After defeating an enemy target, the attack's action is immediately Advanced Forward by <color style='color:#f29e38;'>25.0%</color>."
-                    },
-                    {
-                        "Name": "Pursuing Apocalypse",
-                        "Desc": "When Boss enemies are Weakness Broken, they receive <color style='color:#f29e38;'>170.0%</color> Additional DMG based on the total follow-up attack DMG taken before they were Weakness Broken."
-                    }
                 ]
             },
             {
@@ -167,38 +135,6 @@ var _chaos = [
                                 }
                             ]
                         ]
-                    }
-                ],
-                "Buff": {
-                    "Name": "Ruinous Embers",
-                    "Desc": "When an enemy with <color style='color:#f29e38;'>Fortification</color> is <color style='color:#f29e38;'>Weakness Broken</color>, recovers Skill Points for all allies and activates their Ultimates.<br>All enemies receive <color style='color:#f29e38;'>25.0%</color> extra Weakness Break DMG and <color style='color:#f29e38;'>25.0%</color> extra Super Break DMG."
-                },
-                "UB": [
-                    {
-                        "Name": "Sundered Paradise",
-                        "Desc": "Increases all allies' Break Effect by <color style='color:#f29e38;'>50.0%</color>. After dealing Break DMG or Super Break DMG to enemies, increases SPD by <color style='color:#f29e38;'>50.0%</color> for <color style='color:#f29e38;'>1.0</color> turn(s)."
-                    },
-                    {
-                        "Name": "Moment of Termination",
-                        "Desc": "DMG caused by all allies' Ultimates increase by <color style='color:#f29e38;'>50.0%</color>. After defeating an enemy target the attack's action is immediately Advanced Forward by <color style='color:#f29e38;'>25.0%</color>."
-                    },
-                    {
-                        "Name": "Persistence of Decay",
-                        "Desc": "After the Boss enemy is Weakness Broken, they will receive <color style='color:#f29e38;'>170.0%</color> Additional DMG based on the total amount of DoT they received before they were Broken."
-                    }
-                ],
-                "LB": [
-                    {
-                        "Name": "Sundered Paradise",
-                        "Desc": "Increases all allies' Break Effect by <color style='color:#f29e38;'>50.0%</color>. After dealing Break DMG or Super Break DMG to enemies, increases SPD by <color style='color:#f29e38;'>50.0%</color> for <color style='color:#f29e38;'>1.0</color> turn(s)."
-                    },
-                    {
-                        "Name": "Ashen Battleground",
-                        "Desc": "DMG caused by all allies' Basic ATK and Skills increase by <color style='color:#f29e38;'>50.0%</color>. After defeating an enemy target, the attack's action is immediately Advanced Forward by <color style='color:#f29e38;'>25.0%</color>."
-                    },
-                    {
-                        "Name": "Pursuing Apocalypse",
-                        "Desc": "When Boss enemies are Weakness Broken, they receive <color style='color:#f29e38;'>170.0%</color> Additional DMG based on the total follow-up attack DMG taken before they were Weakness Broken."
                     }
                 ]
             },
@@ -269,38 +205,6 @@ var _chaos = [
                             ]
                         ]
                     }
-                ],
-                "Buff": {
-                    "Name": "Ruinous Embers",
-                    "Desc": "When an enemy with <color style='color:#f29e38;'>Fortification</color> is <color style='color:#f29e38;'>Weakness Broken</color>, recovers Skill Points for all allies and activates their Ultimates.<br>All enemies receive <color style='color:#f29e38;'>25.0%</color> extra Weakness Break DMG and <color style='color:#f29e38;'>25.0%</color> extra Super Break DMG."
-                },
-                "UB": [
-                    {
-                        "Name": "Sundered Paradise",
-                        "Desc": "Increases all allies' Break Effect by <color style='color:#f29e38;'>50.0%</color>. After dealing Break DMG or Super Break DMG to enemies, increases SPD by <color style='color:#f29e38;'>50.0%</color> for <color style='color:#f29e38;'>1.0</color> turn(s)."
-                    },
-                    {
-                        "Name": "Moment of Termination",
-                        "Desc": "DMG caused by all allies' Ultimates increase by <color style='color:#f29e38;'>50.0%</color>. After defeating an enemy target the attack's action is immediately Advanced Forward by <color style='color:#f29e38;'>25.0%</color>."
-                    },
-                    {
-                        "Name": "Persistence of Decay",
-                        "Desc": "After the Boss enemy is Weakness Broken, they will receive <color style='color:#f29e38;'>170.0%</color> Additional DMG based on the total amount of DoT they received before they were Broken."
-                    }
-                ],
-                "LB": [
-                    {
-                        "Name": "Sundered Paradise",
-                        "Desc": "Increases all allies' Break Effect by <color style='color:#f29e38;'>50.0%</color>. After dealing Break DMG or Super Break DMG to enemies, increases SPD by <color style='color:#f29e38;'>50.0%</color> for <color style='color:#f29e38;'>1.0</color> turn(s)."
-                    },
-                    {
-                        "Name": "Ashen Battleground",
-                        "Desc": "DMG caused by all allies' Basic ATK and Skills increase by <color style='color:#f29e38;'>50.0%</color>. After defeating an enemy target, the attack's action is immediately Advanced Forward by <color style='color:#f29e38;'>25.0%</color>."
-                    },
-                    {
-                        "Name": "Pursuing Apocalypse",
-                        "Desc": "When Boss enemies are Weakness Broken, they receive <color style='color:#f29e38;'>170.0%</color> Additional DMG based on the total follow-up attack DMG taken before they were Weakness Broken."
-                    }
                 ]
             },
             {
@@ -365,39 +269,75 @@ var _chaos = [
                             ]
                         ]
                     }
-                ],
-                "Buff": {
-                    "Name": "Ruinous Embers",
-                    "Desc": "When an enemy with <color style='color:#f29e38;'>Fortification</color> is <color style='color:#f29e38;'>Weakness Broken</color>, recovers Skill Points for all allies and activates their Ultimates.<br>All enemies receive <color style='color:#f29e38;'>25.0%</color> extra Weakness Break DMG and <color style='color:#f29e38;'>25.0%</color> extra Super Break DMG."
-                },
-                "UB": [
-                    {
-                        "Name": "Sundered Paradise",
-                        "Desc": "Increases all allies' Break Effect by <color style='color:#f29e38;'>50.0%</color>. After dealing Break DMG or Super Break DMG to enemies, increases SPD by <color style='color:#f29e38;'>50.0%</color> for <color style='color:#f29e38;'>1.0</color> turn(s)."
-                    },
-                    {
-                        "Name": "Moment of Termination",
-                        "Desc": "DMG caused by all allies' Ultimates increase by <color style='color:#f29e38;'>50.0%</color>. After defeating an enemy target the attack's action is immediately Advanced Forward by <color style='color:#f29e38;'>25.0%</color>."
-                    },
-                    {
-                        "Name": "Persistence of Decay",
-                        "Desc": "After the Boss enemy is Weakness Broken, they will receive <color style='color:#f29e38;'>170.0%</color> Additional DMG based on the total amount of DoT they received before they were Broken."
-                    }
-                ],
-                "LB": [
-                    {
-                        "Name": "Sundered Paradise",
-                        "Desc": "Increases all allies' Break Effect by <color style='color:#f29e38;'>50.0%</color>. After dealing Break DMG or Super Break DMG to enemies, increases SPD by <color style='color:#f29e38;'>50.0%</color> for <color style='color:#f29e38;'>1.0</color> turn(s)."
-                    },
-                    {
-                        "Name": "Ashen Battleground",
-                        "Desc": "DMG caused by all allies' Basic ATK and Skills increase by <color style='color:#f29e38;'>50.0%</color>. After defeating an enemy target, the attack's action is immediately Advanced Forward by <color style='color:#f29e38;'>25.0%</color>."
-                    },
-                    {
-                        "Name": "Pursuing Apocalypse",
-                        "Desc": "When Boss enemies are Weakness Broken, they receive <color style='color:#f29e38;'>170.0%</color> Additional DMG based on the total follow-up attack DMG taken before they were Weakness Broken."
-                    }
                 ]
+            }
+        ],
+        "Buff": {
+            "Name": "Ruinous Embers",
+            "Desc": "When an enemy with <color style='color:#f29e38;'>Fortification</color> is <color style='color:#f29e38;'>Weakness Broken</color>, recovers Skill Points for all allies and activates their Ultimates.<br>All enemies receive <color style='color:#f29e38;'>25.0%</color> extra Weakness Break DMG and <color style='color:#f29e38;'>25.0%</color> extra Super Break DMG."
+        },
+        "UB": [
+            {
+                "Name": "Sundered Paradise",
+                "Desc": "Increases all allies' Break Effect by <color style='color:#f29e38;'>50.0%</color>. After dealing Break DMG or Super Break DMG to enemies, increases SPD by <color style='color:#f29e38;'>50.0%</color> for <color style='color:#f29e38;'>1.0</color> turn(s)."
+            },
+            {
+                "Name": "Moment of Termination",
+                "Desc": "DMG caused by all allies' Ultimates increase by <color style='color:#f29e38;'>50.0%</color>. After defeating an enemy target the attack's action is immediately Advanced Forward by <color style='color:#f29e38;'>25.0%</color>."
+            },
+            {
+                "Name": "Persistence of Decay",
+                "Desc": "After the Boss enemy is Weakness Broken, they will receive <color style='color:#f29e38;'>170.0%</color> Additional DMG based on the total amount of DoT they received before they were Broken."
+            }
+        ],
+        "LB": [
+            {
+                "Name": "Sundered Paradise",
+                "Desc": "Increases all allies' Break Effect by <color style='color:#f29e38;'>50.0%</color>. After dealing Break DMG or Super Break DMG to enemies, increases SPD by <color style='color:#f29e38;'>50.0%</color> for <color style='color:#f29e38;'>1.0</color> turn(s)."
+            },
+            {
+                "Name": "Ashen Battleground",
+                "Desc": "DMG caused by all allies' Basic ATK and Skills increase by <color style='color:#f29e38;'>50.0%</color>. After defeating an enemy target, the attack's action is immediately Advanced Forward by <color style='color:#f29e38;'>25.0%</color>."
+            },
+            {
+                "Name": "Pursuing Apocalypse",
+                "Desc": "When Boss enemies are Weakness Broken, they receive <color style='color:#f29e38;'>170.0%</color> Additional DMG based on the total follow-up attack DMG taken before they were Weakness Broken."
+            }
+        ],
+        "UC": [
+            {
+                "Name": "Steadfast Defense",
+                "Desc": "Boss Mirage takes <color style='color:#f29e38;'>60.0%</color> less DMG. After <color style='color:#f29e38;'>Weakness is broken</color>, additionally delays action by <color style='color:#f29e38;'>125.0%</color> and additionally increases DMG taken by <color style='color:#f29e38;'>100.0%</color>."
+            },
+            {
+                "Name": "Battlefield Transition",
+                "Desc": "Gepard will join the battle and provide protection for the Boss Mirage. The Boss Mirage will <color style='color:#f29e38;'><u>transfer</u></color> its own Weakness Type to summons, but when those summons are defeated, the Boss Mirage's Toughness will be additionally reduced.<br><b>Transfer</b><br>Transfers Weakness Type to the target. The Weakness Type is returned after the target is defeated, additionally reducing Toughness."
+            },
+            {
+                "Name": "With Nowhere To Run",
+                "Desc": "The Boss Mirage's summons will mark 1 ally unit. After the Boss Mirage uses a single target ability, it will <color style='color:#f29e38;'><u>follow up with an ability attack</u></color> on the marked ally unit.<br><b>Follow-Up Usage</b><br>After using a single-target ability, the unit will re-select the target and use the ability again."
+            },
+            {
+                "Name": "Tenacious Resolve",
+                "Desc": "All enemies take less DMG, but for every <color style='color:#f29e38;'>Weakness Type</color>, DMG taken is increased."
+            }
+        ],
+        "LC": [
+            {
+                "Name": "Steadfast Defense",
+                "Desc": "Boss Mirage takes <color style='color:#f29e38;'>60.0%</color> less DMG. After <color style='color:#f29e38;'>Weakness is broken</color>, additionally delays action by <color style='color:#f29e38;'>125.0%</color> and additionally increases DMG taken by <color style='color:#f29e38;'>100.0%</color>."
+            },
+            {
+                "Name": "Reversal of Fortune",
+                "Desc": "The Boss Mirage will change its <color style='color:#f29e38;'><u>battle stance</u></color> during battle, summoning different statues into combat. When allies defeat Soulfreed statues, DMG dealt by all allies for this battle is increased.<br><b>Combat Demeanor</b><br>The Silver Knight of Virtuous Gallantry will change their status throughout the fight:<br>Chivalric Wrath: Summons Speartip statues and takes less DMG from all sources. When 4 statues are on the field, the knight enters the Toughness Protection state.<br>Golden Harvest: Summons Shield statues and increases the knights DMG dealt from all sources.<br>Medal of Elegance: Summons The Honored statues. When statues exist on the field, the knight cannot be selected as a target."
+            },
+            {
+                "Name": "Turn Back the Tide",
+                "Desc": "When the Boss Mirage uses Soulfreed in Phase II, it will target <color style='color:#f29e38;'>all</color> statues."
+            },
+            {
+                "Name": "Stellar Protector",
+                "Desc": "Apart from the Boss Mirage, for every additional <color style='color:#f29e38;'>enemy unit</color>, all enemies take less DMG and deal more DMG."
             }
         ]
     }

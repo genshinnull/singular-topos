@@ -289,6 +289,12 @@ var txt = {
         "JP": "Choose 1 blessing",
         "KR": "Choose 1 blessing",
     },
+    "AS_Mechanics": {
+        "CH": "敌方情报",
+        "EN": "Enemy Data",
+        "JP": "Enemy Data",
+        "KR": "Enemy Data",
+    },
     "Chart_Subtitle": {
         "CH": "玉衡杯数据库 homdgcat.wiki",
         "EN": "homdgcat.wiki | t.me/homdgcat"
