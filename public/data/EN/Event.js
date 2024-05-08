@@ -2,23 +2,6 @@
 
 var _event = [
     {
-        "_id": 114514021,
-        "Name": "New Hanu Games & The Clockie's Extras",
-        "Ver": "2.1",
-        "Tutorial": [
-            7090,
-            7091,
-            7092,
-            6095,
-            6103,
-            6104,
-            6052,
-            6053,
-            6054,
-            6055
-        ]
-    },
-    {
         "_id": 140007,
         "Icon": "BtnBoxingClubResonance.png",
         "Name": "Boulder Town Super League",
@@ -119,7 +102,24 @@ var _event = [
             233,
             2
         ],
-        "Ver": "2.3"
+        "Ver": "2.3",
+        "Tutorial": [
+            9306,
+            9307,
+            9308,
+            9309,
+            9310,
+            9311,
+            9312,
+            9313,
+            9314,
+            9315,
+            9316,
+            9317,
+            9318,
+            9319,
+            9320
+        ]
     },
     {
         "_id": 60008,
@@ -224,7 +224,17 @@ var _event = [
             110202,
             2
         ],
-        "Ver": "2.3"
+        "Ver": "2.3",
+        "Tutorial": [
+            8150,
+            8151,
+            8152,
+            8153,
+            8154,
+            8155,
+            8156,
+            8157
+        ]
     },
     {
         "_id": 50014,
@@ -243,7 +253,19 @@ var _event = [
             110182,
             2
         ],
-        "Ver": "2.3"
+        "Ver": "2.3",
+        "Tutorial": [
+            8130,
+            8131,
+            8132,
+            8133,
+            8134,
+            8135,
+            8136,
+            8137,
+            8138,
+            8139
+        ]
     },
     {
         "_id": 50013,
@@ -650,24 +672,6 @@ var _event = [
         "Ver": "1.x"
     },
     {
-        "_id": 35002,
-        "Name": "Treasures Lightward",
-        "Desc": "View the stage-clearing lineups used by your friends for Treasures Lightward",
-        "Ver": "2.2",
-        "Tutorial": [
-            3215
-        ]
-    },
-    {
-        "_id": 35001,
-        "Name": "Fate's Atlas",
-        "Desc": "As the story unfolds, you will have the chance to progress the story from other characters' POV. ",
-        "Ver": "2.2",
-        "Tutorial": [
-            3213
-        ]
-    },
-    {
         "_id": 30010,
         "Icon": "BtnQuestPenaconyActivityTimeLimit.png",
         "Name": "<i>Dreamchaser Bulletin</i>",
@@ -962,7 +966,21 @@ var _event = [
             1,
             236
         ],
-        "Ver": "2.3"
+        "Ver": "2.3",
+        "Tutorial": [
+            8147,
+            8148,
+            8149,
+            8150,
+            8151,
+            8152,
+            8153,
+            8154,
+            8155,
+            8156,
+            8157,
+            8158
+        ]
     },
     {
         "_id": 10061,
@@ -979,7 +997,21 @@ var _event = [
             261,
             2
         ],
-        "Ver": "2.3"
+        "Ver": "2.3",
+        "Tutorial": [
+            8147,
+            8148,
+            8149,
+            8150,
+            8151,
+            8152,
+            8153,
+            8154,
+            8155,
+            8156,
+            8157,
+            8158
+        ]
     },
     {
         "_id": 10057,
@@ -2130,6 +2162,409 @@ var _item = {
 }
 
 var _tut = {
+    "8147": {
+        "Name": "Gameplay Rules",
+        "Tuts": [
+            {
+                "Desc": "The stage contains action value timers. The corresponding action values will be deducted after allies and enemies take action.",
+                "Img": "TutorialPage_814701.png"
+            },
+            {
+                "Desc": "Stage finalization and score data are affected by 2 factors: The boss' @remaining HP percentage# and @remaining action value# after defeating the boss. If the boss is undefeated, only its @remaining HP percentage# is calculated.",
+                "Img": "TutorialPage_814702.png"
+            },
+            {
+                "Desc": "The final score will be calculated based on the @total points scored# in the Node 1 and Node 2 battles.",
+                "Img": "TutorialPage_814703.png"
+            }
+        ]
+    },
+    "8148": {
+        "Name": "Apocalyptic Shadow",
+        "Tuts": [
+            {
+                "Desc": "Apocalyptic Shadow is a series of @highly difficult challenge stages# that are @refreshed regularly#.",
+                "Img": "TutorialPage_814801.png"
+            },
+            {
+                "Desc": "In Apocalyptic Shadow, Trailblazers must face materializations of the Finality and defeat @bosses# they have faced before.",
+                "Img": "TutorialPage_814802.png"
+            },
+            {
+                "Desc": "These formidable foe materializations will have @slight differences# between them and regular Enemy Bosses. Trailblazers can check out the details by reading about the enemies' traits when the battle begins.",
+                "Img": "TutorialPage_814803.png"
+            }
+        ]
+    },
+    "8149": {
+        "Name": "Quick Unlock",
+        "Tuts": [
+            {
+                "Desc": "@The highest Apocalyptic Shadow difficulty that you passed with 3-stars# will be recorded. Whenever a new period starts, the recorded difficulty and all prior difficulties will be immediately unlocked according to your past performance. No more than the @first 3 difficulties# can be immediately unlocked in this way.",
+                "Img": "TutorialPage_814901.png"
+            },
+            {
+                "Desc": "After performing quick unlock, you can directly challenge the highest difficulty that you passed with 3-stars. Once you have passed that difficulty with 3-stars, @all the previous difficulties will be immediately cleared with a 3-star rating, and all rewards from those difficulties will be delivered#.",
+                "Img": "TutorialPage_814902.png"
+            }
+        ]
+    },
+    "8150": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "When @breaking# an enemy's Weakness, @action is Advanced Forward by# 100% and 1 Skill Point is recovered.",
+                "Img": "TutorialPage_815001.png"
+            },
+            {
+                "Desc": "Tip: @Sequentially break# enemy Weaknesses for a chance to @take consecutive actions#.",
+                "Img": "TutorialPage_815002.png"
+            }
+        ]
+    },
+    "8151": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "All enemies in each wave @have Shared HP#.",
+                "Img": "TutorialPage_815101.png"
+            },
+            {
+                "Desc": "When enemies are @debuffed# or acting, they will receive 1 stack of @Ultimate Vulnerability#.<br>Focus your attacks on the enemy that has the @most Vulnerability stacks# to deal more DMG to all enemies.",
+                "Img": "TutorialPage_815102.png"
+            }
+        ]
+    },
+    "8152": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "When the @Bundle# on the action bar takes action, @breaks# all enemy Weaknesses and greatly increases ally @ATK# until the effect ends.<br>When the @Bundle#'s effect is active, @go all out and# attack the enemy to deal more DMG!",
+                "Img": "TutorialPage_815202.png"
+            },
+            {
+                "Desc": "Every ally character's action will cause the @Bundle's action to Advance Forward# to receive the Bundle's buff more quickly.",
+                "Img": "TutorialPage_815502.png"
+            }
+        ]
+    },
+    "8153": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "Enemy ATK is greatly increased. Their attacks deal @killing blows# to allies.",
+                "Img": "TutorialPage_815301.png"
+            },
+            {
+                "Desc": "When ally characters receive killing blows, they @will not# be downed, but regain 100% HP and 50% Energy.",
+                "Img": "TutorialPage_815302.png"
+            }
+        ]
+    },
+    "8154": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "Initial Toughness of enemies is 50% of their Max Toughness.",
+                "Img": "TutorialPage_815401.png"
+            },
+            {
+                "Desc": "When enemies take @Break DMG#, they are inflicted with 1 stack of @Vulnerability#.<br>Focus attacks on enemies with the most Vulnerability stacks to deal more @Break DMG#.",
+                "Img": "TutorialPage_815402.png"
+            }
+        ]
+    },
+    "8155": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "After an ally@character# @uses# 3 @Ultimates#, they will @use their Ultimate# once more.",
+                "Img": "TutorialPage_815501.png"
+            }
+        ]
+    },
+    "8156": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "After an ally character uses an @Ultimate# or @launches a follow-up attack#, corresponding @Starlight# stacks will be gained according to the number of targets hit, increasing @the team's DMG dealt#.",
+                "Img": "TutorialPage_815601.png"
+            },
+            {
+                "Desc": "For every 10 @Starlight# stacks gained, additionally increasing the @set amount of DMG# dealt to enemies. Damage increases with more @Starlight# stacks.",
+                "Img": "TutorialPage_815602.png"
+            }
+        ]
+    },
+    "8157": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "After ally characters attack enemies with their @Ultimates#, enemy @actions will be Advanced Forward# by 100%, and they will deal less DMG and be inflicted with various @DoT# effects.",
+                "Img": "TutorialPage_815701.png"
+            },
+            {
+                "Desc": "After an enemy takes action, ally characters can @instantly use Ultimates# to attack the enemy. The enemy then @takes action again immediately# and receives a @DoT# effect.",
+                "Img": "TutorialPage_815702.png"
+            }
+        ]
+    },
+    "8158": {
+        "Name": "Steadfast Safeguard",
+        "Tuts": [
+            {
+                "Desc": "When the Boss Mirage's @Weakness is not broken#, @greatly reduces# its DMG taken.",
+                "Img": "TutorialPage_815801.png"
+            },
+            {
+                "Desc": "After its @Weakness is broken#, additionally delays action and @greatly increases# its DMG taken.",
+                "Img": "TutorialPage_815802.png"
+            },
+            {
+                "Desc": "Quickly @break# the Boss Mirage's Weakness to greatly increase the DMG dealt to it. This is the key to @earning higher challenge points#.",
+                "Img": "TutorialPage_815803.png"
+            }
+        ]
+    },
+    "9306": {
+        "Name": "Divergent Universe: Arithmetic Mapping",
+        "Tuts": [
+            {
+                "Desc": "Only in Divergent Universe: The Human Comedy will @character levels, Light Cone levels, Traces, and Relics# be enhanced when requirements are met.",
+                "Img": "TutorialPage_930601.png"
+            },
+            {
+                "Desc": "A character's level will be @raised to the highest level allowed in the player's current Equilibrium Level # if the character level is lower than that level.",
+                "Img": "TutorialPage_930602.png"
+            },
+            {
+                "Desc": "A Light Cone's level will be @raised to the highest level allowed in the player's current Equilibrium Level# if the Light Cone's level is lower than that level and is equipped on a character. If a character is not equipped with Light Cones, a @temporary Light Cone adjusted to the current Equilibrium Level# will be automatically equipped.",
+                "Img": "TutorialPage_930603.png"
+            },
+            {
+                "Desc": "When a character's unlocked Trace has not been activated, or the Trace level is lower than that required in the current Equilibrium Level, it will be @activated or raised to the Trace level adjusted to the current Equilibrium Level#.",
+                "Img": "TutorialPage_930604.png"
+            },
+            {
+                "Desc": "When a character's equipped Relic level's total enhancement level is lower than that required in the current Equilibrium Level, the Relics will be @replaced with temporary Relics that have been adjusted to the current Equilibrium Level#.",
+                "Img": "TutorialPage_930605.png"
+            }
+        ]
+    },
+    "9307": {
+        "Name": "Divergent Universe: Weighted Curio",
+        "Tuts": [
+            {
+                "Desc": "Weighted Curios can @change a character's functional role#. Try reforming your team after getting one.",
+                "Img": "TutorialPage_930701.png"
+            }
+        ]
+    },
+    "9308": {
+        "Name": "Divergent Universe: Workbench of Creation",
+        "Tuts": [
+            {
+                "Desc": "Each of Ruan Mei's creations in Workbench of Creation has a corresponding creation function.",
+                "Img": "TutorialPage_930808.png"
+            },
+            {
+                "Desc": "Includes Blessing Enhancement, Blessing Overwrite, Equation Overwrite, Curio Synthesis, Weighted Curio Overwrite and other functions.",
+                "Img": "TutorialPage_930801.png"
+            },
+            {
+                "Desc": "In the same Workbench of Creation, you can use the functions of all of Ruan Mei's creations on the workbench.",
+                "Img": "TutorialPage_930809.png"
+            }
+        ]
+    },
+    "9309": {
+        "Name": "Divergent Universe: Periodic Calculus",
+        "Tuts": [
+            {
+                "Desc": "@Special gameplay content# will be updated weekly in Cyclical Extrapolations. First-time clearances every week will yield bonus rewards.",
+                "Img": "TutorialPage_930901.png"
+            },
+            {
+                "Desc": "Play Cyclical Extrapolations to earn @bonus Synchronicity Points rewards#. Weekly rewards are capped.",
+                "Img": "TutorialPage_930902.png"
+            }
+        ]
+    },
+    "9310": {
+        "Name": "Divergent Universe: Planar Ornament Extraction",
+        "Tuts": [
+            {
+                "Desc": "You can directly select the boss enemy to challenge and Earn corresponding Planar Ornaments upon victory.",
+                "Img": "TutorialPage_931001.png"
+            },
+            {
+                "Desc": "Structural Content from when you cleared Divergent Universe can be saved for quick challenges using the same Structure Content in the future.",
+                "Img": "TutorialPage_931002.png"
+            }
+        ]
+    },
+    "9311": {
+        "Name": "Divergent Universe: Trait",
+        "Tuts": [
+            {
+                "Desc": "",
+                "Img": ""
+            }
+        ]
+    },
+    "9312": {
+        "Name": "Divergent Universe: Excessive Conversion",
+        "Tuts": [
+            {
+                "Desc": "In Divergent Universe, after defeating the Boss Enemy, enter the @Excessive Conversion# challenge.",
+                "Img": "TutorialPage_931201.png"
+            },
+            {
+                "Desc": "During Excessive Conversion, @reduce the enemy's HP# to obtain @Conversion Data#.",
+                "Img": "TutorialPage_931202.png"
+            },
+            {
+                "Desc": "Complete the Objectives to obtain @treasure chests#. The more Objectives you complete,the better the rewards.",
+                "Img": "TutorialPage_931203.png"
+            },
+            {
+                "Desc": "If you are defeated by an enemy in an Excessive Conversion challenge, you will still be considered as winning the battle, but you will not receive any rewards.",
+                "Img": "TutorialPage_931204.png"
+            }
+        ]
+    },
+    "9313": {
+        "Name": "Divergent Universe: Collections",
+        "Tuts": [
+            {
+                "Desc": "There are collection display areas on Radiant Feldspar, which can be used to preview and lay out @collections#.",
+                "Img": "TutorialPage_931101.png"
+            },
+            {
+                "Desc": "Receive @collections# after completing special challenges in @Divergent Universe#, @Simulated Universe: Swarm Disaster#, and @Simulated Universe: Gold and Gears#.",
+                "Img": "TutorialPage_931101.png"
+            },
+            {
+                "Desc": "Collections placed in the collection display areas can provide @buffs# for challenges in Divergent Universe.",
+                "Img": "TutorialPage_931101.png"
+            }
+        ]
+    },
+    "9314": {
+        "Name": "Divergent Universe: Artworks",
+        "Tuts": [
+            {
+                "Desc": "There are several artwork display areas on Radiant Feldspar, which can be used to preview and lay out @artworks#.",
+                "Img": "TutorialPage_931101.png"
+            },
+            {
+                "Desc": "Receive @artworks# after completing special challenges in @Divergent Universe#, @Simulated Universe: Swarm Disaster#, and @Simulated Universe: Gold and Gears#.",
+                "Img": "TutorialPage_931101.png"
+            }
+        ]
+    },
+    "9315": {
+        "Name": "Divergent Universe: Overwriting Equations",
+        "Tuts": [
+            {
+                "Desc": "One of the functions of the Workbench of Creation: Expends Cosmic Fragments to swap current Equations.",
+                "Img": "TutorialPage_931501.png"
+            },
+            {
+                "Desc": "Each overwrite will select 1 of 3 random Equations and overwrite the selected Equation.",
+                "Img": "TutorialPage_931502.png"
+            },
+            {
+                "Desc": "The number of Cosmic Fragments required to overwrite an Equation increases with the number of overwrites. There is a limit to the number of Equations that can be overwritten for each Workbench of Creation.",
+                "Img": "TutorialPage_931503.png"
+            }
+        ]
+    },
+    "9316": {
+        "Name": "Divergent Universe: Overwriting Blessings",
+        "Tuts": [
+            {
+                "Desc": "One of the functions of the Workbench of Creation: Expends Cosmic Fragments to swap current Blessings.",
+                "Img": "TutorialPage_931601.png"
+            },
+            {
+                "Desc": "Each overwrite will select 1 of 3 random Blessings and overwrite the selected Blessing.",
+                "Img": "TutorialPage_931602.png"
+            },
+            {
+                "Desc": "Cosmic Fragments required to overwrite Blessings increase with overwriting attempts.",
+                "Img": "TutorialPage_931603.png"
+            }
+        ]
+    },
+    "9317": {
+        "Name": "Divergent Universe: Enhancing Blessings",
+        "Tuts": [
+            {
+                "Desc": "One of the functions of the Workbench of Creation. Expend the Workbench of Creation's Energy to enhance Blessings.",
+                "Img": "TutorialPage_931701.png"
+            },
+            {
+                "Desc": "Each Workbench of Creation has a certain amount of initial Energy, which can be expended to enhance Blessings.",
+                "Img": "TutorialPage_931702.png"
+            },
+            {
+                "Desc": "The higher the Blessing grade, the more Energy required to enhance it.",
+                "Img": "TutorialPage_931703.png"
+            }
+        ]
+    },
+    "9318": {
+        "Name": "Divergent Universe: Synthesizing Curios",
+        "Tuts": [
+            {
+                "Desc": "One of the functions of the Workbench of Creation: Synthesizes 2 Curios of the same quality.",
+                "Img": "TutorialPage_931801.png"
+            },
+            {
+                "Desc": "Every synthesis will randomly select 1 out of 3 random Curios of higher quality. Obtain up to 3-star Curios.",
+                "Img": "TutorialPage_931802.png"
+            },
+            {
+                "Desc": "Negative Curios cannot be used for Curio synthesis. There is a limit to the number of Curios that can be synthesized on each Workbench of Creation.",
+                "Img": "TutorialPage_931803.png"
+            }
+        ]
+    },
+    "9319": {
+        "Name": "Divergent Universe: Overwriting Weighted Curios",
+        "Tuts": [
+            {
+                "Desc": "One of the functions of the Workbench of Creation: Replaces existing Weighted Curios.",
+                "Img": "TutorialPage_931901.png"
+            },
+            {
+                "Desc": "Each overwrite will select 1 of 3 random Weighted Curios and overwrite the selected Weighted Curio.",
+                "Img": "TutorialPage_931902.png"
+            },
+            {
+                "Desc": "Overwriting Weighted Curios does not expend Cosmic Fragments. There is a limit to the number of Weighted Curios that can be overwritten for each Workbench of Creation.",
+                "Img": "TutorialPage_931903.png"
+            }
+        ]
+    },
+    "9320": {
+        "Name": "Divergent Universe: Trait",
+        "Tuts": [
+            {
+                "Desc": "In Divergent Universe, activate @Inspiration Circuits# to unlock @Path Traits#.",
+                "Img": "TutorialPage_932001.png"
+            },
+            {
+                "Desc": "Obtain any @Blessings# or @Equations# with the @keyword# to activate the corresponding Trait",
+                "Img": "TutorialPage_932002.png"
+            },
+            {
+                "Desc": "Every @Path# has 1 corresponding @Trait#. Check the Trait effects and activation conditions in the menu.",
+                "Img": "TutorialPage_932003.png"
+            }
+        ]
+    },
     "8110": {
         "Name": "Cosmodyssey",
         "Tuts": [
@@ -2419,159 +2854,149 @@ var _tut = {
             }
         ]
     },
-    "7090": {
-        "Name": "Hanu's Adventure",
+    "8130": {
+        "Name": "",
         "Tuts": [
             {
-                "Desc": "If you want to temporarily exit the game or end the transformation, you can interact with the shrinking machine again or teleport using the Map.",
-                "Img": "TutorialPage_709001.png"
+                "Desc": "Origami Bird Clash is a @Match Three battling game# where you have to match and clear fruits @within a certain number of moves# and increase the Origami Bird's @Combat Power#.",
+                "Img": "TutorialPage_813601.png"
+            },
+            {
+                "Desc": "At the end of the turn, the system will calculate damage based on the @Combat Power difference#.<br>If the opponent's @HP is reduced to 0#, you win.",
+                "Img": "TutorialPage_813602.png"
+            },
+            {
+                "Desc": "",
+                "Img": "TutorialPage_813603.png"
+            },
+            {
+                "Desc": "Match @3 or more fruits of the same color# to generate a corresponding @bomb#.",
+                "Img": "TutorialPage_813604.png"
+            },
+            {
+                "Desc": "Clear @specific fruit# to charge the bird. After @fully charging#, the bird will release a powerful skill to help in eliminating the opponent.",
+                "Img": "TutorialPage_813605.png"
             }
         ]
     },
-    "7091": {
-        "Name": "Hanu's Adventure: Part VI",
+    "8131": {
+        "Name": "",
         "Tuts": [
             {
-                "Desc": "Boss Stone's minions will experience true calamity when Hanu gets his Hanu Launcher! After taking aim at an enemy, hitting the fire button will unleash the Hanu Rocket and consume ammunition.",
-                "Img": "TutorialPage_709101.png"
-            },
-            {
-                "Desc": "Enemies will drop ammo after being defeated. If one round of ammo hits multiple enemies, more ammo is dropped at once.",
-                "Img": "TutorialPage_709102.png"
-            },
-            {
-                "Desc": "If Brother Hanu has no more ammo left, you can return to Hanu Launcher's position to unlock the Hanu Rocket again and replenish 1 ammo.",
-                "Img": "TutorialPage_709103.png"
+                "Desc": "",
+                "Img": "TutorialPage_813101.png"
             }
         ]
     },
-    "7092": {
-        "Name": "Hanu's Adventure: Part VII",
+    "8132": {
+        "Name": "",
         "Tuts": [
             {
-                "Desc": "If you use the Hanu Rocket to ignite the fireworks, it will trigger an explosion that defeats enemies, and is even capable of destroying walls.",
-                "Img": "TutorialPage_709201.png"
+                "Desc": "",
+                "Img": "TutorialPage_813201.png"
             }
         ]
     },
-    "6095": {
-        "Name": "Clockie's Extras: Filming Experience",
+    "8133": {
+        "Name": "",
         "Tuts": [
             {
-                "Desc": "The Clockie's Extras filming experience event now has more available activities. Guests are welcome to try them out!",
-                "Img": "TutorialPage_609501.png"
+                "Desc": "",
+                "Img": "TutorialPage_813301.png"
             }
         ]
     },
-    "6103": {
-        "Name": "Clockie's Extras: Senior Animator's Secret Volume",
+    "8134": {
+        "Name": "",
         "Tuts": [
             {
-                "Desc": "When you face obstacles coming from both sides, @click and hold the Flip button# to stay in the middle of the Spheroid lane and pass them safely.",
-                "Img": "TutorialPage_610301.png"
+                "Desc": "",
+                "Img": "TutorialPage_813401.png"
             }
         ]
     },
-    "6104": {
-        "Name": "Clockie's Extras: Sequel Mode",
+    "8135": {
+        "Name": "",
         "Tuts": [
             {
-                "Desc": "In Sequel Mode, the tracks will continue @endlessly#. Challenge yourself and achieve your @highest all-time score#!",
-                "Img": "TutorialPage_610401.png"
+                "Desc": "",
+                "Img": "TutorialPage_813501.png"
             }
         ]
     },
-    "6052": {
-        "Name": "Clockie's Extras: <i>Hamster Ball Knight: Fast & Furynuts</i>",
+    "8136": {
+        "Name": "Origami Bird Clash",
         "Tuts": [
             {
-                "Desc": "Click the Flip button to dodge obstacles and opponents. If you dodge right before you're about to crash into a roadblock, you will trigger @Turbo Dash# and experience a short period of invulnerability.",
-                "Img": "TutorialPage_605201.png"
+                "Desc": "Origami Bird Clash is a @Match Three battling game# where you have to match and clear fruits @within a certain number of moves# and increase the Origami Bird's @Combat Power#.",
+                "Img": "TutorialPage_813601.png"
             },
             {
-                "Desc": "Energy can be accumulated by triggering Turbo Dash and picking up supplies. When energy is full, you will enter @Nutty Blitz# and experience a long period of invulnerability.",
-                "Img": "TutorialPage_605202.png"
+                "Desc": "At the end of the turn, the system will calculate damage based on the @Combat Power difference#.<br>If the opponent's @HP is reduced to 0#, you win.",
+                "Img": "TutorialPage_813602.png"
             }
         ]
     },
-    "6053": {
-        "Name": "Clockie's Extras: Senior Animator's Secret Volume",
+    "8137": {
+        "Name": "Origami Bird Clash",
         "Tuts": [
             {
-                "Desc": "When you face obstacles coming from both sides, @click and hold the Flip button# to stay in the middle of the Spheroid lane and pass them safely.",
-                "Img": "TutorialPage_605301.png"
+                "Desc": "Origami Bird Clash is a @Match Three battling game# where you have to match and clear fruits @within a certain number of moves# and increase the Origami Bird's @Combat Power#.",
+                "Img": "TutorialPage_813601.png"
+            },
+            {
+                "Desc": "At the end of the turn, the system will calculate damage based on the @Combat Power difference#.<br>If the opponent's @HP is reduced to 0#, you win.",
+                "Img": "TutorialPage_813602.png"
+            },
+            {
+                "Desc": "Match @3 or more fruits of the same color# to generate a corresponding @bomb#.",
+                "Img": "TutorialPage_813604.png"
+            },
+            {
+                "Desc": "Clear @specific fruit# to charge the bird. After @fully charging#, the bird will release a powerful skill to help in eliminating the opponent.",
+                "Img": "TutorialPage_813605.png"
             }
         ]
     },
-    "6054": {
-        "Name": "Clockie's Extras: <i>Brother Hanu: Way of the Wolf</i>",
+    "8138": {
+        "Name": "Multiplayer Mayhem Mode",
         "Tuts": [
             {
-                "Desc": "Select the Fire button and Hanu will fire toward the other side of the tracks. If the attack hits an opponent or an obstacle, it will trigger an @Action Scene# and you will enter a short period of invulnerability.",
-                "Img": "TutorialPage_605401.png"
+                "Desc": "In Multiplayer Mayhem mode, every match has @6# players participating. Players will @draw a remaining opponent# from each round to battle.",
+                "Img": "TutorialPage_813801.png"
             },
             {
-                "Desc": "Energy can be accumulated by conducting Action Scenes and picking up supplies. When energy is full, you will trigger @Hanu Time# and enter a long period of invulnerability.",
-                "Img": "TutorialPage_605402.png"
+                "Desc": "Please clear within the allotted @time# and @moves#. Increase your bird's combat power, and try to stay alive!",
+                "Img": "TutorialPage_813802.png"
+            },
+            {
+                "Desc": "At the start of each turn, all players' squares will have the @same field effect#.",
+                "Img": "TutorialPage_813804.png"
+            },
+            {
+                "Desc": "When the player's HP is at 0, they will enter the @Near-Death# state. Taking @DMG again# will result in @defeat#.",
+                "Img": "TutorialPage_813803.png"
             }
         ]
     },
-    "6055": {
-        "Name": "Clockie's Extras: Sequel Mode",
+    "8139": {
+        "Name": "Origami Bird Clash",
         "Tuts": [
             {
-                "Desc": "In Sequel Mode, the tracks will continue @endlessly#. Challenge yourself and achieve your @highest all-time score#!",
-                "Img": "TutorialPage_605501.png"
-            }
-        ]
-    },
-    "3213": {
-        "Name": "Fate's Ensemble",
-        "Tuts": [
-            {
-                "Desc": "As the story unfolds, you will have the chance to progress the story from other characters' POV. When entering a character's POV for the first time, that character will automatically be placed first in your team.",
-                "Img": "TutorialPage_321301.png"
+                "Desc": "Origami Bird Clash is a @Match Three battling game# where you have to match and clear fruits @within a certain number of moves# and increase the Origami Bird's @Combat Power#.",
+                "Img": "TutorialPage_813601.png"
             },
             {
-                "Desc": "You can check the Fate's Atlas interface to see which characters' POV an ongoing mission or completed mission is in.",
-                "Img": "TutorialPage_321306.png"
+                "Desc": "At the end of the turn, the system will calculate damage based on the @Combat Power difference#.<br>If the opponent's @HP is reduced to 0#, you win.",
+                "Img": "TutorialPage_813602.png"
             },
             {
-                "Desc": "If you need to change your POV to continue the story, you can select here to enter \"Fate's Ensemble.\"",
-                "Img": "TutorialPage_321303.png"
+                "Desc": "Match @3 or more fruits of the same color# to generate a corresponding @bomb#.",
+                "Img": "TutorialPage_813604.png"
             },
             {
-                "Desc": "On the Fate's Atlas page, the ongoing POV will be labeled as \"Current POV.\" If there are ongoing missions in this POV, then their mission types will be labeled.",
-                "Img": "TutorialPage_321309.png"
-            },
-            {
-                "Desc": "While in a non-Trailblazer POV, you can only access specific maps and cannot play certain missions as well as certain content such as Calyxes, Stagnant Shadows, Caverns of Corrosion, Echoes of War, Simulated Universe, Forgotten Hall, etc.",
-                "Img": "TutorialPage_321302.png"
-            },
-            {
-                "Desc": "If you wish to play the aforementioned restricted content, you can first go to the Interastral Peace Guide, Travel Log, or Mission interface, select the button corresponding to the content, and then switch to the suitable character's POV to play the said content.",
-                "Img": "TutorialPage_321305.png"
-            },
-            {
-                "Desc": "Note: The unlock state of Space Anchors in different POVs are independent of each other. The same Space Anchors must be unlocked individually when playing in a different POV.",
-                "Img": "TutorialPage_321304.png"
-            },
-            {
-                "Desc": "Moreover, team lineups across different POVs are independent of each other but share their Status Effects, HP, Technique Points, etc.",
-                "Img": "TutorialPage_321307.png"
-            }
-        ]
-    },
-    "3215": {
-        "Name": "Friend's Clearance Lineup",
-        "Tuts": [
-            {
-                "Desc": "You can view your friends' clearance lineups in Treasures Lightward",
-                "Img": "TutorialPage_321501.png"
-            },
-            {
-                "Desc": "If you do not wish for your clearance data to be viewed by your friends, you can select not to display your Treasures Lightward lineups in the Settings page",
-                "Img": "TutorialPage_321502.png"
+                "Desc": "Clear @specific fruit# to charge the bird. After @fully charging#, the bird will release a powerful skill to help in eliminating the opponent.",
+                "Img": "TutorialPage_813605.png"
             }
         ]
     }

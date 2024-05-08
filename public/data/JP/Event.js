@@ -2,23 +2,6 @@
 
 var _event = [
     {
-        "_id": 114514021,
-        "Name": "New Hanu Games & The Clockie's Extras",
-        "Ver": "2.1",
-        "Tutorial": [
-            7090,
-            7091,
-            7092,
-            6095,
-            6103,
-            6104,
-            6052,
-            6053,
-            6054,
-            6055
-        ]
-    },
-    {
         "_id": 140007,
         "Icon": "BtnBoxingClubResonance.png",
         "Name": "Boulder Town Super League",
@@ -100,7 +83,7 @@ var _event = [
         "Icon": "BtnRogueTourntBannerSmall1.png",
         "Name": "Divergent Universe: The Human Comedy",
         "Desc": "With Planet Screwllum's technology as its medium, Screwllum created a completely standalone project branch for the Simulated Universe. He has updated it with new Blessings, Curios and random Occurrences, and even configured a totally new testing ground, Equations and Weighted Curios. Who knows, there could be even more hidden surprises within.",
-        "Story": "◆ Introduction ◆<br>With Planet Screwllum's technology as its medium, Screwllum created a completely standalone project branch for the Simulated Universe. He has updated it with new Blessings, Curios and random Occurrences, and even configured a totally new testing ground, Equations and Weighted Curios. Who knows, there could be even more hidden surprises within.<br><br>◆ Gameplay Goal ◆<br>● Clear Ordinary Extrapolation and Cyclical Extrapolation to obtain Synchronicity Points and raise the Synchronicity Level, after which rewards can be earned.<br><br>◆ Gameplay Rewards ◆<br>● Collect Blessings, Equations, Occurrences, Curios and Weighted Curios in the Divergent Universe to earn collection rewards.<br>● Clear the various Ordinary Extrapolation difficulties to earn challenge rewards.<br>● First-time clearances of Weekly Extrapolation each week yield bonus rewards.<br>● Complete specific Stable Computing Array objectives to earn the corresponding rewards.<br><br>◆ Ordinary Extrapolation ◆<br>● Clear Ordinary Extrapolation to unlock new difficulties. Clear new difficulties for the first time to earn bonus rewards.<br>● After clearing Difficulty 5, a Threshold Protocol system will be added to it.<br>● After enabling the Threshold Protocol, Ordinary Extrapolation difficulties will be greatly increased. Trailblazers can select and challenge a Protocol level suited to their own circumstances.<br>● Stages must be cleared in Ordinary Extrapolation to unlock more advanced Threshold Protocols.<br>● Bonus rewards can be earned for each Threshold Protocol level when it is cleared for the first time.<br><br>◆ Cyclical Extrapolation ◆<br>● Special gameplay content is updated in Cyclical Extrapolation every week. First-time clearances every week yield bonus rewards.<br>● Clear Weekly Extrapolation to earn bonus Synchronicity Points, of which there is a weekly limit. When that limit is reached, clearing Weekly Extrapolation still yields Synchronicity Points.<br>● In Cyclical Extrapolation, players can choose their unlocked difficulties and Threshold Protocols in Ordinary Extrapolation.<br>● Cyclical Extrapolation will be updated every Monday at 04:00 (Server time).<br><br>◆ Arithmetic Mapping ◆<br>● In the Divergent Universe,  character levels, Light Cone levels, Traces and Relics will be enhanced with the right conditions. These enhancements are only effective in the Divergent Universe.<br>● When a character level is below the character's max level for the current Equilibrium Level, it will be increased to the character's max level for that Equilibrium Level.<br>● When a character's unlocked Traces are inactive, or if their Trace Level is lower than the current Equilibrium Level requirement, their Traces will be activated or their Trace Level will be increased to match the suitable level for the current Equilibrium Level.<br>● When a character's equipped Relics' total enhancement level is lower than the current Equilibrium Level requirement, their Relics will be replaced with temporary Relics that meet the current Equilibrium Level.<br><br>◆ Synchronicity Level Reward Extension ◆<br>●The Divergent Universe's Synchronicity Level will be regularly extended to provide new rewards.<br>● If the player's Synchronicity Level reaches max level before the Synchronicity Level is extended, they will not be able to obtain Synchronicity Points in the Divergent Universe.<br><br>◆ Simulated Universe Points ◆<br>● Clearing Cyclical Extrapolation and Ordinary Extrapolation will yield Simulated Universe Points.",
+        "Story": "◆ Introduction ◆<br>With Planet Screwllum's technology as its medium, Screwllum created a completely standalone project branch for the Simulated Universe. He has updated it with new Blessings, Curios and random Occurrences, and even configured a totally new testing ground, Equations and Weighted Curios. Who knows, there could be even more hidden surprises within.<br><br>◆ Gameplay Goal ◆<br>● Clear Ordinary Extrapolation and Cyclical Extrapolation to obtain Synchronicity Points and raise the Synchronicity Level, after which rewards can be earned.<br><br>◆ Gameplay Rewards ◆<br>● Collect Blessings, Equations, Occurrences, Curios and Weighted Curios in the Divergent Universe to earn collection rewards.<br>● Clear the various Ordinary Extrapolation difficulties to earn challenge rewards.<br>● First-time clearances of Weekly Extrapolation each week yield bonus rewards.<br>● Complete specific Stable Computing Array objectives to earn the corresponding rewards.<br><br>◆ Ordinary Extrapolation ◆<br>● Clear Ordinary Extrapolation to unlock new difficulties. Clear new difficulties for the first time to earn bonus rewards.<br>● After clearing Difficulty 5, a Threshold Protocol system will be added to it.<br>● After enabling the Threshold Protocol, Ordinary Extrapolation difficulties will be greatly increased. Trailblazers can select and challenge a Protocol level suited to their own circumstances.<br>● Stages must be cleared in Ordinary Extrapolation to unlock more advanced Threshold Protocols.<br>● Bonus rewards can be earned for each Threshold Protocol level when it is cleared for the first time.<br><br>◆ Cyclical Extrapolation ◆<br>● Special gameplay content is updated in Cyclical Extrapolation every week. First-time clearances every week yield bonus rewards.<br>● Clear Weekly Extrapolation to earn bonus Synchronicity Points, of which there is a weekly limit. When that limit is reached, clearing Weekly Extrapolation still yields Synchronicity Points.<br>● In Cyclical Extrapolation, players can choose their unlocked difficulties and Threshold Protocols in Ordinary Extrapolation.<br>● Cyclical Extrapolation will be updated every Monday at  04 : 00  (Server time).<br><br>◆ Arithmetic Mapping ◆<br>● In the Divergent Universe,  character levels, Light Cone levels, Traces and Relics will be enhanced with the right conditions. These enhancements are only effective in the Divergent Universe.<br>● When a character level is below the character's max level for the current Equilibrium Level, it will be increased to the character's max level for that Equilibrium Level.<br>● When a character's unlocked Traces are inactive, or if their Trace Level is lower than the current Equilibrium Level requirement, their Traces will be activated or their Trace Level will be increased to match the suitable level for the current Equilibrium Level.<br>● When a character's equipped Relics' total enhancement level is lower than the current Equilibrium Level requirement, their Relics will be replaced with temporary Relics that meet the current Equilibrium Level.<br><br>◆ Synchronicity Level Reward Extension ◆<br>●The Divergent Universe's Synchronicity Level will be regularly extended to provide new rewards.<br>● If the player's Synchronicity Level reaches max level before the Synchronicity Level is extended, they will not be able to obtain Synchronicity Points in the Divergent Universe.<br><br>◆ Simulated Universe Points ◆<br>● Clearing Cyclical Extrapolation and Ordinary Extrapolation will yield Simulated Universe Points.",
         "Reward": [
             1,
             236,
@@ -119,14 +102,31 @@ var _event = [
             233,
             2
         ],
-        "Ver": "2.3"
+        "Ver": "2.3",
+        "Tutorial": [
+            9306,
+            9307,
+            9308,
+            9309,
+            9310,
+            9311,
+            9312,
+            9313,
+            9314,
+            9315,
+            9316,
+            9317,
+            9318,
+            9319,
+            9320
+        ]
     },
     {
         "_id": 60008,
         "Icon": "BtnRogueM9.png",
         "Name": "Simulated Universe: World 9",
         "Desc": "In the Immersion Device of Simulated Universe: World 9, Trailblazers can exchange for Planar Ornaments \"Izumo Gensei and Takama Divine Realm\" and \"Sigonia, the Unclaimed Desolation\"",
-        "Story": "◆ Gameplay Rules ◆<br>I, Herta, hereby explain the rules of the Simulated Universe.<br>● As you fight your way through the Simulated Universe, you may encounter powerful Blessings from different Paths, random Occurrences, or special Curios.<br>● In the Simulated Universe game mode, you can experience randomly-generated maze combinations, enhanced Elite Enemies, and boss enemies.<br><br>◆ Gameplay Rewards ◆<br>● There are currently multiple worlds in the Simulated Universe. New worlds will be gradually unlocked as you progress through the Simulated Universe and Trailblaze Missions, providing new stages, content, and rewards.<br>● Clearing every world in the Simulated Universe for the first time will grant rewards, including the 4-star character Herta (Erudition: Ice), Stellar Jades, and Star Rail Passes.<br>● Complete the Simulated Universe to receive points and get rewards by accumulating points. The Point Rewards will be reset every Monday at 04:00 (server time).<br>● Unlock Blessings and Curios in the Simulated Universe Index to receive Stellar Jades.<br>● Defeating an enemy in Simulated Universe's \"Domain — Elite\" or \"Domain — Boss\" will earn extra drops.<br>● Complete the Simulated Universe to receive Ability Points. These are used in the Ability Tree to activate powerful abilities and aid in your exploration of the Simulated Universe.<br>● Starting from Simulated Universe — World 3, Planar Ornament exchange will be available after you defeat Elite or Boss enemies.",
+        "Story": "◆ Gameplay Rules ◆<br>I, Herta, hereby explain the rules of the Simulated Universe.<br>● As you fight your way through the Simulated Universe, you may encounter powerful Blessings from different Paths, random Occurrences, or special Curios.<br>● In the Simulated Universe game mode, you can experience randomly-generated maze combinations, enhanced Elite Enemies, and boss enemies.<br><br>◆ Gameplay Rewards ◆<br>● There are currently multiple worlds in the Simulated Universe. New worlds will be gradually unlocked as you progress through the Simulated Universe and Trailblaze Missions, providing new stages, content, and rewards.<br>● Clearing every world in the Simulated Universe for the first time will grant rewards, including the 4-star character Herta (Erudition: Ice), Stellar Jades, and Star Rail Passes.<br>● Complete the Simulated Universe to receive points and get rewards by accumulating points. The Point Rewards will be reset every Monday at  04 : 00  (server time).<br>● Unlock Blessings and Curios in the Simulated Universe Index to receive Stellar Jades.<br>● Defeating an enemy in Simulated Universe's \"Domain — Elite\" or \"Domain — Boss\" will earn extra drops.<br>● Complete the Simulated Universe to receive Ability Points. These are used in the Ability Tree to activate powerful abilities and aid in your exploration of the Simulated Universe.<br>● Starting from Simulated Universe — World 3, Planar Ornament exchange will be available after you defeat Elite or Boss enemies.",
         "Reward": [
             1,
             503,
@@ -197,7 +197,7 @@ var _event = [
         "Icon": "BtnRogueReward.png",
         "Name": "Simulated Universe",
         "Desc": "Pass each Simulated Universe world for the first time and unlock new Blessings and Curios in the Index to earn Stellar Jade rewards",
-        "Story": "◆ Gameplay Rules ◆<br>I, Herta, hereby explain the rules of the Simulated Universe.<br>● As you fight your way through the Simulated Universe, you may encounter powerful Blessings from different Paths, random Occurrences, or special Curios.<br>● In the Simulated Universe game mode, you can experience randomly-generated maze combinations, enhanced Elite Enemies, and boss enemies.<br><br>◆ Gameplay Rewards ◆<br>● There are currently multiple worlds in the Simulated Universe. New worlds will be gradually unlocked as you progress through the Simulated Universe and Trailblaze Missions, providing new stages, content, and rewards.<br>● Clearing every world in the Simulated Universe for the first time will grant rewards, including the 4-star character Herta (Erudition: Ice), Stellar Jades, and Star Rail Passes.<br>● Complete the Simulated Universe to receive points and get rewards by accumulating points. The Point Rewards will be reset every Monday at 04:00 (server time).<br>● Unlock Blessings and Curios in the Simulated Universe Index to receive Stellar Jades.<br>● Defeating an enemy in Simulated Universe's \"Domain — Elite\" or \"Domain — Boss\" will earn extra drops.<br>● Complete the Simulated Universe to receive Ability Points. These are used in the Ability Tree to activate powerful abilities and aid in your exploration of the Simulated Universe.<br>● Starting from Simulated Universe — World 3, Planar Ornament exchange will be available after you defeat Elite or Boss enemies.",
+        "Story": "◆ Gameplay Rules ◆<br>I, Herta, hereby explain the rules of the Simulated Universe.<br>● As you fight your way through the Simulated Universe, you may encounter powerful Blessings from different Paths, random Occurrences, or special Curios.<br>● In the Simulated Universe game mode, you can experience randomly-generated maze combinations, enhanced Elite Enemies, and boss enemies.<br><br>◆ Gameplay Rewards ◆<br>● There are currently multiple worlds in the Simulated Universe. New worlds will be gradually unlocked as you progress through the Simulated Universe and Trailblaze Missions, providing new stages, content, and rewards.<br>● Clearing every world in the Simulated Universe for the first time will grant rewards, including the 4-star character Herta (Erudition: Ice), Stellar Jades, and Star Rail Passes.<br>● Complete the Simulated Universe to receive points and get rewards by accumulating points. The Point Rewards will be reset every Monday at  04 : 00  (server time).<br>● Unlock Blessings and Curios in the Simulated Universe Index to receive Stellar Jades.<br>● Defeating an enemy in Simulated Universe's \"Domain — Elite\" or \"Domain — Boss\" will earn extra drops.<br>● Complete the Simulated Universe to receive Ability Points. These are used in the Ability Tree to activate powerful abilities and aid in your exploration of the Simulated Universe.<br>● Starting from Simulated Universe — World 3, Planar Ornament exchange will be available after you defeat Elite or Boss enemies.",
         "Reward": [
             101,
             24004,
@@ -214,7 +214,7 @@ var _event = [
         "Icon": "BtnQuestStarChallenge.png",
         "Name": "Stellar Shimmer",
         "Desc": "Researcher Grumpy from the space station, along with her new partner, is working on a mysterious test. She earnestly invites you to come and lend a hand...",
-        "Story": "◆ Introduction ◆<br>Researcher Grumpy from the space station is hosting a mysterious test. This time she has found you with her partner, hoping you can lend a hand...<br><br>◆ Event Rules ◆<br>● After the event begins, a new challenge stage will open daily, totaling 8 stages.<br>● Each challenge stage has 2 difficulty levels: Dwarf Star and Supergiant Star. Completing the Dwarf Star challenge unlocks the Supergiant Star difficulty.<br>● Each challenge stage features a set stage mechanism that provides buff effects to characters.<br>● In the Supergiant Star difficulty, defeating all 6 waves of enemies before the end of the Cycle will earn a Perfect Win rating.<br>● As Trailblazers increase their Equilibrium Level, enemy strength will increase accordingly.<br>● Trailblazers can choose trial characters to participate in the challenge.<br>● Energy regenerated by allies when defeating enemy targets is 50% in the Stellar Shimmer event compared to regular battles.<br><br>◆ Event Rewards ◆<br>● During the event period, rewards can be claimed via Limited-Time Rewards upon achieving specific Objectives within the stages.",
+        "Story": "◆ Introduction ◆<br>Researcher Grumpy from the space station is hosting a mysterious test. This time she has found you with her partner, hoping you can lend a hand...<br><br>◆ Event Rules ◆<br>● After the event begins, a new challenge stage will open daily, totaling 8 stages.<br>● Each challenge stage has 2 difficulty levels: Dwarf Star and Supergiant Star. Completing the Dwarf Star challenge unlocks the Supergiant Star difficulty.<br>● Each challenge stage features a set stage mechanism that provides buff effects to characters.<br>● In the Supergiant Star difficulty, defeating all 6 waves of enemies before the end of the Cycle will earn a Perfect Win rating.<br>● As Trailblazers increase their Equilibrium Level, enemy strength will increase accordingly.<br>● Trailblazers can choose trial characters to participate in the challenge.<br>● Energy regenerated by allies when defeating enemy targets is  50%  in the Stellar Shimmer event compared to regular battles.<br><br>◆ Event Rewards ◆<br>● During the event period, rewards can be claimed via Limited-Time Rewards upon achieving specific Objectives within the stages.",
         "Reward": [
             1,
             241,
@@ -224,7 +224,17 @@ var _event = [
             110202,
             2
         ],
-        "Ver": "2.3"
+        "Ver": "2.3",
+        "Tutorial": [
+            8150,
+            8151,
+            8152,
+            8153,
+            8154,
+            8155,
+            8156,
+            8157
+        ]
     },
     {
         "_id": 50014,
@@ -243,14 +253,26 @@ var _event = [
             110182,
             2
         ],
-        "Ver": "2.3"
+        "Ver": "2.3",
+        "Tutorial": [
+            8130,
+            8131,
+            8132,
+            8133,
+            8134,
+            8135,
+            8136,
+            8137,
+            8138,
+            8139
+        ]
     },
     {
         "_id": 50013,
         "Icon": "SpriteOutput/UI/Quest/ExpeditionAboutBoothill/ImgExpeditionAboutBoothillBanner.png",
         "Name": "All About Boothill...",
         "Desc": "Geed, a Department of Implement Arts researcher, was looking everywhere for you in the space station and had something to ask. She revealed confidential information having to do with a certain rowdy \"interstellar cowboy\"...",
-        "Story": "◆ Introduction ◆<br>● The researchers at the space station have brought in several assignments from the IPC and handed them over to you. It seems that all of this is related to a certain rambunctious \"interstellar cowboy\"...<br><br>◆ Event Rules ◆<br>● When the event begins, 24 assignments will be released. Up to 4 assignments can be accepted at a time.<br>● Each assignment requires at least two characters to complete. Assignments will be given ratings in the following descending order: S, A, or B. Using recommended Paths or higher-level characters can increase the assignment's rating and earn bonus rewards.<br>● Event Assignments do not count toward the limit for the Regular Assignments, nor do they occupy characters from Regular Assignments. You can assign 1 Support Character provided by your friends to each Event Assignment.<br><br>◆ Event Rewards ◆<br>● During the event, Trailblazers can obtain rewards by assigning characters to complete the Event Assignments.",
+        "Story": "◆ Introduction ◆<br>● The researchers at the space station have brought in several assignments from the IPC and handed them over to you. It seems that all of this is related to a certain rambunctious \"interstellar cowboy\"...<br><br>◆ Event Rules ◆<br>● When the event begins,  24  assignments will be released. Up to 4 assignments can be accepted at a time.<br>● Each assignment requires at least two characters to complete. Assignments will be given ratings in the following descending order: S, A, or B. Using recommended Paths or higher-level characters can increase the assignment's rating and earn bonus rewards.<br>● Event Assignments do not count toward the limit for the Regular Assignments, nor do they occupy characters from Regular Assignments. You can assign 1 Support Character provided by your friends to each Event Assignment.<br><br>◆ Event Rewards ◆<br>● During the event, Trailblazers can obtain rewards by assigning characters to complete the Event Assignments.",
         "Reward": [
             1,
             213,
@@ -270,7 +292,7 @@ var _event = [
         "Icon": "BtnClockPark.png",
         "Name": "<i>Clockie: Dreamjoy Memoir</i>",
         "Desc": "Clock Studios, the production company behind the \"Clockie\" animation series, is facing a crisis. But the film's director is nowhere to be found...",
-        "Story": "◆ Introduction ◆<br>Due to the disappearance of the Watchmaker, Clock Studios is facing a production crisis. Quickly help them complete the editing work of the Clockie blockbuster <i>Dreamjoy Memoir</i>!<br><br>◆ Event Rules ◆<br>● Complete the Adventure Mission \"Stopped Clock\" to start editing the film <i>Dreamjoy Memoir</i>.<br>● Pushing the editing progress will help earn sponsorship. Upon reaching 100%, you can hold a premiere event to revive the theme park. The sponsorship obtained after a successful screening will be used to repair the damaged screens in the theme park.<br>● As the film editing progresses, the crew will also get opportunities to shoot \"Commercials.\" Complete Commercial Missions to earn rewards.<br>● Push the editing progress of <i>Dreamjoy Memoir</i> to unlock more Commercials.<br><br>◆ Film Editing ◆<br>● The crux of film editing lies in the ability to use Time Dice wisely. Allocating Time Dice to different tropes will result in more shots in the corresponding tropes and different audience reactions, thus bringing changes to the thrilling, comedic, and dramatic emotions of the film. These three Audience Emotions are crucial to the success of the film.<br>● Before completion, the film will undergo an internal screening, and different films have varying screening criteria. Only when specific requirements are met can the film be deemed passable during the internal screening.<br>● Any film that fails to meet the criteria during the internal screening stage will be deemed an editing failure. Additionally, if any of the three Audience Emotions for the film reaches 0, the film's content will be deemed problematic, which also counts as an editing failure.<br><br>◆ Extra Story ◆<br>● During the film's editing process, successful completion of the film editing will earn you the film reel of supporting characters' extra stories. Successfully shooting story snippets that contain previews for extra stories will unlock the corresponding extra stories' film and help animators throughout the cinema complete the stories of the supporting characters!<br><br>◆ Regular Rewards ◆<br>● During editing, there are also opportunities to try different plot developments, which may result in completely different endings from the original storyline. Complete different endings to earn corresponding rewards in Clockie Paycheck.",
+        "Story": "◆ Introduction ◆<br>Due to the disappearance of the Watchmaker, Clock Studios is facing a production crisis. Quickly help them complete the editing work of the Clockie blockbuster <i>Dreamjoy Memoir</i>!<br><br>◆ Event Rules ◆<br>● Complete the Adventure Mission \"Stopped Clock\" to start editing the film <i>Dreamjoy Memoir</i>.<br>● Pushing the editing progress will help earn sponsorship. Upon reaching  100% , you can hold a premiere event to revive the theme park. The sponsorship obtained after a successful screening will be used to repair the damaged screens in the theme park.<br>● As the film editing progresses, the crew will also get opportunities to shoot \"Commercials.\" Complete Commercial Missions to earn rewards.<br>● Push the editing progress of <i>Dreamjoy Memoir</i> to unlock more Commercials.<br><br>◆ Film Editing ◆<br>● The crux of film editing lies in the ability to use Time Dice wisely. Allocating Time Dice to different tropes will result in more shots in the corresponding tropes and different audience reactions, thus bringing changes to the thrilling, comedic, and dramatic emotions of the film. These three Audience Emotions are crucial to the success of the film.<br>● Before completion, the film will undergo an internal screening, and different films have varying screening criteria. Only when specific requirements are met can the film be deemed passable during the internal screening.<br>● Any film that fails to meet the criteria during the internal screening stage will be deemed an editing failure. Additionally, if any of the three Audience Emotions for the film reaches 0, the film's content will be deemed problematic, which also counts as an editing failure.<br><br>◆ Extra Story ◆<br>● During the film's editing process, successful completion of the film editing will earn you the film reel of supporting characters' extra stories. Successfully shooting story snippets that contain previews for extra stories will unlock the corresponding extra stories' film and help animators throughout the cinema complete the stories of the supporting characters!<br><br>◆ Regular Rewards ◆<br>● During editing, there are also opportunities to try different plot developments, which may result in completely different endings from the original storyline. Complete different endings to earn corresponding rewards in Clockie Paycheck.",
         "Reward": [
             236,
             241,
@@ -303,7 +325,7 @@ var _event = [
         "Icon": "BtnEvolveBuild.png",
         "Name": "The Legend of<br>Galactic Baseballer",
         "Desc": "Giovanni has invited you to test a game based on you. Defeat enemies from across the universe, synthesize the most powerful weapons in the cosmos, and ascend to the pinnacle of being the \"Galactic Baseballer\"!",
-        "Story": "◆ Introduction ◆<br>Giovanni has invited you to test a game based on you. Defeat enemies from across the universe, synthesize the most powerful weapons in the cosmos, and ascend to the pinnacle of being the \"Galactic Baseballer\"!<br><br>◆ Event Rules ◆<br>● This event is made up of six stages in total with three difficulties. Each stage is made up of three combat phases.<br>● Trailblazers need to defeat a specified number of enemies during the three combat phases within a limited number of cycles to complete the challenge.<br>● Once the event starts, a specific score must be achieved in the prerequisite stage to unlock subsequent stages.<br>● When Trailblazers increase their Equilibrium Level, the enemies will increase in power accordingly.<br>● Trailblazers can select trial characters to participate in the challenge.<br>● When defeating enemies in \"The Legend of Galactic Baseballer\", the amount of Energy characters regenerate is only 50% of what they normally would in regular battles.<br><br>◆ Gameplay Overview ◆<br>● Defeat enemies in the stage to gain experience and increase your Team Level.<br>● Each stage has a different Team Bonus effect. When the Team Level increases, allies will obtain level-based Stage Buff according to the current stage's Team Bonus effect.<br>● When your Team Level increases, you can choose a random \"Weapon\" or \"Accessory.\" When you get a Weapon or Accessory that you already possess, you can increase their level to obtain stronger effects.<br>● Weapons can autonomously take action or be triggered by allies to deal DMG to enemies. Meanwhile, Accessories can provide various buffs for Weapons and allies.<br>● Every Weapon has a specific resonant Accessory. When you have a max level Weapon and its resonant Accessory, you can ascend them to a powerful Legendary Weapon when leveling later.<br>● Enemies in the stages will grow stronger with each wave and phase. Trailblazers can defeat these increasingly powerful enemies by strategically combining Weapons and Accessories and increasing weapon levels to obtain Legendary weapons.<br><br>◆ Stage Gameplay ◆<br>● In each stage, there are multiple waves of enemies spanning three phases. Each phase concludes with either an elite or boss enemy challenge.<br>● Each wave features a specific number of enemies, which will continuously respawn until all enemies in that wave are defeated.<br>● In each wave of battle, there is a countdown of finite Cycles. When the countdown reaches zero, any remaining enemies will disappear, and you won't be able to earn points or experience from them anymore.<br>● In the elite wave of each phase, there are specific clearance objectives that require defeating a designated number of elite enemies before you can progress to the next phase of combat.<br>● Defeat more enemies and deal higher damage to the final boss to earn a higher score. If there are any Cycles remaining when you clear the stage, you can earn extra points.<br>● After the completion of each phase of battle, your current Team Level, acquired Weapons, Accessories, and other data will be automatically saved. You can use the saved data to resume your challenge at the current stage after exiting for a break.<br><br>◆ Cosmic Voyage ◆<br>● From the first stage (Volcanic Planet) to the fifth stage (Blissdream Planet), each stage has a designated initial weapon. In the final stage (Eternal Black Hole), you can choose your own initial weapon.<br>● Starting from the fourth stage (Miniature Planet), Trailblazers can choose different Adventure Strategies at the start of each phase within the stage, bringing you more Stage Buffs.<br>● In the final stage (Eternal Black Hole), after the completion of three regular phases, there is an additional challenge phase where Trailblazers can challenge a formidable foe to earn higher points.<br><br>◆ Raccoon Tokens ◆<br>● Defeat enemies in the stages to earn Raccoon Tokens.<br>● Cosmic Treasures will be dropped by the stages' elite waves and provide random amounts of Weapons/Accessories and Raccoon Tokens.<br>● After completing each level's challenges, you can spend Raccoon Tokens at the Cosmic Store to enhance your stats, strengthen your weapons, and purchase various gameplay features.<br><br>◆ Event Rewards ◆<br>● During the event, reach a designated amount of points within the stages to redeem stage rewards in the Journey Rewards section.<br>● Complete stage challenges to earn Cosmic Reputation, which increases your Reputation Rank and allows you to claim corresponding rewards.",
+        "Story": "◆ Introduction ◆<br>Giovanni has invited you to test a game based on you. Defeat enemies from across the universe, synthesize the most powerful weapons in the cosmos, and ascend to the pinnacle of being the \"Galactic Baseballer\"!<br><br>◆ Event Rules ◆<br>● This event is made up of six stages in total with three difficulties. Each stage is made up of three combat phases.<br>● Trailblazers need to defeat a specified number of enemies during the three combat phases within a limited number of cycles to complete the challenge.<br>● Once the event starts, a specific score must be achieved in the prerequisite stage to unlock subsequent stages.<br>● When Trailblazers increase their Equilibrium Level, the enemies will increase in power accordingly.<br>● Trailblazers can select trial characters to participate in the challenge.<br>● When defeating enemies in \"The Legend of Galactic Baseballer\", the amount of Energy characters regenerate is only  50%  of what they normally would in regular battles.<br><br>◆ Gameplay Overview ◆<br>● Defeat enemies in the stage to gain experience and increase your Team Level.<br>● Each stage has a different Team Bonus effect. When the Team Level increases, allies will obtain level-based Stage Buff according to the current stage's Team Bonus effect.<br>● When your Team Level increases, you can choose a random \"Weapon\" or \"Accessory.\" When you get a Weapon or Accessory that you already possess, you can increase their level to obtain stronger effects.<br>● Weapons can autonomously take action or be triggered by allies to deal DMG to enemies. Meanwhile, Accessories can provide various buffs for Weapons and allies.<br>● Every Weapon has a specific resonant Accessory. When you have a max level Weapon and its resonant Accessory, you can ascend them to a powerful Legendary Weapon when leveling later.<br>● Enemies in the stages will grow stronger with each wave and phase. Trailblazers can defeat these increasingly powerful enemies by strategically combining Weapons and Accessories and increasing weapon levels to obtain Legendary weapons.<br><br>◆ Stage Gameplay ◆<br>● In each stage, there are multiple waves of enemies spanning three phases. Each phase concludes with either an elite or boss enemy challenge.<br>● Each wave features a specific number of enemies, which will continuously respawn until all enemies in that wave are defeated.<br>● In each wave of battle, there is a countdown of finite Cycles. When the countdown reaches zero, any remaining enemies will disappear, and you won't be able to earn points or experience from them anymore.<br>● In the elite wave of each phase, there are specific clearance objectives that require defeating a designated number of elite enemies before you can progress to the next phase of combat.<br>● Defeat more enemies and deal higher damage to the final boss to earn a higher score. If there are any Cycles remaining when you clear the stage, you can earn extra points.<br>● After the completion of each phase of battle, your current Team Level, acquired Weapons, Accessories, and other data will be automatically saved. You can use the saved data to resume your challenge at the current stage after exiting for a break.<br><br>◆ Cosmic Voyage ◆<br>● From the first stage (Volcanic Planet) to the fifth stage (Blissdream Planet), each stage has a designated initial weapon. In the final stage (Eternal Black Hole), you can choose your own initial weapon.<br>● Starting from the fourth stage (Miniature Planet), Trailblazers can choose different Adventure Strategies at the start of each phase within the stage, bringing you more Stage Buffs.<br>● In the final stage (Eternal Black Hole), after the completion of three regular phases, there is an additional challenge phase where Trailblazers can challenge a formidable foe to earn higher points.<br><br>◆ Raccoon Tokens ◆<br>● Defeat enemies in the stages to earn Raccoon Tokens.<br>● Cosmic Treasures will be dropped by the stages' elite waves and provide random amounts of Weapons/Accessories and Raccoon Tokens.<br>● After completing each level's challenges, you can spend Raccoon Tokens at the Cosmic Store to enhance your stats, strengthen your weapons, and purchase various gameplay features.<br><br>◆ Event Rewards ◆<br>● During the event, reach a designated amount of points within the stages to redeem stage rewards in the Journey Rewards section.<br>● Complete stage challenges to earn Cosmic Reputation, which increases your Reputation Rank and allows you to claim corresponding rewards.",
         "Reward": [
             236,
             241,
@@ -342,7 +364,7 @@ var _event = [
         "Icon": "BtnQuestFeverTime.png",
         "Name": "Tides of War",
         "Desc": "A researcher from the Maintenance Department unexpectedly made a fighting game inside the Memory Bubble. He invites you to come and play...",
-        "Story": "◆ Introduction ◆<br>A researcher from the Maintenance Department is apparently your \"fanboy.\" He used Memory Bubbles to recreate his favorite childhood game. He specifically asked someone to invite you to play it, even preparing a \"Support Function\" for you. This really is too kind to refuse...<br><br>◆ Event Rules ◆<br>● In this event, 6 combat stages will be unlocked one by one.<br>● In combat, you must defeat 3 waves of Boss Enemies within 6 Cycles. Non-boss enemies will also constantly appear.<br>● A higher rating can be achieved if there are Cycles remaining when a stage is cleared.<br>● When an ally defeats an enemy, the Energy regenerated is only 50% of what would be generated in regular combat.<br>● Trailblazers can select trial characters to take part in the challenge.<br>When the Trailblazer increases their Equilibrium Level, enemies will correspondingly increase in strength.<br><br>◆ Gameplay Overview ◆<br>● Each stage has its own Grit Mechanics. Trigger it to quickly accumulate and increase Grit Value, elevate your Grit Phase, and obtain more buffs.<br>● After entering \"Grit Phase 4: Power Awoken\", you will obtain powerful Stage Buffs to defeat enemies!<br><br>◆ Grit Value ◆<br>● Grit Value is accumulated each time Grit Mechanics are triggered during battle.<br>● Characters can accumulate a small amount of Grit Value each time they take action.<br>● Once your Grit Value reaches the target value, you can elevate your Grit Phase.<br>● The amount of Grit Value required to elevate your Grit Phase in each stage is different. You can check it in the stage.<br><br>◆ Grit Phase ◆<br>● There are 4 Grit Phases. Every time you reach the next phase, you can activate an additional Support Function to obtain more Stage Buffs.<br>● Enter \"Grit Phase 4: Power Awoken\" to gain powerful buffs. The Support Function active in this phase is the core buff for this stage and is added by default and cannot be selected.<br>● For each stage, the Support Functions in Grit Phase 2 and Grit Phase 3 need to be selected before entering battle.<br>● \"Grit Phase 4: Power Awoken\" will end within a certain amount of action value. And when it ends, combat will return to Grit Phase 3.<br>● During \"Grit Phase 4: Power Awoken\", each attack against an enemy accumulates Waken Attacks. Based on the number of Waken Attacks accumulated, a certain amount of Grit Value will be returned when you return to Grit Phase 3, helping you to quickly re-enter \"Grit Phase 4: Power Awoken\".<br><br>◆ Event Rewards ◆<br>● During the event, elevate Grit Phase to the target level in the stage and defeat the stage boss to claim stage rewards from \"Limited-Time Rewards.\"<br>● Challenge all stages and defeat the first wave's boss enemy in all stages to claim the offering.",
+        "Story": "◆ Introduction ◆<br>A researcher from the Maintenance Department is apparently your \"fanboy.\" He used Memory Bubbles to recreate his favorite childhood game. He specifically asked someone to invite you to play it, even preparing a \"Support Function\" for you. This really is too kind to refuse...<br><br>◆ Event Rules ◆<br>● In this event, 6 combat stages will be unlocked one by one.<br>● In combat, you must defeat 3 waves of Boss Enemies within 6 Cycles. Non-boss enemies will also constantly appear.<br>● A higher rating can be achieved if there are Cycles remaining when a stage is cleared.<br>● When an ally defeats an enemy, the Energy regenerated is only  50%  of what would be generated in regular combat.<br>● Trailblazers can select trial characters to take part in the challenge.<br>When the Trailblazer increases their Equilibrium Level, enemies will correspondingly increase in strength.<br><br>◆ Gameplay Overview ◆<br>● Each stage has its own Grit Mechanics. Trigger it to quickly accumulate and increase Grit Value, elevate your Grit Phase, and obtain more buffs.<br>● After entering \"Grit Phase 4: Power Awoken\", you will obtain powerful Stage Buffs to defeat enemies!<br><br>◆ Grit Value ◆<br>● Grit Value is accumulated each time Grit Mechanics are triggered during battle.<br>● Characters can accumulate a small amount of Grit Value each time they take action.<br>● Once your Grit Value reaches the target value, you can elevate your Grit Phase.<br>● The amount of Grit Value required to elevate your Grit Phase in each stage is different. You can check it in the stage.<br><br>◆ Grit Phase ◆<br>● There are 4 Grit Phases. Every time you reach the next phase, you can activate an additional Support Function to obtain more Stage Buffs.<br>● Enter \"Grit Phase 4: Power Awoken\" to gain powerful buffs. The Support Function active in this phase is the core buff for this stage and is added by default and cannot be selected.<br>● For each stage, the Support Functions in Grit Phase 2 and Grit Phase 3 need to be selected before entering battle.<br>● \"Grit Phase 4: Power Awoken\" will end within a certain amount of action value. And when it ends, combat will return to Grit Phase 3.<br>● During \"Grit Phase 4: Power Awoken\", each attack against an enemy accumulates Waken Attacks. Based on the number of Waken Attacks accumulated, a certain amount of Grit Value will be returned when you return to Grit Phase 3, helping you to quickly re-enter \"Grit Phase 4: Power Awoken\".<br><br>◆ Event Rewards ◆<br>● During the event, elevate Grit Phase to the target level in the stage and defeat the stage boss to claim stage rewards from \"Limited-Time Rewards.\"<br>● Challenge all stages and defeat the first wave's boss enemy in all stages to claim the offering.",
         "Reward": [
             241,
             1,
@@ -392,7 +414,7 @@ var _event = [
         "Icon": "BtnQuestMonopoly.png",
         "Name": "Cosmodyssey",
         "Desc": "The Astral Express received a package from a Nameless. Pom-Pom is waiting for you to return to the Express to open it together and see what's inside...",
-        "Story": "◆ Introduction ◆<br>The Astral Express received a package from a Nameless. Pom-Pom is waiting for you to return to the Express to open it together and see what's inside...<br><br>◆ Event Goal ◆<br>● Trailblazers need to continuously acquire \"Trailblaze Funds\" to unlock server-wide rewards and personal rewards.<br>● During the event, continuously contribute Trailblaze Funds to accumulate Individual Contribution and unlock corresponding rewards.<br>● Individual Contribution will also boost Cosmic Contribution Progress. When Cosmic Contribution Progress reaches specific milestones, you will unlock milestone rewards.<br><br>◆ Event Rules ◆<br>● Login daily to earn dice. Rolling dice allows players to advance on the map and earn Trailblaze Funds through various gameplay modes. When the dice are depleted, Trailblazers can contribute the accumulated Trailblaze Funds.<br>● Once the Cosmic Contribution Progress reaches 100%, there will be no limit on the number of dice players can use.<br><br>◆ Trailblaze Affinity Test ◆<br>● Trailblazers can experience the test gameplay during the event.<br>● By completing a certain number of test questions, Trailblazers will unlock a test report and receive corresponding rewards.<br><br>◆ Event Tips ◆<br>● If no contribution is made on a given day, the Trailblaze Funds will be automatically contributed the next time you enter the event.",
+        "Story": "◆ Introduction ◆<br>The Astral Express received a package from a Nameless. Pom-Pom is waiting for you to return to the Express to open it together and see what's inside...<br><br>◆ Event Goal ◆<br>● Trailblazers need to continuously acquire \"Trailblaze Funds\" to unlock server-wide rewards and personal rewards.<br>● During the event, continuously contribute Trailblaze Funds to accumulate Individual Contribution and unlock corresponding rewards.<br>● Individual Contribution will also boost Cosmic Contribution Progress. When Cosmic Contribution Progress reaches specific milestones, you will unlock milestone rewards.<br><br>◆ Event Rules ◆<br>● Login daily to earn dice. Rolling dice allows players to advance on the map and earn Trailblaze Funds through various gameplay modes. When the dice are depleted, Trailblazers can contribute the accumulated Trailblaze Funds.<br>● Once the Cosmic Contribution Progress reaches  100% , there will be no limit on the number of dice players can use.<br><br>◆ Trailblaze Affinity Test ◆<br>● Trailblazers can experience the test gameplay during the event.<br>● By completing a certain number of test questions, Trailblazers will unlock a test report and receive corresponding rewards.<br><br>◆ Event Tips ◆<br>● If no contribution is made on a given day, the Trailblaze Funds will be automatically contributed the next time you enter the event.",
         "Reward": [
             236,
             241,
@@ -619,7 +641,7 @@ var _event = [
         "Icon": "BtnFantasticStory.png",
         "Name": "Tales of the Fantastic",
         "Desc": "The crisis on the Luofu has subsided, and stories of the feats of the Nameless can be heard on every street corner of the Luofu. The storyteller, Mr. Xiyan of Starskiff Haven, seems to be interested in your adventure and wants to retell it in story form...",
-        "Story": "◆ Introduction ◆<br>Many on the Xianzhou are already speaking of the feats of the Nameless. The Xianzhou's storyteller also hopes the Trailblazer can help him to retell the stories of their trailblazing adventure.<br><br>◆ Event Rules ◆<br>● After the event starts, a new Hero's Journey will be unlocked every day, for a total of 3 Hero's Journeys. Upon completion of each Journey, some \"Legends Past and Present\" combat challenge will be unlocked.<br>● During the event, once Trailblazers complete a Hero's Journey, they will receive a Protagonist Model and gradually improve the abilities within it. These abilities can help to form a more riveting experience in Legends Past and Present.<br>● The Protagonist Model can provide various Plot Armor combinations that can be freely adjusted, and their effects will be active in Legends Past and Present.<br>● Good combinations of Plot Armor in the Protagonist Model will result in higher combat scores.<br>● Trailblazers can use trial characters in Legends Past and Present.<br>● During combat, enemies will continuously appear for a limited number of Cycles. Points will be awarded for dealing damage to and defeating enemies. At the end of each battle, the highest score will be updated based on the results of the current challenge.<br>● Raising the Equilibrium Level will also raise the enemy and trial character levels in the event.<br><br>◆ Event Rewards ◆<br>During the event, Trailblazers can claim challenge rewards from the Rewards List after reaching certain scores in Legends Past and Present. When at least 10,000 points have been scored for each Legends Past and Present, a new section of the Readable <i>Legend of the Trailblazer</i> will be unlocked that corresponds to this particular Legend Past and Present. The main characters in the Readable will change depending on the characters used by the Trailblazer in combat. After unlocking all sections of the Readable, Trailblazers can obtain the limited item \"Legend of the Trailblazer,\" which can be viewed at any time from the Mission Item panel in your Inventory. This limited item can only be obtained from this event.",
+        "Story": "◆ Introduction ◆<br>Many on the Xianzhou are already speaking of the feats of the Nameless. The Xianzhou's storyteller also hopes the Trailblazer can help him to retell the stories of their trailblazing adventure.<br><br>◆ Event Rules ◆<br>● After the event starts, a new Hero's Journey will be unlocked every day, for a total of 3 Hero's Journeys. Upon completion of each Journey, some \"Legends Past and Present\" combat challenge will be unlocked.<br>● During the event, once Trailblazers complete a Hero's Journey, they will receive a Protagonist Model and gradually improve the abilities within it. These abilities can help to form a more riveting experience in Legends Past and Present.<br>● The Protagonist Model can provide various Plot Armor combinations that can be freely adjusted, and their effects will be active in Legends Past and Present.<br>● Good combinations of Plot Armor in the Protagonist Model will result in higher combat scores.<br>● Trailblazers can use trial characters in Legends Past and Present.<br>● During combat, enemies will continuously appear for a limited number of Cycles. Points will be awarded for dealing damage to and defeating enemies. At the end of each battle, the highest score will be updated based on the results of the current challenge.<br>● Raising the Equilibrium Level will also raise the enemy and trial character levels in the event.<br><br>◆ Event Rewards ◆<br>During the event, Trailblazers can claim challenge rewards from the Rewards List after reaching certain scores in Legends Past and Present. When at least  10,000  points have been scored for each Legends Past and Present, a new section of the Readable <i>Legend of the Trailblazer</i> will be unlocked that corresponds to this particular Legend Past and Present. The main characters in the Readable will change depending on the characters used by the Trailblazer in combat. After unlocking all sections of the Readable, Trailblazers can obtain the limited item \"Legend of the Trailblazer,\" which can be viewed at any time from the Mission Item panel in your Inventory. This limited item can only be obtained from this event.",
         "Reward": [
             241,
             1,
@@ -648,24 +670,6 @@ var _event = [
             2
         ],
         "Ver": "1.x"
-    },
-    {
-        "_id": 35002,
-        "Name": "Treasures Lightward",
-        "Desc": "光を追い、黄金を掴むでフレンドのクリア編成を確認できます",
-        "Ver": "2.2",
-        "Tutorial": [
-            3215
-        ]
-    },
-    {
-        "_id": 35001,
-        "Name": "Fate's Atlas",
-        "Desc": "ストーリーを進める中で、開拓者以外のキャラクター視点でストーリーが展開される場合があります。",
-        "Ver": "2.2",
-        "Tutorial": [
-            3213
-        ]
     },
     {
         "_id": 30010,
@@ -726,7 +730,7 @@ var _event = [
         "Icon": "BtnQuestMedicineAssignment.png",
         "Name": "Space Station Task Force",
         "Desc": "The space station's post-disaster recovery work can only be entrusted to the special commissioner!",
-        "Story": "◆ Summary ◆<br>The post-disaster recovery work of the space station can only be entrusted to the task force!<br><br>◆ Event Details ◆<br>During the event, Trailblazers can obtain rewards by assigning characters to complete the event assignments. For the first 6 days of the event, 4 assignments will be unlocked every day. A total of 24 assignments will be given.<br><br>◆ Event Rewards ◆<br>Assign characters to complete event assignments to obtain rewards. Using recommended Paths or high-level characters can improve assignment evaluation and result in additional rewards.",
+        "Story": "◆ Summary ◆<br>The post-disaster recovery work of the space station can only be entrusted to the task force!<br><br>◆ Event Details ◆<br>During the event, Trailblazers can obtain rewards by assigning characters to complete the event assignments. For the first 6 days of the event, 4 assignments will be unlocked every day. A total of  24  assignments will be given.<br><br>◆ Event Rewards ◆<br>Assign characters to complete event assignments to obtain rewards. Using recommended Paths or high-level characters can improve assignment evaluation and result in additional rewards.",
         "Reward": [
             1,
             213,
@@ -788,7 +792,7 @@ var _event = [
         "Icon": "BtnAntiVirus.png",
         "Name": "Cosmic Warfare",
         "Desc": "Someone left a mysterious gift at the Herta Space Station, and the person who opened it is now in trouble...",
-        "Story": "◆ Introduction ◆<br>Scout out targets, attack them, and try to defeat them. Trailblazers can scout 3 times a day, refreshed daily at 4:00 AM server time.<br>Trailblazers will be awarded Stars of Honor based on their performance during attacks. More Stars of Honor gained means more rewards can be claimed.<br><br>◆ Participation Requirements ◆<br>Trailblaze Level must be 22 or higher.<br><br>◆ Attacks & United Attacks ◆<br>At least one Pixel Warhead is consumed to launch one attack. Consumed Pixel Warheads will be refreshed daily.<br>Trailblazers can also launch United Attacks by sharing targets they scouted with Friends and other Trailblazers to obtain assistance.<br>Assisting other players will grant extra Stars of Honor.<br><br>◆ Battle ◆<br>After launching an attack, Trailblazers will fight 7 Cycles with the target, and the battle will automatically finish at the end of Cycle 7.<br>Damage dealt to the target per battle are accumulated until the target is completely defeated.<br>Trailblazers can choose to consume 3 Pixel Warheads to increase the damage towards the target in one battle.<br><br>◆ Stars of Honor ◆<br>Scout out targets, participate in attacks, and defeat targets before they escape to gain Stars of Honor. The Trailblazer who discovered the target will receive extra Stars of Honor.<br>The more damage one deals to the target and the more dangerous the target is, the more Stars of Honor will be granted.<br>Completing daily Cosmic Warfare missions also grants Stars of Honor.<br>Claim battle rewards once sufficient Stars of Honor have been obtained.<br><br>◆ Combat History ◆<br>Trailblazers can review Combat History for each attack to re-live the process taken to defeat the enemy.<br>For United Attacks, the battle process for other Trailblazers can also be reviewed.",
+        "Story": "◆ Introduction ◆<br>Scout out targets, attack them, and try to defeat them. Trailblazers can scout 3 times a day, refreshed daily at 4: 00  AM server time.<br>Trailblazers will be awarded Stars of Honor based on their performance during attacks. More Stars of Honor gained means more rewards can be claimed.<br><br>◆ Participation Requirements ◆<br>Trailblaze Level must be  22  or higher.<br><br>◆ Attacks & United Attacks ◆<br>At least one Pixel Warhead is consumed to launch one attack. Consumed Pixel Warheads will be refreshed daily.<br>Trailblazers can also launch United Attacks by sharing targets they scouted with Friends and other Trailblazers to obtain assistance.<br>Assisting other players will grant extra Stars of Honor.<br><br>◆ Battle ◆<br>After launching an attack, Trailblazers will fight 7 Cycles with the target, and the battle will automatically finish at the end of Cycle 7.<br>Damage dealt to the target per battle are accumulated until the target is completely defeated.<br>Trailblazers can choose to consume 3 Pixel Warheads to increase the damage towards the target in one battle.<br><br>◆ Stars of Honor ◆<br>Scout out targets, participate in attacks, and defeat targets before they escape to gain Stars of Honor. The Trailblazer who discovered the target will receive extra Stars of Honor.<br>The more damage one deals to the target and the more dangerous the target is, the more Stars of Honor will be granted.<br>Completing daily Cosmic Warfare missions also grants Stars of Honor.<br>Claim battle rewards once sufficient Stars of Honor have been obtained.<br><br>◆ Combat History ◆<br>Trailblazers can review Combat History for each attack to re-live the process taken to defeat the enemy.<br>For United Attacks, the battle process for other Trailblazers can also be reviewed.",
         "Reward": [
             1,
             241,
@@ -948,7 +952,7 @@ var _event = [
         "Icon": "BtnQuestRoleTrial.png",
         "Name": "Aptitude Showcase",
         "Desc": "",
-        "Story": "When logging into the game during the event period, Trailblazers can obtain rewards from the Travel Log: Star Rail Special Pass ×10",
+        "Story": "When logging into the game during the event period, Trailblazers can obtain rewards from the Travel Log: Star Rail Special Pass × 10 ",
         "Reward": [],
         "Ver": "1.x"
     },
@@ -956,20 +960,34 @@ var _event = [
         "_id": 10062,
         "Icon": "BtnChallengeBossReward_1214.png",
         "Name": "Nether Puppet",
-        "Desc": "Complete the mission \"Grim Film of Finality\" and clear Apocalyptic Shadow Difficulty 02 in any phase to obtain the character Xueyi, 300 Stellar Jades and 1 Self-Modeling Resin.",
-        "Story": "◆ Event Rules ◆<br>● Clear specific stages to earn event rewards.<br><br>◆ Participation Requirement ◆<br>● Unlocked after completing the Adventure Mission \"Grim Film of Finality.\"<br><br>◆ Event Rewards ◆<br>● Clear Apocalyptic Shadow Difficulty 02 in any phase to obtain the 4-star character Xueyi (Destruction: Quantum), 300 Stellar Jades and 1 Self-Modeling Resin.",
+        "Desc": "Complete the mission \"Grim Film of Finality\" and clear Apocalyptic Shadow Difficulty  02  in any phase to obtain the character Xueyi,  300  Stellar Jades and 1 Self-Modeling Resin.",
+        "Story": "◆ Event Rules ◆<br>● Clear specific stages to earn event rewards.<br><br>◆ Participation Requirement ◆<br>● Unlocked after completing the Adventure Mission \"Grim Film of Finality.\"<br><br>◆ Event Rewards ◆<br>● Clear Apocalyptic Shadow Difficulty  02  in any phase to obtain the 4-star character Xueyi (Destruction: Quantum),  300  Stellar Jades and 1 Self-Modeling Resin.",
         "Reward": [
             1,
             236
         ],
-        "Ver": "2.3"
+        "Ver": "2.3",
+        "Tutorial": [
+            8147,
+            8148,
+            8149,
+            8150,
+            8151,
+            8152,
+            8153,
+            8154,
+            8155,
+            8156,
+            8157,
+            8158
+        ]
     },
     {
         "_id": 10061,
         "Icon": "BtnAbyssAlternation.png",
         "Name": "Treasures Lightward: High Difficulty",
         "Desc": "",
-        "Story": "◆ Rules ◆<br>● Treasures Lightward is a new series of permanent game modes with higher difficulty that refreshes periodically, including the Forgotten Hall: Memory of Chaos, Pure Fiction, and Apocalyptic Shadow.<br>● After completing The Last Vestiges of Towering Citadel: Memory Stage 15, Forgotten Hall: Memory of Chaos will be unlocked.<br>● After completing the Adventure Mission \"Youci's Clever Decor,\" Pure Fiction will be unlocked.<br>● After completing the Adventure Mission \"Grim Film of Finality,\" Apocalyptic Shadow will be unlocked.<br>● Treasures Lightward will periodically refresh the stage contents and rewards.<br><br>◆ Refresh Rules ◆<br>● Treasures Lightward will update alternatively every two weeks in the following order: Apocalyptic Shadow, Pure Fiction, then Forgotten Hall: Memory of Chaos. Updates occur at 04:00 on Mondays (server time).<br>● After the Treasures Lightward game refreshes, the updated mode will remain open for 6 weeks.",
+        "Story": "◆ Rules ◆<br>● Treasures Lightward is a new series of permanent game modes with higher difficulty that refreshes periodically, including the Forgotten Hall: Memory of Chaos, Pure Fiction, and Apocalyptic Shadow.<br>● After completing The Last Vestiges of Towering Citadel: Memory Stage  15 , Forgotten Hall: Memory of Chaos will be unlocked.<br>● After completing the Adventure Mission \"Youci's Clever Decor,\" Pure Fiction will be unlocked.<br>● After completing the Adventure Mission \"Grim Film of Finality,\" Apocalyptic Shadow will be unlocked.<br>● Treasures Lightward will periodically refresh the stage contents and rewards.<br><br>◆ Refresh Rules ◆<br>● Treasures Lightward will update alternatively every two weeks in the following order: Apocalyptic Shadow, Pure Fiction, then Forgotten Hall: Memory of Chaos. Updates occur at  04 : 00  on Mondays (server time).<br>● After the Treasures Lightward game refreshes, the updated mode will remain open for 6 weeks.",
         "Reward": [
             1,
             262,
@@ -979,14 +997,28 @@ var _event = [
             261,
             2
         ],
-        "Ver": "2.3"
+        "Ver": "2.3",
+        "Tutorial": [
+            8147,
+            8148,
+            8149,
+            8150,
+            8151,
+            8152,
+            8153,
+            8154,
+            8155,
+            8156,
+            8157,
+            8158
+        ]
     },
     {
         "_id": 10057,
         "Icon": "BtnSevenDayVersion0230.png",
         "Name": "Gift of Odyssey",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at 04:00 AM (server time) every day.",
+        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at  04 : 00  AM (server time) every day.",
         "Reward": [],
         "Ver": "2.3"
     },
@@ -995,7 +1027,7 @@ var _event = [
         "Icon": "BtnSevenDayVersion0220.png",
         "Name": "Gift of Odyssey",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at 04:00 AM (server time) every day.",
+        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at  04 : 00  AM (server time) every day.",
         "Reward": [],
         "Ver": "2.2"
     },
@@ -1004,7 +1036,7 @@ var _event = [
         "Icon": "BtnSevenDayVersion0200.png",
         "Name": "Gift of Odyssey",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at 04:00 AM (server time) every day.",
+        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at  04 : 00  AM (server time) every day.",
         "Reward": [],
         "Ver": "2.0"
     },
@@ -1012,8 +1044,8 @@ var _event = [
         "_id": 10043,
         "Icon": "BtnQuestRetrunRecall.png",
         "Name": "Come With Me, Take the Journey",
-        "Desc": "Dear Trailblazer, your companions aboard the Express are waiting for you to take the journey by their side and re-embark on your cosmic adventure! Earn up to 480 Stellar Jades!",
-        "Story": "◆ Event Details ◆<br>● During the event, Trailblazers can obtain rewards such as Stellar Jades by inviting returning Trailblazers.<br>● Active Trailblazers can share their unique invitation codes with other eligible Trailblazers to encourage their return. By doing so, Trailblazers can earn Stellar Jade and event draw chances.<br>● After logging back into the game, returning Trailblazers can also share their invitation codes to invite other eligible Trailblazers to rejoin the game and participate in the web event.<br>※ There may be a brief delay in updating the status of returning Trailblazers. If so, please wait for 2 minutes and refresh the webpage to check your status again.<br><br>◆ Returning Trailblazer ◆<br>Trailblazers who are eligible for the Starlit Homecoming event are considered returning Trailblazers, and the eligibility requirements are as follows:<br>● Be at Trailblaze Level 10 or higher.<br>Complete the Trailblaze Mission \"Jarilo-VI — Long Wait for the Blade's Edge\"<br>● Has not logged into the game for at least 14 days in a row<br>● The last participation in the Starlit Homecoming was at least 40 days ago.<br>※ A returning Trailblazer's status shall last for the duration of the Starlit Homecoming event.",
+        "Desc": "Dear Trailblazer, your companions aboard the Express are waiting for you to take the journey by their side and re-embark on your cosmic adventure! Earn up to  480  Stellar Jades!",
+        "Story": "◆ Event Details ◆<br>● During the event, Trailblazers can obtain rewards such as Stellar Jades by inviting returning Trailblazers.<br>● Active Trailblazers can share their unique invitation codes with other eligible Trailblazers to encourage their return. By doing so, Trailblazers can earn Stellar Jade and event draw chances.<br>● After logging back into the game, returning Trailblazers can also share their invitation codes to invite other eligible Trailblazers to rejoin the game and participate in the web event.<br>※ There may be a brief delay in updating the status of returning Trailblazers. If so, please wait for 2 minutes and refresh the webpage to check your status again.<br><br>◆ Returning Trailblazer ◆<br>Trailblazers who are eligible for the Starlit Homecoming event are considered returning Trailblazers, and the eligibility requirements are as follows:<br>● Be at Trailblaze Level  10  or higher.<br>Complete the Trailblaze Mission \"Jarilo-VI — Long Wait for the Blade's Edge\"<br>● Has not logged into the game for at least  14  days in a row<br>● The last participation in the Starlit Homecoming was at least  40  days ago.<br>※ A returning Trailblazer's status shall last for the duration of the Starlit Homecoming event.",
         "Reward": [],
         "Ver": "2.0"
     },
@@ -1031,7 +1063,7 @@ var _event = [
         "Icon": "BtnSevenDayVersion0160.png",
         "Name": "Gift of Odyssey",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at 04:00 AM (server time) every day.",
+        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at  04 : 00  AM (server time) every day.",
         "Reward": [],
         "Ver": "1.x"
     },
@@ -1040,7 +1072,7 @@ var _event = [
         "Icon": "BtnSevenDayVersion0131.png",
         "Name": "Gift of Radiance",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at 04:00 AM (server time) every day.",
+        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at  04 : 00  AM (server time) every day.",
         "Reward": [],
         "Ver": "1.x"
     },
@@ -1049,7 +1081,7 @@ var _event = [
         "Icon": "BtnSevenDayVersion0150.png",
         "Name": "Gift of Odyssey",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at 04:00 AM (server time) every day.",
+        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at  04 : 00  AM (server time) every day.",
         "Reward": [],
         "Ver": "1.x"
     },
@@ -1058,7 +1090,7 @@ var _event = [
         "Icon": "BtnSevenDayVersion0140.png",
         "Name": "Gift of Odyssey",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at 04:00 AM (server time) every day.",
+        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at  04 : 00  AM (server time) every day.",
         "Reward": [],
         "Ver": "1.x"
     },
@@ -1067,7 +1099,7 @@ var _event = [
         "Icon": "BtnSevenDayVersion0130.png",
         "Name": "Gift of Odyssey",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at 04:00 AM (server time) every day.",
+        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at  04 : 00  AM (server time) every day.",
         "Reward": [],
         "Ver": "1.x"
     },
@@ -1085,7 +1117,7 @@ var _event = [
         "Icon": "BtnFarmMultipleDrop2Set.png",
         "Name": "Planar Fissure",
         "Desc": "During the event, successfully challenge Simulated Universe to earn double Planar Ornaments rewards.",
-        "Story": "◆ Event Rules ◆<br>During the event, Trailblazers can receive double Planar Ornament rewards via the immersion device by challenging Simulated Universe.<br>The number of daily double reward opportunities is limited and can be viewed on the Planar Fissure event page.<br>Double reward count resets daily at 04:00 (server time). Be sure to use these up in a timely manner, Trailblazers.<br>◆ Event Rewards ◆<br>By challenging Simulated Universe and obtaining Planar Ornaments, Trailblazers will automatically consume an event opportunity to receive double rewards.",
+        "Story": "◆ Event Rules ◆<br>During the event, Trailblazers can receive double Planar Ornament rewards via the immersion device by challenging Simulated Universe.<br>The number of daily double reward opportunities is limited and can be viewed on the Planar Fissure event page.<br>Double reward count resets daily at  04 : 00  (server time). Be sure to use these up in a timely manner, Trailblazers.<br>◆ Event Rewards ◆<br>By challenging Simulated Universe and obtaining Planar Ornaments, Trailblazers will automatically consume an event opportunity to receive double rewards.",
         "Reward": [],
         "Ver": "1.x"
     },
@@ -1094,7 +1126,7 @@ var _event = [
         "Icon": "BtnSevenDayRewardPanelVersion0120.png",
         "Name": "Gift of Odyssey",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at 04:00 AM (server time) every day.",
+        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at  04 : 00  AM (server time) every day.",
         "Reward": [],
         "Ver": "1.x"
     },
@@ -1103,7 +1135,7 @@ var _event = [
         "Icon": "BtnFarmMultipleDrop.png",
         "Name": "Realm of the Strange",
         "Desc": "During the event, successfully challenge Caverns of Corrosion to earn double rewards.",
-        "Story": "◆ Event Rules ◆<br>During the event, Trailblazers can receive double rewards by challenging and completing Caverns of Corrosion.<br>You will get an additional reward on top of default drops after consuming an event double reward opportunity and Trailblaze Power.<br>The number of daily double reward opportunities is limited. The limits and attempts used so far can be viewed on the Realm of the Strange event page.<br>Double reward count resets daily at 04:00 (server time). Be sure to challenge them in a timely manner, Trailblazers.<br><br>◆ Event Rewards ◆<br>By completing Caverns of Corrosion and obtaining rewards, Trailblazers will automatically consume one remaining chance to receive the double rewards.",
+        "Story": "◆ Event Rules ◆<br>During the event, Trailblazers can receive double rewards by challenging and completing Caverns of Corrosion.<br>You will get an additional reward on top of default drops after consuming an event double reward opportunity and Trailblaze Power.<br>The number of daily double reward opportunities is limited. The limits and attempts used so far can be viewed on the Realm of the Strange event page.<br>Double reward count resets daily at  04 : 00  (server time). Be sure to challenge them in a timely manner, Trailblazers.<br><br>◆ Event Rewards ◆<br>By completing Caverns of Corrosion and obtaining rewards, Trailblazers will automatically consume one remaining chance to receive the double rewards.",
         "Reward": [],
         "Ver": "1.x"
     },
@@ -1112,7 +1144,7 @@ var _event = [
         "Icon": "BtnDoubleCocoon.png",
         "Name": "Garden of Plenty",
         "Desc": "During the event, challenge Calyx (Golden) and Calyx (Crimson) successfully to receive double rewards.",
-        "Story": "◆ Event Rules ◆<br>During the event period, players can receive double rewards by challenging and completing Calyx (Golden) and Calyx (Crimson).<br>You will get an additional reward on top of default drops after consuming an event double reward opportunity and Trailblaze Power.<br>The number of daily double reward opportunities is limited. The limits and attempts used so far can be viewed on the Garden of Plenty event page.<br>Double reward count resets daily at 04:00 (server time). Please be sure to challenge them in a timely manner. <br>If the double reward from both the Starlit Homecoming and Garden of Plenty events are active simultaneously, the Garden of Plenty event count will be prioritized for consumption when claiming rewards that fit the conditions for both events.<br><br>◆ Event Rewards ◆<br>By completing Calyx (Golden) and Calyx (Crimson) and obtaining EXP Materials, credits, and Trace Materials, players will automatically consume an attempt to receive double rewards.",
+        "Story": "◆ Event Rules ◆<br>During the event period, players can receive double rewards by challenging and completing Calyx (Golden) and Calyx (Crimson).<br>You will get an additional reward on top of default drops after consuming an event double reward opportunity and Trailblaze Power.<br>The number of daily double reward opportunities is limited. The limits and attempts used so far can be viewed on the Garden of Plenty event page.<br>Double reward count resets daily at  04 : 00  (server time). Please be sure to challenge them in a timely manner. <br>If the double reward from both the Starlit Homecoming and Garden of Plenty events are active simultaneously, the Garden of Plenty event count will be prioritized for consumption when claiming rewards that fit the conditions for both events.<br><br>◆ Event Rewards ◆<br>By completing Calyx (Golden) and Calyx (Crimson) and obtaining EXP Materials, credits, and Trace Materials, players will automatically consume an attempt to receive double rewards.",
         "Reward": [],
         "Ver": "1.x"
     },
@@ -1121,7 +1153,7 @@ var _event = [
         "Icon": "BtnQuesPlayerReturn.png",
         "Name": "Starlit Homecoming",
         "Desc": "",
-        "Story": "◆ Rules ◆<br>During the event, returning Trailblazers can receive \"A Gift for Returners\" for one time only. Participate in and complete the 7-Day Check-In and the Path of Return events to receive their corresponding rewards. Challenging and passing stages in Calyxes, Caverns of Corrosion, and others during the event will also provide double material drops from Double Rewards.<br><br>◆ 7-Day Check-In Rewards ◆<br>During the event, log into the game every day to receive rewards. The rewards are renewed every day at 04:00 server time. Daily log-in rewards can only be received once per day. A maximum of 7 days of rewards are provided.<br><br>◆ Path of Return Rewards ◆<br>During the event, complete specific missions to receive mission rewards and \"The Returning Trails.\" Accumulate sufficient \"The Returning Trails\" to receive rewards at specific milestones. Extra rewards at each milestone can only be claimed once.<br><br>◆ Double Rewards Extra Drops ◆<br>During the return period, Trailblazers will receive double drops for completing Calyx, Cavern of Corrosion, and Planar Ornament challenges. After the double drops challenges are expended, gain an additional reward atop the original rewards already earned.<br>※ Should other double-reward events like Garden of Plenty occur at the same time as Starlit Homecoming, the daily double drop for Garden of Plenty and other events will be consumed first when obtaining rewards.<br><br>◆ Return Survey ◆<br>Complete the survey to earn rewards. The rewards will be sent via mail. The survey can only be filled in once. If you have already submitted the survey, you cannot fill in or modify it again.",
+        "Story": "◆ Rules ◆<br>During the event, returning Trailblazers can receive \"A Gift for Returners\" for one time only. Participate in and complete the 7-Day Check-In and the Path of Return events to receive their corresponding rewards. Challenging and passing stages in Calyxes, Caverns of Corrosion, and others during the event will also provide double material drops from Double Rewards.<br><br>◆ 7-Day Check-In Rewards ◆<br>During the event, log into the game every day to receive rewards. The rewards are renewed every day at  04 : 00  server time. Daily log-in rewards can only be received once per day. A maximum of 7 days of rewards are provided.<br><br>◆ Path of Return Rewards ◆<br>During the event, complete specific missions to receive mission rewards and \"The Returning Trails.\" Accumulate sufficient \"The Returning Trails\" to receive rewards at specific milestones. Extra rewards at each milestone can only be claimed once.<br><br>◆ Double Rewards Extra Drops ◆<br>During the return period, Trailblazers will receive double drops for completing Calyx, Cavern of Corrosion, and Planar Ornament challenges. After the double drops challenges are expended, gain an additional reward atop the original rewards already earned.<br>※ Should other double-reward events like Garden of Plenty occur at the same time as Starlit Homecoming, the daily double drop for Garden of Plenty and other events will be consumed first when obtaining rewards.<br><br>◆ Return Survey ◆<br>Complete the survey to earn rewards. The rewards will be sent via mail. The survey can only be filled in once. If you have already submitted the survey, you cannot fill in or modify it again.",
         "Reward": [],
         "Ver": "1.x"
     },
@@ -1130,7 +1162,7 @@ var _event = [
         "Icon": "BtnSevenDayVervionDH.png",
         "Name": "Gift of Odyssey",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at 04:00 AM (server time) every day.",
+        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at  04 : 00  AM (server time) every day.",
         "Reward": [],
         "Ver": "1.x"
     },
@@ -1139,7 +1171,7 @@ var _event = [
         "Icon": "BtnImgSingleTask.png",
         "Name": "Turquoise's Reverie",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Clear specific stages to obtain event rewards.<br><br>◆ Event Requirement ◆<br>Unlocked after reaching Trailblaze Level 21 and completing the mission \"Fleeting Lights.\"<br><br>◆ Event Rewards ◆<br>Clear the Forgotten Hall Memory Stage 3 to obtain the 4-star character Qingque (Erudition: Quantum).",
+        "Story": "◆ Event Rules ◆<br>Clear specific stages to obtain event rewards.<br><br>◆ Event Requirement ◆<br>Unlocked after reaching Trailblaze Level  21  and completing the mission \"Fleeting Lights.\"<br><br>◆ Event Rewards ◆<br>Clear the Forgotten Hall Memory Stage 3 to obtain the 4-star character Qingque (Erudition: Quantum).",
         "Reward": [],
         "Ver": "1.x"
     },
@@ -1157,7 +1189,7 @@ var _event = [
         "Icon": "BtnQuestExploitMission.png",
         "Name": "Trailblazing Will",
         "Desc": "",
-        "Story": "◆Event Rules◆<br>Reach corresponding Trailblaze Levels during the event to claim rewards.<br><br>◆Event Rewards◆<br>Total available rewards: Star Rail Pass ×40 and Stellar Jade ×1600.",
+        "Story": "◆Event Rules◆<br>Reach corresponding Trailblaze Levels during the event to claim rewards.<br><br>◆Event Rewards◆<br>Total available rewards: Star Rail Pass × 40  and Stellar Jade × 1600 .",
         "Reward": [],
         "Ver": "1.x"
     },
@@ -1166,7 +1198,7 @@ var _event = [
         "Icon": "BtnSevenDayReward2.png",
         "Name": "A World Beyond",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at 04:00 AM (server time) every day.",
+        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at  04 : 00  AM (server time) every day.",
         "Reward": [],
         "Ver": "1.x"
     },
@@ -1186,7 +1218,7 @@ var _item = {
         "_id": 401024,
         "Rarity": 2,
         "Name": "Hundred-Layer Sundae (Zero Calories)",
-        "Desc": "Upon use, the Max HP of all allies increases by 10% plus 210 Max HP for the next battle.",
+        "Desc": "Upon use, the Max HP of all allies increases by  10%  plus  210  Max HP for the next battle.",
         "Story": "It is unlikely that any food would affect one's weight or health in the Dreamscape. Nevertheless, this dessert's form is truly stunning, and the merchant has even specifically labeled \"zero calories\" behind the item.<br><br><i>\"Body anxiety can transcend time and space.\"</i>",
         "Icon": "401024.png",
         "Pic": "401024.png",
@@ -1228,7 +1260,7 @@ var _item = {
         "_id": 401026,
         "Rarity": 2,
         "Name": "\"Sour Dreams\" Soft Candy",
-        "Desc": "Upon use, immediately heals a single ally by 24% of their Max HP plus 300 extra Max HP.",
+        "Desc": "Upon use, immediately heals a single ally by  24%  of their Max HP plus  300  extra Max HP.",
         "Story": "A highly affordable snack that holds the same status as fried rice in reality. It is enjoyed by both the poor and the wealthy for its intensely sour flavor.<br><br><i>\"Caution: Its excessive acidity may awake you from your dream.\"</i>",
         "Icon": "401026.png",
         "Pic": "401026.png",
@@ -1242,8 +1274,8 @@ var _item = {
         "_id": 401025,
         "Rarity": 2,
         "Name": "Classic SoulGlad",
-        "Desc": "Upon use, increases all allies' ATK by 10% plus an additional 120 ATK increase for the next battle.",
-        "Story": "When it comes to SoulGlad, the term \"classic\" represents the best. Despite attempts to modify the formula three times, the company was compelled to return to the original recipe due to complaints from dissatisfied customers.<br><br><i>\"Our double-blind tests show that over 70% of customers failed to discern the difference between the new formula and the original one.\"</i>",
+        "Desc": "Upon use, increases all allies' ATK by  10%  plus an additional  120  ATK increase for the next battle.",
+        "Story": "When it comes to SoulGlad, the term \"classic\" represents the best. Despite attempts to modify the formula three times, the company was compelled to return to the original recipe due to complaints from dissatisfied customers.<br><br><i>\"Our double-blind tests show that over  70%  of customers failed to discern the difference between the new formula and the original one.\"</i>",
         "Icon": "401025.png",
         "Pic": "401025.png",
         "Src": [
@@ -1280,7 +1312,7 @@ var _item = {
         "Rarity": 5,
         "Name": "Jade Feather",
         "Desc": "Used to exchange for rewards at the Jokes Come True shop.",
-        "Story": "In 2104 AE, Fomenko — a Candelagraphos scribe — obtained a mute parrot. She took great care of it, but it still only lived less than a decade. To commemorate her mute friend, Fomenko made quills out of the ten outermost feathers of the parrot's wings. One of these was for herself, while the other nine were stored in a vault.<br>She used her quills to annotate for an entire Amber Era, preserving vast swathes of ancient documents on the verge of being lost. At her funeral, her peers and students burst into tears because \"a lamp that illuminated our cosmic past had been snuffed out.\"<br>It wasn't until people went over Fomenko's legacy that they finally realized that the scribe had been writing nothing but lies with her quills.<br><br><i>\"Since the beginning of human history, the birds have been observing all the glory, folly, and glorious and foolish things humans have accomplished. The birds know. The birds take part. The birds remain silent.\"</i>",
+        "Story": "In  2104  AE, Fomenko — a Candelagraphos scribe — obtained a mute parrot. She took great care of it, but it still only lived less than a decade. To commemorate her mute friend, Fomenko made quills out of the ten outermost feathers of the parrot's wings. One of these was for herself, while the other nine were stored in a vault.<br>She used her quills to annotate for an entire Amber Era, preserving vast swathes of ancient documents on the verge of being lost. At her funeral, her peers and students burst into tears because \"a lamp that illuminated our cosmic past had been snuffed out.\"<br>It wasn't until people went over Fomenko's legacy that they finally realized that the scribe had been writing nothing but lies with her quills.<br><br><i>\"Since the beginning of human history, the birds have been observing all the glory, folly, and glorious and foolish things humans have accomplished. The birds know. The birds take part. The birds remain silent.\"</i>",
         "Icon": "262.png",
         "Pic": "262.png",
         "Src": [
@@ -1379,7 +1411,7 @@ var _item = {
         "Rarity": 5,
         "Name": "Superimposer (Custom-made)",
         "Desc": "A special gadget made by Herta. It can Superimpose special Light Cones obtained from the Simulated Universe.",
-        "Story": "A special gadget made by Herta. Its principles are not stated.<br><br><i>\"Be grateful, Trailblazer. I've prepared everything for you.\"</i>",
+        "Story": "A special gadget made by Herta. Its principles are not stated.<br><br><i>\"Be grateful, {NICKNAME}. I've prepared everything for you.\"</i>",
         "Icon": "271.png",
         "Pic": "271.png",
         "Link": 1
@@ -1723,7 +1755,7 @@ var _item = {
         "_id": 201,
         "Rarity": 4,
         "Name": "Fuel",
-        "Desc": "Item used to replenish Trailblaze Power. Provides 60 Trailblaze Power.",
+        "Desc": "Item used to replenish Trailblaze Power. Provides  60  Trailblaze Power.",
         "Story": "Fuel canisters filled up with the dreams and courage of the Nameless.<br><br><i>\"Idealism? I prefer to call it the observer effect and human self-actualization.\"</i>",
         "Icon": "201.png",
         "Pic": "201.png",
@@ -1736,8 +1768,8 @@ var _item = {
         "_id": 213,
         "Rarity": 4,
         "Name": "Traveler's Guide",
-        "Desc": "Experience material for characters. Provides 20,000 Character EXP.",
-        "Story": "Required reading for world exploration. Press the \"Read\" button to tune in to an attractive voice in a language you understand, telling you about the legendary encounters of renowned adventurers across different worlds as well as the precious wisdom and knowledge that they have gathered.<br><br><i>\"All-new series of the Traveler's Guide, </i>The Chef's Manual to Galactic Cuisine<i>, is now available for purchase.\"</i><br><i>\"For submissions, please connect to synesthesia beacon ERD-23θ to contact an Intelligentsia Guild representative. Method of payment can be arranged to your convenience.\"</i>",
+        "Desc": "Experience material for characters. Provides  20,000  Character EXP.",
+        "Story": "Required reading for world exploration. Press the \"Read\" button to tune in to an attractive voice in a language you understand, telling you about the legendary encounters of renowned adventurers across different worlds as well as the precious wisdom and knowledge that they have gathered.<br><br><i>\"All-new series of the Traveler's Guide, </i>The Chef's Manual to Galactic Cuisine<i>, is now available for purchase.\"</i><br><i>\"For submissions, please connect to synesthesia beacon ERD -23 θ to contact an Intelligentsia Guild representative. Method of payment can be arranged to your convenience.\"</i>",
         "Icon": "213.png",
         "Pic": "213.png",
         "Src": [
@@ -1785,7 +1817,7 @@ var _item = {
         "_id": 222,
         "Rarity": 3,
         "Name": "Condensed Aether",
-        "Desc": "Enhancement material for Light Cones, provides 2000 Light Cone EXP.",
+        "Desc": "Enhancement material for Light Cones, provides  2000  Light Cone EXP.",
         "Story": "A can of Aether refined through special techniques.<br><br><i>\"Handle with care, do not drop or place pressure upon it. If damages and leaks occur, please refer to chapter II of the </i>Leak Disaster Response Manual<i> for emergency response.\"</i>",
         "Icon": "222.png",
         "Pic": "222.png",
@@ -1801,7 +1833,7 @@ var _item = {
         "_id": 223,
         "Rarity": 4,
         "Name": "Refined Aether",
-        "Desc": "Enhancement material for Light Cones, provides 6000 Light Cone EXP.",
+        "Desc": "Enhancement material for Light Cones, provides  6000  Light Cone EXP.",
         "Story": "A canister of aether that has been extracted and distilled using special procedures.<br><br><i>\"The Garden looks forward to recreating a past glory, but it is a 'past glory' selected by them. Do you understand?\"</i>",
         "Icon": "223.png",
         "Pic": "223.png",
@@ -1904,7 +1936,7 @@ var _item = {
         "_id": 232,
         "Rarity": 3,
         "Name": "Lost Gold Fragment",
-        "Desc": "Enhancement material for Relics. Provides 500 Relic EXP.",
+        "Desc": "Enhancement material for Relics. Provides  500  Relic EXP.",
         "Story": "Carefully collected Fragmentum dust with irregular shapes. Under the right conditions, they can express specific forms of relics.<br><br><i>When the stars return to the right position... Ha! Just kidding.</i>",
         "Icon": "232.png",
         "Pic": "232.png",
@@ -1919,7 +1951,7 @@ var _item = {
         "_id": 233,
         "Rarity": 4,
         "Name": "Lost Crystal",
-        "Desc": "Enhancement material for Relics. Provides 1000 Relic EXP.",
+        "Desc": "Enhancement material for Relics. Provides  1000  Relic EXP.",
         "Story": "A Fragmentum dust crystal that had densified after being reduced to its original form.<br><br><i>\"This must not be placed together with the ores offered to the Amber Lord. This is a creation of the Stellaron and goes against the will of Preservation.\"</i>",
         "Icon": "233.png",
         "Pic": "233.png",
@@ -1932,7 +1964,7 @@ var _item = {
         "_id": 250601,
         "Rarity": 4,
         "Name": "Road of the Mundanite",
-        "Desc": "In the Divergent Universe, the starting Cosmic Fragments amount increases by 20.",
+        "Desc": "In the Divergent Universe, the starting Cosmic Fragments amount increases by  20 .",
         "Story": "\"The seeker lost in the mist glimpsed the trail of the truth. And thus, he had come to the mortal realm.\"<br><br><align=\"right\">—Adrian Spencer Smith, <i>Fables About the Stars</i></align>",
         "Icon": "SpriteOutput/Rogue/Tourn/Collection/ItemIcon/IconRogueTournCollection_TournMedal.png",
         "Pic": "SpriteOutput/Rogue/Tourn/Collection/ItemFigures/IconRogueTournCollection_TournMedal.png"
@@ -2038,7 +2070,7 @@ var _item = {
         "Rarity": 4,
         "Name": "Herta",
         "Desc": "",
-        "Story": "Member 83 of the Genius Society. The real master of the space station.<br>An incredibly intelligent yet unsympathetic scientist.",
+        "Story": "Member  83  of the Genius Society. The real master of the space station.<br>An incredibly intelligent yet unsympathetic scientist.",
         "Icon": "SpriteOutput/AvatarIcon/1013.png",
         "Pic": "SpriteOutput/AvatarIcon/1013.png"
     },
@@ -2059,7 +2091,7 @@ var _item = {
         "_id": 402017,
         "Rarity": 3,
         "Name": "All Good Potion",
-        "Desc": "Upon use, immediately regenerates 50% of Max Energy for a single ally.",
+        "Desc": "Upon use, immediately regenerates  50%  of Max Energy for a single ally.",
         "Story": "A surprise side product obtained during the Department of Implement Arts' experiments. Research has proven it to be harmless to humans. Most researchers indicate they \"feel all good\" after using this liquid, therefore giving this item the non-official name of \"All Good Potion.\"<br><br><i>\"Note: Caution! Side effects from this liquid remains unknown!\"</i>",
         "Icon": "402017.png",
         "Pic": "402017.png",
@@ -2089,7 +2121,7 @@ var _item = {
         "_id": 401021,
         "Rarity": 2,
         "Name": "Clockie Pizza (Single Slice)",
-        "Desc": "Upon use, increases all allies' DMG by 24% and reduces their SPD by 5% for the next battle.",
+        "Desc": "Upon use, increases all allies' DMG by  24%  and reduces their SPD by 5% for the next battle.",
         "Story": "A pizza shaped like a clock, originally designed for sharing at parties, but is now also available in single slices for those who don't have many friends.<br><br><i>\"What is the meaning of its unique shape? Some see it as a tribute to a mysterious wealthy individual, while others see it as a reminder to cherish each passing moment.\"</i>",
         "Icon": "401021.png",
         "Pic": "401021.png",
@@ -2103,7 +2135,7 @@ var _item = {
         "_id": 401022,
         "Rarity": 2,
         "Name": "Sliced Cake Stargazer",
-        "Desc": "Upon use, the target ally immediately regenerates 30% of their Energy.",
+        "Desc": "Upon use, the target ally immediately regenerates  30%  of their Energy.",
         "Story": "One of the most renowned snacks in Penacony. Outsiders often recall its distinctive shape but hesitate to taste its flavor.<br><br><i>\"These fish heads gazing up the stars are trying to urge us to explore...\"</i><br><i>\"If you don't want to eat it, just say it.\"</i>",
         "Icon": "401022.png",
         "Pic": "401022.png",
@@ -2117,7 +2149,7 @@ var _item = {
         "_id": 401023,
         "Rarity": 2,
         "Name": "Mr. Herring's Lemon Tart",
-        "Desc": "Increase DEF of all allies by 25% in the next battle.",
+        "Desc": "Increase DEF of all allies by  25%  in the next battle.",
         "Story": "A sweet and tangy dessert made of lemon juice and red caviar.<br>The original recipe included a herring, which emitted a pungent odor disliked by the public. The negative feedback resulted in the current version containing only red caviar.<br><br><i>\"They never said it was a canned herring!\"</i>",
         "Icon": "401023.png",
         "Pic": "401023.png",
@@ -2130,6 +2162,409 @@ var _item = {
 }
 
 var _tut = {
+    "8147": {
+        "Name": "Gameplay Rules",
+        "Tuts": [
+            {
+                "Desc": "The stage contains action value timers. The corresponding action values will be deducted after allies and enemies take action.",
+                "Img": "TutorialPage_814701.png"
+            },
+            {
+                "Desc": "Stage finalization and score data are affected by 2 factors: The boss' @remaining HP percentage# and @remaining action value# after defeating the boss. If the boss is undefeated, only its @remaining HP percentage# is calculated.",
+                "Img": "TutorialPage_814702.png"
+            },
+            {
+                "Desc": "The final score will be calculated based on the @total points scored# in the Node 1 and Node 2 battles.",
+                "Img": "TutorialPage_814703.png"
+            }
+        ]
+    },
+    "8148": {
+        "Name": "Apocalyptic Shadow",
+        "Tuts": [
+            {
+                "Desc": "Apocalyptic Shadow is a series of @highly difficult challenge stages# that are @refreshed regularly#.",
+                "Img": "TutorialPage_814801.png"
+            },
+            {
+                "Desc": "In Apocalyptic Shadow, Trailblazers must face materializations of the Finality and defeat @bosses# they have faced before.",
+                "Img": "TutorialPage_814802.png"
+            },
+            {
+                "Desc": "These formidable foe materializations will have @slight differences# between them and regular Enemy Bosses. Trailblazers can check out the details by reading about the enemies' traits when the battle begins.",
+                "Img": "TutorialPage_814803.png"
+            }
+        ]
+    },
+    "8149": {
+        "Name": "Quick Unlock",
+        "Tuts": [
+            {
+                "Desc": "@The highest Apocalyptic Shadow difficulty that you passed with 3-stars# will be recorded. Whenever a new period starts, the recorded difficulty and all prior difficulties will be immediately unlocked according to your past performance. No more than the @first 3 difficulties# can be immediately unlocked in this way.",
+                "Img": "TutorialPage_814901.png"
+            },
+            {
+                "Desc": "After performing quick unlock, you can directly challenge the highest difficulty that you passed with 3-stars. Once you have passed that difficulty with 3-stars, @all the previous difficulties will be immediately cleared with a 3-star rating, and all rewards from those difficulties will be delivered#.",
+                "Img": "TutorialPage_814902.png"
+            }
+        ]
+    },
+    "8150": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "When @breaking# an enemy's Weakness, @action is Advanced Forward by#  100%  and 1 Skill Point is recovered.",
+                "Img": "TutorialPage_815001.png"
+            },
+            {
+                "Desc": "Tip: @Sequentially break# enemy Weaknesses for a chance to @take consecutive actions#.",
+                "Img": "TutorialPage_815002.png"
+            }
+        ]
+    },
+    "8151": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "All enemies in each wave @have Shared HP#.",
+                "Img": "TutorialPage_815101.png"
+            },
+            {
+                "Desc": "When enemies are @debuffed# or acting, they will receive 1 stack of @Ultimate Vulnerability#.<br>Focus your attacks on the enemy that has the @most Vulnerability stacks# to deal more DMG to all enemies.",
+                "Img": "TutorialPage_815102.png"
+            }
+        ]
+    },
+    "8152": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "When the @Bundle# on the action bar takes action, @breaks# all enemy Weaknesses and greatly increases ally @ATK# until the effect ends.<br>When the @Bundle#'s effect is active, @go all out and# attack the enemy to deal more DMG!",
+                "Img": "TutorialPage_815202.png"
+            },
+            {
+                "Desc": "Every ally character's action will cause the @Bundle's action to Advance Forward# to receive the Bundle's buff more quickly.",
+                "Img": "TutorialPage_815502.png"
+            }
+        ]
+    },
+    "8153": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "Enemy ATK is greatly increased. Their attacks deal @killing blows# to allies.",
+                "Img": "TutorialPage_815301.png"
+            },
+            {
+                "Desc": "When ally characters receive killing blows, they @will not# be downed, but regain  100%  HP and  50%  Energy.",
+                "Img": "TutorialPage_815302.png"
+            }
+        ]
+    },
+    "8154": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "Initial Toughness of enemies is  50%  of their Max Toughness.",
+                "Img": "TutorialPage_815401.png"
+            },
+            {
+                "Desc": "When enemies take @Break DMG#, they are inflicted with 1 stack of @Vulnerability#.<br>Focus attacks on enemies with the most Vulnerability stacks to deal more @Break DMG#.",
+                "Img": "TutorialPage_815402.png"
+            }
+        ]
+    },
+    "8155": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "After an ally@character# @uses# 3 @Ultimates#, they will @use their Ultimate# once more.",
+                "Img": "TutorialPage_815501.png"
+            }
+        ]
+    },
+    "8156": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "After an ally character uses an @Ultimate# or @launches a follow-up attack#, corresponding @Starlight# stacks will be gained according to the number of targets hit, increasing @the team's DMG dealt#.",
+                "Img": "TutorialPage_815601.png"
+            },
+            {
+                "Desc": "For every  10  @Starlight# stacks gained, additionally increasing the @set amount of DMG# dealt to enemies. Damage increases with more @Starlight# stacks.",
+                "Img": "TutorialPage_815602.png"
+            }
+        ]
+    },
+    "8157": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "After ally characters attack enemies with their @Ultimates#, enemy @actions will be Advanced Forward# by  100% , and they will deal less DMG and be inflicted with various @DoT# effects.",
+                "Img": "TutorialPage_815701.png"
+            },
+            {
+                "Desc": "After an enemy takes action, ally characters can @instantly use Ultimates# to attack the enemy. The enemy then @takes action again immediately# and receives a @DoT# effect.",
+                "Img": "TutorialPage_815702.png"
+            }
+        ]
+    },
+    "8158": {
+        "Name": "Steadfast Safeguard",
+        "Tuts": [
+            {
+                "Desc": "When the Boss Mirage's @Weakness is not broken#, @greatly reduces# its DMG taken.",
+                "Img": "TutorialPage_815801.png"
+            },
+            {
+                "Desc": "After its @Weakness is broken#, additionally delays action and @greatly increases# its DMG taken.",
+                "Img": "TutorialPage_815802.png"
+            },
+            {
+                "Desc": "Quickly @break# the Boss Mirage's Weakness to greatly increase the DMG dealt to it. This is the key to @earning higher challenge points#.",
+                "Img": "TutorialPage_815803.png"
+            }
+        ]
+    },
+    "9306": {
+        "Name": "Divergent Universe: Arithmetic Mapping",
+        "Tuts": [
+            {
+                "Desc": "Only in Divergent Universe: The Human Comedy will @character levels, Light Cone levels, Traces, and Relics# be enhanced when requirements are met.",
+                "Img": "TutorialPage_930601.png"
+            },
+            {
+                "Desc": "A character's level will be @raised to the highest level allowed in the player's current Equilibrium Level # if the character level is lower than that level.",
+                "Img": "TutorialPage_930602.png"
+            },
+            {
+                "Desc": "A Light Cone's level will be @raised to the highest level allowed in the player's current Equilibrium Level# if the Light Cone's level is lower than that level and is equipped on a character. If a character is not equipped with Light Cones, a @temporary Light Cone adjusted to the current Equilibrium Level# will be automatically equipped.",
+                "Img": "TutorialPage_930603.png"
+            },
+            {
+                "Desc": "When a character's unlocked Trace has not been activated, or the Trace level is lower than that required in the current Equilibrium Level, it will be @activated or raised to the Trace level adjusted to the current Equilibrium Level#.",
+                "Img": "TutorialPage_930604.png"
+            },
+            {
+                "Desc": "When a character's equipped Relic level's total enhancement level is lower than that required in the current Equilibrium Level, the Relics will be @replaced with temporary Relics that have been adjusted to the current Equilibrium Level#.",
+                "Img": "TutorialPage_930605.png"
+            }
+        ]
+    },
+    "9307": {
+        "Name": "Divergent Universe: Weighted Curio",
+        "Tuts": [
+            {
+                "Desc": "Weighted Curios can @change a character's functional role#. Try reforming your team after getting one.",
+                "Img": "TutorialPage_930701.png"
+            }
+        ]
+    },
+    "9308": {
+        "Name": "Divergent Universe: Workbench of Creation",
+        "Tuts": [
+            {
+                "Desc": "Each of Ruan Mei's creations in Workbench of Creation has a corresponding creation function.",
+                "Img": "TutorialPage_930808.png"
+            },
+            {
+                "Desc": "Includes Blessing Enhancement, Blessing Overwrite, Equation Overwrite, Curio Synthesis, Weighted Curio Overwrite and other functions.",
+                "Img": "TutorialPage_930801.png"
+            },
+            {
+                "Desc": "In the same Workbench of Creation, you can use the functions of all of Ruan Mei's creations on the workbench.",
+                "Img": "TutorialPage_930809.png"
+            }
+        ]
+    },
+    "9309": {
+        "Name": "Divergent Universe: Periodic Calculus",
+        "Tuts": [
+            {
+                "Desc": "@Special gameplay content# will be updated weekly in Cyclical Extrapolations. First-time clearances every week will yield bonus rewards.",
+                "Img": "TutorialPage_930901.png"
+            },
+            {
+                "Desc": "Play Cyclical Extrapolations to earn @bonus Synchronicity Points rewards#. Weekly rewards are capped.",
+                "Img": "TutorialPage_930902.png"
+            }
+        ]
+    },
+    "9310": {
+        "Name": "Divergent Universe: Planar Ornament Extraction",
+        "Tuts": [
+            {
+                "Desc": "You can directly select the boss enemy to challenge and Earn corresponding Planar Ornaments upon victory.",
+                "Img": "TutorialPage_931001.png"
+            },
+            {
+                "Desc": "Structural Content from when you cleared Divergent Universe can be saved for quick challenges using the same Structure Content in the future.",
+                "Img": "TutorialPage_931002.png"
+            }
+        ]
+    },
+    "9311": {
+        "Name": "Divergent Universe: Trait",
+        "Tuts": [
+            {
+                "Desc": "",
+                "Img": ""
+            }
+        ]
+    },
+    "9312": {
+        "Name": "Divergent Universe: Excessive Conversion",
+        "Tuts": [
+            {
+                "Desc": "In Divergent Universe, after defeating the Boss Enemy, enter the @Excessive Conversion# challenge.",
+                "Img": "TutorialPage_931201.png"
+            },
+            {
+                "Desc": "During Excessive Conversion, @reduce the enemy's HP# to obtain @Conversion Data#.",
+                "Img": "TutorialPage_931202.png"
+            },
+            {
+                "Desc": "Complete the Objectives to obtain @treasure chests#. The more Objectives you complete,the better the rewards.",
+                "Img": "TutorialPage_931203.png"
+            },
+            {
+                "Desc": "If you are defeated by an enemy in an Excessive Conversion challenge, you will still be considered as winning the battle, but you will not receive any rewards.",
+                "Img": "TutorialPage_931204.png"
+            }
+        ]
+    },
+    "9313": {
+        "Name": "Divergent Universe: Collections",
+        "Tuts": [
+            {
+                "Desc": "There are collection display areas on Radiant Feldspar, which can be used to preview and lay out @collections#.",
+                "Img": "TutorialPage_931101.png"
+            },
+            {
+                "Desc": "Receive @collections# after completing special challenges in @Divergent Universe#, @Simulated Universe: Swarm Disaster#, and @Simulated Universe: Gold and Gears#.",
+                "Img": "TutorialPage_931101.png"
+            },
+            {
+                "Desc": "Collections placed in the collection display areas can provide @buffs# for challenges in Divergent Universe.",
+                "Img": "TutorialPage_931101.png"
+            }
+        ]
+    },
+    "9314": {
+        "Name": "Divergent Universe: Artworks",
+        "Tuts": [
+            {
+                "Desc": "There are several artwork display areas on Radiant Feldspar, which can be used to preview and lay out @artworks#.",
+                "Img": "TutorialPage_931101.png"
+            },
+            {
+                "Desc": "Receive @artworks# after completing special challenges in @Divergent Universe#, @Simulated Universe: Swarm Disaster#, and @Simulated Universe: Gold and Gears#.",
+                "Img": "TutorialPage_931101.png"
+            }
+        ]
+    },
+    "9315": {
+        "Name": "Divergent Universe: Overwriting Equations",
+        "Tuts": [
+            {
+                "Desc": "One of the functions of the Workbench of Creation: Expends Cosmic Fragments to swap current Equations.",
+                "Img": "TutorialPage_931501.png"
+            },
+            {
+                "Desc": "Each overwrite will select 1 of 3 random Equations and overwrite the selected Equation.",
+                "Img": "TutorialPage_931502.png"
+            },
+            {
+                "Desc": "The number of Cosmic Fragments required to overwrite an Equation increases with the number of overwrites. There is a limit to the number of Equations that can be overwritten for each Workbench of Creation.",
+                "Img": "TutorialPage_931503.png"
+            }
+        ]
+    },
+    "9316": {
+        "Name": "Divergent Universe: Overwriting Blessings",
+        "Tuts": [
+            {
+                "Desc": "One of the functions of the Workbench of Creation: Expends Cosmic Fragments to swap current Blessings.",
+                "Img": "TutorialPage_931601.png"
+            },
+            {
+                "Desc": "Each overwrite will select 1 of 3 random Blessings and overwrite the selected Blessing.",
+                "Img": "TutorialPage_931602.png"
+            },
+            {
+                "Desc": "Cosmic Fragments required to overwrite Blessings increase with overwriting attempts.",
+                "Img": "TutorialPage_931603.png"
+            }
+        ]
+    },
+    "9317": {
+        "Name": "Divergent Universe: Enhancing Blessings",
+        "Tuts": [
+            {
+                "Desc": "One of the functions of the Workbench of Creation. Expend the Workbench of Creation's Energy to enhance Blessings.",
+                "Img": "TutorialPage_931701.png"
+            },
+            {
+                "Desc": "Each Workbench of Creation has a certain amount of initial Energy, which can be expended to enhance Blessings.",
+                "Img": "TutorialPage_931702.png"
+            },
+            {
+                "Desc": "The higher the Blessing grade, the more Energy required to enhance it.",
+                "Img": "TutorialPage_931703.png"
+            }
+        ]
+    },
+    "9318": {
+        "Name": "Divergent Universe: Synthesizing Curios",
+        "Tuts": [
+            {
+                "Desc": "One of the functions of the Workbench of Creation: Synthesizes 2 Curios of the same quality.",
+                "Img": "TutorialPage_931801.png"
+            },
+            {
+                "Desc": "Every synthesis will randomly select 1 out of 3 random Curios of higher quality. Obtain up to 3-star Curios.",
+                "Img": "TutorialPage_931802.png"
+            },
+            {
+                "Desc": "Negative Curios cannot be used for Curio synthesis. There is a limit to the number of Curios that can be synthesized on each Workbench of Creation.",
+                "Img": "TutorialPage_931803.png"
+            }
+        ]
+    },
+    "9319": {
+        "Name": "Divergent Universe: Overwriting Weighted Curios",
+        "Tuts": [
+            {
+                "Desc": "One of the functions of the Workbench of Creation: Replaces existing Weighted Curios.",
+                "Img": "TutorialPage_931901.png"
+            },
+            {
+                "Desc": "Each overwrite will select 1 of 3 random Weighted Curios and overwrite the selected Weighted Curio.",
+                "Img": "TutorialPage_931902.png"
+            },
+            {
+                "Desc": "Overwriting Weighted Curios does not expend Cosmic Fragments. There is a limit to the number of Weighted Curios that can be overwritten for each Workbench of Creation.",
+                "Img": "TutorialPage_931903.png"
+            }
+        ]
+    },
+    "9320": {
+        "Name": "Divergent Universe: Trait",
+        "Tuts": [
+            {
+                "Desc": "In Divergent Universe, activate @Inspiration Circuits# to unlock @Path Traits#.",
+                "Img": "TutorialPage_932001.png"
+            },
+            {
+                "Desc": "Obtain any @Blessings# or @Equations# with the @keyword# to activate the corresponding Trait",
+                "Img": "TutorialPage_932002.png"
+            },
+            {
+                "Desc": "Every @Path# has 1 corresponding @Trait#. Check the Trait effects and activation conditions in the menu.",
+                "Img": "TutorialPage_932003.png"
+            }
+        ]
+    },
     "8110": {
         "Name": "Cosmodyssey",
         "Tuts": [
@@ -2194,7 +2629,7 @@ var _tut = {
                 "Img": "TutorialPage_810301.png"
             },
             {
-                "Desc": "After characters cast their @Ultimates#, their actions are Advanced Forward by @100%#.<br>You can use Ultimates to make the same character act consecutively.",
+                "Desc": "After characters cast their @Ultimates#, their actions are Advanced Forward by @ 100% #.<br>You can use Ultimates to make the same character act consecutively.",
                 "Img": "TutorialPage_810301.png"
             }
         ]
@@ -2207,7 +2642,7 @@ var _tut = {
                 "Img": "TutorialPage_810401.png"
             },
             {
-                "Desc": "After characters cast their @Ultimates#, their actions are Advanced Forward by @100%#.<br>You can use Ultimates to make the same character act consecutively.",
+                "Desc": "After characters cast their @Ultimates#, their actions are Advanced Forward by @ 100% #.<br>You can use Ultimates to make the same character act consecutively.",
                 "Img": "TutorialPage_810401.png"
             }
         ]
@@ -2246,7 +2681,7 @@ var _tut = {
                 "Img": "TutorialPage_810701.png"
             },
             {
-                "Desc": "During \"Grit Phase 4: Power Awoken\", every @1500# of HP increase or decrease grants 1 stack of buffs, up to 99 stacks.",
+                "Desc": "During \"Grit Phase 4: Power Awoken\", every @ 1500 # of HP increase or decrease grants 1 stack of buffs, up to  99  stacks.",
                 "Img": "TutorialPage_810702.png"
             }
         ]
@@ -2419,159 +2854,149 @@ var _tut = {
             }
         ]
     },
-    "7090": {
-        "Name": "Hanu's Adventure",
+    "8130": {
+        "Name": "",
         "Tuts": [
             {
-                "Desc": "If you want to temporarily exit the game or end the transformation, you can interact with the shrinking machine again or teleport using the Map.",
-                "Img": "TutorialPage_709001.png"
+                "Desc": "Origami Bird Clash is a @Match Three battling game# where you have to match and clear fruits @within a certain number of moves# and increase the Origami Bird's @Combat Power#.",
+                "Img": "TutorialPage_813601.png"
+            },
+            {
+                "Desc": "At the end of the turn, the system will calculate damage based on the @Combat Power difference#.<br>If the opponent's @HP is reduced to 0#, you win.",
+                "Img": "TutorialPage_813602.png"
+            },
+            {
+                "Desc": "",
+                "Img": "TutorialPage_813603.png"
+            },
+            {
+                "Desc": "Match @3 or more fruits of the same color# to generate a corresponding @bomb#.",
+                "Img": "TutorialPage_813604.png"
+            },
+            {
+                "Desc": "Clear @specific fruit# to charge the bird. After @fully charging#, the bird will release a powerful skill to help in eliminating the opponent.",
+                "Img": "TutorialPage_813605.png"
             }
         ]
     },
-    "7091": {
-        "Name": "Hanu's Adventure: Part VI",
+    "8131": {
+        "Name": "",
         "Tuts": [
             {
-                "Desc": "Boss Stone's minions will experience true calamity when Hanu gets his Hanu Launcher! After taking aim at an enemy, hitting the fire button will unleash the Hanu Rocket and consume ammunition.",
-                "Img": "TutorialPage_709101.png"
-            },
-            {
-                "Desc": "Enemies will drop ammo after being defeated. If one round of ammo hits multiple enemies, more ammo is dropped at once.",
-                "Img": "TutorialPage_709102.png"
-            },
-            {
-                "Desc": "If Brother Hanu has no more ammo left, you can return to Hanu Launcher's position to unlock the Hanu Rocket again and replenish 1 ammo.",
-                "Img": "TutorialPage_709103.png"
+                "Desc": "",
+                "Img": "TutorialPage_813101.png"
             }
         ]
     },
-    "7092": {
-        "Name": "Hanu's Adventure: Part VII",
+    "8132": {
+        "Name": "",
         "Tuts": [
             {
-                "Desc": "If you use the Hanu Rocket to ignite the fireworks, it will trigger an explosion that defeats enemies, and is even capable of destroying walls.",
-                "Img": "TutorialPage_709201.png"
+                "Desc": "",
+                "Img": "TutorialPage_813201.png"
             }
         ]
     },
-    "6095": {
-        "Name": "Clockie's Extras: Filming Experience",
+    "8133": {
+        "Name": "",
         "Tuts": [
             {
-                "Desc": "The Clockie's Extras filming experience event now has more available activities. Guests are welcome to try them out!",
-                "Img": "TutorialPage_609501.png"
+                "Desc": "",
+                "Img": "TutorialPage_813301.png"
             }
         ]
     },
-    "6103": {
-        "Name": "Clockie's Extras: Senior Animator's Secret Volume",
+    "8134": {
+        "Name": "",
         "Tuts": [
             {
-                "Desc": "When you face obstacles coming from both sides, @click and hold the Flip button# to stay in the middle of the Spheroid lane and pass them safely.",
-                "Img": "TutorialPage_610301.png"
+                "Desc": "",
+                "Img": "TutorialPage_813401.png"
             }
         ]
     },
-    "6104": {
-        "Name": "Clockie's Extras: Sequel Mode",
+    "8135": {
+        "Name": "",
         "Tuts": [
             {
-                "Desc": "In Sequel Mode, the tracks will continue @endlessly#. Challenge yourself and achieve your @highest all-time score#!",
-                "Img": "TutorialPage_610401.png"
+                "Desc": "",
+                "Img": "TutorialPage_813501.png"
             }
         ]
     },
-    "6052": {
-        "Name": "Clockie's Extras: <i>Hamster Ball Knight: Fast & Furynuts</i>",
+    "8136": {
+        "Name": "Origami Bird Clash",
         "Tuts": [
             {
-                "Desc": "Click the Flip button to dodge obstacles and opponents. If you dodge right before you're about to crash into a roadblock, you will trigger @Turbo Dash# and experience a short period of invulnerability.",
-                "Img": "TutorialPage_605201.png"
+                "Desc": "Origami Bird Clash is a @Match Three battling game# where you have to match and clear fruits @within a certain number of moves# and increase the Origami Bird's @Combat Power#.",
+                "Img": "TutorialPage_813601.png"
             },
             {
-                "Desc": "Energy can be accumulated by triggering Turbo Dash and picking up supplies. When energy is full, you will enter @Nutty Blitz# and experience a long period of invulnerability.",
-                "Img": "TutorialPage_605202.png"
+                "Desc": "At the end of the turn, the system will calculate damage based on the @Combat Power difference#.<br>If the opponent's @HP is reduced to 0#, you win.",
+                "Img": "TutorialPage_813602.png"
             }
         ]
     },
-    "6053": {
-        "Name": "Clockie's Extras: Senior Animator's Secret Volume",
+    "8137": {
+        "Name": "Origami Bird Clash",
         "Tuts": [
             {
-                "Desc": "When you face obstacles coming from both sides, @click and hold the Flip button# to stay in the middle of the Spheroid lane and pass them safely.",
-                "Img": "TutorialPage_605301.png"
+                "Desc": "Origami Bird Clash is a @Match Three battling game# where you have to match and clear fruits @within a certain number of moves# and increase the Origami Bird's @Combat Power#.",
+                "Img": "TutorialPage_813601.png"
+            },
+            {
+                "Desc": "At the end of the turn, the system will calculate damage based on the @Combat Power difference#.<br>If the opponent's @HP is reduced to 0#, you win.",
+                "Img": "TutorialPage_813602.png"
+            },
+            {
+                "Desc": "Match @3 or more fruits of the same color# to generate a corresponding @bomb#.",
+                "Img": "TutorialPage_813604.png"
+            },
+            {
+                "Desc": "Clear @specific fruit# to charge the bird. After @fully charging#, the bird will release a powerful skill to help in eliminating the opponent.",
+                "Img": "TutorialPage_813605.png"
             }
         ]
     },
-    "6054": {
-        "Name": "Clockie's Extras: <i>Brother Hanu: Way of the Wolf</i>",
+    "8138": {
+        "Name": "Multiplayer Mayhem Mode",
         "Tuts": [
             {
-                "Desc": "Select the Fire button and Hanu will fire toward the other side of the tracks. If the attack hits an opponent or an obstacle, it will trigger an @Action Scene# and you will enter a short period of invulnerability.",
-                "Img": "TutorialPage_605401.png"
+                "Desc": "In Multiplayer Mayhem mode, every match has @6# players participating. Players will @draw a remaining opponent# from each round to battle.",
+                "Img": "TutorialPage_813801.png"
             },
             {
-                "Desc": "Energy can be accumulated by conducting Action Scenes and picking up supplies. When energy is full, you will trigger @Hanu Time# and enter a long period of invulnerability.",
-                "Img": "TutorialPage_605402.png"
+                "Desc": "Please clear within the allotted @time# and @moves#. Increase your bird's combat power, and try to stay alive!",
+                "Img": "TutorialPage_813802.png"
+            },
+            {
+                "Desc": "At the start of each turn, all players' squares will have the @same field effect#.",
+                "Img": "TutorialPage_813804.png"
+            },
+            {
+                "Desc": "When the player's HP is at 0, they will enter the @Near-Death# state. Taking @DMG again# will result in @defeat#.",
+                "Img": "TutorialPage_813803.png"
             }
         ]
     },
-    "6055": {
-        "Name": "Clockie's Extras: Sequel Mode",
+    "8139": {
+        "Name": "Origami Bird Clash",
         "Tuts": [
             {
-                "Desc": "In Sequel Mode, the tracks will continue @endlessly#. Challenge yourself and achieve your @highest all-time score#!",
-                "Img": "TutorialPage_605501.png"
-            }
-        ]
-    },
-    "3213": {
-        "Name": "Fate's Ensemble",
-        "Tuts": [
-            {
-                "Desc": "As the story unfolds, you will have the chance to progress the story from other characters' POV. When entering a character's POV for the first time, that character will automatically be placed first in your team.",
-                "Img": "TutorialPage_321301.png"
+                "Desc": "Origami Bird Clash is a @Match Three battling game# where you have to match and clear fruits @within a certain number of moves# and increase the Origami Bird's @Combat Power#.",
+                "Img": "TutorialPage_813601.png"
             },
             {
-                "Desc": "You can check the Fate's Atlas interface to see which characters' POV an ongoing mission or completed mission is in.",
-                "Img": "TutorialPage_321306.png"
+                "Desc": "At the end of the turn, the system will calculate damage based on the @Combat Power difference#.<br>If the opponent's @HP is reduced to 0#, you win.",
+                "Img": "TutorialPage_813602.png"
             },
             {
-                "Desc": "If you need to change your POV to continue the story, you can select here to enter \"Fate's Ensemble.\"",
-                "Img": "TutorialPage_321303.png"
+                "Desc": "Match @3 or more fruits of the same color# to generate a corresponding @bomb#.",
+                "Img": "TutorialPage_813604.png"
             },
             {
-                "Desc": "On the Fate's Atlas page, the ongoing POV will be labeled as \"Current POV.\" If there are ongoing missions in this POV, then their mission types will be labeled.",
-                "Img": "TutorialPage_321309.png"
-            },
-            {
-                "Desc": "While in a non-Trailblazer POV, you can only access specific maps and cannot play certain missions as well as certain content such as Calyxes, Stagnant Shadows, Caverns of Corrosion, Echoes of War, Simulated Universe, Forgotten Hall, etc.",
-                "Img": "TutorialPage_321302.png"
-            },
-            {
-                "Desc": "If you wish to play the aforementioned restricted content, you can first go to the Interastral Peace Guide, Travel Log, or Mission interface, select the button corresponding to the content, and then switch to the suitable character's POV to play the said content.",
-                "Img": "TutorialPage_321305.png"
-            },
-            {
-                "Desc": "Note: The unlock state of Space Anchors in different POVs are independent of each other. The same Space Anchors must be unlocked individually when playing in a different POV.",
-                "Img": "TutorialPage_321304.png"
-            },
-            {
-                "Desc": "Moreover, team lineups across different POVs are independent of each other but share their Status Effects, HP, Technique Points, etc.",
-                "Img": "TutorialPage_321307.png"
-            }
-        ]
-    },
-    "3215": {
-        "Name": "Friend's Clearance Lineup",
-        "Tuts": [
-            {
-                "Desc": "You can view your friends' clearance lineups in Treasures Lightward",
-                "Img": "TutorialPage_321501.png"
-            },
-            {
-                "Desc": "If you do not wish for your clearance data to be viewed by your friends, you can select not to display your Treasures Lightward lineups in the Settings page",
-                "Img": "TutorialPage_321502.png"
+                "Desc": "Clear @specific fruit# to charge the bird. After @fully charging#, the bird will release a powerful skill to help in eliminating the opponent.",
+                "Img": "TutorialPage_813605.png"
             }
         ]
     }
