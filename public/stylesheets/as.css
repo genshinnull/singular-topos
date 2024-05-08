@@ -73,7 +73,7 @@ popdialog {
     margin: 0px;
 }
 .monicon {
-    height: 87px;
+    height: 100px;
     vertical-align: middle;
 }
 
@@ -574,7 +574,7 @@ input[type=number] {
         font-size: 15px;
     }
     .monicon {
-        height: 107px;
+        height: 125px;
     }
     .monname {
         font-size: 14px
@@ -647,7 +647,7 @@ input[type=number] {
     .a_section_head input, select { font-size: 17px; }
     .a_section_head, .a_section_head span { font-size: 20px; }
     .monicon {
-        height: 127px;
+        height: 150px;
     }
     .monname {
         font-size: 15px
