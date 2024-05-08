@@ -971,14 +971,6 @@ var _event = [
             8147,
             8148,
             8149,
-            8150,
-            8151,
-            8152,
-            8153,
-            8154,
-            8155,
-            8156,
-            8157,
             8158
         ]
     },
@@ -1002,14 +994,6 @@ var _event = [
             8147,
             8148,
             8149,
-            8150,
-            8151,
-            8152,
-            8153,
-            8154,
-            8155,
-            8156,
-            8157,
             8158
         ]
     },
@@ -2209,106 +2193,6 @@ var _tut = {
             }
         ]
     },
-    "8150": {
-        "Name": "Tutorial",
-        "Tuts": [
-            {
-                "Desc": "When @breaking# an enemy's Weakness, @action is Advanced Forward by# 100% and 1 Skill Point is recovered.",
-                "Img": "TutorialPage_815001.png"
-            },
-            {
-                "Desc": "Tip: @Sequentially break# enemy Weaknesses for a chance to @take consecutive actions#.",
-                "Img": "TutorialPage_815002.png"
-            }
-        ]
-    },
-    "8151": {
-        "Name": "Tutorial",
-        "Tuts": [
-            {
-                "Desc": "All enemies in each wave @have Shared HP#.",
-                "Img": "TutorialPage_815101.png"
-            },
-            {
-                "Desc": "When enemies are @debuffed# or acting, they will receive 1 stack of @Ultimate Vulnerability#.<br>Focus your attacks on the enemy that has the @most Vulnerability stacks# to deal more DMG to all enemies.",
-                "Img": "TutorialPage_815102.png"
-            }
-        ]
-    },
-    "8152": {
-        "Name": "Tutorial",
-        "Tuts": [
-            {
-                "Desc": "When the @Bundle# on the action bar takes action, @breaks# all enemy Weaknesses and greatly increases ally @ATK# until the effect ends.<br>When the @Bundle#'s effect is active, @go all out and# attack the enemy to deal more DMG!",
-                "Img": "TutorialPage_815202.png"
-            },
-            {
-                "Desc": "Every ally character's action will cause the @Bundle's action to Advance Forward# to receive the Bundle's buff more quickly.",
-                "Img": "TutorialPage_815502.png"
-            }
-        ]
-    },
-    "8153": {
-        "Name": "Tutorial",
-        "Tuts": [
-            {
-                "Desc": "Enemy ATK is greatly increased. Their attacks deal @killing blows# to allies.",
-                "Img": "TutorialPage_815301.png"
-            },
-            {
-                "Desc": "When ally characters receive killing blows, they @will not# be downed, but regain 100% HP and 50% Energy.",
-                "Img": "TutorialPage_815302.png"
-            }
-        ]
-    },
-    "8154": {
-        "Name": "Tutorial",
-        "Tuts": [
-            {
-                "Desc": "Initial Toughness of enemies is 50% of their Max Toughness.",
-                "Img": "TutorialPage_815401.png"
-            },
-            {
-                "Desc": "When enemies take @Break DMG#, they are inflicted with 1 stack of @Vulnerability#.<br>Focus attacks on enemies with the most Vulnerability stacks to deal more @Break DMG#.",
-                "Img": "TutorialPage_815402.png"
-            }
-        ]
-    },
-    "8155": {
-        "Name": "Tutorial",
-        "Tuts": [
-            {
-                "Desc": "After an ally@character# @uses# 3 @Ultimates#, they will @use their Ultimate# once more.",
-                "Img": "TutorialPage_815501.png"
-            }
-        ]
-    },
-    "8156": {
-        "Name": "Tutorial",
-        "Tuts": [
-            {
-                "Desc": "After an ally character uses an @Ultimate# or @launches a follow-up attack#, corresponding @Starlight# stacks will be gained according to the number of targets hit, increasing @the team's DMG dealt#.",
-                "Img": "TutorialPage_815601.png"
-            },
-            {
-                "Desc": "For every 10 @Starlight# stacks gained, additionally increasing the @set amount of DMG# dealt to enemies. Damage increases with more @Starlight# stacks.",
-                "Img": "TutorialPage_815602.png"
-            }
-        ]
-    },
-    "8157": {
-        "Name": "Tutorial",
-        "Tuts": [
-            {
-                "Desc": "After ally characters attack enemies with their @Ultimates#, enemy @actions will be Advanced Forward# by 100%, and they will deal less DMG and be inflicted with various @DoT# effects.",
-                "Img": "TutorialPage_815701.png"
-            },
-            {
-                "Desc": "After an enemy takes action, ally characters can @instantly use Ultimates# to attack the enemy. The enemy then @takes action again immediately# and receives a @DoT# effect.",
-                "Img": "TutorialPage_815702.png"
-            }
-        ]
-    },
     "8158": {
         "Name": "Steadfast Safeguard",
         "Tuts": [
@@ -2997,6 +2881,106 @@ var _tut = {
             {
                 "Desc": "Clear @specific fruit# to charge the bird. After @fully charging#, the bird will release a powerful skill to help in eliminating the opponent.",
                 "Img": "TutorialPage_813605.png"
+            }
+        ]
+    },
+    "8150": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "When @breaking# an enemy's Weakness, @action is Advanced Forward by# 100% and 1 Skill Point is recovered.",
+                "Img": "TutorialPage_815001.png"
+            },
+            {
+                "Desc": "Tip: @Sequentially break# enemy Weaknesses for a chance to @take consecutive actions#.",
+                "Img": "TutorialPage_815002.png"
+            }
+        ]
+    },
+    "8151": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "All enemies in each wave @have Shared HP#.",
+                "Img": "TutorialPage_815101.png"
+            },
+            {
+                "Desc": "When enemies are @debuffed# or acting, they will receive 1 stack of @Ultimate Vulnerability#.<br>Focus your attacks on the enemy that has the @most Vulnerability stacks# to deal more DMG to all enemies.",
+                "Img": "TutorialPage_815102.png"
+            }
+        ]
+    },
+    "8152": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "When the @Bundle# on the action bar takes action, @breaks# all enemy Weaknesses and greatly increases ally @ATK# until the effect ends.<br>When the @Bundle#'s effect is active, @go all out and# attack the enemy to deal more DMG!",
+                "Img": "TutorialPage_815202.png"
+            },
+            {
+                "Desc": "Every ally character's action will cause the @Bundle's action to Advance Forward# to receive the Bundle's buff more quickly.",
+                "Img": "TutorialPage_815502.png"
+            }
+        ]
+    },
+    "8153": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "Enemy ATK is greatly increased. Their attacks deal @killing blows# to allies.",
+                "Img": "TutorialPage_815301.png"
+            },
+            {
+                "Desc": "When ally characters receive killing blows, they @will not# be downed, but regain 100% HP and 50% Energy.",
+                "Img": "TutorialPage_815302.png"
+            }
+        ]
+    },
+    "8154": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "Initial Toughness of enemies is 50% of their Max Toughness.",
+                "Img": "TutorialPage_815401.png"
+            },
+            {
+                "Desc": "When enemies take @Break DMG#, they are inflicted with 1 stack of @Vulnerability#.<br>Focus attacks on enemies with the most Vulnerability stacks to deal more @Break DMG#.",
+                "Img": "TutorialPage_815402.png"
+            }
+        ]
+    },
+    "8155": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "After an ally@character# @uses# 3 @Ultimates#, they will @use their Ultimate# once more.",
+                "Img": "TutorialPage_815501.png"
+            }
+        ]
+    },
+    "8156": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "After an ally character uses an @Ultimate# or @launches a follow-up attack#, corresponding @Starlight# stacks will be gained according to the number of targets hit, increasing @the team's DMG dealt#.",
+                "Img": "TutorialPage_815601.png"
+            },
+            {
+                "Desc": "For every 10 @Starlight# stacks gained, additionally increasing the @set amount of DMG# dealt to enemies. Damage increases with more @Starlight# stacks.",
+                "Img": "TutorialPage_815602.png"
+            }
+        ]
+    },
+    "8157": {
+        "Name": "Tutorial",
+        "Tuts": [
+            {
+                "Desc": "After ally characters attack enemies with their @Ultimates#, enemy @actions will be Advanced Forward# by 100%, and they will deal less DMG and be inflicted with various @DoT# effects.",
+                "Img": "TutorialPage_815701.png"
+            },
+            {
+                "Desc": "After an enemy takes action, ally characters can @instantly use Ultimates# to attack the enemy. The enemy then @takes action again immediately# and receives a @DoT# effect.",
+                "Img": "TutorialPage_815702.png"
             }
         ]
     }
