@@ -852,7 +852,7 @@ $(function () {
                                 class: 'head_left_',
                             },
                             {
-                                p: tname + '<span>＋</span>',
+                                p: tname + `<span>＋ ${t.length}</span>`,
                                 style: {
                                     color: tcolor ? ('#' + elemcolor[tcolor]) : '',
                                     'margin-left': '10px'
