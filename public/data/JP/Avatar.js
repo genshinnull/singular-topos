@@ -4051,6 +4051,22 @@ var _changelog_veradd = {
 
 var _hidden = [
     {
+        "Name": "2.4+ Lightcones",
+        "Date": "2024/05/08",
+        "Ver": "2.3v1",
+        "Color": "Fire",
+        "Notes": [
+            {
+                "Title": "Limited 5★",
+                "Desc": "When the wearer's attack hits an enemy:<br>· If the target does not have Fragile I, then has a base chance to apply Fragile I to the target, reducing its DEF for some turns.<br>· If the target has Fragile I, there is a base chance to upgrade it to Fragile II, which reduces even more DEF and inherits the number of remaining turns.<br>If the upgrade fails, then Fragile I will be removed."
+            },
+            {
+                "Title": "Limited 5★",
+                "Desc": "When the wearer uses Ultimate, they gain 1 stack of Boost, lasting for 1 turn. Every stack of Boost increases the DMG dealt by follow-up attacks."
+            }
+        ]
+    },
+    {
         "Name": "Jiaoqiu",
         "Date": "2024/03/22",
         "Ver": "2.0v5",
@@ -4087,187 +4103,6 @@ var _hidden = [
             {
                 "Title": "Technique",
                 "Desc": "After using this technique, creats a dimension. After entering battle with enemies in the dimension, will ???"
-            }
-        ]
-    },
-    {
-        "Name": "Jade",
-        "Date": "2024/03/21",
-        "Ver": "2.0v5",
-        "Color": "Quantum",
-        "Notes": [
-            {
-                "Title": "Basic ATK",
-                "Desc": "Deals Quantum DMG to a single target and adjacent targets. "
-            },
-            {
-                "Title": "Skill",
-                "Desc": "Applies the Nephrite effect to a single ally. At the start of Jade's own turn, Nephrite's remaining duration decreases by 1. At most 1 ally can have the Nephrite effect.<br>When the ally with Nephrite attacks an enemy, Jade deals Additional Quantum DMG to the attacked target(s).<br>If the ally with Nephrite is not Jade, Nephrite will also increase this ally's SPD, and will consume a percentage of this ally's Max HP when Nephrite is applied, draining to 1 HP if HP is insufficient.<br>In auto combat, this skill will prioritize Erudition path characters."
-            },
-            {
-                "Title": "Ultimate",
-                "Desc": "Deals Quantum DMG to all enemies and gains a certain number of Enhanced Follow-Up charges.<br>When Jade performs a follow-up attack, if Jade has Enhanced Follow-Up charges, she will consume 1 charge to make this attack deal extra DMG."
-            },
-            {
-                "Title": "Talent",
-                "Desc": "When allies with Nephrite attacks enemies, every enemy attacked will provide Jade with a certain number of Credits. When Jade uses Basic ATK or Ultimate, every enemy attacked will provide Jade with 1 Credit. These two effects can be triggered simultaneously, but every enemy can only trigger each of them once in every attack event.<br>When Jade reaches a certain number of Credits, she will consume this number of Credits to unleash a follow-up attack, dealing Quantum DMG to all enemy targets.<br>For every enemy that appears on field, Jade will gain 1 stack of Jadeite, increasing her ATK. This effect persists even after the enemy is defeated or leaves. When Jade performs a follow-up attack, she will gain a certain number of stacks of Jadeite. The number of Jadeite stacks has an upper limit."
-            },
-            {
-                "Title": "Trace #1",
-                "Desc": "When allies with Nephrite performs an attack, Jade will regenerate some Energy."
-            },
-            {
-                "Title": "Trace #2",
-                "Desc": "Upon entering battle, Jade's action is advanced by a certain amount."
-            },
-            {
-                "Title": "Trace #3",
-                "Desc": "Every stack of Jadeite will also increase Jade's Crit DMG.<br>After any enemy is defeated by any entity, Jade's Crit DMG will be increased. This effect has an upper limit."
-            },
-            {
-                "Title": "Technique",
-                "Desc": "When Jade enters the overworld, will summon an following entity. This entity will inflict Blind to nearby enemies. Blinded enemies cannot detect your team.<br>Upon using this technique, Jade will shoot a bullet at an enemy. If the bullet hit an enemy with Blind, will apply an effect to Jade and another effect to all enemies after entering battle."
-            }
-        ]
-    },
-    {
-        "Name": "Firefly / Sam",
-        "Date": "2024/03/28",
-        "Ver": "2.2v1",
-        "Color": "Fire",
-        "Notes": [
-            {
-                "Title": "Pictures",
-                "Desc": "Will be able to switch between 2 pictures in battle. Is currently the only character that can switch pictures."
-            },
-            {
-                "Title": "Technique",
-                "Desc": "Immediately transforms into the Molten Knight, lasting for some time.<br>When transformed, cannot be spotted by enemies and block all incoming attacks; move speed is greatly increased, and ignores all enemies while moving.<br>When transformed, pressing the Normal ATK or Technique buttons will immediately attack all enemies in a large area. The AoE is the same as Kafka and Argenti."
-            },
-            {
-                "Title": "Overworld Attack",
-                "Desc": "Melee attack with small range, similar to Sparkle's attack AoE."
-            }
-        ]
-    },
-    {
-        "Name": "2.3 Memory of Chaos",
-        "Date": "2024/03/26",
-        "Ver": "2.2v1",
-        "Notes": [
-            {
-                "Title": "Phase 1",
-                "Desc": "All allies' Ultimate DMG is increased.<br>At the start of every cycle, all enemies' SPD is increased, DMG dealt is decreased, stackable."
-            }
-        ]
-    },
-    {
-        "Name": "2.3+ Relics",
-        "Date": "2024/03/26",
-        "Ver": "2.2v1",
-        "Notes": [
-            {
-                "Title": "Relic 1",
-                "Desc": "2-Piece: ???<br>4-Piece: When the wearer's Break Effect is greater than a certain value, their attacks will ignore some of the target's DEF. When the wearer's Break Effect is greater than some higher value, they will ignore more of the target's DEF."
-            },
-            {
-                "Title": "Relic 2",
-                "Desc": "2-Piece: ???<br>4-Piece: When the wearer uses an Ultimate or before performing a follow-up attack, they gain 1 stack of Boost, increasing all DMG dealt, max 2 stacks. When the wearer's turn ends, all stacks of Boost are removed."
-            },
-            {
-                "Title": "Relic 3",
-                "Desc": "2-Piece: When any ally performs a follow-up attack, the wearer gains 1 stack of Boost. Every stack of Boost increases the DMG dealt by the wearer's follow-up attacks. When Boost reaches max stacks, the wearer's Crit DMG is increased."
-            },
-            {
-                "Title": "Relic 4",
-                "Desc": "2-Piece: When the wearer attacks a unit with Fire Weakness, the wearer's Break Effect is increased for a certain number of turns."
-            }
-        ]
-    },
-    {
-        "Name": "2.3+ Lightcones",
-        "Date": "2024/03/26",
-        "Ver": "2.2v1",
-        "Notes": [
-            {
-                "Title": "Limited 5★",
-                "Desc": "(Updated) Before dealing Ultimate DMG to an enemy, Break Effect and Crit Rate are increased, lasting for some turns."
-            },
-            {
-                "Title": "Limited 5★",
-                "Desc": "When the wearer performs a follow-up attack, for every ``Y` of the wearer's ATK that exceeds ``X`, this follow-up attack's DMG dealt is increased by ``Z%`.<br>Upon entering battle or after using a Basic ATK, the DMG dealt by the wearer's Ultimate and follow-up attacks will ignore some of the target's DEF, lasting for some turns."
-            },
-            {
-                "Title": "Simulated Universe Shop 5★",
-                "Desc": "The wearer's ATK is increased by a percentage.<br>After performing at attack, every enemy hit by this attack will increase the wearer's ATK by a certain percentage, lasting until after the next attack.<br>After performing at attack, if the number of enemies hit is greater than some number, the wearer's APD is increased by a percentage for some turns."
-            }
-        ]
-    },
-    {
-        "Name": "Firefly / Sam",
-        "Date": "2024/03/22",
-        "Ver": "2.0 Live",
-        "Color": "Fire",
-        "Notes": [
-            {
-                "Title": "Basic ATK",
-                "Desc": "Deals Fire DMG to a single target."
-            },
-            {
-                "Title": "Enhanced Basic ATK: Smoldering Wasteland",
-                "Desc": "Heals a percentage of own Max HP, and deals Fire DMG to a single target."
-            },
-            {
-                "Title": "Skill",
-                "Desc": "Consumes a percentage of own Max HP, and deals Fire DMG to a single target. If HP is insufficient, will drain to 1 HP.<br>After the attack, if the target is Weakness Broken, regenerate some Energy."
-            },
-            {
-                "Title": "Enhanced Skill: Devouring Conflagration",
-                "Desc": "Heals a percentage of own Max HP, and deals Fire DMG to a single target and adjacent targets.<br>After the attack, if at least 1 attacked target is Weakness Broken, advances own action and deals extra Fire DMG to all attacked targets.<br>All DMG dealt by this skill are considered as Ultimate DMG, instead of Skill DMG."
-            },
-            {
-                "Title": "Ultimate: Burning Starlight",
-                "Desc": "Dispels all debuffs on self, and enters the Primary Combustion state, and advances own action by 100%.<br>Summons a Cooldown Kernel on the action bar. When the Cooldown Kernel takes action, exits the Primary Combustion state."
-            },
-            {
-                "Title": "Talent: Primary Combustion",
-                "Desc": "When under the Primary Combustion state, increases SPD by a fixed value, and increases DMG dealt by a percentage of (convertible) Break Effect.<br>Also, Basic ATK and Skill will be switched to their Enhanced version"
-            },
-            {
-                "Title": "Talent: Scorched Barrier",
-                "Desc": "Reduces DMG taken by a percentage of lost HP. When under the Primary Combustion state, this DMG reduction is further increased by a fixed amount."
-            },
-            {
-                "Title": "Talent: Luminous Fireflies",
-                "Desc": "When not under the Primary Combustion state, every time Current HP changes, will regenerate Energy based on the ratio of the HP change to Max HP."
-            },
-            {
-                "Title": "Trace #2",
-                "Desc": "Increases resistance to Crowd Control debuffs."
-            },
-            {
-                "Title": "Trace #3",
-                "Desc": "When under the Primary Combustion state, gains Fire DMG Boost."
-            },
-            {
-                "Title": "Eidolon #1",
-                "Desc": "When casting Enhanced Skill: Devouring Conflagration, before the DMG is dealt, inserts a Fire Weakness to the central single target, lasting for some turns. This effect ignores RES."
-            },
-            {
-                "Title": "Eidolon #2",
-                "Desc": "When receiving a buff, the duration of this buff is increased by 1 turn."
-            },
-            {
-                "Title": "Eidolon #4",
-                "Desc": "When under the Primary Combustion state, upon defeating an enemy, the action of Cooldown Kernel will be delayed. This effect can be triggered at most a certain number of times during each Primary Combustion."
-            },
-            {
-                "Title": "Eidolon #6",
-                "Desc": "When under the Primary Combustion state, when own turn ends, gains 1 stack of Heavenly Fire, increasing DMG dealt by Ultimates, max some stacks.<br>When Primary Combustion ends, removes all stacks of Heavenly Fire."
-            },
-            {
-                "Title": "Technique",
-                "Desc": "Upon entering combat this way, has a fixed chance to insert a Fire Weakness to all enemies without Fire Weakness and reduce their Fire RES, lasting for some turns. Then, deals Fire DMG to all enemies."
             }
         ]
     }
@@ -7574,11 +7409,13 @@ var _voice = {
 
 var _changelog2 = {
     "1310": [
+        "Under Complete Combustion, the 12% increased DMG to Weakness Broken enemies is added to the <b>defender's DMG taken multiplier</b>. The CN description is incorrect; the EN description is correct.",
         "The direct DMG that Sam deals do not count as Break DMG. Super Break DMG counts as Break DMG. The relic set Iron Cavalry Against the Scourge will only let Sam's ordinary Break DMG and Super Break DMG ignore DEF."
     ],
     "1314": [
-        "The HP consumption of the Debt Collector is only triggered once per attack, regardless of the number of targets attacked or the number of instances of DMG dealt.",
-        "If Jade is under Crowd Control, the Passive's follow-up attack will not be triggered. If Charges reach the cap then the follow-up attack will be triggered immediately after the Control debuff is gone.<br>Charges can exceed the cap, and the follow-up attack will only consume the cap number of Charges. The Charges exceeding the cap will be retained."
+        "The HP consumption of the Debt Collector is only triggered once per attack performed, regardless of the number of targets attacked or the number of instances of DMG dealt.",
+        "If Jade is under Crowd Control, the Passive's follow-up attack will not be triggered. If Charges reach the cap then the follow-up attack will be triggered immediately after the Control debuff is gone.<br>Charges can exceed the cap, and the follow-up attack will only consume the cap number of Charges. The Charges exceeding the cap will be retained.",
+        "When the Debt Collector performs an attack, they deal instance 1 Additional DMG to all targets attacked, regardless of the number of DMG instances of the original attack. At most 5 targets are counted."
     ]
 }
 

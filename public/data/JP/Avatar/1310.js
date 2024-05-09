@@ -695,6 +695,7 @@ var _voice_ = {
 
 var _notes_ = {
     "1310": [
+        "Under Complete Combustion, the 12% increased DMG to Weakness Broken enemies is added to the <b>defender's DMG taken multiplier</b>. The CN description is incorrect; the EN description is correct.",
         "The direct DMG that Sam deals do not count as Break DMG. Super Break DMG counts as Break DMG. The relic set Iron Cavalry Against the Scourge will only let Sam's ordinary Break DMG and Super Break DMG ignore DEF."
     ]
 }
