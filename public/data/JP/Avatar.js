@@ -4057,7 +4057,7 @@ var _hidden = [
         "Notes": [
             {
                 "Title": "Limited 5★",
-                "Desc": "When the wearer's attack hits an enemy:<br>· If the target does not have Fragile I, then has a base chance to apply Fragile I to the target, reducing its DEF for some turns.<br>· If the target has Fragile I, there is a base chance to upgrade it to Fragile II, which reduces even more DEF and inherits the number of remaining turns.<br>If the upgrade fails, then Fragile I will be removed."
+                "Desc": "When the wearer's attack hits an enemy:<br>· If the target does not have Fragile I, then has a base chance to apply Fragile I to the target, reducing its DEF for some turns.<br>· If the target has Fragile I, there is a base chance to upgrade it to Fragile II, which reduces even more DEF and inherits the number of remaining turns.<br>If the upgrade fails, Fragile I will be removed."
             },
             {
                 "Title": "Limited 5★",
