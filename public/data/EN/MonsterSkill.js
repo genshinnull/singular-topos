@@ -12891,7 +12891,7 @@ var _monsterskill = {
     "302501006": {
         "Key": "Skill05",
         "Name": "Volteggiando",
-        "Desc": "Makes all summons that can take action deal <1> Imaginary DMG to a single target. Then, restores Toughness for summons.",
+        "Desc": "Makes all Echoes of Faded Dreams that can take action deal <1> Imaginary DMG to a single target. Then, restores Toughness for summons.",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -12912,7 +12912,7 @@ var _monsterskill = {
     "302501008": {
         "Key": "Skill06",
         "Name": "Tempestoso",
-        "Desc": "Deals <1> Imaginary DMG to all targets, and makes all summons that can take action deal <2> Imaginary DMG to all targets. After using an ability, restores Toughness for summons.",
+        "Desc": "Deals <1> Imaginary DMG to all targets, and makes all Echoes of Faded Dreams that can take action deal <2> Imaginary DMG to all targets. After using an ability, restores Toughness for summons.",
         "P": "2",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -12930,7 +12930,7 @@ var _monsterskill = {
     "302501009": {
         "Key": "Skill07",
         "Name": "Allargando",
-        "Desc": "Enters the Buff State, gains a Shield based on @12.5%# of Max HP, increases DMG dealt by @75%#, decreases the DMG taken by @30%#, and makes Toughness immune to reduction.",
+        "Desc": "Enters the \"If We Live In the Light\" state, gains a Shield based on @12.5%# of Max HP, increases DMG dealt by @75%#, decreases the DMG taken by @30%#, and makes Toughness immune to reduction.",
         "P": "2",
         "SP": 0,
         "S": [
@@ -12952,7 +12952,7 @@ var _monsterskill = {
     "302501011": {
         "Key": "Skill09",
         "Name": "Im Anfang war das Wort",
-        "Desc": "Enters the Charge state. After 7 turns taken by characters, uses \"Ability 10\".",
+        "Desc": "Enters the Charge state. After 7 turns taken by characters, uses \"Im Anfang war die Tat.\".",
         "P": "3",
         "SP": 0
     },
@@ -15515,7 +15515,7 @@ var _monsterskill = {
     "302501206": {
         "Key": "Skill05",
         "Name": "Volteggiando",
-        "Desc": "Makes all summons that can take action deal <1> Imaginary DMG to a single target. Then, restores Toughness for summons.",
+        "Desc": "Makes all Echoes of Faded Dreams that can take action deal <1> Imaginary DMG to a single target. Then, restores Toughness for summons.",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -15536,7 +15536,7 @@ var _monsterskill = {
     "302501208": {
         "Key": "Skill06",
         "Name": "Tempestoso",
-        "Desc": "Deals <1> Imaginary DMG to all targets, and makes all summons that can take action deal <2> Imaginary DMG to all targets. After using an ability, restores Toughness for summons.",
+        "Desc": "Deals <1> Imaginary DMG to all targets, and makes all Echoes of Faded Dreams that can take action deal <2> Imaginary DMG to all targets. After using an ability, restores Toughness for summons.",
         "P": "2",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -15554,7 +15554,7 @@ var _monsterskill = {
     "302501209": {
         "Key": "Skill07",
         "Name": "Allargando",
-        "Desc": "Enters the Buff State, gains a Shield based on @12.5%# of Max HP, increases DMG dealt by @75%#, decreases the DMG taken by @30%#, and makes Toughness immune to reduction.",
+        "Desc": "Enters the \"If We Live In the Light\" state, gains a Shield based on @12.5%# of Max HP, increases DMG dealt by @75%#, decreases the DMG taken by @30%#, and makes Toughness immune to reduction.",
         "P": "2",
         "SP": 0,
         "S": [
@@ -15576,7 +15576,7 @@ var _monsterskill = {
     "302501211": {
         "Key": "Skill09",
         "Name": "Im Anfang war das Wort",
-        "Desc": "Enters the Charge state. After 7 turns taken by characters, uses \"Ability 10\".",
+        "Desc": "Enters the Charge state. After 7 turns taken by characters, uses \"Im Anfang war die Tat.\".",
         "P": "3",
         "SP": 0
     },

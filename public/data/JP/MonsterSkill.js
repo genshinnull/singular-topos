@@ -7782,7 +7782,7 @@ var _monsterskill = {
     },
     "803301005": {
         "Key": "Skill04",
-        "Name": "720-Degree Review",
+        "Name": " 720 -Degree Review",
         "Desc": "Seizes all Performance Points from Grunt: Field Personnel and Grunt: Security Personnel.",
         "P": "1",
         "SP": 0,
@@ -10844,7 +10844,7 @@ var _monsterskill = {
     },
     "803301105": {
         "Key": "Skill04",
-        "Name": "720-Degree Review",
+        "Name": " 720 -Degree Review",
         "Desc": "Seizes all Performance Points from all Grunt: Field Personnel and Grunt: Security Personnel.",
         "P": "1",
         "SP": 0,
@@ -13549,7 +13549,7 @@ var _monsterskill = {
     },
     "803301205": {
         "Key": "Skill04",
-        "Name": "720-Degree Review",
+        "Name": " 720 -Degree Review",
         "Desc": "Seizes all Performance Points from all Grunt: Field Personnel and Grunt: Security Personnel.",
         "P": "",
         "SP": 0
@@ -13871,7 +13871,7 @@ var _monsterskill = {
     },
     "300202003": {
         "Key": "Skill01",
-        "Name": "Lost the 50/50!",
+        "Name": "Lost the  50 / 50 !",
         "Desc": "After suffering a killing blow from a Basic ATK or DoT, recovers Skill Points for targets.",
         "P": "1",
         "SP": 0,
