@@ -4051,6 +4051,29 @@ var _changelog_veradd = {
 
 var _hidden = [
     {
+        "Name": "March 7th New Form",
+        "Date": "2024/05/09",
+        "Ver": "2.3v1",
+        "Notes": [
+            {
+                "Title": "Overview",
+                "Desc": "Character ID: 1224<br>Will appear in combat in a story, with trial.<br>Her skills might buff teammates' DMG."
+            },
+            {
+                "Title": "Enhanced Basic ATK",
+                "Desc": "Currently I only know it uses some probability.<br>In the story trial this probability is decreased for the first use and increased for the second use."
+            },
+            {
+                "Title": "Skill",
+                "Desc": "Will apply some effect to teammates."
+            },
+            {
+                "Title": "Technique",
+                "Desc": "When another character in the party uses their Technique, March 7th gains a stack of something."
+            }
+        ]
+    },
+    {
         "Name": "2.4+ Lightcones",
         "Date": "2024/05/08",
         "Ver": "2.3v1",
