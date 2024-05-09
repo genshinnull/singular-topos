@@ -4061,7 +4061,7 @@ var _hidden = [
             },
             {
                 "Title": "Enhanced Basic ATK",
-                "Desc": "Currently I only know it uses some probability.<br>In the story trial this probability is decreased for the first use and increased for the second use."
+                "Desc": "Currently I only know it uses some probability. In the story trial this probability is modified."
             },
             {
                 "Title": "Skill",
