@@ -4057,7 +4057,7 @@ var _hidden = [
         "Notes": [
             {
                 "Title": "Overview",
-                "Desc": "Character ID: 1224<br>Will appear in combat in a story, with trial.<br>Her skills might buff teammates' DMG."
+                "Desc": "Character ID: 1224 (12xx - Xianzhou character series)<br>Will appear in combat in a story, with trial.<br>Her skills might buff teammates' DMG."
             },
             {
                 "Title": "Enhanced Basic ATK",
