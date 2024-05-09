@@ -4054,7 +4054,6 @@ var _hidden = [
         "Name": "2.4+ Lightcones",
         "Date": "2024/05/08",
         "Ver": "2.3v1",
-        "Color": "Fire",
         "Notes": [
             {
                 "Title": "Limited 5★",

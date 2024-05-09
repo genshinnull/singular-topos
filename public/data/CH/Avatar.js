@@ -4054,7 +4054,6 @@ var _hidden = [
         "Name": "2.4+ 光锥",
         "Date": "2024/05/08",
         "Ver": "2.3v1",
-        "Color": "Fire",
         "Notes": [
             {
                 "Title": "限定五星",
