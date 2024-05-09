@@ -307,7 +307,7 @@ var _chaos = [
         "UC": [
             {
                 "Name": "坚防守备",
-                "Desc": "首领幻影受到的伤害降低<color style='color:#f29e38;'> 60.0% </color>。<color style='color:#f29e38;'>弱点击破</color>后，行动额外延后<color style='color:#f29e38;'> 125.0% </color>，受到的伤害额外提高<color style='color:#f29e38;'> 100.0% </color>。"
+                "Desc": "首领幻影受到的伤害降低<color style='color:#f29e38;'> 50.0% </color>。<color style='color:#f29e38;'>弱点击破</color>后，行动额外延后<color style='color:#f29e38;'> 100.0% </color>，受到的伤害额外提高<color style='color:#f29e38;'> 150.0% </color>。"
             },
             {
                 "Name": "阵地转移",
@@ -319,13 +319,13 @@ var _chaos = [
             },
             {
                 "Name": "坚韧之志",
-                "Desc": "敌方全体受到的伤害降低。但每拥有1个<color style='color:#f29e38;'>弱点属性</color>，受到的伤害提高。"
+                "Desc": "敌方全体受到的伤害降低 <color style='color:#f29e38'>20.0%</color> 。但每拥有1个<color style='color:#f29e38'>弱点属性</color>，受到的伤害提高 <color style='color:#f29e38'>5.0%</color> 。"
             }
         ],
         "LC": [
             {
                 "Name": "坚防守备",
-                "Desc": "首领幻影受到的伤害降低<color style='color:#f29e38;'> 60.0% </color>。<color style='color:#f29e38;'>弱点击破</color>后，行动额外延后<color style='color:#f29e38;'> 125.0% </color>，受到的伤害额外提高<color style='color:#f29e38;'> 100.0% </color>。"
+                "Desc": "首领幻影受到的伤害降低<color style='color:#f29e38;'> 50.0% </color>。<color style='color:#f29e38;'>弱点击破</color>后，行动额外延后<color style='color:#f29e38;'> 100.0% </color>，受到的伤害额外提高<color style='color:#f29e38;'> 150.0% </color>。"
             },
             {
                 "Name": "攻守易型",
@@ -337,7 +337,7 @@ var _chaos = [
             },
             {
                 "Name": "众星拱卫",
-                "Desc": "除首领幻影外，每多存在1个<color style='color:#f29e38;'>敌方单位</color>，敌方全体受到的伤害降低，造成的伤害提高。"
+                "Desc": "除芒寒色正的银骑士外，每多存在一个敌方单位，敌方全体受到的伤害降低 <color style='color:#f29e38'>5.0%</color> ，造成的伤害提高 <color style='color:#f29e38'>3.0%</color> 。"
             }
         ]
     }

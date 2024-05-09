@@ -706,8 +706,14 @@ $(function () {
                                             var end = start + 1 + pre.substring(start + 1).indexOf('$')
                                             var separate = pre.substring(start, end).indexOf('*')
                                             if (separate == -1) {
-                                                var coeff = 1
-                                                var param_index = pre.substring(start + 1, end)
+                                                separate = pre.substring(start, end).indexOf('/')
+                                                if (separate == -1) {
+                                                    var coeff = 1
+                                                    var param_index = pre.substring(start + 1, end)
+                                                } else {
+                                                    var coeff = 1 / parseFloat(pre.substring(start + separate + 1, end))
+                                                    var param_index = pre.substring(start + 1, start + separate)
+                                                }
                                             } else {
                                                 var coeff = parseFloat(pre.substring(start + separate + 1, end))
                                                 var param_index = pre.substring(start + 1, start + separate)

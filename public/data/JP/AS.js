@@ -307,7 +307,7 @@ var _chaos = [
         "UC": [
             {
                 "Name": "Steadfast Defense",
-                "Desc": "Boss Mirage takes <color style='color:#f29e38;'> 60.0% </color> less DMG. After <color style='color:#f29e38;'>Weakness is broken</color>, additionally delays action by <color style='color:#f29e38;'> 125.0% </color> and additionally increases DMG taken by <color style='color:#f29e38;'> 100.0% </color>."
+                "Desc": "Boss Mirage takes <color style='color:#f29e38;'> 50.0% </color> less DMG. After <color style='color:#f29e38;'>Weakness is broken</color>, additionally delays action by <color style='color:#f29e38;'> 100.0% </color> and additionally increases DMG taken by <color style='color:#f29e38;'> 150.0% </color>."
             },
             {
                 "Name": "Battlefield Transition",
@@ -325,7 +325,7 @@ var _chaos = [
         "LC": [
             {
                 "Name": "Steadfast Defense",
-                "Desc": "Boss Mirage takes <color style='color:#f29e38;'> 60.0% </color> less DMG. After <color style='color:#f29e38;'>Weakness is broken</color>, additionally delays action by <color style='color:#f29e38;'> 125.0% </color> and additionally increases DMG taken by <color style='color:#f29e38;'> 100.0% </color>."
+                "Desc": "Boss Mirage takes <color style='color:#f29e38;'> 50.0% </color> less DMG. After <color style='color:#f29e38;'>Weakness is broken</color>, additionally delays action by <color style='color:#f29e38;'> 100.0% </color> and additionally increases DMG taken by <color style='color:#f29e38;'> 150.0% </color>."
             },
             {
                 "Name": "Reversal of Fortune",
@@ -424,7 +424,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "望みなき凛冽たる風の幻滅者"
+        "4": "Annihilator of Desolation Mistral"
     },
     "100402601": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -434,7 +434,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "ジェパード"
+        "4": "Gepard"
     },
     "302401301": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -445,7 +445,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "高潔で公正な銀騎士"
+        "4": "Silver Knight of Virtuous Gallantry"
     },
     "100401402": {
         "1": "monsterfigure/Monster_1004010.png",
@@ -456,7 +456,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "望みなき凛冽たる風の幻滅者"
+        "4": "Annihilator of Desolation Mistral"
     },
     "100402602": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -466,7 +466,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "ジェパード"
+        "4": "Gepard"
     },
     "302401302": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -477,7 +477,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "高潔で公正な銀騎士"
+        "4": "Silver Knight of Virtuous Gallantry"
     },
     "100401403": {
         "1": "monsterfigure/Monster_1004010.png",
@@ -488,7 +488,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "望みなき凛冽たる風の幻滅者"
+        "4": "Annihilator of Desolation Mistral"
     },
     "100402603": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -498,7 +498,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "ジェパード"
+        "4": "Gepard"
     },
     "302401303": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -509,7 +509,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "高潔で公正な銀騎士"
+        "4": "Silver Knight of Virtuous Gallantry"
     },
     "100401404": {
         "1": "monsterfigure/Monster_1004010.png",
@@ -520,7 +520,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "望みなき凛冽たる風の幻滅者"
+        "4": "Annihilator of Desolation Mistral"
     },
     "100402604": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -530,7 +530,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "ジェパード"
+        "4": "Gepard"
     },
     "302401304": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -541,6 +541,6 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "高潔で公正な銀騎士"
+        "4": "Silver Knight of Virtuous Gallantry"
     }
 }

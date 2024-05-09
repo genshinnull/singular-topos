@@ -307,7 +307,7 @@ var _chaos = [
         "UC": [
             {
                 "Name": "Steadfast Defense",
-                "Desc": "Boss Mirage takes <color style='color:#f29e38;'>60.0%</color> less DMG. After <color style='color:#f29e38;'>Weakness is broken</color>, additionally delays action by <color style='color:#f29e38;'>125.0%</color> and additionally increases DMG taken by <color style='color:#f29e38;'>100.0%</color>."
+                "Desc": "Boss Mirage takes <color style='color:#f29e38;'>50.0%</color> less DMG. After <color style='color:#f29e38;'>Weakness is broken</color>, additionally delays action by <color style='color:#f29e38;'>100.0%</color> and additionally increases DMG taken by <color style='color:#f29e38;'>150.0%</color>."
             },
             {
                 "Name": "Battlefield Transition",
@@ -319,13 +319,13 @@ var _chaos = [
             },
             {
                 "Name": "Tenacious Resolve",
-                "Desc": "All enemies take less DMG, but for every <color style='color:#f29e38;'>Weakness Type</color>, DMG taken is increased."
+                "Desc": "All enemies receive <color style='color:#f29e38'>20.0%</color> less DMG, but for every <color style='color:#f29e38'>Weakness Type</color>, DMG taken is increased by <color style='color:#f29e38'>5.0%</color>."
             }
         ],
         "LC": [
             {
                 "Name": "Steadfast Defense",
-                "Desc": "Boss Mirage takes <color style='color:#f29e38;'>60.0%</color> less DMG. After <color style='color:#f29e38;'>Weakness is broken</color>, additionally delays action by <color style='color:#f29e38;'>125.0%</color> and additionally increases DMG taken by <color style='color:#f29e38;'>100.0%</color>."
+                "Desc": "Boss Mirage takes <color style='color:#f29e38;'>50.0%</color> less DMG. After <color style='color:#f29e38;'>Weakness is broken</color>, additionally delays action by <color style='color:#f29e38;'>100.0%</color> and additionally increases DMG taken by <color style='color:#f29e38;'>150.0%</color>."
             },
             {
                 "Name": "Reversal of Fortune",
@@ -337,7 +337,7 @@ var _chaos = [
             },
             {
                 "Name": "Stellar Protector",
-                "Desc": "Apart from the Boss Mirage, for every additional <color style='color:#f29e38;'>enemy unit</color>, all enemies take less DMG and deal more DMG."
+                "Desc": "For every unit on the enemy's side of the field aside from the Boss, all enemies receive <color style='color:#f29e38'>5.0%</color> less DMG and deal <color style='color:#f29e38'>3.0%</color> more DMG."
             }
         ]
     }
