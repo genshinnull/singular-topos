@@ -319,7 +319,7 @@ var _chaos = [
             },
             {
                 "Name": "坚韧之志",
-                "Desc": "敌方全体受到的伤害降低 <color style='color:#f29e38'>20.0%</color> 。但每拥有1个<color style='color:#f29e38'>弱点属性</color>，受到的伤害提高 <color style='color:#f29e38'>5.0%</color> 。"
+                "Desc": "敌方全体受到的伤害降低 <color style='color:#f29e38'>20.0%</color> 。但每拥有一个<color style='color:#f29e38'>弱点属性</color>，受到的伤害提高 <color style='color:#f29e38'>5.0%</color> 。"
             }
         ],
         "LC": [
